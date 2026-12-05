@@ -1,5 +1,5 @@
 /** Props shapes passed from Astro pages to the Svelte islands (serialised into the HTML). */
-export interface QuizOption { id: string; label: string; term?: string; detail?: string; analogy?: string }
+export interface QuizOption { id: string; label: string; term?: string; detail?: string; analogy?: string; who?: string[] }
 export interface QuizQuestion { id: string; branch: string; text: string; hint?: string; explain: string; more: string; options: QuizOption[] }
 export interface QuizBranch { id: string; color: string; name: string }
 

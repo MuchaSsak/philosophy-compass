@@ -378,6 +378,11 @@ msgid "Great thinkers rarely fit a multiple-choice question, and a percentage ca
 msgstr "Great thinkers rarely fit a multiple-choice question, and a percentage cannot capture a philosophy. Treat your result as a starting point for reading, not a label. The 47 are a selection: famous, influential, and from several traditions, but far from everyone."
 
 #. js-lingui-explicit-id
+#: src/views/QuizView.astro
+msgid "Held by"
+msgstr "Held by"
+
+#. js-lingui-explicit-id
 #: src/pages/[lang]/index.astro
 msgid "How 1,785 professional philosophers answered the 2020 PhilPapers Survey."
 msgstr "How 1,785 professional philosophers answered the 2020 PhilPapers Survey."

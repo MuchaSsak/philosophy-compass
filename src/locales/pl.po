@@ -378,6 +378,11 @@ msgid "Great thinkers rarely fit a multiple-choice question, and a percentage ca
 msgstr "Wielcy myśliciele rzadko mieszczą się w pytaniu wielokrotnego wyboru, a procent nie odda całej filozofii. Traktuj wynik jako początek lektury, nie etykietę. 47 osób to wybór: słynnych, wpływowych, z kilku tradycji, ale daleko nie wszystkich."
 
 #. js-lingui-explicit-id
+#: src/views/QuizView.astro
+msgid "Held by"
+msgstr "Zwolennicy"
+
+#. js-lingui-explicit-id
 #: src/pages/[lang]/index.astro
 msgid "How 1,785 professional philosophers answered the 2020 PhilPapers Survey."
 msgstr "Jak 1785 zawodowych filozofów odpowiedziało w ankiecie PhilPapers 2020."

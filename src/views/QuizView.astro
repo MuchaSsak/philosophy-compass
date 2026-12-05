@@ -4,6 +4,7 @@ import Quiz from '../components/Quiz.svelte';
 import { branches } from '../data/branches';
 import { questionsFor, explainerFor } from '../data/l10n';
 import { questionSlug } from '../data/slugs';
+import { holdersFor } from '../data/holders';
 import { useT, type Lang } from '../i18n';
 import { url, alternates } from '../lib/routes';
 import type { QuizQuestion } from '../lib/view-types';
@@ -24,7 +25,7 @@ const questions: QuizQuestion[] = questionsFor(lang).map((q) => {
     hint: q.hint,
     explain: plain(ex.explain),
     more: url(lang, 'questions', questionSlug(q.id)),
-    options: q.options.map((o) => ({ id: o.id, label: o.label, term: o.term, detail: plain(ex.options[o.id]?.detail), analogy: plain(ex.options[o.id]?.analogy) })),
+    options: q.options.map((o) => ({ id: o.id, label: o.label, term: o.term, detail: plain(ex.options[o.id]?.detail), analogy: plain(ex.options[o.id]?.analogy), who: holdersFor(lang, q.id, o.id) })),
   };
 });
 
@@ -44,6 +45,7 @@ const ui = {
   resetSure: t('Clear all answers?'),
   resetYes: t('Yes, clear'),
   resetNo: t('Keep them'),
+  heldBy: t('Held by'),
   keys: t('Keys: a letter answers, N for not sure, ← goes back'),
 };
 ---

@@ -1,7 +1,9 @@
 /**
  * Renders the Open Graph images public/og-en.png and public/og-pl.png (1200x630) with Playwright's
  * Chromium, in the site's Paperback look: a cover on the left, a shelf of thinkers' spines on the right.
- * Run: npm run og
+ * Run: npm run og. A re-render drops the provenance text chunk: re-embed it afterwards with
+ * `sh .claude/skills/impeccable/scripts/impeccable embed-prompt public/og-<lang>.png --prompt "<origin>"`
+ * (origin text: `--read` on the committed PNG prints it).
  */
 import { chromium } from 'playwright';
 import { resolve, join } from 'node:path';

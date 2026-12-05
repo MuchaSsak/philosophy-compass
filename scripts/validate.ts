@@ -2,13 +2,15 @@
  * Data sanity check. Run: npm run validate
  * 1. Every stance and survey figure names a real question and option.
  * 2. Each thinker, answering with their own strongest options, ranks themselves first.
- * 3. No em dash (U+2014) in shipped source or locale files (owner's standing rule).
+ * 3. Every quiz answer has a "Held by" list (src/data/holders.ts), no name twice in a question.
+ * 4. No em dash (U+2014) in shipped source or locale files (owner's standing rule).
  */
 import { readFileSync, readdirSync, statSync } from 'node:fs';
 import { join } from 'node:path';
 import { questions } from '../src/data/questions';
 import { philosophers } from '../src/data/philosophers';
 import { philpapers } from '../src/data/philpapers';
+import { HOLDERS } from '../src/data/holders';
 import { rankAll, idealAnswers } from '../src/lib/scoring';
 
 let failures = 0;
@@ -26,6 +28,32 @@ for (const p of philosophers) {
 for (const [qid, pp] of Object.entries(philpapers)) {
   if (!qById[qid]) { fail(`philpapers: unknown question ${qid}`); continue; }
   for (const o of Object.keys(pp.options)) if (!qById[qid].options.some((x) => x.id === o)) fail(`philpapers ${qid}: unknown option ${o}`);
+}
+// Quiz info "Held by" lists: every answer has one, every key is a real answer, no name twice in a question.
+for (const q of questions) {
+  const seen = new Map<string, string>();
+  for (const o of q.options) {
+    const names = HOLDERS[`${q.id}.${o.id}`];
+    if (!names?.length) { fail(`holders: no names for ${q.id}.${o.id}`); continue; }
+    for (const n of names) {
+      if (seen.has(n)) fail(`holders ${q.id}: ${n} under both ${seen.get(n)} and ${o.id}`);
+      seen.set(n, o.id);
+    }
+  }
+}
+for (const k of Object.keys(HOLDERS)) {
+  const [qid, oid] = k.split('.');
+  if (!qById[qid]?.options.some((o) => o.id === oid)) fail(`holders: unknown answer ${k}`);
+}
+// One of our 47 named under an answer must hold it at least half-way in their own stance data
+// ("Hume", or "Bertrand Russell" whose last word is the short name "Russell").
+const byShort = new Map(philosophers.map((p) => [p.short.en, p]));
+for (const [k, names] of Object.entries(HOLDERS)) {
+  const [qid, oid] = k.split('.');
+  for (const n of names) {
+    const p = byShort.get(n) ?? byShort.get(n.split(' ').pop()!);
+    if (p && (p.stances[qid]?.[oid] ?? 0) < 0.5) fail(`holders ${k}: ${n} has ${p.stances[qid]?.[oid] ?? 0} there in their stances`);
+  }
 }
 
 for (const p of philosophers) {

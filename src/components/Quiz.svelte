@@ -163,6 +163,7 @@
               <div class="def" id={`def-${o.id}`}>
                 <p>{o.detail}</p>
                 {#if o.analogy}<p class="an">{o.analogy}</p>{/if}
+                {#if o.who?.length}<p class="who"><span class="caps">{ui.heldBy}</span> {o.who.join(', ')}</p>{/if}
               </div>
             {/if}
           {/if}
@@ -232,6 +233,8 @@
   .def { margin: 4px 0 2px; padding: 12px 16px; background: var(--kraft-2); border-radius: 2px; font-size: 15px; line-height: 1.55; }
   .def p { margin: 0; }
   .def .an { margin-top: 6px; color: var(--muted); font-style: italic; }
+  .def .who { margin-top: 8px; }
+  .def .who .caps { font-size: 11.5px; color: var(--muted); margin-right: 6px; }
   .skip { width: 100%; background: none; border: 1px dashed var(--muted); border-radius: 2px; padding: 13px; font-family: var(--font-grot); font-weight: 600; font-size: 15px; cursor: pointer; color: var(--ink); }
   .skip:hover:not(:disabled) { border-style: solid; }
   .skip[aria-pressed='true'] { background: var(--ink); color: var(--paper); border: 1px solid var(--ink); }
