@@ -118,8 +118,8 @@ const ld = [{
     )}
 
     <nav class="wrap pn" aria-label={t('More questions')}>
-      {prev ? <a href={url(lang, 'questions', questionSlug(prev.id))}><span class="caps">{t('Previous')}</span>{prev.text}</a> : <span></span>}
-      {next && <a class="nx" href={url(lang, 'questions', questionSlug(next.id))}><span class="caps">{t('Next')}</span>{next.text}</a>}
+      {prev ? <a href={url(lang, 'questions', questionSlug(prev.id))}><span class="dir">{t('Previous')}:</span> {prev.text}</a> : <span></span>}
+      {next && <a class="nx" href={url(lang, 'questions', questionSlug(next.id))}><span class="dir">{t('Next')}:</span> {next.text}</a>}
     </nav>
 
     <div class="wrap">
@@ -162,7 +162,7 @@ const ld = [{
   .pn { display: grid; grid-template-columns: 1fr 1fr; gap: 14px; padding-top: 28px; }
   .pn a { display: block; padding: 16px 18px; border: 1px solid var(--line); border-radius: 2px; color: var(--ink); text-decoration: none; font-size: 16px; line-height: 1.4; }
   .pn a:hover { border-color: var(--ink); }
-  .pn .caps { display: block; font-size: 12px; color: var(--muted); margin-bottom: 4px; }
+  .pn .dir { font-family: var(--font-grot); font-size: 14px; color: var(--muted); }
   .pn .nx { text-align: right; }
   @media (max-width: 860px) {
     .qhead { grid-template-columns: 1fr; gap: 22px; }

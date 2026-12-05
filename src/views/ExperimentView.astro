@@ -77,8 +77,8 @@ const ld = [{
     </div>
 
     <nav class="pn" aria-label={t('More thought experiments')}>
-      {prev ? <a href={url(lang, 'experiments', experimentSlug(prev.id))}><span class="caps">{t('Previous')}</span>{plain(prev.name, lang)}</a> : <span></span>}
-      {next && <a class="nx" href={url(lang, 'experiments', experimentSlug(next.id))}><span class="caps">{t('Next')}</span>{plain(next.name, lang)}</a>}
+      {prev ? <a href={url(lang, 'experiments', experimentSlug(prev.id))}><span class="dir">{t('Previous')}:</span> {plain(prev.name, lang)}</a> : <span></span>}
+      {next && <a class="nx" href={url(lang, 'experiments', experimentSlug(next.id))}><span class="dir">{t('Next')}:</span> {plain(next.name, lang)}</a>}
     </nav>
 
     <div class="cta-band"><p>{t('What would you do?')}</p><a class="btn" href={url(lang, 'quiz')}>{t('Take the quiz')}</a></div>
@@ -101,7 +101,7 @@ const ld = [{
   .pn { display: grid; grid-template-columns: 1fr 1fr; gap: 14px; padding-top: 40px; }
   .pn a { display: block; padding: 16px 18px; border: 1px solid var(--line); border-radius: 2px; color: var(--ink); text-decoration: none; font-size: 16px; line-height: 1.4; }
   .pn a:hover { border-color: var(--ink); }
-  .pn .caps { display: block; font-size: 12px; color: var(--muted); margin-bottom: 4px; }
+  .pn .dir { font-family: var(--font-grot); font-size: 14px; color: var(--muted); }
   .pn .nx { text-align: right; }
   @media (max-width: 640px) { .pn { grid-template-columns: 1fr; } .pn .nx { text-align: left; } .cover .mid { padding: 24px 18px; } }
 </style>
