@@ -106,6 +106,28 @@
     const o = q.options.find((x) => x.id === id);
     return o ? o.term ?? o.label : '';
   };
+  /**
+   * Where an answer stands among the figures for its question: held by more than half ("majority"),
+   * the top figure but under half ("plurality"), or neither ("minority"). Figures are "accept or lean"
+   * shares, several answers allowed, so they can add up to more than 100.
+   */
+  type Side = 'majority' | 'plurality' | 'minority';
+  function sideOf(figs: Record<string, { pct: number }> | undefined, a: string): Side | undefined {
+    const f = figs?.[a];
+    if (!f) return undefined;
+    if (f.pct > 50) return 'majority';
+    return f.pct >= Math.max(...Object.values(figs!).map((x) => x.pct)) ? 'plurality' : 'minority';
+  }
+  const ppSides = $derived.by(() => {
+    const n = { majority: 0, plurality: 0, minority: 0 };
+    if (!answers) return { ...n, total: 0 };
+    for (const q of questions) {
+      const a = answers[q.id];
+      const s = a && a !== 'skip' ? sideOf(q.pp, a) : undefined;
+      if (s) n[s]++;
+    }
+    return { ...n, total: n.majority + n.plurality + n.minority };
+  });
   const theirView = (q: ResultQuestion, t: ResultThinker) => strongest(t.stances[q.id]).map((o) => optLabel(q, o)).join(' / ');
   const verdict = (s: number) => (s >= 0.99 ? 'agree' : s >= 0.4 ? 'partly' : 'differ');
 
@@ -269,6 +291,14 @@
   <section class="wrap block" aria-labelledby="by-series">
     <h2 id="by-series" class="display h2">{ui.bySeries}</h2>
     <p class="note">{ui.ppNote} <a class="link" href={surveyUrl}>{ui.ppMore}</a></p>
+    {#if ppSides.total}
+      <p class="sides">
+        <span class="lead">{fill(ui.sidesLead, { n: String(ppSides.total) })}</span>
+        <span class="side majority">{ui.sideMajority}: <b>{ppSides.majority}</b></span>
+        <span class="side plurality">{ui.sidePlurality}: <b>{ppSides.plurality}</b></span>
+        <span class="side minority">{ui.sideMinority}: <b>{ppSides.minority}</b></span>
+      </p>
+    {/if}
     <div class="series">
       {#each branches as br (br.id)}
         {@const bq = questions.filter((q) => q.branch === br.id)}
@@ -282,7 +312,8 @@
                 {#if a && a !== 'skip'}
                   <b>{optLabel(q, a)}</b>
                   {#if q.pp?.[a]}
-                    <span class="pp">{fill(ui.ppLine, { pct: pctFmt.format(q.pp[a].pct), label: q.pp[a].label })}</span>
+                    {@const sd = sideOf(q.pp, a)}
+                    <span class="pp">{fill(ui.ppLine, { pct: pctFmt.format(q.pp[a].pct), label: q.pp[a].label })}{#if sd} <i class="side {sd}">{sd === 'majority' ? ui.sideMajority : sd === 'plurality' ? ui.sidePlurality : ui.sideMinority}</i>{/if}</span>
                   {/if}
                 {:else}
                   <b class="skip">{ui.notSure}</b>
@@ -434,6 +465,14 @@
   .box b { display: block; margin-top: 4px; font-size: 16.5px; font-weight: 600; line-height: 1.3; }
   .box b.skip { font-weight: 500; color: var(--muted); font-style: italic; }
   .box .pp { display: block; margin-top: 3px; font-family: var(--font-grot); font-size: 13px; color: var(--muted); }
+  .sides { display: flex; flex-wrap: wrap; align-items: center; gap: 8px 10px; margin: -12px 0 22px; font-family: var(--font-grot); font-size: 14.5px; }
+  .sides .lead { color: var(--muted); }
+  .side { display: inline-block; padding: 2px 8px; border-radius: 2px; font-style: normal; white-space: nowrap; }
+  .box .side { margin-left: 4px; padding: 0 6px; font-size: 12px; }
+  .side.majority { background: var(--blue); color: var(--paper); }
+  .side.plurality { background: color-mix(in srgb, var(--blue) 18%, transparent); color: var(--ink); }
+  .side.minority { border: 1px solid var(--line); color: var(--ink); }
+  .sides .side b { font-weight: 700; }
 
   .compass { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1.2fr); gap: 40px; align-items: center; }
   .compass svg { width: 100%; height: auto; max-width: 560px; justify-self: center; overflow: visible; }

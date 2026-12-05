@@ -186,6 +186,11 @@ msgid "Among our 47"
 msgstr "Spośród naszych 47"
 
 #. js-lingui-explicit-id
+#: src/views/ResultsView.astro
+msgid "Among philosophers, on the {n} questions the survey covers:"
+msgstr "Wśród filozofów, w {n} pytaniach objętych ankietą:"
+
+#. js-lingui-explicit-id
 #: src/components/ExperimentFigure.astro
 msgid "An answer good enough to fool native speakers comes out"
 msgstr "Wychodzi odpowiedź, która zmyliłaby rodzimych użytkowników języka"
@@ -654,6 +659,11 @@ msgid "Main works"
 msgstr "Główne dzieła"
 
 #. js-lingui-explicit-id
+#: src/views/ResultsView.astro
+msgid "majority view"
+msgstr "pogląd większości"
+
+#. js-lingui-explicit-id
 #: src/components/ExperimentFigure.astro
 msgid "Mars: a perfect copy is built from new matter"
 msgstr "Mars: z nowej materii powstaje idealna kopia"
@@ -672,6 +682,11 @@ msgstr "Wiadomość"
 #: src/views/GlossaryView.astro
 msgid "Metaphysics, epistemology, a priori, qualia, the categorical imperative and more: every philosophy term defined simply, often with an everyday comparison and a common mistake to avoid."
 msgstr "Metafizyka, epistemologia, a priori, qualia, imperatyw kategoryczny i więcej: każde pojęcie filozoficzne zdefiniowane prosto, często z porównaniem z życia i częstym błędem, którego warto unikać."
+
+#. js-lingui-explicit-id
+#: src/views/ResultsView.astro
+msgid "minority view"
+msgstr "pogląd mniejszości"
 
 #. js-lingui-explicit-id
 #: src/components/ExperimentFigure.astro
@@ -697,6 +712,11 @@ msgstr "więcej niż jedna"
 #: src/views/ExperimentView.astro
 msgid "More thought experiments"
 msgstr "Więcej eksperymentów myślowych"
+
+#. js-lingui-explicit-id
+#: src/views/ResultsView.astro
+msgid "most common, under half"
+msgstr "najczęstszy, ale poniżej połowy"
 
 #. js-lingui-explicit-id
 #: src/views/ResultsView.astro

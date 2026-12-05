@@ -186,6 +186,11 @@ msgid "Among our 47"
 msgstr "Among our 47"
 
 #. js-lingui-explicit-id
+#: src/views/ResultsView.astro
+msgid "Among philosophers, on the {n} questions the survey covers:"
+msgstr "Among philosophers, on the {n} questions the survey covers:"
+
+#. js-lingui-explicit-id
 #: src/components/ExperimentFigure.astro
 msgid "An answer good enough to fool native speakers comes out"
 msgstr "An answer good enough to fool native speakers comes out"
@@ -654,6 +659,11 @@ msgid "Main works"
 msgstr "Main works"
 
 #. js-lingui-explicit-id
+#: src/views/ResultsView.astro
+msgid "majority view"
+msgstr "majority view"
+
+#. js-lingui-explicit-id
 #: src/components/ExperimentFigure.astro
 msgid "Mars: a perfect copy is built from new matter"
 msgstr "Mars: a perfect copy is built from new matter"
@@ -672,6 +682,11 @@ msgstr "Message"
 #: src/views/GlossaryView.astro
 msgid "Metaphysics, epistemology, a priori, qualia, the categorical imperative and more: every philosophy term defined simply, often with an everyday comparison and a common mistake to avoid."
 msgstr "Metaphysics, epistemology, a priori, qualia, the categorical imperative and more: every philosophy term defined simply, often with an everyday comparison and a common mistake to avoid."
+
+#. js-lingui-explicit-id
+#: src/views/ResultsView.astro
+msgid "minority view"
+msgstr "minority view"
 
 #. js-lingui-explicit-id
 #: src/components/ExperimentFigure.astro
@@ -697,6 +712,11 @@ msgstr "more than one"
 #: src/views/ExperimentView.astro
 msgid "More thought experiments"
 msgstr "More thought experiments"
+
+#. js-lingui-explicit-id
+#: src/views/ResultsView.astro
+msgid "most common, under half"
+msgstr "most common, under half"
 
 #. js-lingui-explicit-id
 #: src/views/ResultsView.astro
