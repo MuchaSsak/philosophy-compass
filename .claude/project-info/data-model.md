@@ -44,6 +44,12 @@ No database. All content is static data compiled into the pages.
   the axes.
 - Method in plain words for users: `/en/how-it-works`.
 
+## Majority or minority [repo: src/components/Results.svelte `sideOf`]
+- Per answer with a PhilPapers figure: > 50% = majority view; the largest mapped figure but <= 50% =
+  most common, under half; otherwise minority view. Figures are "accept or lean", several answers
+  allowed. Checked 2026-12-05 against research part A: no unmapped survey answer is larger than the top
+  mapped one, so "most common" holds.
+
 ## Share code
 One base-36 character per question (option index), `_` = skipped, in the URL hash `#a=`; 32 characters
 [repo: src/lib/storage.ts `encodeAnswers` / `decodeAnswers`].
