@@ -94,15 +94,15 @@ const ui = {
   pubLine: t('{pct}% {who} {label}', keep('pct', 'who', 'label')),
   pubNote: t('General public: Pew Research Center surveys with probability samples (35 countries, 2024; United States, 2022-2024), only where they ask nearly the same question. Sources:'),
   campsTitle: t('Your camps'),
+  whatIs: t('What is {term}?', keep('term')),
+  inGlossary: t('In the glossary'),
+  moreOnQuestion: t('More on this question'),
   charX_pos: t('You think there is more to reality than nature.'),
   charX_neg: t('You think nature is all there is.'),
   charX_mid: t('You stand between naturalism and belief in something beyond nature.'),
   charY_pos: t('For you, truth and value are there to be found, not made by us.'),
   charY_neg: t('For you, truth and value are made by us, not found.'),
   charY_mid: t('On whether truth and value are found or made by us, you sit in the middle.'),
-  kindred: t('Your closest kindred spirit:'),
-  meterX: t('Your position between "nature is all there is" (-100) and "there is more than nature" (100): {v}', keep('v')),
-  meterY: t('Your position between "truth and value are made by us" (-100) and "they are found" (100): {v}', keep('v')),
   axTop: t('Truth and value are found'),
   axBottom: t('Truth and value are made by us'),
   axLeft1: t('Nature is'),
@@ -148,6 +148,14 @@ const ui = {
       { q: 'justice', label: t('Justice') },
       { q: 'meaning', label: t('Meaning of life') },
     ]}
+    sister={{
+      url: `https://denoms.muszarski.com/${lang}`,
+      title: t('Which church is closest to you?'),
+      text: t('Your answers say a personal God exists. If you are a Christian, Denomination Compass, a sister quiz, matches your beliefs with 18 Christian traditions.'),
+      cta: t('Take Denomination Compass'),
+      close: t('Close'),
+      frameTitle: t('Preview of Denomination Compass'),
+    }}
     {ui}
   />
 </Base>

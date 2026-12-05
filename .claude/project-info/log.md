@@ -16,3 +16,4 @@
 ## [2026-12-05] quiz | "Who holds this view?" in answer info is a toggle (names beneath); faith/proof relabelled "By reason and evidence: ... so faith is not blind" (owner asked where faith + reason + evidence fits; Aquinas, Swinburne, Craig hold it).
 ## [2026-12-05] results | Portraits on cover + pile, answers link to glossary, compact majority/minority badges, Q-by-Q grouped by series with colour marks, share row (native + 7 links, Simple Icons CC0), "Your camps" (sentence, two scales, 9 cards) replaces the compass chart (owner).
 ## [2026-12-05] home | Voice bar taller: display heading, serif lede, apps line, tilted voice-mode phone (src/components/VoiceBar.astro), owner request.
+## [2026-12-05] results | Theist-only Denomination Compass card (sandboxed live thumbnail, closable, pc:denoms-note:v1; legal 1.1); camps: scales + kindred line removed, (i) info boxes; series answer tooltips no longer clipped (box overflow).

@@ -4,6 +4,7 @@
   import { decodeAnswers, encodeAnswers, loadHistory, latestResult, clearHistory, clearProgress, type HistoryEntry } from '../lib/storage';
   import type { ResultThinker, ResultQuestion, QuizBranch } from '../lib/view-types';
   import type { Question } from '../data/questions';
+  import SisterNote from './SisterNote.svelte';
 
   interface Props {
     lang: string;
@@ -18,9 +19,11 @@
     icons: Record<string, string>;
     /** Headline questions for "Your camps", with a short topic label each. */
     camps: { q: string; label: string }[];
+    /** Card pointing to Denomination Compass, shown only to theists (owner's rule). */
+    sister: { url: string; title: string; text: string; cta: string; close: string; frameTitle: string };
     ui: Record<string, string>;
   }
-  let { lang, thinkers, questions, branches, quizUrl, methodUrl, surveyUrl, pubSources, icons, camps, ui }: Props = $props();
+  let { lang, thinkers, questions, branches, quizUrl, methodUrl, surveyUrl, pubSources, icons, camps, sister, ui }: Props = $props();
 
   const fill = (s: string, v: Record<string, string | number>) => s.replace(/\{(\w+)\}/g, (_, k) => String(v[k] ?? ''));
   const pctFmt = new Intl.NumberFormat(lang, { maximumFractionDigits: 1 });
@@ -192,8 +195,12 @@
   });
   const optOf = (q: ResultQuestion, id: string) => q.options.find((x) => x.id === id);
 
-  /** Your place on the two big divides (-1..1), as a marker position from 0 to 100%. */
-  const meter = (v: number) => `${Math.round(50 + v * 46)}%`;
+  /** The camp card whose info box is open. */
+  let openCamp = $state<string | null>(null);
+  function closeCamp(e: MouseEvent | KeyboardEvent) {
+    if (!openCamp) return;
+    if (e instanceof KeyboardEvent ? e.key === 'Escape' : !(e.target as Element).closest?.('.cards li')) openCamp = null;
+  }
   /** The answer you gave on each headline question, for the camp cards (skipped ones drop out). */
   const campList = $derived(
     answers
@@ -207,6 +214,8 @@
   );
   const lean = (v: number) => (v > 0.15 ? 'pos' : v < -0.15 ? 'neg' : 'mid');
 </script>
+
+<svelte:window onclick={closeCamp} onkeydown={closeCamp} />
 
 {#snippet mark(v: string)}
   <svg width="16" height="16" viewBox="0 0 16 16" aria-hidden="true">
@@ -225,6 +234,7 @@
     <a class="btn btn-primary" href={quizUrl}>{ui.start}</a>
   </section>
 {:else}
+  {#if answers.god === 'theism'}<SisterNote {...sister} storageKey="pc:denoms-note:v1" />{/if}
   <section class="res">
     <div class="wrap in">
       <h1 class="display">{ui.title}</h1>
@@ -340,32 +350,25 @@
 
   <section class="wrap block camps" aria-labelledby="camps-h">
     <h2 id="camps-h" class="display h2">{ui.campsTitle}</h2>
-    {#if ranking[0]}
-      {@const top = byId[ranking[0].id]}
-      <p class="char">
-        {ui['charX_' + lean(me.x)]} {ui['charY_' + lean(me.y)]}
-        <span class="kin">{ui.kindred} <a href={top.url}>{top.name}</a>.</span>
-      </p>
-    {/if}
-    <div class="meters">
-      <div class="meter">
-        <span class="end">{ui.axLeft1} {ui.axLeft2}</span>
-        <span class="track" role="img" aria-label={fill(ui.meterX, { v: Math.round(me.x * 100) })}><i style:left={meter(me.x)}></i></span>
-        <span class="end r">{ui.axRight1} {ui.axRight2}</span>
-      </div>
-      <div class="meter">
-        <span class="end">{ui.axBottom}</span>
-        <span class="track" role="img" aria-label={fill(ui.meterY, { v: Math.round(me.y * 100) })}><i style:left={meter(me.y)}></i></span>
-        <span class="end r">{ui.axTop}</span>
-      </div>
-    </div>
+    <p class="char">{ui['charX_' + lean(me.x)]} {ui['charY_' + lean(me.y)]}</p>
     <ul class="cards">
       {#each campList as c (c.q)}
-        <li style:--c={c.color}>
-          <a href={c.o.href} class:gl={!!c.o.def} data-def={c.o.def}>
+        {@const nm = c.o.term ?? c.o.label}
+        <li style:--c={c.color} class:open={openCamp === c.q}>
+          <a href={c.o.href}>
             <span class="tp">{c.label}</span>
-            <b>{c.o.term ?? c.o.label}</b>
+            <b>{nm}</b>
           </a>
+          <button class="inf" type="button" aria-expanded={openCamp === c.q} aria-controls={`camp-${c.q}`} aria-label={fill(ui.whatIs, { term: nm })} onclick={() => (openCamp = openCamp === c.q ? null : c.q)}>
+            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><circle cx="12" cy="12" r="9.5" /><path d="M12 11v6M12 7.5v.01" /></svg>
+          </button>
+          {#if openCamp === c.q}
+            <div class="pop" id={`camp-${c.q}`}>
+              <p class="lb">{c.o.label}</p>
+              {#if c.o.def}<p>{c.o.def}</p>{/if}
+              <a href={c.o.href}>{c.o.def ? ui.inGlossary : ui.moreOnQuestion}</a>
+            </div>
+          {/if}
         </li>
       {/each}
     </ul>
@@ -538,8 +541,8 @@
   .note { margin: 10px 0 26px; color: var(--muted); font-size: 15.5px; line-height: 1.55; max-width: 70ch; }
   .note a { color: var(--ink); }
   .series { columns: 3; column-gap: 14px; }
-  .box { background: var(--paper); border-radius: 2px; overflow: hidden; box-shadow: 0 1px 1px rgb(40 30 15 / .12); break-inside: avoid; margin-bottom: 14px; }
-  .box h3 { margin: 0; padding: 9px 16px; font-size: 12.5px; letter-spacing: .07em; }
+  .box { background: var(--paper); border-radius: 2px; box-shadow: 0 1px 1px rgb(40 30 15 / .12); break-inside: avoid; margin-bottom: 14px; }
+  .box h3 { margin: 0; border-radius: 2px 2px 0 0; padding: 9px 16px; font-size: 12.5px; letter-spacing: .07em; }
   .box ul { list-style: none; margin: 0; padding: 4px 16px 10px; }
   .box li { padding: 11px 0; border-top: 1px solid var(--line); }
   .box li:first-child { border-top: 0; }
@@ -564,20 +567,21 @@
   .series + .fine { margin-top: 12px; }
 
 
-  .char { margin: 14px 0 0; max-width: 46ch; font-size: clamp(1.25rem, 1.05rem + .8vw, 1.6rem); line-height: 1.45; }
-  .char .kin a { color: inherit; font-weight: 600; text-decoration: underline; text-decoration-color: var(--line); text-underline-offset: 5px; }
-  .char .kin a:hover { text-decoration-color: currentColor; }
-  .meters { display: grid; gap: 12px; max-width: 640px; margin: 24px 0 30px; }
-  .meter { display: grid; grid-template-columns: 9.5rem minmax(0, 1fr) 9.5rem; align-items: center; gap: 14px; font-family: var(--font-grot); font-size: 13px; color: var(--muted); }
-  .meter .r { text-align: right; }
-  .track { position: relative; height: 8px; border-radius: 4px; background: linear-gradient(90deg, color-mix(in srgb, var(--blue) 30%, var(--paper)), var(--kraft-2) 50%, color-mix(in srgb, #8a4a3c 30%, var(--paper))); }
-  .track i { position: absolute; top: 50%; width: 18px; height: 18px; border-radius: 50%; background: var(--ink); box-shadow: 0 0 0 3px var(--kraft); transform: translate(-50%, -50%); }
+  .char { margin: 14px 0 28px; max-width: 46ch; font-size: clamp(1.25rem, 1.05rem + .8vw, 1.6rem); line-height: 1.45; }
   .cards { list-style: none; margin: 0; padding: 0; display: grid; grid-template-columns: repeat(auto-fill, minmax(190px, 1fr)); gap: 10px; }
   .cards a { display: flex; flex-direction: column; justify-content: space-between; gap: 18px; height: 100%; min-height: 118px; padding: 14px 16px 16px; border-radius: 2px; background: var(--c); color: #f7f3eb; text-decoration: none; box-shadow: 0 1px 1px rgb(40 30 15 / .15), 0 14px 24px -18px rgb(40 30 15 / .6); transition: transform .15s, box-shadow .15s; }
   .cards a:hover { transform: translateY(-2px); box-shadow: 0 1px 1px rgb(40 30 15 / .15), 0 18px 28px -18px rgb(40 30 15 / .7); }
   .cards .tp { font-family: var(--font-grot); font-size: 12px; font-weight: 700; letter-spacing: .07em; text-transform: uppercase; opacity: .85; }
   .cards b { font-size: 23px; font-weight: 600; line-height: 1.15; text-wrap: balance; }
-  .cards .gl { position: relative; }
+  .cards li { position: relative; }
+  .cards li.open, .cards li:hover { z-index: 5; }
+  .cards a { padding-right: 46px; }
+  .inf { position: absolute; top: 8px; right: 8px; display: grid; place-items: center; width: 36px; height: 36px; border: 0; border-radius: 50%; background: rgb(255 255 255 / .14); color: #f7f3eb; cursor: pointer; }
+  .inf:hover, .inf[aria-expanded='true'] { background: #f7f3eb; color: var(--c); }
+  .pop { position: absolute; z-index: 6; top: calc(100% + 6px); left: 0; width: max(100%, 280px); padding: 14px 16px; border-radius: 2px; background: var(--ink); color: var(--paper); box-shadow: var(--shadow-pop); font-size: 15px; line-height: 1.5; }
+  .pop p { margin: 0 0 8px; }
+  .pop .lb { font-weight: 600; }
+  .pop a { color: inherit; font-family: var(--font-grot); font-size: 14px; font-weight: 650; text-underline-offset: 3px; }
   .hist { padding-bottom: 72px; }
   .h3 { font-size: 15px; margin: 0 0 12px; }
   .hist ul { list-style: none; padding: 0; margin: 0; display: grid; gap: 2px; max-width: 560px; }
@@ -613,10 +617,9 @@
     .cg-all { columns: 1; }
     .th { width: 28px; height: 34px; }
     .tallies .who { min-width: 0; width: 100%; }
-    .meter { grid-template-columns: 1fr 1fr; gap: 6px 10px; }
-    .meter .track { grid-column: 1 / -1; grid-row: 1; }
     .cards { grid-template-columns: minmax(0, 1fr); gap: 6px; }
-    .cards a { min-height: 0; flex-direction: row; align-items: center; justify-content: space-between; gap: 12px; padding: 12px 14px; }
+    .cards a { min-height: 0; flex-direction: row; align-items: center; justify-content: space-between; gap: 12px; padding: 12px 58px 12px 14px; }
+    .inf { top: 50%; transform: translateY(-50%); }
     .cards .tp { font-size: 11px; letter-spacing: .05em; }
     .cards b { font-size: 19px; text-align: right; }
     .cmp summary { flex-wrap: wrap; row-gap: 6px; }

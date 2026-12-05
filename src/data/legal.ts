@@ -3,7 +3,7 @@
  * The Polish text is the original and prevails. Block = paragraph string or list of strings.
  * Inline links: [text](url). Bump LEGAL_VERSION and the date on every material change.
  */
-export const LEGAL_VERSION = '1.0';
+export const LEGAL_VERSION = '1.1';
 export const LEGAL_DATE = { en: 'December 5, 2026', pl: '5 grudnia 2026 r.' };
 export const CONTACT = 'hi@muszarski.com';
 
@@ -34,6 +34,7 @@ export const privacy: Record<'en' | 'pl', LegalDoc> = {
       ] },
       { h: '4. Hosting', body: [
         'Serwis jest hostowany przez Vercel Inc. (USA) w ramach globalnej sieci CDN. Vercel przetwarza dane jako podmiot przetwarzający na zlecenie administratora (art. 28 RODO), a w zakresie danych o korzystaniu z własnej usługi także jako odrębny administrator.',
+        'Jeśli w teście odpowiesz, że istnieje osobowy Bóg, strona wyniku pokazuje podgląd siostrzanego serwisu Kompas denominacji (denoms.muszarski.com, ten sam administrator i ten sam hosting). Podgląd ładuje się w ramce z tamtego adresu, więc Twoja przeglądarka łączy się z nim tak jak z tą stroną; ramka jest odizolowana: nie ma dostępu do plików cookie ani pamięci przeglądarki, a Twoje odpowiedzi nie są do niej przekazywane.',
       ] },
       { h: '5. Przekazywanie danych poza EOG', body: [
         'Przekazanie danych do Vercel Inc. opiera się na decyzji Komisji Europejskiej stwierdzającej odpowiedni stopień ochrony w ramach EU-US Data Privacy Framework (decyzja wykonawcza (UE) 2023/1795, art. 45 RODO).',
@@ -44,6 +45,7 @@ export const privacy: Record<'en' | 'pl', LegalDoc> = {
           'pc:progress:v1 - postęp w trwającym quizie',
           'pc:history:v1 - ostatnie wyniki (do 10)',
           'pc:theme, pc:lang - motyw i język',
+          'pc:denoms-note:v1 - że zamknięto kartę o Kompasie denominacji',
         ],
         'Link do wyniku zawiera Twoje odpowiedzi w zakodowanej części adresu po znaku #. Ta część nie jest wysyłana do serwera, ale każdy, komu przekażesz link, zobaczy Twoje odpowiedzi.',
       ] },
@@ -89,6 +91,7 @@ export const privacy: Record<'en' | 'pl', LegalDoc> = {
       ] },
       { h: '4. Hosting', body: [
         'The Website is hosted by Vercel Inc. (USA) on its global CDN. Vercel processes data as a processor on the controller’s behalf (Art. 28 GDPR) and, for data about the use of its own service, as an independent controller.',
+        'If you answer that a personal God exists, the results page shows a preview of the sister site Denomination Compass (denoms.muszarski.com, same controller, same host). The preview loads in a frame from that address, so your browser connects to it as it does to this site; the frame is isolated: it cannot use cookies or browser storage, and your answers are not passed to it.',
       ] },
       { h: '5. Transfers outside the EEA', body: [
         'Transfers to Vercel Inc. rely on the European Commission’s adequacy decision for the EU-US Data Privacy Framework (Implementing Decision (EU) 2023/1795, Art. 45 GDPR).',
@@ -99,6 +102,7 @@ export const privacy: Record<'en' | 'pl', LegalDoc> = {
           'pc:progress:v1 - progress in a quiz you are taking',
           'pc:history:v1 - recent results (up to 10)',
           'pc:theme, pc:lang - theme and language',
+          'pc:denoms-note:v1 - that you closed the Denomination Compass card',
         ],
         'A results link contains your answers in the encoded part of the address after #. That part is never sent to the server, but anyone you give the link to can see your answers.',
       ] },

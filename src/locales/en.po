@@ -274,6 +274,11 @@ msgid "Clear all answers?"
 msgstr "Clear all answers?"
 
 #. js-lingui-explicit-id
+#: src/views/ResultsView.astro
+msgid "Close"
+msgstr "Close"
+
+#. js-lingui-explicit-id
 #: src/views/PhilosopherView.astro
 msgid "Closest thinkers"
 msgstr "Closest thinkers"
@@ -604,6 +609,11 @@ msgid "In 2020 David Bourget and David Chalmers asked professional philosophers 
 msgstr "In 2020 David Bourget and David Chalmers asked professional philosophers where they stand on 100 questions; 1,785 from leading departments answered. Here are the answers closest to the questions in our quiz."
 
 #. js-lingui-explicit-id
+#: src/views/ResultsView.astro
+msgid "In the glossary"
+msgstr "In the glossary"
+
+#. js-lingui-explicit-id
 #: src/views/ExperimentView.astro
 msgid "In the quiz"
 msgstr "In the quiz"
@@ -752,6 +762,11 @@ msgstr "Misery"
 #: src/views/ResultsView.astro
 msgid "Morality"
 msgstr "Morality"
+
+#. js-lingui-explicit-id
+#: src/views/ResultsView.astro
+msgid "More on this question"
+msgstr "More on this question"
 
 #. js-lingui-explicit-id
 #: src/views/QuizView.astro
@@ -976,6 +991,11 @@ msgstr "Portrait of {name}"
 #: src/views/VoiceView.astro
 msgid "Prefer to click? Take the quiz"
 msgstr "Prefer to click? Take the quiz"
+
+#. js-lingui-explicit-id
+#: src/views/ResultsView.astro
+msgid "Preview of Denomination Compass"
+msgstr "Preview of Denomination Compass"
 
 #. js-lingui-explicit-id
 #: src/views/ExperimentView.astro
@@ -1241,6 +1261,11 @@ msgid "Switch on voice mode and talk"
 msgstr "Switch on voice mode and talk"
 
 #. js-lingui-explicit-id
+#: src/views/ResultsView.astro
+msgid "Take Denomination Compass"
+msgstr "Take Denomination Compass"
+
+#. js-lingui-explicit-id
 #: src/views/VoiceView.astro
 msgid "Take the philosophy quiz by voice with your own chatbot"
 msgstr "Take the philosophy quiz by voice with your own chatbot"
@@ -1429,6 +1454,7 @@ msgstr "Welcome! Question 1: {text}"
 
 #. js-lingui-explicit-id
 #: src/views/QuizView.astro
+#: src/views/ResultsView.astro
 msgid "What is {term}?"
 msgstr "What is {term}?"
 
@@ -1483,6 +1509,11 @@ msgstr "Where"
 #: src/views/QuestionsView.astro
 msgid "Where do you stand?"
 msgstr "Where do you stand?"
+
+#. js-lingui-explicit-id
+#: src/views/ResultsView.astro
+msgid "Which church is closest to you?"
+msgstr "Which church is closest to you?"
 
 #. js-lingui-explicit-id
 #: src/views/PhilosophersView.astro
@@ -1576,6 +1607,11 @@ msgstr "You think there is more to reality than nature."
 
 #. js-lingui-explicit-id
 #: src/views/ResultsView.astro
+msgid "Your answers say a personal God exists. If you are a Christian, Denomination Compass, a sister quiz, matches your beliefs with 18 Christian traditions."
+msgstr "Your answers say a personal God exists. If you are a Christian, Denomination Compass, a sister quiz, matches your beliefs with 18 Christian traditions."
+
+#. js-lingui-explicit-id
+#: src/views/ResultsView.astro
 msgid "Your answers, series by series"
 msgstr "Your answers, series by series"
 
@@ -1586,23 +1622,8 @@ msgstr "Your camps"
 
 #. js-lingui-explicit-id
 #: src/views/ResultsView.astro
-msgid "Your closest kindred spirit:"
-msgstr "Your closest kindred spirit:"
-
-#. js-lingui-explicit-id
-#: src/views/ResultsView.astro
 msgid "Your earlier results"
 msgstr "Your earlier results"
-
-#. js-lingui-explicit-id
-#: src/views/ResultsView.astro
-msgid "Your position between \"nature is all there is\" (-100) and \"there is more than nature\" (100): {v}"
-msgstr "Your position between \"nature is all there is\" (-100) and \"there is more than nature\" (100): {v}"
-
-#. js-lingui-explicit-id
-#: src/views/ResultsView.astro
-msgid "Your position between \"truth and value are made by us\" (-100) and \"they are found\" (100): {v}"
-msgstr "Your position between \"truth and value are made by us\" (-100) and \"they are found\" (100): {v}"
 
 #. js-lingui-explicit-id
 #: src/layouts/Base.astro
