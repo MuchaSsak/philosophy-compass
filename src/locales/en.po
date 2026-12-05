@@ -201,7 +201,7 @@ msgid "Answer 32 short questions on the biggest topics in philosophy. Then see w
 msgstr "Answer 32 short questions on the biggest topics in philosophy. Then see which of 47 great thinkers agree with you most, and how professional philosophers answered the same questions."
 
 #. js-lingui-explicit-id
-#: src/pages/[lang]/index.astro
+#: src/components/VoiceBar.astro
 msgid "Answer the 32 questions in a voice chat with your own chatbot, then open your results here."
 msgstr "Answer the 32 questions in a voice chat with your own chatbot, then open your results here."
 
@@ -558,7 +558,7 @@ msgid "How it works"
 msgstr "How it works"
 
 #. js-lingui-explicit-id
-#: src/pages/[lang]/index.astro
+#: src/components/VoiceBar.astro
 msgid "How it works by voice"
 msgstr "How it works by voice"
 
@@ -1016,6 +1016,7 @@ msgid "Question {n} of {total}"
 msgstr "Question {n} of {total}"
 
 #. js-lingui-explicit-id
+#: src/components/VoiceBar.astro
 #: src/views/VoiceView.astro
 msgid "Question {n}: {text}"
 msgstr "Question {n}: {text}"
@@ -1042,7 +1043,7 @@ msgid "Quotes are checked against the source text and name the translator."
 msgstr "Quotes are checked against the source text and name the translator."
 
 #. js-lingui-explicit-id
-#: src/pages/[lang]/index.astro
+#: src/components/VoiceBar.astro
 msgid "Rather talk than click?"
 msgstr "Rather talk than click?"
 
@@ -1537,6 +1538,11 @@ msgstr "Wires carry exactly the signals a body would send"
 #: src/views/PhilosopherView.astro
 msgid "Works and influence"
 msgstr "Works and influence"
+
+#. js-lingui-explicit-id
+#: src/components/VoiceBar.astro
+msgid "Works with ChatGPT, Claude, Gemini and other chatbots with a voice mode."
+msgstr "Works with ChatGPT, Claude, Gemini and other chatbots with a voice mode."
 
 #. js-lingui-explicit-id
 #: src/views/QuizView.astro
