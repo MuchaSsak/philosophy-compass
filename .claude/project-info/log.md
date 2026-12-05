@@ -14,3 +14,4 @@
 ## [2026-12-05] results | Majority / minority tags against PhilPapers 2020 on the results page; survey kicker and stacked pager labels removed.
 ## [2026-12-05] results | General-public majority / minority on 5 questions from Pew probability samples (src/data/public-surveys.ts, research/2026-12-05-public-surveys.md).
 ## [2026-12-05] quiz | "Who holds this view?" in answer info is a toggle (names beneath); faith/proof relabelled "By reason and evidence: ... so faith is not blind" (owner asked where faith + reason + evidence fits; Aquinas, Swinburne, Craig hold it).
+## [2026-12-05] results | Portraits on cover + pile, answers link to glossary, compact majority/minority badges, Q-by-Q grouped by series with colour marks, share row (native + 7 links, Simple Icons CC0), "Your camps" (sentence, two scales, 9 cards) replaces the compass chart (owner).

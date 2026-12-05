@@ -6,6 +6,10 @@ import { questionsFor, profileFor, philosophers } from '../data/l10n';
 import { ERAS } from '../data/philosophers';
 import { philpapers } from '../data/philpapers';
 import { publicSurveys, PUBLIC_SOURCES } from '../data/public-surveys';
+import { optionGlossary } from '../data/option-glossary';
+import { portraitOf } from '../data/portraits';
+import { term } from '../lib/rich';
+import { siX, siFacebook, siWhatsapp, siTelegram, siReddit, siBluesky } from 'simple-icons';
 import { questionSlug } from '../data/slugs';
 import { useT, type Lang } from '../i18n';
 import { url, alternates } from '../lib/routes';
@@ -25,6 +29,7 @@ const thinkers: ResultThinker[] = philosophers.map((p) => ({
   color: p.color,
   tagline: profileFor(lang, p).tagline,
   url: url(lang, 'philosophers', p.slug),
+  pic: ((pt) => (pt ? { small: pt.small.src, full: pt.src, focus: pt.focus } : undefined))(portraitOf(p.id)),
   stances: p.stances,
   confidence: p.confidence,
 }));
@@ -36,7 +41,10 @@ const questions: ResultQuestion[] = questionsFor(lang).map((q) => {
     branch: q.branch,
     text: q.text,
     more: url(lang, 'questions', questionSlug(q.id)),
-    options: q.options.map((o) => ({ id: o.id, label: o.label, term: o.term, axes: o.axes })),
+    options: q.options.map((o) => {
+      const g = optionGlossary[`${q.id}.${o.id}`] ? term(optionGlossary[`${q.id}.${o.id}`], lang) : undefined;
+      return { id: o.id, label: o.label, term: o.term, axes: o.axes, href: g?.href ?? `${url(lang, 'questions', questionSlug(q.id))}#${o.id}`, def: g?.def };
+    }),
     pp: pp ? Object.fromEntries(Object.entries(pp.options).map(([o, f]) => [o, { pct: f.pct, label: f.label[lang] }])) : undefined,
     pub: publicSurveys[q.id] ? { who: publicSurveys[q.id].who[lang], rest: publicSurveys[q.id].rest, groups: publicSurveys[q.id].groups.map((g) => ({ ids: g.ids, pct: g.pct, label: g.label[lang], tag: g.tag })) } : undefined,
   };
@@ -68,18 +76,33 @@ const ui = {
   ppMore: t('About the survey'),
   ppLine: t('{pct}% of philosophers: {label}', keep('pct', 'label')),
   notSure: t('Not sure'),
-  sidesLead: t('Among philosophers, on the {n} questions the survey covers:', keep('n')),
+  tallyPhil: t('Philosophers, {n} questions:', keep('n')),
+  tallyPub: t('General public, {n} questions:', keep('n')),
+  chipPhil: t('Philosophers {pct}%', keep('pct')),
+  chipPub: t('Public {pct}%', keep('pct')),
+  chipHelp: t('Each badge is the share of philosophers, or of the general public, who hold your answer; its colour shows whether that is the majority view. Hover a badge for the exact figure.'),
+  portrait: t('Portrait of {name}', keep('name')),
+  shareBtn: t('Share your result'),
+  shareTitle: t('My Philosophy Compass result'),
+  shareText: t('I agree {pct}% with {name} on Philosophy Compass. Which philosophers think like you?', keep('pct', 'name')),
+  shareVia: t('Share on {name}', keep('name')),
+  shareOn: t('Share'),
+  email: t('Email'),
   sideMajority: t('majority view'),
   sidePlurality: t('most common, under half'),
   sideMinority: t('minority view'),
   pubLine: t('{pct}% {who} {label}', keep('pct', 'who', 'label')),
-  pubLead: t('Among the general public, on the {n} questions with a robust survey:', keep('n')),
   pubNote: t('General public: Pew Research Center surveys with probability samples (35 countries, 2024; United States, 2022-2024), only where they ask nearly the same question. Sources:'),
-  compass: t('Your compass'),
-  compassNote: t('A rough map of two big divides. Each answer moves your dot; each thinker sits where their recorded views put them.'),
-  compassDesc: t('Your position: {x} on the nature axis, {y} on the found-or-made axis, from -100 to 100.', keep('x', 'y')),
-  topFive: t('Your top five'),
-  others: t('Other thinkers'),
+  campsTitle: t('Your camps'),
+  charX_pos: t('You think there is more to reality than nature.'),
+  charX_neg: t('You think nature is all there is.'),
+  charX_mid: t('You stand between naturalism and belief in something beyond nature.'),
+  charY_pos: t('For you, truth and value are there to be found, not made by us.'),
+  charY_neg: t('For you, truth and value are made by us, not found.'),
+  charY_mid: t('On whether truth and value are found or made by us, you sit in the middle.'),
+  kindred: t('Your closest kindred spirit:'),
+  meterX: t('Your position between "nature is all there is" (-100) and "there is more than nature" (100): {v}', keep('v')),
+  meterY: t('Your position between "truth and value are made by us" (-100) and "they are found" (100): {v}', keep('v')),
   axTop: t('Truth and value are found'),
   axBottom: t('Truth and value are made by us'),
   axLeft1: t('Nature is'),
@@ -98,7 +121,7 @@ const ui = {
 ---
 <Base
   title={t('Your results')}
-  description={t('Which philosophers think like you: your closest matches, your answers next to the PhilPapers Survey, and your place on the compass.')}
+  description={t('Which philosophers think like you: your closest matches, your answers next to the PhilPapers Survey, and your camps at a glance.')}
   alt={alternates('results')}
   section="results"
   noindex
@@ -113,6 +136,18 @@ const ui = {
     methodUrl={url(lang, 'about')}
     surveyUrl={url(lang, 'survey')}
     pubSources={PUBLIC_SOURCES.map((s) => ({ label: s.label[lang], url: s.url }))}
+    icons={{ x: siX.path, facebook: siFacebook.path, whatsapp: siWhatsapp.path, telegram: siTelegram.path, reddit: siReddit.path, bluesky: siBluesky.path }}
+    camps={[
+      { q: 'external', label: t('Reality') },
+      { q: 'source', label: t('Knowledge') },
+      { q: 'consciousness', label: t('Mind') },
+      { q: 'freewill', label: t('Free will') },
+      { q: 'moral-facts', label: t('Morality') },
+      { q: 'right-action', label: t('Ethics') },
+      { q: 'god', label: t('God') },
+      { q: 'justice', label: t('Justice') },
+      { q: 'meaning', label: t('Meaning of life') },
+    ]}
     {ui}
   />
 </Base>

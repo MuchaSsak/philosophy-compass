@@ -115,16 +115,6 @@ msgid "A question in Chinese goes in"
 msgstr "A question in Chinese goes in"
 
 #. js-lingui-explicit-id
-#: src/views/ResultsView.astro
-msgid "A rough map of two big divides. Each answer moves your dot; each thinker sits where their recorded views put them."
-msgstr "A rough map of two big divides. Each answer moves your dot; each thinker sits where their recorded views put them."
-
-#. js-lingui-explicit-id
-#: src/views/AboutView.astro
-msgid "A rough map of two old divides. Across: is nature all there is, or is there more (God, a soul, a realm of ideas)? Up and down: are truth and value found, there to be discovered, or made by us? Each answer moves your dot a little; each thinker sits where their recorded views put them."
-msgstr "A rough map of two old divides. Across: is nature all there is, or is there more (God, a soul, a realm of ideas)? Up and down: are truth and value found, there to be discovered, or made by us? Each answer moves your dot a little; each thinker sits where their recorded views put them."
-
-#. js-lingui-explicit-id
 #: src/components/ExperimentFigure.astro
 msgid "A rulebook in English says which symbols to send back"
 msgstr "A rulebook in English says which symbols to send back"
@@ -157,8 +147,8 @@ msgstr "accept or lean"
 
 #. js-lingui-explicit-id
 #: src/views/VoiceView.astro
-msgid "After the last question it writes a link and lists your answers. Check them, then open the link: your results open here, with the closest philosophers, the compass and every answer."
-msgstr "After the last question it writes a link and lists your answers. Check them, then open the link: your results open here, with the closest philosophers, the compass and every answer."
+msgid "After the last question it writes a link and lists your answers. Check them, then open the link: your results open here, with the closest philosophers, your camps and every answer."
+msgstr "After the last question it writes a link and lists your answers. Check them, then open the link: your results open here, with the closest philosophers, your camps and every answer."
 
 #. js-lingui-explicit-id
 #: src/views/QuestionView.astro
@@ -189,16 +179,6 @@ msgstr "All thought experiments"
 #: src/views/QuestionView.astro
 msgid "Among our 47"
 msgstr "Among our 47"
-
-#. js-lingui-explicit-id
-#: src/views/ResultsView.astro
-msgid "Among philosophers, on the {n} questions the survey covers:"
-msgstr "Among philosophers, on the {n} questions the survey covers:"
-
-#. js-lingui-explicit-id
-#: src/views/ResultsView.astro
-msgid "Among the general public, on the {n} questions with a robust survey:"
-msgstr "Among the general public, on the {n} questions with a robust survey:"
 
 #. js-lingui-explicit-id
 #: src/components/ExperimentFigure.astro
@@ -390,6 +370,11 @@ msgid "Do you think like {name}?"
 msgstr "Do you think like {name}?"
 
 #. js-lingui-explicit-id
+#: src/views/ResultsView.astro
+msgid "Each badge is the share of philosophers, or of the general public, who hold your answer; its colour shows whether that is the majority view. Hover a badge for the exact figure."
+msgstr "Each badge is the share of philosophers, or of the general public, who hold your answer; its colour shows whether that is the majority view. Hover a badge for the exact figure."
+
+#. js-lingui-explicit-id
 #: src/views/SurveyView.astro
 msgid "each figure counts both, so it shows sympathy, not only firm belief"
 msgstr "each figure counts both, so it shows sympathy, not only firm belief"
@@ -408,6 +393,16 @@ msgstr "Each reading also has a confidence level. Views we had to infer, or that
 #: src/components/ExperimentFigure.astro
 msgid "Earth: the scanner records every cell, then destroys the body"
 msgstr "Earth: the scanner records every cell, then destroys the body"
+
+#. js-lingui-explicit-id
+#: src/views/ResultsView.astro
+msgid "Email"
+msgstr "Email"
+
+#. js-lingui-explicit-id
+#: src/views/ResultsView.astro
+msgid "Ethics"
+msgstr "Ethics"
 
 #. js-lingui-explicit-id
 #: src/pages/[lang]/index.astro
@@ -450,6 +445,16 @@ msgid "For every thinker and every question we read their own works and standard
 msgstr "For every thinker and every question we read their own works and standard reference works (above all the Stanford Encyclopedia of Philosophy) and recorded which answer they gave: 1 for a clear, central view, 0.75 for a view with qualifications, 0.5 when they are split between two answers, 0.25 for some sympathy."
 
 #. js-lingui-explicit-id
+#: src/views/ResultsView.astro
+msgid "For you, truth and value are made by us, not found."
+msgstr "For you, truth and value are made by us, not found."
+
+#. js-lingui-explicit-id
+#: src/views/ResultsView.astro
+msgid "For you, truth and value are there to be found, not made by us."
+msgstr "For you, truth and value are there to be found, not made by us."
+
+#. js-lingui-explicit-id
 #: src/views/AboutView.astro
 msgid "Found a mistake? Corrections are welcome:"
 msgstr "Found a mistake? Corrections are welcome:"
@@ -458,6 +463,11 @@ msgstr "Found a mistake? Corrections are welcome:"
 #: src/views/SchoolsView.astro
 msgid "Founders"
 msgstr "Founders"
+
+#. js-lingui-explicit-id
+#: src/views/ResultsView.astro
+msgid "Free will"
+msgstr "Free will"
 
 #. js-lingui-explicit-id
 #: src/components/ExperimentFigure.astro
@@ -481,6 +491,11 @@ msgstr "Gain all"
 
 #. js-lingui-explicit-id
 #: src/views/ResultsView.astro
+msgid "General public, {n} questions:"
+msgstr "General public, {n} questions:"
+
+#. js-lingui-explicit-id
+#: src/views/ResultsView.astro
 msgid "General public: Pew Research Center surveys with probability samples (35 countries, 2024; United States, 2022-2024), only where they ask nearly the same question. Sources:"
 msgstr "General public: Pew Research Center surveys with probability samples (35 countries, 2024; United States, 2022-2024), only where they ask nearly the same question. Sources:"
 
@@ -490,6 +505,11 @@ msgstr "General public: Pew Research Center surveys with probability samples (35
 #: src/views/GlossaryView.astro
 msgid "Glossary"
 msgstr "Glossary"
+
+#. js-lingui-explicit-id
+#: src/views/ResultsView.astro
+msgid "God"
+msgstr "God"
 
 #. js-lingui-explicit-id
 #: src/components/ExperimentFigure.astro
@@ -555,8 +575,8 @@ msgstr "How the match is worked out"
 
 #. js-lingui-explicit-id
 #: src/views/AboutView.astro
-msgid "How the philosophy quiz works: where the thinkers' views come from, how the match is calculated, what the compass shows, and the limits of it all."
-msgstr "How the philosophy quiz works: where the thinkers' views come from, how the match is calculated, what the compass shows, and the limits of it all."
+msgid "How the philosophy quiz works: where the thinkers' views come from, how the match is calculated, what your camps and the two scales show, and the limits of it all."
+msgstr "How the philosophy quiz works: where the thinkers' views come from, how the match is calculated, what your camps and the two scales show, and the limits of it all."
 
 #. js-lingui-explicit-id
 #: src/views/AboutView.astro
@@ -567,6 +587,11 @@ msgstr "How we placed the 47 thinkers"
 #: src/views/PhilosopherView.astro
 msgid "How we read their writings on the quiz questions. \"Leaning\" marks a view that is inferred or disputed. Questions they never addressed are left out."
 msgstr "How we read their writings on the quiz questions. \"Leaning\" marks a view that is inferred or disputed. Questions they never addressed are left out."
+
+#. js-lingui-explicit-id
+#: src/views/ResultsView.astro
+msgid "I agree {pct}% with {name} on Philosophy Compass. Which philosophers think like you?"
+msgstr "I agree {pct}% with {name} on Philosophy Compass. Which philosophers think like you?"
 
 #. js-lingui-explicit-id
 #: src/views/ExperimentsView.astro
@@ -604,6 +629,11 @@ msgid "It tells the chatbot how to interview you, lists the 32 questions with th
 msgstr "It tells the chatbot how to interview you, lists the 32 questions with their answers, and explains how to build your results link."
 
 #. js-lingui-explicit-id
+#: src/views/ResultsView.astro
+msgid "Justice"
+msgstr "Justice"
+
+#. js-lingui-explicit-id
 #: src/views/QuizView.astro
 msgid "Keep them"
 msgstr "Keep them"
@@ -622,6 +652,11 @@ msgstr "Key ideas"
 #: src/views/SchoolsView.astro
 msgid "Key terms"
 msgstr "Key terms"
+
+#. js-lingui-explicit-id
+#: src/views/ResultsView.astro
+msgid "Knowledge"
+msgstr "Knowledge"
 
 #. js-lingui-explicit-id
 #: src/layouts/Base.astro
@@ -679,6 +714,11 @@ msgid "Mars: a perfect copy is built from new matter"
 msgstr "Mars: a perfect copy is built from new matter"
 
 #. js-lingui-explicit-id
+#: src/views/ResultsView.astro
+msgid "Meaning of life"
+msgstr "Meaning of life"
+
+#. js-lingui-explicit-id
 #: src/layouts/Base.astro
 msgid "Menu"
 msgstr "Menu"
@@ -695,6 +735,11 @@ msgstr "Metaphysics, epistemology, a priori, qualia, the categorical imperative 
 
 #. js-lingui-explicit-id
 #: src/views/ResultsView.astro
+msgid "Mind"
+msgstr "Mind"
+
+#. js-lingui-explicit-id
+#: src/views/ResultsView.astro
 msgid "minority view"
 msgstr "minority view"
 
@@ -702,6 +747,11 @@ msgstr "minority view"
 #: src/components/ExperimentFigure.astro
 msgid "Misery"
 msgstr "Misery"
+
+#. js-lingui-explicit-id
+#: src/views/ResultsView.astro
+msgid "Morality"
+msgstr "Morality"
 
 #. js-lingui-explicit-id
 #: src/views/QuizView.astro
@@ -727,6 +777,11 @@ msgstr "More thought experiments"
 #: src/views/ResultsView.astro
 msgid "most common, under half"
 msgstr "most common, under half"
+
+#. js-lingui-explicit-id
+#: src/views/ResultsView.astro
+msgid "My Philosophy Compass result"
+msgstr "My Philosophy Compass result"
 
 #. js-lingui-explicit-id
 #: src/views/ResultsView.astro
@@ -788,6 +843,11 @@ msgid "of philosophers in the 2020 PhilPapers Survey: {label}"
 msgstr "of philosophers in the 2020 PhilPapers Survey: {label}"
 
 #. js-lingui-explicit-id
+#: src/views/ResultsView.astro
+msgid "On whether truth and value are found or made by us, you sit in the middle."
+msgstr "On whether truth and value are found or made by us, you sit in the middle."
+
+#. js-lingui-explicit-id
 #: src/views/VoiceView.astro
 msgid "Open the chatbot app on your phone (or its website), start a new chat, paste the prompt and send it."
 msgstr "Open the chatbot app on your phone (or its website), start a new chat, paste the prompt and send it."
@@ -796,11 +856,6 @@ msgstr "Open the chatbot app on your phone (or its website), start a new chat, p
 #: src/views/VoiceView.astro
 msgid "Open your link"
 msgstr "Open your link"
-
-#. js-lingui-explicit-id
-#: src/views/ResultsView.astro
-msgid "Other thinkers"
-msgstr "Other thinkers"
 
 #. js-lingui-explicit-id
 #: src/views/SurveyView.astro
@@ -831,9 +886,19 @@ msgid "Philosophers"
 msgstr "Philosophers"
 
 #. js-lingui-explicit-id
+#: src/views/ResultsView.astro
+msgid "Philosophers {pct}%"
+msgstr "Philosophers {pct}%"
+
+#. js-lingui-explicit-id
 #: src/views/SurveyView.astro
 msgid "philosophers from leading philosophy departments answered (the survey's target group)"
 msgstr "philosophers from leading philosophy departments answered (the survey's target group)"
+
+#. js-lingui-explicit-id
+#: src/views/ResultsView.astro
+msgid "Philosophers, {n} questions:"
+msgstr "Philosophers, {n} questions:"
 
 #. js-lingui-explicit-id
 #: src/layouts/Base.astro
@@ -903,6 +968,7 @@ msgstr "Plato, Republic, Book VII."
 
 #. js-lingui-explicit-id
 #: src/views/PhilosopherView.astro
+#: src/views/ResultsView.astro
 msgid "Portrait of {name}"
 msgstr "Portrait of {name}"
 
@@ -933,6 +999,11 @@ msgstr "Privacy policy"
 #: src/views/QuizView.astro
 msgid "Progress"
 msgstr "Progress"
+
+#. js-lingui-explicit-id
+#: src/views/ResultsView.astro
+msgid "Public {pct}%"
+msgstr "Public {pct}%"
 
 #. js-lingui-explicit-id
 #: src/views/ResultsView.astro
@@ -996,6 +1067,11 @@ msgid "Ready?"
 msgstr "Ready?"
 
 #. js-lingui-explicit-id
+#: src/views/ResultsView.astro
+msgid "Reality"
+msgstr "Reality"
+
+#. js-lingui-explicit-id
 #: src/views/ExperimentView.astro
 msgid "Related"
 msgstr "Related"
@@ -1045,6 +1121,21 @@ msgstr "See your last result"
 #: src/components/ExperimentFigure.astro
 msgid "Shadows on the back wall: all the prisoners have ever seen"
 msgstr "Shadows on the back wall: all the prisoners have ever seen"
+
+#. js-lingui-explicit-id
+#: src/views/ResultsView.astro
+msgid "Share"
+msgstr "Share"
+
+#. js-lingui-explicit-id
+#: src/views/ResultsView.astro
+msgid "Share on {name}"
+msgstr "Share on {name}"
+
+#. js-lingui-explicit-id
+#: src/views/ResultsView.astro
+msgid "Share your result"
+msgstr "Share your result"
 
 #. js-lingui-explicit-id
 #: src/views/SurveyView.astro
@@ -1202,11 +1293,6 @@ msgid "The cave, the trolley problem, the experience machine, the Chinese room, 
 msgstr "The cave, the trolley problem, the experience machine, the Chinese room, Mary the colour scientist and more: the setup, the question and the main answers."
 
 #. js-lingui-explicit-id
-#: src/views/AboutView.astro
-msgid "The compass"
-msgstr "The compass"
-
-#. js-lingui-explicit-id
 #: src/components/ExperimentFigure.astro
 msgid "The fire that throws the shadows"
 msgstr "The fire that throws the shadows"
@@ -1250,6 +1336,11 @@ msgstr "The thinkers who agree with you most, top of the pile first. Based on yo
 #: src/pages/[lang]/index.astro
 msgid "The trolley, the experience machine, the Ship of Theseus and other famous puzzles."
 msgstr "The trolley, the experience machine, the Ship of Theseus and other famous puzzles."
+
+#. js-lingui-explicit-id
+#: src/views/AboutView.astro
+msgid "The two big divides"
+msgstr "The two big divides"
 
 #. js-lingui-explicit-id
 #: src/components/ExperimentFigure.astro
@@ -1399,8 +1490,8 @@ msgstr "Which of them think like you?"
 
 #. js-lingui-explicit-id
 #: src/views/ResultsView.astro
-msgid "Which philosophers think like you: your closest matches, your answers next to the PhilPapers Survey, and your place on the compass."
-msgstr "Which philosophers think like you: your closest matches, your answers next to the PhilPapers Survey, and your place on the compass."
+msgid "Which philosophers think like you: your closest matches, your answers next to the PhilPapers Survey, and your camps at a glance."
+msgstr "Which philosophers think like you: your closest matches, your answers next to the PhilPapers Survey, and your camps at a glance."
 
 #. js-lingui-explicit-id
 #: src/pages/[lang]/index.astro
@@ -1464,13 +1555,33 @@ msgstr "You"
 
 #. js-lingui-explicit-id
 #: src/views/ResultsView.astro
+msgid "You stand between naturalism and belief in something beyond nature."
+msgstr "You stand between naturalism and belief in something beyond nature."
+
+#. js-lingui-explicit-id
+#: src/views/ResultsView.astro
+msgid "You think nature is all there is."
+msgstr "You think nature is all there is."
+
+#. js-lingui-explicit-id
+#: src/views/ResultsView.astro
+msgid "You think there is more to reality than nature."
+msgstr "You think there is more to reality than nature."
+
+#. js-lingui-explicit-id
+#: src/views/ResultsView.astro
 msgid "Your answers, series by series"
 msgstr "Your answers, series by series"
 
 #. js-lingui-explicit-id
 #: src/views/ResultsView.astro
-msgid "Your compass"
-msgstr "Your compass"
+msgid "Your camps"
+msgstr "Your camps"
+
+#. js-lingui-explicit-id
+#: src/views/ResultsView.astro
+msgid "Your closest kindred spirit:"
+msgstr "Your closest kindred spirit:"
 
 #. js-lingui-explicit-id
 #: src/views/ResultsView.astro
@@ -1479,8 +1590,13 @@ msgstr "Your earlier results"
 
 #. js-lingui-explicit-id
 #: src/views/ResultsView.astro
-msgid "Your position: {x} on the nature axis, {y} on the found-or-made axis, from -100 to 100."
-msgstr "Your position: {x} on the nature axis, {y} on the found-or-made axis, from -100 to 100."
+msgid "Your position between \"nature is all there is\" (-100) and \"there is more than nature\" (100): {v}"
+msgstr "Your position between \"nature is all there is\" (-100) and \"there is more than nature\" (100): {v}"
+
+#. js-lingui-explicit-id
+#: src/views/ResultsView.astro
+msgid "Your position between \"truth and value are made by us\" (-100) and \"they are found\" (100): {v}"
+msgstr "Your position between \"truth and value are made by us\" (-100) and \"they are found\" (100): {v}"
 
 #. js-lingui-explicit-id
 #: src/layouts/Base.astro
@@ -1489,11 +1605,11 @@ msgid "Your results"
 msgstr "Your results"
 
 #. js-lingui-explicit-id
-#: src/views/ResultsView.astro
-msgid "Your shelf"
-msgstr "Your shelf"
+#: src/views/AboutView.astro
+msgid "Your results also place you on two old divides, as two simple scales. First: is nature all there is, or is there more (God, a soul, a realm of ideas)? Second: are truth and value found, there to be discovered, or made by us? Each answer moves your marker a little; skipped questions do not count."
+msgstr "Your results also place you on two old divides, as two simple scales. First: is nature all there is, or is there more (God, a soul, a realm of ideas)? Second: are truth and value found, there to be discovered, or made by us? Each answer moves your marker a little; skipped questions do not count."
 
 #. js-lingui-explicit-id
 #: src/views/ResultsView.astro
-msgid "Your top five"
-msgstr "Your top five"
+msgid "Your shelf"
+msgstr "Your shelf"

@@ -12,6 +12,8 @@ import { philosophers } from '../src/data/philosophers';
 import { philpapers } from '../src/data/philpapers';
 import { HOLDERS } from '../src/data/holders';
 import { publicSurveys } from '../src/data/public-surveys';
+import { optionGlossary } from '../src/data/option-glossary';
+import glossary from '../src/data/gen/glossary.json';
 import { rankAll, idealAnswers } from '../src/lib/scoring';
 
 let failures = 0;
@@ -69,6 +71,10 @@ for (const [qid, f] of Object.entries(publicSurveys)) {
   }
   if (f.groups.reduce((s, g) => s + g.pct, 0) > 100) fail(`public-surveys ${qid}: groups add up to more than 100`);
 }
+
+// Answer → glossary links on the results page: every target entry exists.
+const glossaryIds = new Set((glossary as { id: string }[]).map((g) => g.id));
+for (const [k, id] of Object.entries(optionGlossary)) if (!glossaryIds.has(id)) fail(`option-glossary ${k}: no glossary entry ${id}`);
 
 for (const p of philosophers) {
   const r = rankAll(philosophers, questions, idealAnswers(p, questions));

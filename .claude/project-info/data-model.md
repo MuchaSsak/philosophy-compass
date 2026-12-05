@@ -40,8 +40,10 @@ No database. All content is static data compiled into the pages.
   lone lean), clamped to 0-1. Skipped answers and questions with no recorded view are left out.
 - Weighted by confidence: high 1, medium 0.8, low 0.55.
 - Shrunk towards 50% with K = 3 pseudo-questions, so 6/6 cannot beat 28/30.
-- Ranked by the unrounded score, ties by shared questions. The compass is the expected position over
-  the axes.
+- Ranked by the unrounded score, ties by shared questions. Your position on the two divides (results
+  "Your camps" scales and sentence; the compass chart is gone) is the expected position over the axes.
+- Answer → glossary entry for results links: `src/data/option-glossary.ts` (term match + hand map;
+  no entry = link to the answer on its question page). `npm run validate` checks the targets exist.
 - Method in plain words for users: `/en/how-it-works`.
 
 ## Majority or minority [repo: src/components/Results.svelte `sideOf`]

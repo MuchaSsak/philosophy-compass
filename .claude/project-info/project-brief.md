@@ -19,7 +19,7 @@ approach and stack, different look [user].
 | accuracy: every thinker ranks first on their own answers | 47/47 on every data change | always | `npm run validate` |
 
 ## Scope
-- In: quiz + results (pile, compass, series answers next to PhilPapers figures, share link, history);
+- In: quiz + results (pile, camps, series answers next to PhilPapers figures, share link, history);
   47 philosopher profiles; 32 question explainers; 28 schools; 23 thought experiments; 197-term
   glossary; survey page; method page; privacy and terms. English and Polish.
 - Out: AI features of any kind (owner: people should read and look things up themselves), accounts,
