@@ -1,0 +1,312 @@
+{
+  "external": {
+    "text": "Czy poza Twoim umysłem istnieje prawdziwy świat?",
+    "hint": "Drzewo, na które nie patrzysz: czy nadal tam jest i czy możemy wiedzieć, jakie jest?",
+    "options": {
+      "realism": { "label": "Tak, i możemy dużo wiedzieć o tym, jaki naprawdę jest", "term": "Realizm" },
+      "appearance": { "label": "Tak, ale znamy go tylko takim, jakim nam się jawi, nigdy takim, jaki jest sam w sobie", "term": "Idealizm transcendentalny" },
+      "mind": { "label": "Rzeczywistość składa się z umysłów i ich idei, a nie z materii", "term": "Idealizm" },
+      "doubt": { "label": "Nigdy nie możemy mieć pewności, że on istnieje", "term": "Sceptycyzm wobec świata zewnętrznego" }
+    }
+  },
+  "something": {
+    "text": "Dlaczego istnieje raczej coś niż nic?",
+    "hint": "Dlaczego cokolwiek w ogóle istnieje, a nie po prostu nic?",
+    "options": {
+      "god": { "label": "Bo wszystko powołał do istnienia Bóg, który nie może nie istnieć", "term": "Stworzenie" },
+      "necessary": { "label": "Sama rzeczywistość istniała zawsze i nie mogła nie istnieć", "term": "Świat konieczny" },
+      "brute": { "label": "Nie ma żadnego powodu: wszechświat po prostu jest", "term": "Nagi fakt" },
+      "unanswerable": { "label": "Nie możemy tego wiedzieć albo to pytanie nie ma sensu", "term": "Poza granicami poznania" }
+    }
+  },
+  "purpose": {
+    "text": "Czy rzeczy w przyrodzie mają wpisane w siebie cele?",
+    "hint": "Czy oczy naprawdę służą do widzenia, a żołądź dąży do tego, by stać się dębem?",
+    "options": {
+      "natural": { "label": "Tak: istoty żywe dążą do naturalnych celów, jak żołądź, który wyrasta na dąb", "term": "Teleologia naturalna" },
+      "designed": { "label": "Tak, bo jakiś umysł zaprojektował je do tych celów", "term": "Zaprojektowanie" },
+      "none": { "label": "Nie: istnieją tylko przyczyny, a cele to coś, co sami wczytujemy w przyrodę", "term": "Mechanicyzm" },
+      "evolved": { "label": "Tylko w ograniczonym sensie: ewolucja ukształtowała oczy do widzenia, bez żadnego celu ani projektanta", "term": "Funkcja ewolucyjna" }
+    }
+  },
+  "numbers": {
+    "text": "Czy liczby istnieją?",
+    "hint": "Nie cyfry na papierze, ale same liczby: czy „siedem” jest czymś realnym?",
+    "options": {
+      "platonism": { "label": "Tak, poza przestrzenią i czasem: odkrywamy je, a nie wymyślamy", "term": "Platonizm" },
+      "in-things": { "label": "Tylko w rzeczach: nie ma „trzech” poza trzema jabłkami", "term": "Realizm arystotelesowski" },
+      "concepts": { "label": "Tylko jako idee w umysłach", "term": "Konceptualizm" },
+      "fiction": { "label": "Nie: słowa oznaczające liczby to przydatne narzędzia albo wygodne fikcje", "term": "Nominalizm" }
+    }
+  },
+  "source": {
+    "text": "Skąd ostatecznie pochodzi wiedza?",
+    "hint": "Kiedy coś wiesz, na czym to się w końcu opiera?",
+    "options": {
+      "experience": { "label": "Z doświadczenia: wszystko, co wiemy, zaczyna się od zmysłów", "term": "Empiryzm" },
+      "reason": { "label": "Z rozumu: niektóre prawdy możemy pojąć samym myśleniem", "term": "Racjonalizm" },
+      "both": { "label": "Z obu źródeł: umysł nadaje kształt temu, co dostarczają zmysły", "term": "Synteza Kanta" },
+      "practice": { "label": "Z praktyki: idee dowodzą swojej wartości, gdy działają", "term": "Pragmatyzm" },
+      "insight": { "label": "Ze źródła głębszego niż zwykłe myślenie: z medytacji, mistycznego wglądu lub objawienia", "term": "Poznanie mistyczne i objawione" }
+    }
+  },
+  "certainty": {
+    "text": "Czy możemy cokolwiek wiedzieć na pewno?",
+    "hint": "Nie tylko z dużym prawdopodobieństwem, ale ponad wszelką możliwą wątpliwość.",
+    "options": {
+      "certain": { "label": "Tak: niektóre rzeczy są pewne, a cała reszta wiedzy na nich się opiera", "term": "Fundacjonalizm" },
+      "fallible": { "label": "Nie, ale i bez pewności wiemy bardzo wiele", "term": "Fallibilizm" },
+      "suspend": { "label": "Nie, dlatego mądrzy wstrzymują się od sądu", "term": "Sceptycyzm" }
+    }
+  },
+  "truth": {
+    "text": "Co sprawia, że zdanie jest prawdziwe?",
+    "hint": "Kiedy mówisz „śnieg jest biały” i to prawda, co sprawia, że tak jest?",
+    "options": {
+      "objective": { "label": "Zgadza się z faktami, bez względu na to, kto w to wierzy", "term": "Korespondencyjna teoria prawdy" },
+      "works": { "label": "Sprawdza się: działa, a dociekania w końcu doprowadziłyby do zgody co do niego", "term": "Pragmatyczna teoria prawdy" },
+      "relative": { "label": "To zależy: prawda jest względna wobec kultury, osoby lub punktu widzenia", "term": "Relatywizm" }
+    }
+  },
+  "science": {
+    "text": "Czy nauka mówi nam, jaki świat jest naprawdę?",
+    "hint": "Czy elektrony i geny są realne, czy to tylko przydatne pojęcia?",
+    "options": {
+      "real": { "label": "Tak: nasze najlepsze teorie są w przybliżeniu prawdziwe, nawet w sprawie rzeczy, których nie widać", "term": "Realizm naukowy" },
+      "models": { "label": "Daje przydatne modele, które dobrze przewidują, a nie ukrytą prawdę", "term": "Instrumentalizm" },
+      "partial": { "label": "Do pewnego stopnia: pokazuje, jak świat się zachowuje, ale nie to, czym ostatecznie jest", "term": "Granice nauki" }
+    }
+  },
+  "consciousness": {
+    "text": "Czym jest umysł?",
+    "hint": "Twoje myśli, uczucia i przeżycia: czym w gruncie rzeczy są?",
+    "options": {
+      "brain": { "label": "Pracą mózgu: myśli i uczucia to procesy fizyczne", "term": "Fizykalizm" },
+      "soul": { "label": "Czymś niefizycznym: duszą albo umysłem, który nie jest tylko mózgiem", "term": "Dualizm" },
+      "everywhere": { "label": "Częścią podstawowej natury rzeczy: materia też ma wewnętrzną stronę", "term": "Panpsychizm" },
+      "all": { "label": "Umysł jest tym, co naprawdę realne, a materia to sposób, w jaki umysł się przejawia", "term": "Idealizm" },
+      "form": { "label": "Życiem i formą ciała: ani osobnym duchem, ani samą materią", "term": "Hylemorfizm" }
+    }
+  },
+  "machines": {
+    "text": "Czy zbudowany przez nas komputer albo robot mógłby kiedyś naprawdę myśleć i czuć?",
+    "hint": "Nie tylko zachowywać się tak, jakby to robił, ale naprawdę mieć umysł.",
+    "options": {
+      "yes": { "label": "Tak: uruchom właściwe procesy, a powstanie prawdziwy umysł", "term": "Funkcjonalizm" },
+      "think": { "label": "Mógłby myśleć, ale nigdy naprawdę niczego nie czuć", "term": "Myślenie bez przeżyć" },
+      "no": { "label": "Nie: umysł potrzebuje czegoś, czego maszynom brak, na przykład duszy albo żywego ciała", "term": "Przeciw silnej AI" }
+    }
+  },
+  "self": {
+    "text": "Co sprawia, że z biegiem czasu pozostajesz tą samą osobą?",
+    "hint": "Ty w wieku pięciu lat i Ty dziś nie macie prawie żadnych wspólnych komórek i mało wspólnych wspomnień. Co Was łączy?",
+    "options": {
+      "psychology": { "label": "Twoje wspomnienia, charakter i ciągłość umysłu", "term": "Teoria psychologiczna" },
+      "body": { "label": "Bycie tym samym żywym ciałem", "term": "Teoria biologiczna" },
+      "soul": { "label": "Głębszy fakt, wykraczający poza ciało i pamięć, na przykład ta sama dusza", "term": "Teoria dodatkowego faktu" },
+      "none": { "label": "Nic trwałego: jaźń to strumień przemijających przeżyć", "term": "Teoria braku jaźni" }
+    }
+  },
+  "teleporter": {
+    "text": "Maszyna skanuje Cię, niszczy Twoje ciało i buduje na Marsie Twoją doskonałą kopię. Czy to Ty docierasz na Marsa?",
+    "hint": "Kopia ma Twoje ciało, wspomnienia i osobowość, co do ostatniego atomu.",
+    "options": {
+      "survive": { "label": "Tak: to po prostu nowy sposób podróżowania", "term": "Przetrwanie" },
+      "die": { "label": "Nie: Ty umierasz, a rodzi się kopia, która myśli, że jest Tobą", "term": "Śmierć" },
+      "no-matter": { "label": "Nie ma tu głębokiej odpowiedzi; liczy się to, że Twoje życie toczy się dalej", "term": "Redukcjonizm co do tożsamości" }
+    }
+  },
+  "determinism": {
+    "text": "Czy wszystko, co się dzieje, jest przesądzone przez to, co było wcześniej?",
+    "hint": "Każde zdarzenie, także Twoje wybory, jako skutek wcześniejszych przyczyn.",
+    "options": {
+      "yes": { "label": "Tak: każde zdarzenie wynika z wcześniejszych przyczyn zgodnie z prawami przyrody", "term": "Determinizm przyczynowy" },
+      "no": { "label": "Nie: niektóre zdarzenia, jak przypadek czy wolne wybory, nie są przesądzone z góry", "term": "Indeterminizm" },
+      "god": { "label": "Wszystko dzieje się tak, jak chce Bóg", "term": "Determinizm teologiczny" }
+    }
+  },
+  "freewill": {
+    "text": "Czy masz wolną wolę?",
+    "hint": "Bez względu na to, co sądzisz o przyczynach: czy Twoje wybory mogą być naprawdę Twoje?",
+    "options": {
+      "compatible": { "label": "Tak: wolność to działanie z własnych powodów, bez przymusu, nawet jeśli wszystko miało swoje przyczyny", "term": "Kompatybilizm" },
+      "libertarian": { "label": "Tak, a wolny wybór nie jest przesądzony z góry", "term": "Libertariańska wolna wola" },
+      "no": { "label": "Nie: wolna wola to złudzenie", "term": "Twardy determinizm" }
+    }
+  },
+  "moral-facts": {
+    "text": "Czy niektóre rzeczy są dobre albo złe bez względu na to, co ktokolwiek myśli?",
+    "hint": "Czy „torturowanie dla zabawy jest złe” to fakt, czy ludzka norma?",
+    "options": {
+      "objective": { "label": "Tak: niektóre prawdy moralne obowiązują wszystkich, tak jak fakty", "term": "Realizm moralny" },
+      "culture": { "label": "To zależy od kultury: każde społeczeństwo samo ustala swoje normy", "term": "Relatywizm kulturowy" },
+      "feelings": { "label": "Moralność wyrasta z ludzkich uczuć, a nie z faktów", "term": "Sentymentalizm" },
+      "invented": { "label": "Nie: nie ma faktów moralnych; ludzie wymyślają albo tworzą wartości", "term": "Teoria błędu, egzystencjalizm" }
+    }
+  },
+  "right-action": {
+    "text": "Co sprawia, że czyn jest słuszny?",
+    "hint": "Kiedy musisz wybrać, co powinno rozstrzygnąć?",
+    "options": {
+      "outcomes": { "label": "Jego skutki: przynosi w sumie najwięcej dobra", "term": "Konsekwencjalizm" },
+      "duty": { "label": "Obowiązek: pewne rzeczy trzeba albo nie wolno robić, bez względu na skutki", "term": "Deontologia" },
+      "character": { "label": "Charakter: to, co zrobiłby mądry i dobry człowiek", "term": "Etyka cnót" },
+      "god": { "label": "Wola Boga: słuszne jest to, co Bóg nakazuje", "term": "Teoria boskich nakazów" },
+      "agreement": { "label": "To, na co wszyscy mogliby rozsądnie się zgodzić", "term": "Kontraktualizm" }
+    }
+  },
+  "trolley": {
+    "text": "Rozpędzony wagonik zabije pięć osób. Dźwignia skierowałaby go na boczny tor, gdzie zabije jedną. A gdyby jedynym sposobem na uratowanie tych pięciu było zepchnięcie z mostu pod wagonik rosłego mężczyzny?",
+    "hint": "Jego ciało zatrzymałoby wagonik. Co robisz w każdym z tych przypadków?",
+    "options": {
+      "both": { "label": "Pociągam za dźwignię i spycham też mężczyznę: pięć istnień waży więcej niż jedno", "term": "Odpowiedź konsekwencjalistyczna" },
+      "lever": { "label": "Pociągam za dźwignię, ale nigdy nie spycham: traktowanie człowieka jak narzędzia jest złe", "term": "Zasada podwójnego skutku" },
+      "neither": { "label": "Nie robię ani jednego, ani drugiego: to nie mnie wybierać, kto umrze", "term": "Nieingerencja" }
+    }
+  },
+  "circle": {
+    "text": "Czy obcy człowiek powinien obchodzić Cię tak samo jak własna rodzina?",
+    "hint": "Dziecko tonące gdzieś daleko albo Twoje własne dziecko: czy liczą się tak samo?",
+    "options": {
+      "equal": { "label": "Tak: dobro każdego człowieka liczy się tak samo", "term": "Bezstronność" },
+      "graded": { "label": "Nie: najpierw rodzina i przyjaciele, potem coraz szersze kręgi", "term": "Stopniowana troska" },
+      "self": { "label": "Najważniejsze jest Twoje własne życie", "term": "Egoizm etyczny" }
+    }
+  },
+  "animals": {
+    "text": "Czy jedzenie zwierząt jest złe?",
+    "hint": "Mięso, ryby i to, jak hoduje się na nie zwierzęta.",
+    "options": {
+      "fine": { "label": "Nie: ludzie mogą wykorzystywać zwierzęta jako pożywienie", "term": "Pierwszeństwo człowieka" },
+      "suffering": { "label": "Tylko gdy powoduje niepotrzebne cierpienie, jak w hodowli przemysłowej", "term": "Dobrostan zwierząt" },
+      "wrong": { "label": "Tak: życie zwierząt znaczy zbyt wiele, by robić z nich pożywienie", "term": "Prawa zwierząt" }
+    }
+  },
+  "god": {
+    "text": "Czy Bóg istnieje?",
+    "hint": "Odpowiedz, co Twoim zdaniem jest prawdą, a nie co chcesz, żeby nią było.",
+    "options": {
+      "theism": { "label": "Tak: osobowy Bóg, który stworzył świat i troszczy się o niego", "term": "Teizm" },
+      "distant": { "label": "Bóg lub bogowie istnieją, ale nie działają w świecie", "term": "Deizm" },
+      "nature": { "label": "Nie jako osoba: Bóg to natura albo bezosobowa rzeczywistość ostateczna", "term": "Panteizm" },
+      "agnostic": { "label": "Nie możemy tego wiedzieć", "term": "Agnostycyzm" },
+      "atheism": { "label": "Nie: Boga nie ma", "term": "Ateizm" }
+    }
+  },
+  "faith": {
+    "text": "Jak powinniśmy rozstrzygać, czy wierzyć w Boga?",
+    "hint": "Argumentami, wiarą, dowodami? A może to w ogóle nie ma znaczenia?",
+    "options": {
+      "proof": { "label": "Rozumem: dobre argumenty pokazują, że Bóg istnieje", "term": "Teologia naturalna" },
+      "faith": { "label": "Wiarą: słusznie jest wierzyć ponad to, czego rozum może dowieść", "term": "Fideizm" },
+      "evidence": { "label": "Wyłącznie na podstawie dowodów, a tych jest za mało", "term": "Ewidencjalizm" },
+      "irrelevant": { "label": "To nie ma większego znaczenia; ważniejsze jest, jak żyjemy", "term": "Nacisk na praktykę" }
+    }
+  },
+  "afterlife": {
+    "text": "Co dzieje się z Tobą po śmierci?",
+    "options": {
+      "nothing": { "label": "Nic: po prostu przestajesz istnieć", "term": "Unicestwienie" },
+      "soul": { "label": "Twoja dusza żyje dalej", "term": "Nieśmiertelność osobowa" },
+      "rebirth": { "label": "Odradzasz się w innym życiu", "term": "Odrodzenie" },
+      "merge": { "label": "Wracasz do całości: do natury, kosmosu albo tego, co boskie", "term": "Powrót do całości" },
+      "unknown": { "label": "Nikt nie może tego wiedzieć", "term": "Agnostycyzm co do śmierci" }
+    }
+  },
+  "human-nature": {
+    "text": "Czy ludzie są z natury dobrzy?",
+    "hint": "Zanim zaczną na nich działać wychowanie i społeczeństwo.",
+    "options": {
+      "good": { "label": "Tak: rodzimy się z dobrymi skłonnościami, które społeczeństwo pielęgnuje albo psuje", "term": "Naturalna dobroć" },
+      "selfish": { "label": "Nie: dbamy o własny interes i potrzebujemy reguł, które trzymają nas w ryzach", "term": "Naturalny egoizm" },
+      "blank": { "label": "Ani tak, ani nie: to wychowanie i okoliczności czynią nas tym, kim jesteśmy", "term": "Tabula rasa" },
+      "mixed": { "label": "Jedno i drugie: mamy dobre i złe skłonności i musimy rozwijać te dobre", "term": "Natura mieszana" }
+    }
+  },
+  "justice": {
+    "text": "Kiedy podział bogactwa jest sprawiedliwy?",
+    "hint": "Kto ostatecznie powinien mieć co?",
+    "options": {
+      "market": { "label": "Gdy wynika z dobrowolnej wymiany i darowizn, a punktem wyjścia jest uczciwie nabyta własność", "term": "Libertarianizm" },
+      "fairness": { "label": "Gdy wszelkie nierówności pomagają także najgorzej sytuowanym", "term": "Sprawiedliwość jako bezstronność" },
+      "need": { "label": "Gdy dobra trafiają do tych, którzy ich potrzebują", "term": "Socjalizm" },
+      "merit": { "label": "Gdy każdy dostaje to, na co zasłużył pracą i talentem", "term": "Zasługa" },
+      "welfare": { "label": "Gdy w sumie daje ludziom najwięcej szczęścia", "term": "Sprawiedliwość utylitarystyczna" }
+    }
+  },
+  "liberty": {
+    "text": "Czy państwo może Ci zabronić czegoś, co szkodzi tylko Tobie?",
+    "hint": "Na przykład zakazać niebezpiecznego narkotyku albo ryzykownego sportu.",
+    "options": {
+      "never": { "label": "Nie: Twoje życie, Twój wybór, dopóki nie krzywdzisz innych", "term": "Zasada szkody" },
+      "sometimes": { "label": "Tylko w szczególnych przypadkach: gdy wybór nie jest świadomy i wolny albo gdy szkoda jest poważna i trwała", "term": "Miękki paternalizm" },
+      "virtue": { "label": "Tak: dobre prawo powinno pomagać ludziom dobrze żyć i stawać się dobrymi", "term": "Perfekcjonizm" }
+    }
+  },
+  "authority": {
+    "text": "Co daje rządowi prawo do sprawowania władzy?",
+    "hint": "Dlaczego ktokolwiek miałby przestrzegać prawa tylko dlatego, że ustanowiło je państwo?",
+    "options": {
+      "consent": { "label": "Zgoda obywateli", "term": "Umowa społeczna" },
+      "wisdom": { "label": "Mądrość i cnota: rządzić powinni najlepsi", "term": "Rządy mędrców" },
+      "results": { "label": "Rezultaty: utrzymanie porządku i poprawa ludzkiego życia", "term": "Legitymizacja przez rezultaty" },
+      "none": { "label": "Nic: żadne państwo naprawdę nie ma takiego prawa; państwa opierają się na sile i służą możnym", "term": "Anarchizm i radykalna krytyka" }
+    }
+  },
+  "punishment": {
+    "text": "Dlaczego należy karać winnych?",
+    "options": {
+      "deserve": { "label": "Bo na to zasługują", "term": "Retrybutywizm" },
+      "prevent": { "label": "By chronić społeczeństwo i odstraszać od przestępstw", "term": "Odstraszanie" },
+      "reform": { "label": "By poprawić sprawcę i naprawić szkodę", "term": "Resocjalizacja" },
+      "example": { "label": "Kara to ostateczność: lepiej usuwać przyczyny przestępstw i dawać dobry przykład", "term": "Zapobieganie" }
+    }
+  },
+  "meaning": {
+    "text": "Czy życie ma sens?",
+    "hint": "Nie chodzi o to, „co lubisz”, ale o to, czy życie może mieć znaczenie.",
+    "options": {
+      "given": { "label": "Tak, nadany przez Boga lub wyższy cel; naszym zadaniem jest go odnaleźć", "term": "Sens nadany" },
+      "made": { "label": "Nie jest z góry dany: sami tworzymy swój sens przez własne wybory", "term": "Egzystencjalizm" },
+      "living": { "label": "Odnajdujemy go w dobrym życiu: w miłości, wiedzy, pracy, która ma znaczenie", "term": "Sens w dobrym życiu" },
+      "absurd": { "label": "Nie, a uczciwą odpowiedzią jest mimo to żyć pełnią życia", "term": "Absurdyzm" },
+      "none": { "label": "Nie: sens to złudzenie", "term": "Nihilizm" }
+    }
+  },
+  "wellbeing": {
+    "text": "Co sprawia, że życie jest udane dla tego, kto je przeżywa?",
+    "options": {
+      "pleasure": { "label": "Przyjemność i brak bólu", "term": "Hedonizm" },
+      "desire": { "label": "Dostawanie tego, czego się chce", "term": "Zaspokajanie pragnień" },
+      "flourishing": { "label": "Rozkwit: rozwijanie swoich zdolności, wiedza, przyjaźń, osiągnięcia", "term": "Rozkwit" },
+      "peace": { "label": "Wewnętrzny spokój, którego nic z zewnątrz nie może odebrać", "term": "Spokój ducha" },
+      "god": { "label": "Poznanie i miłowanie Boga", "term": "Szczęśliwość" }
+    }
+  },
+  "experience-machine": {
+    "text": "Czy zgodzisz się podłączyć do maszyny, która da Ci całe życie wspaniałych przeżyć, choć żadne z nich nie będzie prawdziwe?",
+    "hint": "Po podłączeniu nigdy nie dowiesz się, że to maszyna.",
+    "options": {
+      "yes": { "label": "Tak: jeśli przeżycia są wspaniałe, to właśnie się liczy", "term": "Podłączam się" },
+      "no": { "label": "Nie: chcę, żeby moje życie było prawdziwe", "term": "Nie podłączam się" }
+    }
+  },
+  "existence": {
+    "text": "Czy istnienie jest, ogólnie biorąc, czymś dobrym?",
+    "options": {
+      "good": { "label": "Tak: samo istnienie jest dobre, nawet z całym zawartym w nim cierpieniem", "term": "Optymizm" },
+      "affirm": { "label": "Powiedz „tak” wszystkiemu, także cierpieniu, i kochaj swój los", "term": "Miłość losu" },
+      "suffering": { "label": "Życie to głównie cierpienie; mądrzy szukają wyzwolenia od niego", "term": "Pesymizm" },
+      "made": { "label": "Ani tak, ani nie: jest tak dobre, jak je uczynimy", "term": "To zależy od nas" }
+    }
+  },
+  "beauty": {
+    "text": "Czy piękno tkwi w oku patrzącego?",
+    "hint": "Zachód słońca, symfonia, twarz: czy ich piękno jest realne?",
+    "options": {
+      "objective": { "label": "Nie: niektóre rzeczy naprawdę są piękne, bez względu na to, co ktokolwiek myśli", "term": "Obiektywizm" },
+      "shared": { "label": "Częściowo: gust jest osobisty, ale dobrzy znawcy zgadzają się ze sobą z określonych powodów", "term": "Sprawdzian smaku" },
+      "subjective": { "label": "Tak: piękno jest wyłącznie w oku patrzącego", "term": "Subiektywizm" }
+    }
+  }
+}

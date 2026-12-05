@@ -1,0 +1,25 @@
+---
+/**
+ * One route for every localized section ("/en/quiz" and "/pl/test" render the same view), so section
+ * slugs can differ per language. Views read the language from Astro.params.lang.
+ */
+import { LANGS } from '../../i18n';
+import { SECTIONS } from '../../lib/routes';
+import QuizView from '../../views/QuizView.astro';
+import ResultsView from '../../views/ResultsView.astro';
+
+type View = 'quiz' | 'results';
+
+export function getStaticPaths() {
+  const out: { params: { lang: string; path: string }; props: { view: View; id?: string } }[] = [];
+  for (const lang of LANGS) {
+    out.push({ params: { lang, path: SECTIONS.quiz[lang] }, props: { view: 'quiz' } });
+    out.push({ params: { lang, path: SECTIONS.results[lang] }, props: { view: 'results' } });
+  }
+  return out;
+}
+
+const { view } = Astro.props;
+---
+{view === 'quiz' && <QuizView />}
+{view === 'results' && <ResultsView />}

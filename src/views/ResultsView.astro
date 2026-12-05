@@ -1,0 +1,108 @@
+---
+import Base from '../layouts/Base.astro';
+import Results from '../components/Results.svelte';
+import { branches } from '../data/branches';
+import { questionsFor, profileFor, philosophers } from '../data/l10n';
+import { ERAS } from '../data/philosophers';
+import { philpapers } from '../data/philpapers';
+import { questionSlug } from '../data/slugs';
+import { useT, type Lang } from '../i18n';
+import { url, alternates } from '../lib/routes';
+import type { ResultQuestion, ResultThinker } from '../lib/view-types';
+
+const lang = Astro.params.lang as Lang;
+const t = useT(lang);
+/** Leaves {placeholders} in place for the island to fill (Lingui would blank them). */
+const keep = (...names: string[]) => Object.fromEntries(names.map((n) => [n, `{${n}}`]));
+
+const thinkers: ResultThinker[] = philosophers.map((p) => ({
+  id: p.id,
+  name: p.name[lang],
+  short: p.short[lang],
+  dates: p.dates[lang],
+  era: ERAS[p.era].name[lang],
+  color: p.color,
+  tagline: profileFor(lang, p).tagline,
+  url: url(lang, 'philosophers', p.slug),
+  stances: p.stances,
+  confidence: p.confidence,
+}));
+
+const questions: ResultQuestion[] = questionsFor(lang).map((q) => {
+  const pp = philpapers[q.id];
+  return {
+    id: q.id,
+    branch: q.branch,
+    text: q.text,
+    more: url(lang, 'questions', questionSlug(q.id)),
+    options: q.options.map((o) => ({ id: o.id, label: o.label, term: o.term, axes: o.axes })),
+    pp: pp ? Object.fromEntries(Object.entries(pp.options).map(([o, f]) => [o, { pct: f.pct, label: f.label[lang] }])) : undefined,
+  };
+});
+
+const ui = {
+  title: t('Your shelf'),
+  sub: t('The thinkers who agree with you most, top of the pile first. Based on your {n} answers out of {total}.', keep('n', 'total')),
+  no: t('No. {n}', keep('n')),
+  shared: t('Compared on {n} questions', keep('n')),
+  profile: t('Read the profile'),
+  pileLabel: t('Thinkers who agree with you most'),
+  all: t('Show all {n}', keep('n')),
+  fewer: t('Show fewer'),
+  compare: t('Question by question: you and {name}', keep('name')),
+  question: t('Question'),
+  you: t('You'),
+  match: t('Agreement'),
+  agree: t('Agree'),
+  partly: t('Partly agree'),
+  differ: t('Differ'),
+  share: t('Copy link to these results'),
+  copied: t('Link copied'),
+  copyFail: t('Copy the address from your browser bar'),
+  retake: t('Take the quiz again'),
+  method: t('How the match is worked out'),
+  bySeries: t('Your answers, series by series'),
+  ppNote: t('Percentages: philosophers who accept or lean towards the closest answer in the 2020 PhilPapers Survey (1,785 professionals).'),
+  ppMore: t('About the survey'),
+  ppLine: t('{pct}% of philosophers: {label}', keep('pct', 'label')),
+  notSure: t('Not sure'),
+  compass: t('Your compass'),
+  compassNote: t('A rough map of two big divides. Each answer moves your dot; each thinker sits where their recorded views put them.'),
+  compassDesc: t('Your position: {x} on the nature axis, {y} on the found-or-made axis, from -100 to 100.', keep('x', 'y')),
+  topFive: t('Your top five'),
+  others: t('Other thinkers'),
+  axTop: t('Truth and value are found'),
+  axBottom: t('Truth and value are made by us'),
+  axLeft1: t('Nature is'),
+  axLeft2: t('all there is'),
+  axRight1: t('There is more'),
+  axRight2: t('than nature'),
+  history: t('Your earlier results'),
+  delete: t('Delete saved results from this device'),
+  deleteSure: t('Delete all saved results?'),
+  yes: t('Yes, delete'),
+  no2: t('Cancel'),
+  emptyTitle: t('No results yet'),
+  emptyText: t('Answer the 32 questions to see which philosophers think like you. It takes about 8 minutes.'),
+  start: t('Start the quiz'),
+};
+---
+<Base
+  title={t('Your results')}
+  description={t('Which philosophers think like you: your closest matches, your answers next to the PhilPapers Survey, and your place on the compass.')}
+  alt={alternates('results')}
+  section="quiz"
+  noindex
+>
+  <Results
+    client:load
+    {lang}
+    {thinkers}
+    {questions}
+    branches={branches.map((b) => ({ id: b.id, color: b.color, name: b.name[lang] }))}
+    quizUrl={url(lang, 'quiz')}
+    methodUrl={url(lang, 'about')}
+    surveyUrl={url(lang, 'survey')}
+    {ui}
+  />
+</Base>

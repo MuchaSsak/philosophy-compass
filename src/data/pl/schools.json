@@ -1,0 +1,409 @@
+{
+  "presocratics": {
+    "name": "Presokratycy",
+    "era": "VI-V w. p.n.e.",
+    "region": "Greckie miasta Jonii (zachodnie wybrzeże dzisiejszej Turcji), południowych Włoch i Sycylii",
+    "founders": "Tales z Miletu (Arystoteles nazywa go pierwszym, który szukał naturalnych przyczyn rzeczy)",
+    "figures": "Anaksymander, Anaksymenes, Pitagoras, Heraklit, Parmenides, Zenon z Elei, Empedokles, Anaksagoras, Demokryt (żadnego z nich nie ma wśród naszych 47 filozofów)",
+    "summary": "Pierwsi greccy myśliciele, którzy tłumaczyli świat przyczynami naturalnymi, a nie mitami o bogach. Pytali, z czego wszystko się składa i czy zmiana naprawdę istnieje.",
+    "ideas": [
+      "Wszystko powstaje z jednej podstawowej substancji albo z kilku: z wody, powietrza, ognia lub drobnych atomów.",
+      "Heraklit: wszystko płynie, a rządzi tym ukryty rozumny porządek (logos).",
+      "Parmenides: rozum pokazuje, że prawdziwy byt nie może się zmieniać, cokolwiek mówią zmysły."
+    ],
+    "analogy": "Pierwsi detektywi natury: szukali sprawcy wszystkiego, nie zrzucając winy na bogów."
+  },
+  "platonism": {
+    "name": "Platonizm",
+    "era": "od IV w. p.n.e. (Akademia Platona do I w. p.n.e.; platonizm trwa do dziś)",
+    "region": "Ateny, potem cały świat grecki, rzymski, chrześcijański i islamski",
+    "founders": "`plato`, który rozwijał myśl swojego nauczyciela, a był nim `socrates`; Platon założył Akademię w Atenach na początku IV w. p.n.e.",
+    "figures": "`plato`, `socrates`, Speuzyp, Plotyn (zob. hasło Neoplatonizm), `augustine` (platonizm chrześcijański)",
+    "summary": "Platon nauczał, że za zmiennym światem, który widzimy, kryje się świat doskonałych, niezmiennych idei, dostępnych tylko rozumowi. Zarówno dobre życie, jak i sprawiedliwe państwo wymagają, by rządził rozum kierowany wiedzą o Dobru.",
+    "ideas": [
+      "Prawdziwa wiedza dotyczy wiecznych idei, takich jak Sprawiedliwość i Piękno, a nie zmiennych pozorów.",
+      "Dusza jest nieśmiertelna; uczenie się jest po części przypominaniem sobie tego, co dusza już wiedziała.",
+      "Sprawiedliwość to harmonia: rozum rządzi duszą, a mądrzy filozofowie powinni rządzić państwem."
+    ],
+    "analogy": "Jaskinia: patrzymy na cienie na ścianie, a filozofia odwraca nas ku światłu.",
+    "everyday": "„Miłość platoniczna” oznacza dziś miłość bez seksu i romansu; sama szkoła mówi o ideach i rozumie."
+  },
+  "aristotelianism": {
+    "name": "Arystotelizm",
+    "era": "od IV w. p.n.e. (Likejon założony w 335 p.n.e.); odrodzony w średniowieczu w świecie islamu i w łacińskiej Europie",
+    "region": "Ateny; później Bagdad, Persja, al-Andalus, Paryż, Oksford",
+    "founders": "`aristotle`",
+    "figures": "`aristotle`, Teofrast, `avicenna`, Awerroes (Ibn Ruszd), `aquinas`",
+    "summary": "Arystoteles sprowadził filozofię na ziemię: wiedza zaczyna się od obserwacji realnych rzeczy, które mają własną naturę i własne cele. Dobre życie to rozkwit dzięki cnocie, zrównoważonemu charakterowi i przyjaźni we wspólnocie.",
+    "ideas": [
+      "Formy istnieją w rzeczach, a nie w innym świecie; wiedza zaczyna się od postrzegania.",
+      "Rzeczy wyjaśnia się czterema przyczynami, w tym celem: żołądź dąży do tego, by stać się dębem.",
+      "Szczęście (eudajmonia) to życie czynnej cnoty; każda cnota jest złotym środkiem między skrajnościami."
+    ],
+    "everyday": "Uczniów nazywano „perypatetykami” od krytego krużganka (peripatos) w Likejonie."
+  },
+  "cynicism": {
+    "name": "Cynizm",
+    "era": "IV w. p.n.e. - VI w. n.e. (IEP: cynicy działali jeszcze w 361 r. n.e.; „szkoła” kończy się w VI w.)",
+    "region": "Ateny i Korynt, później całe Cesarstwo Rzymskie",
+    "founders": "Antystenes (wskazany jako pierwszy cynik przez Diogenesa Laertiosa, co jest sporne) oraz `diogenes`",
+    "figures": "`diogenes`, Krates z Teb, Hipparchia",
+    "summary": "Cynicy twierdzili, że do szczęścia wystarczy cnota, a do cnoty wystarczy proste, naturalne życie, takie jak życie psa. Wyśmiewali bogactwo, sławę i reguły społeczne, a swoją filozofią żyli na oczach wszystkich, by prowokować.",
+    "ideas": [
+      "Do szczęścia wystarczy cnota; majątek, pozycja i wygody są zbędne.",
+      "Żyj „zgodnie z naturą”: hartuj się w trudach, nie przejmuj się konwenansami, według których rzeczy nieszkodliwe są wstydliwe.",
+      "Bądź obywatelem świata (Diogenes: „kosmopolitês”), nie wiąż się lojalnością z żadnym jednym miastem."
+    ],
+    "analogy": "Artysta performansu, który całe swoje życie zamienia w protest przeciw próżności.",
+    "everyday": "Dzisiejszy „cynik” nie wierzy w niczyje dobre intencje i spodziewa się najgorszego. Starożytni cynicy byli wymagającymi moralistami, a nie szyderczymi niedowiarkami."
+  },
+  "stoicism": {
+    "name": "Stoicyzm",
+    "era": "ok. 300 p.n.e. - III w. n.e.",
+    "region": "Ateny (Malowany Portyk, Stoa Pojkile), potem Rzym",
+    "founders": "Zenon z Kition, ok. 300 p.n.e.",
+    "figures": "Kleantes, Chryzyp, Seneka, Epiktet, `marcus-aurelius`",
+    "summary": "Stoicy nauczali, że cnota jest jedynym prawdziwym dobrem, a wszechświatem rządzi boski rozum, w którym wszyscy mamy udział. Jeśli trafnie oceniamy rzeczy i godzimy się z tym, na co nie mamy wpływu, możemy być wolni i spokojni bez względu na to, co się dzieje.",
+    "ideas": [
+      "Tylko cnota jest dobrem; zdrowie, bogactwo i sława są „obojętne”, co najwyżej preferowane.",
+      "Niszczące emocje biorą się z fałszywych sądów: popraw sąd, a emocja się uspokoi.",
+      "Wszystko dzieje się zrządzeniem losu w rozumnie urządzonym kosmosie; przyjmij to i wypełniaj swój obowiązek."
+    ],
+    "analogy": "Pies przywiązany do wozu: może biec za nim chętnie albo dać się wlec; tak czy owak idzie z wozem.",
+    "everyday": "Potocznie „stoik” to ktoś, kto ponuro znosi wszystko, nie okazując uczuć. Prawdziwy stoicyzm to pełna filozofia rozumu, cnoty i wewnętrznej wolności."
+  },
+  "epicureanism": {
+    "name": "Epikureizm",
+    "era": "ok. 307/306 p.n.e. - ok. III w. n.e. (później odrodzony w renesansie i we wczesnej nowożytności)",
+    "region": "Ateny („Ogród”), potem Italia i świat rzymski",
+    "founders": "`epicurus`",
+    "figures": "`epicurus`, Lukrecjusz (O naturze rzeczy, I w. p.n.e.), Filodemos",
+    "summary": "Epikur nauczał, że celem życia jest przyjemność, ale najlepsza przyjemność to spokój: brak bólu w ciele i brak lęku w umyśle. Skoro wszystko to atomy i pusta przestrzeń, śmierć jest po prostu końcem wszelkiego odczuwania i nie ma się czego bać.",
+    "ideas": [
+      "Najwyższa przyjemność to spokój ducha (ataraksja), do którego dochodzi się, ograniczając pragnienia do tego, co naturalne.",
+      "Wszystko to atomy poruszające się w próżni; bogowie istnieją, ale nie zajmują się nami.",
+      "„Śmierć jest dla nas niczym”: gdzie jest śmierć, tam nie ma nas."
+    ],
+    "analogy": "Zamiast kupować większy dom, żeby być szczęśliwym, pragnij mniej i dbaj o dobrych przyjaciół.",
+    "everyday": "Potocznie „epikurejczyk” to miłośnik dobrego jedzenia i luksusu. Epikur chwalił proste życie i przestrzegał przed zbytkiem."
+  },
+  "pyrrhonism": {
+    "name": "Sceptycyzm (pirronizm)",
+    "era": "ok. IV-III w. p.n.e. (Pirron, ok. 365-270 p.n.e.); odrodzony w I w. p.n.e.; Sekstus Empiryk II-III w. n.e.",
+    "region": "Elida (Grecja); później Aleksandria i świat rzymski",
+    "founders": "`pyrrho` (nie zostawił pism); szkołę odnowił Enezydem",
+    "figures": "`pyrrho`, Tymon z Fliuntu, Enezydem, Sekstus Empiryk",
+    "summary": "Sceptycy pirrońscy zauważyli, że na każdy argument zdaje się istnieć równie mocny argument przeciwny. Dlatego wstrzymywali się od sądu w każdej kwestii i odkryli, że spokój ducha przychodzi wtedy sam.",
+    "ideas": [
+      "Przeciwstawiaj sobie argumenty, aż się zrównoważą (izostenia).",
+      "Wstrzymaj się od sądu (epoché): ani nie twierdź, ani nie przecz, jakie rzeczy są naprawdę.",
+      "Żyj zgodnie z tym, co się jawi, ze zwyczajem i instynktem; spokój ducha podąża za tym „jak cień”."
+    ],
+    "analogy": "Malarz Apelles, któremu nie udawało się namalować piany na pysku konia, cisnął gąbką i uzyskał właśnie ten efekt.",
+    "everyday": "To nie „sceptyk” w sensie kogoś, kto wątpi w jedno twierdzenie; pirroniści wątpili nawet we własne wątpliwości."
+  },
+  "confucianism": {
+    "name": "Konfucjanizm",
+    "era": "od VI-V w. p.n.e. do dziś (Konfucjusz tradycyjnie 551-479 p.n.e.; neokonfucjanizm od XI w. n.e.)",
+    "region": "Chiny, potem Korea, Japonia, Wietnam",
+    "founders": "`confucius`",
+    "figures": "`confucius`, Mencjusz, Xunzi, Zhu Xi",
+    "summary": "Konfucjusz nauczał, że dobre społeczeństwo wyrasta z dobrych ludzi, a dobrych ludzi kształtują miłość w rodzinie, pełen szacunku rytuał i nauka przez całe życie. Władcy powinni rządzić cnotą i przykładem, a nie siłą i karami.",
+    "ideas": [
+      "Człowieczeństwo (ren) zaczyna się od miłości w rodzinie i synowskiej pobożności, a potem obejmuje coraz szerszy krąg.",
+      "Rytuał (li) kształtuje charakter: uprzejmość i ceremonia uczą szacunku.",
+      "Każdy może dzięki nauce stać się człowiekiem wzorowym (junzi); przywódcy muszą dawać przykład."
+    ],
+    "analogy": "Kręgi na wodzie po wrzuconym kamieniu: troska jest najsilniejsza w domu i rozchodzi się coraz szerzej.",
+    "everyday": "W angielszczyźnie „Confucian” (konfucjański) bywa luźno używane w znaczeniu „tradycyjny, hierarchiczny”. Sama tradycja skupia się na moralnym doskonaleniu siebie."
+  },
+  "mohism": {
+    "name": "Moizm",
+    "era": "V-III w. p.n.e. (Mozi działał ok. 430 p.n.e.; rozkwit w okresie Walczących Królestw, 479-221 p.n.e.)",
+    "region": "Chiny",
+    "founders": "`mozi`",
+    "figures": "`mozi`, późniejsi logicy moistyczni (ich imiona są w większości nieznane)",
+    "summary": "Mozi dowodził, że każdą praktykę należy oceniać według tego, czy przynosi korzyść ludziom, i że powinniśmy troszczyć się o wszystkich bezstronnie, a nie tylko o własną rodzinę. Moiści sprzeciwiali się wojnom napastniczym i marnotrawnemu zbytkowi, a słynęli jako obrońcy oblężonych miast.",
+    "ideas": [
+      "Bezstronna troska (jian ai): traktuj cudze rodziny i państwa jak własne.",
+      "Oceniaj doktryny po korzyściach dla ludu: dobrobycie, porządku i liczebności ludności.",
+      "Potępiaj wojny napastnicze, wystawne pogrzeby i kosztowną muzykę jako szkodliwe marnotrawstwo."
+    ],
+    "analogy": "Urbanista, który o każdy zwyczaj pyta: „Czy to naprawdę pomaga ludziom?”"
+  },
+  "daoism": {
+    "name": "Taoizm",
+    "era": "od IV-III w. p.n.e. (teksty filozoficzne); taoizm religijny od II w. n.e.",
+    "region": "Chiny",
+    "founders": "`laozi` (być może postać legendarna) i `zhuangzi` (koniec IV w. p.n.e.)",
+    "figures": "`laozi`, `zhuangzi`, Wang Bi (komentator)",
+    "summary": "Taoiści widzą świat jako nieustanny, naturalny przepływ, Tao, którego nie da się w pełni ująć w słowa ani reguły. Mądrość to życie proste i spontaniczne: płynięcie z tym nurtem zamiast forsowania czegokolwiek.",
+    "ideas": [
+      "Tao, które można nazwać, nie jest niezmiennym Tao.",
+      "Działaj bez wymuszania (wu wei); miękkie zwycięża twarde, jak woda.",
+      "Nasze nazwy i oceny zależą od punktu widzenia (Zhuangzi); nie trzymaj się ich kurczowo."
+    ],
+    "analogy": "Woda: przyjmuje kształt każdego naczynia, a jednak drąży skałę."
+  },
+  "buddhism": {
+    "name": "Filozofia buddyjska",
+    "era": "od V w. p.n.e. (Budda działał ok. 450 p.n.e.; według wielu obecnych szacunków zmarł ok. 405 p.n.e.)",
+    "region": "Północne Indie, potem Sri Lanka, Azja Południowo-Wschodnia, Tybet, Chiny, Korea, Japonia",
+    "founders": "`buddha` (Siddhartha Gautama)",
+    "figures": "`buddha`, Nagardżuna (ok. 150-250 n.e.), Wasubandhu, Buddhaghosa, Dharmakirti",
+    "summary": "Budda nauczał, że życie, jakie zwykle prowadzimy, naznaczone jest cierpieniem, którego przyczyną są pragnienie i fałszywe przekonanie o trwałym ja. Idąc środkową ścieżką etyki, medytacji i mądrości, można wygasić pragnienie i osiągnąć nirwanę.",
+    "ideas": [
+      "Cztery szlachetne prawdy: cierpienie, jego przyczyna (pragnienie), jego ustanie i droga.",
+      "Nie ma trwałego ja (anatta): osoba to zmienny strumień procesów.",
+      "Wszystko powstaje zależnie od warunków (współzależne powstawanie); nic nie istnieje całkowicie samo z siebie."
+    ],
+    "analogy": "Zatruta strzała: najpierw opatrz ranę, nie dopytuj o życiorys łucznika.",
+    "everyday": "„Karma” i „nirwana” zmieniły znaczenie w angielszczyźnie (kosmiczna odpłata, błogość); zob. pułapki w słowniczku."
+  },
+  "advaita-vedanta": {
+    "name": "Adwajtawedanta",
+    "era": "od ok. VI-VIII w. n.e. (Śankara działał w VIII w.; do dziś)",
+    "region": "Indie",
+    "founders": "Gaudapada (wcześniejszy nauczyciel, według tradycji) i `shankara`",
+    "figures": "`shankara`, Mandana Miśra, Vivekananda (XIX w., popularyzator)",
+    "summary": "Adwajtawedanta (adwajta znaczy „niedwoistość”) uczy, że istnieje tylko jedna rzeczywistość, Brahman, a twoje najgłębsze ja jest z nią tożsame. Świat wielu odrębnych rzeczy jest pozorem, a wyzwolenie przychodzi wraz ze zrozumieniem tej prawdy.",
+    "ideas": [
+      "Ostatecznie realny jest tylko Brahman: czysta, niepodzielna świadomość.",
+      "Atman (twoje prawdziwe ja) jest Brahmanem: „ty jesteś tym” (tat tvam asi).",
+      "Świat wielości to maja; z kręgu odrodzeń wyzwala wiedza, a nie sam rytuał."
+    ],
+    "analogy": "Sznur wzięty w półmroku za węża: nie ma węża, jest tylko źle dostrzeżony sznur."
+  },
+  "neoplatonism": {
+    "name": "Neoplatonizm",
+    "era": "III-VI w. n.e. (Plotyn 204-270 n.e.; szkoła ateńska zamknięta po ustawach Justyniana z 529 r.)",
+    "region": "Aleksandria, Rzym, Ateny; później silny wpływ na myśl chrześcijańską, islamską i żydowską",
+    "founders": "Plotyn",
+    "figures": "Plotyn, Porfiriusz, Jamblich, Proklos, Hypatia; pod wpływem neoplatonizmu pozostawali `augustine` i `avicenna`",
+    "summary": "Neoplatończycy nauczali, że cała rzeczywistość wypływa z jednego, doskonałego źródła, Jednego, i poprzez poziomy Umysłu i Duszy schodzi aż do świata materii. Zadaniem duszy jest zwrócić się do wewnątrz i wspiąć się z powrotem ku Jednemu.",
+    "ideas": [
+      "Wszystko pochodzi od Jednego, które wymyka się wszelkiemu opisowi.",
+      "Rzeczywistość wylewa się kolejnymi poziomami: Jedno, potem Intelekt, potem Dusza, wreszcie materia.",
+      "Dzięki filozofii i kontemplacji dusza może powrócić do swojego źródła i zjednoczyć się z nim."
+    ],
+    "analogy": "Światło słońca, które słabnie, im dalej dociera."
+  },
+  "scholasticism": {
+    "name": "Scholastyka",
+    "era": "ok. XI/XII-XV w. n.e. (jako „scholastyka barokowa” aż do XVII w.)",
+    "region": "Łacińska Europa: szkoły katedralne, potem uniwersytety (Paryż, Oksford)",
+    "founders": "brak jednego założyciela; wśród wczesnych postaci są Anzelm (1033-1109) i Piotr Abelard",
+    "figures": "`aquinas`, Albert Wielki, Bonawentura, Duns Szkot, William Ockham",
+    "summary": "Scholastycy byli średniowiecznymi nauczycielami uniwersyteckimi, którzy za pomocą starannej logiki i filozofii Arystotelesa wyjaśniali wiarę chrześcijańską i jej bronili. Uważali, że wiara i rozum nie mogą sobie naprawdę przeczyć, więc trudne pytania trzeba rozstrzygać w dyskusji, zarzut po zarzucie.",
+    "ideas": [
+      "Wiara i rozum współpracują; rozum potrafi dowieść niektórych prawd o Bogu.",
+      "Korzystaj z logiki i nauki Arystotelesa w ramach chrześcijańskiej wizji świata.",
+      "Metoda dysputy: przedstaw zarzuty, przytocz autorytety, odpowiedz kolejno na każdy zarzut."
+    ],
+    "analogy": "Sala sądowa: zanim wydasz wyrok, wysłuchaj najmocniejszych argumentów przeciw swojemu stanowisku.",
+    "everyday": "W angielszczyźnie „scholastic” może znaczyć po prostu „szkolny”, a jako przytyk: jałowe dzielenie włosa na czworo."
+  },
+  "falsafa": {
+    "name": "Falsafa (filozofia islamska)",
+    "era": "IX-XII w. n.e. i później (al-Kindi zm. ok. 866; Awicenna 980-1037; Awerroes 1126-1198)",
+    "region": "Bagdad, Persja i Azja Środkowa, al-Andalus (muzułmańska Hiszpania)",
+    "founders": "al-Kindi („pierwszy faylasuf”, SEP), al-Farabi",
+    "figures": "al-Kindi, al-Farabi, `avicenna`, Awerroes (Ibn Ruszd); `al-ghazali` jako jej wielki krytyk",
+    "summary": "Falsafa to tradycja filozofów świata islamu, którzy przejęli filozofię grecką, zwłaszcza Arystotelesa i neoplatończyków, w przekładach na arabski. Budowali ambitne systemy o Bogu, duszy i wszechświecie i dowodzili, że filozofia i objawienie, właściwie rozumiane, są zgodne.",
+    "ideas": [
+      "Bóg jest Bytem Koniecznym, bytem, którego istnienie wyjaśnia wszystko inne.",
+      "Dusza jest niematerialną substancją myślącą (latający człowiek Awicenny).",
+      "Rozum i objawienie są zgodne; filozofia jest najwyższą drogą do prawdy (Awerroes)."
+    ],
+    "analogy": "Tłumacze, którzy stali się budowniczymi: dostali greckie cegły i zbudowali z nich nowe domy."
+  },
+  "kalam": {
+    "name": "Kalam (teologia islamska)",
+    "era": "od VIII w. n.e. (mutazylici dominowali w IX w.; al-Aszari zm. 935/6)",
+    "region": "Basra i Bagdad, potem szerszy świat islamu",
+    "founders": "teologowie mutazyliccy; al-Aszari (założyciel szkoły aszaryckiej)",
+    "figures": "al-Aszari, al-Maturidi, al-Dżuwajni, `al-ghazali`",
+    "summary": "Kalam to teologia islamska uprawiana za pomocą racjonalnych argumentów: teologowie bronili wiary i wyjaśniali ją logicznie, spierając się o przymioty Boga, Jego sprawiedliwość i moc. Mutazylici podkreślali wolną wolę człowieka i Bożą sprawiedliwość; aszaryci zaś nieograniczoną moc Boga, uznając Go nawet za jedyną prawdziwą przyczynę.",
+    "ideas": [
+      "Wszechświat zaczął istnieć, więc potrzebuje stwórcy (kosmologiczny argument kalam).",
+      "Aszaryci: wszystko sprawia sam Bóg; „przyczyny naturalne” to tylko Boże zwyczaje (okazjonalizm).",
+      "Mutazylici: rozum może poznać dobro i zło; ludzie sami stwarzają swoje czyny, więc sąd nad nimi jest sprawiedliwy."
+    ],
+    "analogy": "Adwokat wiary, który posługuje się narzędziem samego przeciwnika: logiką."
+  },
+  "rationalism": {
+    "name": "Racjonalizm",
+    "era": "XVII-XVIII w.",
+    "region": "Europa kontynentalna (Francja, Niderlandy, Niemcy)",
+    "founders": "`descartes`",
+    "figures": "`descartes`, `spinoza`, `leibniz`, Malebranche",
+    "summary": "Racjonaliści uważali, że głównym źródłem wiedzy jest rozum, a nie zmysły, i że umysł ma pewne idee od urodzenia. Budowali systemy filozoficzne na wzór geometrii, wyprowadzając strukturę świata z pierwszych zasad.",
+    "ideas": [
+      "Część wiedzy jest a priori: poznajemy ją samym rozumem, jak matematykę.",
+      "Umysł ma idee wrodzone, na przykład idee Boga i własnego ja oraz prawdy logiczne.",
+      "Wszystko ma swoją rację dostateczną; rzeczywistość jest dla rozumu zrozumiała."
+    ],
+    "analogy": "Dowód geometryczny: zacznij od niepodważalnych aksjomatów i dojdź rozumowaniem do całej reszty.",
+    "everyday": "Potocznie „racjonalny” znaczy rozsądny, a „racjonalista” bywa określeniem przeciwnika religii. Tymczasem wszyscy trzej klasyczni racjonaliści argumentowali za istnieniem Boga."
+  },
+  "empiricism": {
+    "name": "Empiryzm",
+    "era": "XVII-XVIII w. (klasyczny empiryzm brytyjski); kontynuowali go Mill i XX-wieczni empiryści logiczni",
+    "region": "Wielka Brytania i Irlandia",
+    "founders": "`locke` (prekursorami byli Francis Bacon i `hobbes`)",
+    "figures": "`locke`, `berkeley`, `hume`, `mill`",
+    "summary": "Empiryści uważali, że wszystkie nasze idee i cała wiedza pochodzą z doświadczenia; w chwili narodzin umysł jest jak czysta kartka. Doprowadzone do końca, to stanowisko kazało Hume'owi zwątpić, czy da się kiedykolwiek dowieść czegoś o przyczynach, o jaźni albo o przyszłości.",
+    "ideas": [
+      "Nie ma idei wrodzonych: każda idea pochodzi z doznań zmysłowych albo z refleksji.",
+      "Wiedza o świecie jest a posteriori i nigdy nie jest czymś więcej niż wiedzą prawdopodobną.",
+      "Hume: przyczynowości, indukcji ani jaźni nie da się dowieść samym rozumem."
+    ],
+    "analogy": "Umysł jak czysty zeszyt, w którym pisać może tylko doświadczenie."
+  },
+  "german-idealism": {
+    "name": "Idealizm niemiecki",
+    "era": "od lat 80. XVIII w. do lat 40. XIX w. (IEP)",
+    "region": "Niemcy (Królewiec, Jena, Berlin)",
+    "founders": "`kant` (punkt wyjścia; spór dotyczy tego, czy był idealistą niemieckim, czy jego prekursorem)",
+    "figures": "`kant`, Fichte, Schelling, `hegel`; `schopenhauer` jako odszczepieniec",
+    "summary": "Wychodząc od tezy Kanta, że umysł czynnie kształtuje świat, którego doświadczamy, idealiści niemieccy budowali wielkie systemy, w których rozum i wolność stanowią samo sedno rzeczywistości. Hegel widział całą historię jako rozum, czyli „Ducha”, który się rozwija i poznaje samego siebie.",
+    "ideas": [
+      "Umysł nie jest lustrem: czynnie porządkuje doświadczenie (przestrzeń, czas, przyczynowość).",
+      "Wolność to rozumne samookreślenie, nadawanie prawa samemu sobie.",
+      "Hegel: rzeczywistość i historia rozwijają się przez sprzeczności ku samoświadomemu Duchowi."
+    ],
+    "analogy": "„Przewrót kopernikański” Kanta: to nie umysł krąży wokół przedmiotów, lecz przedmioty dostosowują się do umysłu.",
+    "everyday": "To nie „idealizm” w sensie wyznawania wzniosłych ideałów, lecz teoria o umyśle i rzeczywistości."
+  },
+  "utilitarianism": {
+    "name": "Utylitaryzm",
+    "era": "od końca XVIII w. do dziś (Wprowadzenie do zasad moralności i prawodawstwa Benthama, wydrukowane 1780, opublikowane 1789; Utylitaryzm Milla, 1861)",
+    "region": "Wielka Brytania, potem cały świat",
+    "founders": "Jeremy Bentham",
+    "figures": "Bentham, `mill`, Henry Sidgwick, `singer`",
+    "summary": "Utylitaryści uważają, że słuszny czyn to ten, który przynosi najwięcej szczęścia lub dobrostanu wszystkim, których dotyczy, przy czym każdy liczy się tak samo. Na początku był to ruch reformatorski: na rzecz lepszych praw i więzień, praw kobiet i dobrostanu zwierząt.",
+    "ideas": [
+      "Liczą się tylko skutki: słuszny czyn maksymalizuje łączny dobrostan.",
+      "Szczęście każdego liczy się tak samo, także obcych i zwierząt zdolnych do cierpienia.",
+      "Stosuj tę miarę do reformy praw i instytucji, a nie tylko do prywatnych wyborów."
+    ],
+    "analogy": "Skrupulatny księgowy szczęścia, który sumuje zyski i straty wszystkich.",
+    "everyday": "Potocznie „utylitarny” znaczy prosty i funkcjonalny („utylitarny projekt”)."
+  },
+  "existentialism": {
+    "name": "Egzystencjalizm",
+    "era": "korzenie w XIX w. (Kierkegaard, Nietzsche); szczyt w latach 40. i 50. XX w.",
+    "region": "Dania i Niemcy (korzenie), potem Francja",
+    "founders": "brak jednego założyciela; `kierkegaard` bywa nazywany pierwszym egzystencjalistą",
+    "figures": "`kierkegaard`, `nietzsche`, Heidegger, Jaspers, `sartre`, `beauvoir`, `camus` (zaprzeczał, że jest egzystencjalistą)",
+    "summary": "Egzystencjaliści wychodzą od jednostki, która żyje konkretnym życiem, a nie od abstrakcyjnych systemów. Zostajemy rzuceni w istnienie bez z góry danego celu, więc musimy sami siebie stworzyć przez wolne wybory i wziąć za nie pełną odpowiedzialność.",
+    "ideas": [
+      "Egzystencja poprzedza esencję: o tym, kim jesteś, nie przesądza żadna stała natura ludzka.",
+      "Radykalna wolność niesie lęk i pełną odpowiedzialność, przed którymi próbujemy uciec (zła wiara).",
+      "Żyj autentycznie: bierz swoje wybory na siebie, zamiast chować się za rolami czy w tłumie."
+    ],
+    "analogy": "Życie to nie scenariusz, który ktoś ci wręcza, lecz improwizowany teatr bez reżysera.",
+    "everyday": "Potocznie „egzystencjalny” znaczy „dotyczący przetrwania” („zagrożenie egzystencjalne”) albo mgliście „głęboki”. Ten nurt to konkretna filozofia wolności."
+  },
+  "pragmatism": {
+    "name": "Pragmatyzm",
+    "era": "od ok. 1870 („Klub Metafizyczny” na Harvardzie) do dziś",
+    "region": "Stany Zjednoczone",
+    "founders": "Charles S. Peirce i `james`",
+    "figures": "Peirce, `james`, John Dewey; później Richard Rorty, Hilary Putnam",
+    "summary": "Pragmatyści twierdzą, że znaczenie idei tkwi w jej praktycznych konsekwencjach, a prawdziwość przekonania widać po tym, jak dobrze sprawdza się w doświadczeniu. Traktują wiedzę jak narzędzie do życia, zawsze otwarte na poprawki.",
+    "ideas": [
+      "Aby zrozumieć ideę, zapytaj, co w praktyce by zmieniła.",
+      "Prawda to to, co na dłuższą metę sprawdza się w doświadczeniu, a nie statyczna kopia rzeczywistości.",
+      "Wszystkie przekonania są omylne i podlegają rewizji; dociekanie nigdy się nie kończy."
+    ],
+    "analogy": "Idee jak narzędzia w warsztacie: zostają, jeśli spełniają zadanie, a jeśli nie, przerabia się je.",
+    "everyday": "Potocznie „pragmatyczny” znaczy praktyczny albo skłonny do kompromisu. Pragmatyzm to teoria znaczenia i prawdy."
+  },
+  "marxism": {
+    "name": "Marksizm",
+    "era": "od lat 40. XIX w. do dziś (Manifest komunistyczny 1848; Kapitał, t. 1, 1867)",
+    "region": "Niemcy i Anglia, potem cały świat",
+    "founders": "`marx` i Fryderyk Engels",
+    "figures": "`marx`, Engels, Róża Luksemburg, Antonio Gramsci, György Lukács, szkoła frankfurcka",
+    "summary": "Marks dowodził, że historię napędza sposób, w jaki społeczeństwa wytwarzają dobra, i rodzący się z tego konflikt klas. Uważał, że kapitalizm wyzyskuje i alienuje robotników, i przewidywał, że ustąpi on miejsca społeczeństwu bezklasowemu, które zaspokoi potrzeby wszystkich.",
+    "ideas": [
+      "Materializm historyczny: gospodarka kształtuje prawo, politykę i idee.",
+      "Historia jest historią walk klasowych; kapitalizm żyje z nieopłaconej pracy robotników (wartość dodatkowa).",
+      "W kapitalizmie robotnicy są wyalienowani; komunizm uwolniłby ludzki potencjał."
+    ],
+    "analogy": "Społeczeństwo jak budynek: gospodarka to fundament, a prawa i idee to wyższe piętra.",
+    "everyday": "Słowa „marksistowski” często używa się na określenie XX-wiecznych państw komunistycznych; filozofia Marksa i te reżimy to nie to samo."
+  },
+  "phenomenology": {
+    "name": "Fenomenologia",
+    "era": "od 1900 (Badania logiczne Husserla, 1900-01) do dziś",
+    "region": "Niemcy, potem Francja",
+    "founders": "Edmund Husserl",
+    "figures": "Husserl, Heidegger, Edyta Stein, Merleau-Ponty, `sartre`, `beauvoir`, Levinas",
+    "summary": "Fenomenologia bada doświadczenie tak, jak przeżywa się je z perspektywy pierwszej osoby, zanim teorie je zredukują. Jej kluczowe spostrzeżenie: świadomość jest zawsze świadomością czegoś.",
+    "ideas": [
+      "Opisuj doświadczenie dokładnie tak, jak się jawi, odkładając na bok założenia (wzięcie w nawias, epoché).",
+      "Intencjonalność: każde przeżycie jest na coś skierowane.",
+      "Jesteśmy ucieleśnionymi istotami, które już są w świecie, a nie oderwanymi umysłami, które przyglądają mu się z zewnątrz."
+    ],
+    "analogy": "Staranne opisanie smaku kawy, zanim zapytamy, jakie związki chemiczne go wywołują.",
+    "everyday": "Potocznie „fenomenalny” znaczy wspaniały. Fenomenologia zajmuje się „fenomenami”, czyli rzeczami takimi, jakimi nam się jawią."
+  },
+  "analytic-philosophy": {
+    "name": "Filozofia analityczna",
+    "era": "od ok. 1900 do dziś",
+    "region": "Wielka Brytania oraz Austria i Niemcy, potem USA i świat anglojęzyczny",
+    "founders": "G. E. Moore i `russell` (oraz Gottlob Frege, którego status założyciela jest sporny)",
+    "figures": "Frege, `russell`, Moore, Wittgenstein, Koło Wiedeńskie, Quine; współcześnie `rawls`, `nozick`, `singer`, `parfit`, `dennett`, `chalmers`",
+    "summary": "Filozofia analityczna podchodzi do pytań, rozkładając je na precyzyjne części i analizując pojęcia oraz język, często za pomocą logiki formalnej. Ceni jasne argumenty, które da się sprawdzić krok po kroku, i utrzymuje bliskie związki z nauką.",
+    "ideas": [
+      "Wiele problemów bierze się z niejasnego języka; analizuj pojęcia, by te problemy rozwiązać albo rozwiać.",
+      "Korzystaj z logiki formalnej i precyzyjnych definicji; argumenty powinny dać się sprawdzić krok po kroku.",
+      "Traktuj naukę poważnie; wiele pracy toczy się w wąskich, szczegółowych sporach."
+    ],
+    "analogy": "Rozebranie zegara, by zobaczyć, jak działa każda część, zanim oceni się cały zegar."
+  },
+  "objectivism": {
+    "name": "Obiektywizm",
+    "era": "od lat 40.-60. XX w. do dziś (Rand 1905-1982; Źródło 1943, Atlas zbuntowany 1957)",
+    "region": "Stany Zjednoczone",
+    "founders": "`rand`",
+    "figures": "`rand`, Nathaniel Branden, Leonard Peikoff",
+    "summary": "Filozofia Ayn Rand głosi, że rzeczywistość jest obiektywna, rozum jest naszym jedynym przewodnikiem, a każdy powinien żyć dla własnego racjonalnego interesu. W polityce broni kapitalizmu laissez-faire i państwa ograniczonego do ochrony praw jednostki.",
+    "ideas": [
+      "Rzeczywistość istnieje niezależnie od umysłów („A jest A”); jedynym sposobem jej poznania jest rozum.",
+      "Racjonalny egoizm jest cnotą; poświęcanie się (altruizm) nie jest ideałem moralnym.",
+      "Tylko kapitalizm laissez-faire szanuje prawa jednostki; przemoc trzeba wykluczyć ze stosunków międzyludzkich."
+    ],
+    "everyday": "Pisany małą literą „obiektywizm” może oznaczać każdy pogląd, że wartości lub prawdy są obiektywne. Obiektywizm przez duże O to konkretny system Rand."
+  },
+  "feminist-philosophy": {
+    "name": "Filozofia feministyczna",
+    "era": "korzenie w XVIII w. (Wołanie o prawa kobiety Wollstonecraft, 1792); dziedzina akademicka od lat 70. XX w.",
+    "region": "Wielka Brytania i Francja (korzenie), potem cały świat",
+    "founders": "brak jednego założyciela; wśród wczesnych postaci są Mary Astell i `wollstonecraft`",
+    "figures": "`wollstonecraft`, `mill` (Poddaństwo kobiet, wspólnie z Harriet Taylor), `beauvoir`, bell hooks, Judith Butler, Martha Nussbaum",
+    "summary": "Filozofia feministyczna bada, jak płeć kulturowa kształtuje społeczeństwo, wiedzę i samą filozofię, i opowiada się za równym statusem kobiet. Pyta, które różnice między płciami są naturalne, a które wytwarza społeczeństwo, i czego wymaga sprawiedliwość.",
+    "ideas": [
+      "Kobiety są istotami rozumnymi, którym należy się takie samo wykształcenie i takie same prawa jak mężczyznom (Wollstonecraft).",
+      "„Nie rodzimy się kobietami, stajemy się nimi” (Beauvoir): płeć kulturowa jest w dużej mierze wytworem społeczeństwa.",
+      "Filozofia często skrywała męskie uprzedzenia, np. gdy stawiała rozum wyżej niż troskę i emocje."
+    ]
+  },
+  "absurdism": {
+    "name": "Absurdyzm",
+    "era": "lata 40. i 50. XX w. (Mit Syzyfa, 1942)",
+    "region": "Francja i francuska Algieria",
+    "founders": "`camus`",
+    "figures": "`camus`",
+    "summary": "Camus dowodził, że życie jest absurdalne: pragniemy sensu i jasności, a wszechświat milczy. Zamiast uciekać w samobójstwo albo w religijną nadzieję, powinniśmy uczciwie stawić czoło absurdowi i żyć buntem, wolnością i pasją.",
+    "ideas": [
+      "Absurd to zderzenie naszego domagania się sensu z milczeniem świata.",
+      "Odrzuć zarówno samobójstwo fizyczne, jak i „samobójstwo filozoficzne” (skok w religijną nadzieję).",
+      "Żyj w pełni, w buncie: „Trzeba wyobrażać sobie Syzyfa szczęśliwym”."
+    ],
+    "analogy": "Syzyf, który bez końca wtacza głaz pod górę i postanawia uznać to zadanie za swoje.",
+    "everyday": "Potocznie „absurdalny” znaczy niedorzeczny. U Camusa absurd to rozziew między tym, czego żądamy, a tym, co daje nam świat."
+  }
+}

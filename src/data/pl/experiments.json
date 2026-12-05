@@ -1,0 +1,315 @@
+{
+  "allegory-of-the-cave": {
+    "name": "Alegoria jaskini",
+    "author": "Platon (w ustach Sokratesa)",
+    "work": "Państwo, księga VII (514a-520a)",
+    "year": "ok. 375 p.n.e. (w przybliżeniu; dokładna data powstania Państwa nie jest znana)",
+    "setup": "Więźniowie od dzieciństwa siedzą skuci w jaskini, twarzą do jej tylnej ściany. Za nimi płonie ogień, który rzuca na ścianę cienie przenoszonych przedmiotów; nigdy nie widzieli niczego poza tymi cieniami, więc biorą je za rzeczywistość. Jeden z więźniów zostaje uwolniony, odwrócony i wywleczony na światło dnia, gdzie z bólem uczy się patrzeć na prawdziwe rzeczy, a w końcu na słońce. Jeśli zejdzie z powrotem, by uwolnić pozostałych, oni go wyśmieją, a każdego, kto próbowałby ich wyprowadzić, gotowi byliby zabić.",
+    "question": "Czy świat, który widzimy, jest tylko cieniem głębszej rzeczywistości i na czym polega prawdziwe kształcenie (zwrócenie się ku prawdzie)?",
+    "responses": [
+      "Platon: świat widzialny ma się do idei tak, jak cienie do rzeczy; Dobro jest „słońcem”; ci, którzy je ujrzą, muszą wrócić i rządzić.",
+      "Arystoteles: nie istnieje osobny świat idei; prawdziwa wiedza bierze się z uważnego badania tego świata (`aristotle`).",
+      "Empiryści: doświadczenie nie jest cieniem, lecz naszą jedyną drogą do wiedzy (`locke`, `hume`).",
+      "Odczytanie polityczne: los filozofa, który wraca do jaskini, przypomina proces i śmierć Sokratesa (`socrates`)."
+    ]
+  },
+  "ring-of-gyges": {
+    "name": "Pierścień Gygesa",
+    "author": "Platon (w ustach Glaukona, brata Platona, jako wyzwanie rzucone Sokratesowi)",
+    "work": "Państwo, księga II (opowieść w 359d-360b)",
+    "year": "ok. 375 p.n.e. (w przybliżeniu)",
+    "setup": "Pasterz Gyges znajduje złoty pierścień, który czyni go niewidzialnym, gdy obróci go na palcu. Wykorzystuje go, by uwieść królową, zabić króla i zagarnąć tron. Glaukon twierdzi, że gdyby człowiek sprawiedliwy i niesprawiedliwy mieli po takim pierścieniu, obaj postępowaliby tak samo: ludzie są sprawiedliwi tylko dlatego, że boją się, że zostaną przyłapani.",
+    "question": "Czy nadal byłbyś dobry, gdyby nikt nigdy nie mógł cię przyłapać? Czy sprawiedliwość jest warta posiadania dla niej samej, czy tylko dla nagród?",
+    "responses": [
+      "Wyzwanie Glaukona (adwokat diabła): sprawiedliwość to kompromis słabych; nikt nie jest sprawiedliwy z własnej woli.",
+      "Platon i Sokrates: niesprawiedliwość wprowadza w duszy nieład i ją zniewala; sprawiedliwość to zdrowie duszy, dobro samo w sobie (`plato`).",
+      "Z etyki Kanta wynika, że pierścień jest prawdziwym sprawdzianem: czyn ma wartość moralną tylko wtedy, gdy wypływa z obowiązku, a nie ze strachu (`kant`)."
+    ]
+  },
+  "ship-of-theseus": {
+    "name": "Statek Tezeusza",
+    "author": "Plutarch (przekaz starożytny); Thomas Hobbes (wariant z ponownym złożeniem). Żadnego z nich nie ma wśród naszych 47 filozofów.",
+    "work": "Plutarch, Żywot Tezeusza 23.1; Hobbes, De Corpore (O ciele), cz. II, rozdz. 11, §7",
+    "year": "Plutarch ok. 100 n.e. (w przybliżeniu); Hobbes 1655",
+    "setup": "Ateńczycy przechowywali statek bohatera Tezeusza, wymieniając każdą spróchniałą deskę na nową, aż nie została ani jedna oryginalna; filozofowie spierali się, czy to wciąż ten sam statek. Hobbes dodał zwrot akcji: przypuśćmy, że ktoś zachował wszystkie stare deski i złożył je z powrotem w tym samym porządku. Teraz są dwa statki. Który z nich jest statkiem Tezeusza?",
+    "question": "Co sprawia, że rzecz pozostaje tą samą rzeczą w czasie: jej materia, jej forma i nieprzerwana historia, czy tylko to, jak postanowimy o niej mówić?",
+    "responses": [
+      "Ciągłość: oryginałem jest statek stopniowo naprawiany; statki przetrwają wymianę części, tak jak ciała (pogląd powszechny; zwolennicy teorii ukonstytuowania).",
+      "Te same części: oryginałem jest statek złożony na nowo, bo ma pierwotną materię.",
+      "Hobbes: odpowiedź zależy od tego, jakie kryterium bycia „tym samym” przyjmiemy (ta sama materia czy ta sama forma); `hobbes`.",
+      "Czterowymiarowość: oba statki są częściami dłuższych „robaków czasoprzestrzennych”, które na początku się pokrywają (David Lewis, Ted Sider)."
+    ]
+  },
+  "buridans-ass": {
+    "name": "Osioł Buridana",
+    "author": "Nazwa pochodzi od Jana Buridana (XIV w.), ale w jego pismach tego przykładu NIE ma. Wcześniejsze wersje: Arystoteles i al-Ghazali; później rozważali go Spinoza i Leibniz.",
+    "work": "Arystoteles, O niebie II.13 (295b32: człowiek równie głodny, co spragniony, między jedzeniem a piciem); al-Ghazali, Sprzeczności filozofów (dwa identyczne daktyle); Spinoza, Etyka, cz. II, tw. 49, przypis; Leibniz, Teodycea §49",
+    "year": "Arystoteles IV w. p.n.e.; al-Ghazali ok. 1095; Spinoza 1677; Leibniz 1710",
+    "setup": "Osioł, równie głodny, co spragniony, albo jednakowo przyciągany przez dwie identyczne wiązki siana, stoi dokładnie w połowie drogi między nimi. Nic nie czyni jednej możliwości lepszą od drugiej. Czy, nie mając powodu, by wybrać którąkolwiek, umrze z głodu?",
+    "question": "Czy racjonalny podmiot może wybrać, nie mając żadnego powodu, by przedłożyć jedną możliwość nad drugą? Co wnosi tu wolna wola?",
+    "responses": [
+      "Wola może rozstrzygać remisy: potrafi wybrać między równymi możliwościami bez rozstrzygającego powodu („wolność obojętności”); człowiek z przykładu al-Ghazalego po prostu bierze jeden daktyl.",
+      "Spinoza: istota w doskonałej równowadze rzeczywiście umarłaby z głodu; nie ma wolnej woli, która przechyliłaby szalę (`spinoza`).",
+      "Leibniz: doskonała równowaga nigdy nie zdarza się w przyrodzie; zawsze jest jakiś drobny powód (`leibniz`, zasada racji dostatecznej).",
+      "Odpowiedź praktyczna: gdy możliwości są równe, losowy wybór (rzut monetą) sam jest wyborem racjonalnym."
+    ]
+  },
+  "evil-demon": {
+    "name": "Złośliwy demon Kartezjusza",
+    "author": "Kartezjusz",
+    "work": "Medytacje o pierwszej filozofii, Medytacja pierwsza",
+    "year": "1641",
+    "setup": "Kartezjusz postanawia zwątpić we wszystko, w co tylko da się zwątpić, by znaleźć to, co pewne. Zmysły czasem zwodzą, a sny mogą wydawać się dokładnie takie jak jawa. W końcu zakłada, że jakiś złośliwy demon, najwyższej mocy i przebiegłości, wkłada całą swoją energię w to, by go zwodzić, tak że niebo, ziemia, barwy, kształty, a nawet jego własne ciało mogą być złudzeniami.",
+    "question": "Czy jest cokolwiek, co możemy wiedzieć z całkowitą pewnością?",
+    "responses": [
+      "Kartezjusz: tak; nawet zwodziciel nie może sprawić, bym był niczym, dopóki myślę, więc „jestem, istnieję” jest pewne; potem Bóg gwarantuje prawdziwość idei jasnych i wyraźnych (`descartes`).",
+      "Sceptycy: skoro nie możemy wykluczyć demona, nie wiemy, że istnieje świat zewnętrzny (`pyrrho`, w szerokim sensie).",
+      "Fallibiliści i filozofowie zdrowego rozsądku: wiedza nie wymaga wykluczenia każdej naciąganej możliwości (G. E. Moore; `james`)."
+    ]
+  },
+  "flying-man": {
+    "name": "Latający człowiek Awicenny",
+    "author": "Awicenna",
+    "work": "Księga duszy (Kitab al-Nafs, część Księgi uzdrowienia, al-Shifa, odpowiadająca De Anima), rozdział pierwszy; powtórzone dalej w tym dziele oraz w Księdze wyjaśnień i uwag",
+    "year": "ok. lat 20. XI w. (w przybliżeniu; Awicenna ok. 980-1037)",
+    "setup": "Wyobraź sobie człowieka stworzonego w jednej chwili i od razu w pełni dojrzałego, ale z zasłoniętymi oczami, unoszącego się w pustym powietrzu, z kończynami rozsuniętymi tak, że niczego nie dotykają, i niezdolnego do odbierania czegokolwiek zmysłami. Nie pamięta, by kiedykolwiek miał ciało. Awicenna dowodzi, że taki człowiek nadal stwierdzałby, że on sam istnieje, choć nie stwierdzałby, że ma ciało czy kończyny.",
+    "question": "Czy jaźń, czyli dusza, jest czymś odrębnym od ciała? Czy samoświadomość jest bardziej podstawowa niż jakiekolwiek postrzeganie?",
+    "responses": [
+      "Awicenna: samoświadomość nie zależy od świadomości ciała, więc jaźń nie jest ciałem (ani niczym w ciele).",
+      "Odczytanie skupione na samoświadomości: argument pokazuje głównie, że nasza świadomość siebie jest bezpośrednia i stała, ale nie dowodzi dualizmu (IEP wspomina oba odczytania).",
+      "Krytycy: to, że jesteś świadomy siebie, nie będąc świadomym ciała, nie dowodzi, że nie jesteś swoim ciałem; ten sam zarzut stawia się Kartezjuszowi."
+    ]
+  },
+  "pascals-wager": {
+    "name": "Zakład Pascala",
+    "author": "Blaise Pascal",
+    "work": "Myśli, fragment zatytułowany „Nieskończoność - nicość” (§233 w numeracji Brunschvicga/Trottera)",
+    "year": "wydane w 1670 (pośmiertnie; Pascal zmarł w 1662)",
+    "setup": "Rozum nie może rozstrzygnąć, czy Bóg istnieje, mówi Pascal, a jednak musimy się zakładać: niewybieranie też jest wyborem. Jeśli postawisz na Boga, a Bóg istnieje, zyskujesz nieskończone szczęście; jeśli Boga nie ma, tracisz niewiele. Racjonalnie jest więc postawić na Boga, a ci, którzy jeszcze nie potrafią uwierzyć, powinni postępować tak jak wierzący, co stopniowo doprowadzi ich do wiary.",
+    "question": "Czy wierzenie, albo próba uwierzenia, z powodów praktycznych, a nie na podstawie dowodów, może być racjonalne?",
+    "responses": [
+      "Pascal: tak; skoro stawką jest nieskończona nagroda, zakład na Boga ma wyższą wartość oczekiwaną (`pascal`).",
+      "Zarzut wielu bogów: to samo rozumowanie przemawia za zakładem na innych bogów, obiecujących inne nagrody; SEP nazywa go najważniejszym zarzutem.",
+      "Ewidencjaliści: wiara bez wystarczających dowodów jest czymś złym, a przekonań nie da się po prostu wybrać (W. K. Clifford; `russell`).",
+      "James: lepszym przypadkiem jest „autentyczna opcja”, której dowody nie mogą rozstrzygnąć; wtedy może zdecydować uczucie (`james`)."
+    ]
+  },
+  "prince-and-cobbler": {
+    "name": "Książę i szewc Locke'a",
+    "author": "John Locke",
+    "work": "Rozważania dotyczące rozumu ludzkiego, księga II, rozdz. 27, §15 (rozdział „Of Identity and Diversity”, o tożsamości i różnicy)",
+    "year": "1694 (dodane w 2. wydaniu; 1. wydanie 1689/90)",
+    "setup": "Przypuśćmy, że dusza księcia, niosąca ze sobą świadomość jego przeszłego życia, weszła w ciało szewca i je ożywiła, gdy tylko opuściła je dusza samego szewca. Locke mówi, że każdy widzi, iż byłaby to ta sama osoba co książę, odpowiedzialna tylko za czyny księcia. Ale kto powiedziałby, że to ten sam człowiek?",
+    "question": "Czy o tożsamości osobowej decydują świadomość i pamięć, czy ciało?",
+    "responses": [
+      "Locke: „osoba” i „człowiek” to co innego; osoba idzie tam, gdzie świadomość, więc książę przetrwa w ciele szewca (`locke`).",
+      "Thomas Reid i Joseph Butler: pamięć nie może stanowić o tożsamości (błędne koło; „dzielny oficer” Reida pokazuje, że łamie to przechodniość).",
+      "Animalizm: jesteś ludzkim zwierzęciem, więc pozostajesz tam, gdzie twoje ciało; „książę” w ciele szewca to ktoś inny.",
+      "Zwolennicy ciągłości psychicznej: Locke miał rację co do istoty; liczy się ciągłość umysłu (`parfit`)."
+    ]
+  },
+  "leibnizs-mill": {
+    "name": "Młyn Leibniza",
+    "author": "Gottfried Wilhelm Leibniz",
+    "work": "Monadologia, §17",
+    "year": "1714",
+    "setup": "Przypuśćmy, że istnieje maszyna, której budowa sprawia, że myśli, czuje i postrzega. Wyobraźmy ją sobie powiększoną z zachowaniem tych samych proporcji, tak że można by do niej wejść jak do młyna. W środku znaleźlibyśmy tylko części popychające jedna drugą, a nigdy nic, co wyjaśniałoby postrzeżenie.",
+    "question": "Czy postrzeżenie i świadomość da się wyjaśnić mechanicznie, przez części fizyczne i ich ruchy?",
+    "responses": [
+      "Leibniz: nie; postrzeżenie musi przysługiwać prostym, niefizycznym substancjom (monadom), a nie maszynom (`leibniz`).",
+      "Odpowiedź fizykalistów: to zły poziom opisu; spacerując między neuronami, nie „zobaczylibyśmy” też życia ani trawienia, a przecież są one fizyczne (`dennett`, w szerokim sensie).",
+      "Współcześni spadkobiercy tego niepokoju: trudny problem świadomości i chiński pokój formułują go na nowo (`chalmers`; John Searle)."
+    ]
+  },
+  "missing-shade-of-blue": {
+    "name": "Brakujący odcień błękitu Hume'a",
+    "author": "David Hume",
+    "work": "Traktat o naturze ludzkiej 1.1.1.10; Badania dotyczące rozumu ludzkiego, rozdz. 2",
+    "year": "1739 (Traktat); 1748 (Badania)",
+    "setup": "Hume utrzymuje, że każda idea prosta jest kopią wcześniejszego wrażenia (doświadczenia). Następnie wyobraża sobie człowieka, który przez trzydzieści lat widział wszystkie barwy poza jednym konkretnym odcieniem błękitu. Jeśli rozłożyć przed nim wszystkie odcienie od najciemniejszego do najjaśniejszego, z luką w miejscu brakującego, to według Hume'a ten człowiek mógłby sobie wyobrazić ów odcień, choć nigdy go nie widział.",
+    "question": "Czy wszystkie nasze idee naprawdę pochodzą z doświadczenia („zasada kopii” Hume'a)?",
+    "responses": [
+      "Hume: to prawdziwy wyjątek, ale tak rzadki i osobliwy, że nie warto z jego powodu zmieniać ogólnej reguły (`hume`).",
+      "Racjonaliści: to pokazuje, że umysł potrafi tworzyć idee, których nigdy nie otrzymał od zmysłów (`leibniz`, w szerokim sensie).",
+      "Obrońcy Hume'a: ten przypadek opiera się na stopniowaniu między znanymi odcieniami, więc nie przenosi się na idee, do których Hume stosuje swoją zasadę (Fogelin, Garrett, według SEP)."
+    ]
+  },
+  "murderer-at-the-door": {
+    "name": "Kant i morderca u drzwi",
+    "author": "Immanuel Kant w odpowiedzi na Benjamina Constanta (francuskiego pisarza politycznego, którego nie ma wśród naszych 47 filozofów)",
+    "work": "Kant, „Über ein vermeintes Recht aus Menschenliebe zu lügen” (O rzekomym prawie do kłamstwa z miłości do ludzi), odpowiedź na tekst Constanta „Des réactions politiques” (O reakcjach politycznych)",
+    "year": "1797",
+    "setup": "Twój przyjaciel, uciekając przed kimś, kto chce go zamordować, schronił się w twoim domu. Morderca przychodzi i pyta, czy przyjaciel jest w środku. Constant dowodził, że wolno ci skłamać, bo morderca nie ma prawa do prawdy; Kant odpowiedział, że prawdomówność w tym, co twierdzisz, jest bezwarunkowym obowiązkiem, więc kłamstwo byłoby złe nawet w takiej sytuacji.",
+    "question": "Czy niektóre reguły moralne są absolutne, czy też dobre skutki mogą usprawiedliwić ich złamanie?",
+    "responses": [
+      "Kant: nie kłam; nie odpowiadasz za to, co morderca zrobi z prawdą, ale odpowiadasz za skutki swojego kłamstwa (`kant`).",
+      "Constant: obowiązek mówienia prawdy mamy tylko wobec tych, którzy mają do niej prawo, a morderca go nie ma.",
+      "Konsekwencjaliści: kłamstwo dla ratowania życia jest oczywiście słuszne (`mill`; SEP wymienia Milla i Sidgwicka).",
+      "Christine Korsgaard (1986): test prawa powszechnego, który zaproponował sam Kant, pozwala okłamać kogoś, kto sam zwodzi, jak ten morderca; werdykt z eseju nie wynika z teorii Kanta."
+    ]
+  },
+  "eternal-recurrence-demon": {
+    "name": "Demon wiecznego powrotu Nietzschego",
+    "author": "Fryderyk Nietzsche",
+    "work": "Wiedza radosna, §341 („Największy ciężar”)",
+    "year": "1882",
+    "setup": "Demon wkrada się do twojej najsamotniejszej samotności i mówi ci, że przeżyjesz to życie jeszcze raz i jeszcze niezliczoną ilość razy, dokładnie tak samo, każdy ból i każdą radość w tej samej kolejności. Czy rzuciłbyś się na ziemię, zgrzytając zębami i przeklinając demona? Czy też odpowiedziałbyś, że nigdy nie słyszałeś nic bardziej boskiego?",
+    "question": "Czy potrafiłbyś powiedzieć „tak” całemu swojemu życiu, dokładnie takiemu, jakie jest, nie chcąc, by cokolwiek w nim było inaczej?",
+    "responses": [
+      "Ideał Nietzschego: nie pragnąć niczego bardziej niż tego wiecznego potwierdzenia; miłość losu (`nietzsche`).",
+      "Odczytanie jako sprawdzian: to eksperyment myślowy o naszym stosunku do życia, a nie twierdzenie, że czas naprawdę się zapętla (większość komentatorów; SEP podkreśla, że myśl ta jest podana hipotetycznie).",
+      "Odczytanie kosmologiczne: Nietzsche w notatnikach bawi się myślą o wiecznym powrocie jako dosłownej hipotezie fizycznej.",
+      "Odpowiedź pesymisty: przeklnij demona; istnienie to głównie cierpienie (`schopenhauer`)."
+    ]
+  },
+  "trolley-problem": {
+    "name": "Dylemat wagonika",
+    "author": "Philippa Foot (pierwotny przypadek); Judith Jarvis Thomson (nadała nazwę; wersje z przypadkowym świadkiem i z kładką). Żadnej z nich nie ma wśród naszych 47 filozofów.",
+    "work": "Foot, „The Problem of Abortion and the Doctrine of the Double Effect”, Oxford Review 5; Thomson, „Killing, Letting Die, and the Trolley Problem”, The Monist 59; Thomson, „The Trolley Problem”, Yale Law Journal 94",
+    "year": "Foot 1967; Thomson 1976 i 1985 (oraz „Turning the Trolley”, 2008)",
+    "setup": "W przypadku Foot motorniczy tramwaju, który wymknął się spod kontroli, może jedynie skierować go z jednego toru na drugi: na jednym jest pięciu robotników, na drugim jeden. Thomson oddała decyzję przypadkowemu świadkowi stojącemu przy zwrotnicy i dodała przypadek z kładką: jedynym sposobem zatrzymania wagonika jest zepchnięcie z kładki prosto pod niego ciężkiego mężczyzny. Większość ludzi mówi, że skierowanie wagonika na drugi tor jest dopuszczalne, a zepchnięcie mężczyzny nie.",
+    "question": "Skoro w obu przypadkach jedno życie wymienia się na pięć, dlaczego przestawienie wagonika wydaje się dopuszczalne, a zepchnięcie mężczyzny nie? Czy zabicie jest gorsze od pozwolenia umrzeć i czy ma znaczenie zamiar wyrządzenia krzywdy?",
+    "responses": [
+      "Konsekwencjaliści: oba czyny są usprawiedliwione; pięć istnień waży więcej niż jedno, a intuicyjny opór przed zepchnięciem to skrzywienie (`singer`, w szerokim sensie).",
+      "Zasada podwójnego skutku: przy zwrotnicy ta jedna osoba ginie jako skutek uboczny; przy kładce zostaje użyta jako środek (tradycja: `aquinas`).",
+      "Foot: obowiązek niekrzywdzenia jest silniejszy od obowiązku pomocy, co wyjaśnia przypadek motorniczego.",
+      "Thomson (2008): zmieniła zdanie; świadek jednak nie może przestawić wagonika, chyba że sam zgodziłby się zginąć."
+    ]
+  },
+  "experience-machine": {
+    "name": "Maszyna doświadczeń Nozicka",
+    "author": "Robert Nozick",
+    "work": "Anarchia, państwo i utopia, s. 42-45",
+    "year": "1974",
+    "setup": "Przypuśćmy, że neuronaukowcy mogliby tak stymulować twój mózg, byś myślał i czuł, że piszesz wielką powieść, zawierasz przyjaźń albo czytasz ciekawą książkę, podczas gdy w rzeczywistości unosiłbyś się w zbiorniku z podłączonymi elektrodami. Mógłbyś zaprogramować sobie całe życie najlepszych doświadczeń i nie wiedziałbyś, że jesteś podłączony. Czy powinieneś podłączyć się na całe życie?",
+    "question": "Czy dobre życie zależy wyłącznie od tego, jak odczuwa się je od środka (hedonizm)?",
+    "responses": [
+      "Nozick: nie; chcemy naprawdę coś robić i być określonymi ludźmi, a nie tylko mieć doznania, więc hedonizm jest fałszywy (`nozick`).",
+      "Odpowiedź hedonistów: nasza niechęć wynika z przywiązania do status quo i nieufności wobec samego pomysłu, a nie z wartości „rzeczywistości”; niektórzy by się podłączyli (hedoniści; w luźnym sensie `epicurus`).",
+      "Zwolennicy teorii pragnień i teorii listy obiektywnej: liczy się osiąganie prawdziwych celów i prawdziwe relacje (`aristotle`, `parfit`, w szerokim sensie)."
+    ]
+  },
+  "veil-of-ignorance": {
+    "name": "Zasłona niewiedzy Rawlsa",
+    "author": "John Rawls",
+    "work": "Teoria sprawiedliwości",
+    "year": "1971",
+    "setup": "Wyobraź sobie, że wybierasz podstawowe zasady swojego społeczeństwa w „sytuacji pierwotnej”, za zasłoną niewiedzy. Nie znasz swojego miejsca w społeczeństwie, swojej klasy, swoich wrodzonych talentów, siły ani inteligencji, ani nawet swojej wizji dobrego życia. Skoro nikt nie może nagiąć reguł na swoją korzyść, wszystkie zasady, które byś tam wybrał, są uczciwe.",
+    "question": "Jakie zasady sprawiedliwości wybraliby wolni i równi ludzie, gdyby nikt nie mógł ustawić wyniku pod siebie?",
+    "responses": [
+      "Rawls: równe podstawowe wolności, uczciwa równość szans i zasada dyferencji; zabezpieczasz się na wypadek, gdybyś znalazł się w najgorszym położeniu (maximin).",
+      "John Harsanyi: racjonalni wybierający za taką zasłoną maksymalizowaliby przeciętną użyteczność, czyli wybraliby utylitaryzm.",
+      "Nozick: sprawiedliwość zależy od tego, jak doszło do posiadania (uczciwe nabycie i przekazanie), a nie od wzorca wybranego za zasłoną (`nozick`)."
+    ]
+  },
+  "chinese-room": {
+    "name": "Chiński pokój Searle'a",
+    "author": "John Searle (nie ma go wśród naszych 47 filozofów)",
+    "work": "„Minds, Brains and Programs”, Behavioral and Brain Sciences 3: 417-57",
+    "year": "1980",
+    "setup": "Searle, który nie zna chińskiego, siedzi w pokoju z napisanym po angielsku zbiorem reguł, według których dopasowuje jedne chińskie znaki do innych. Ludzie z zewnątrz podają do środka pytania napisane po chińsku; postępując według reguł, Searle odsyła odpowiedzi tak dobre, że zmyliłyby rodzimych użytkowników języka. A jednak nie rozumie ani słowa.",
+    "question": "Czy wykonywanie programu komputerowego, nawet najlepszego, mogłoby kiedykolwiek wystarczyć do prawdziwego rozumienia, do prawdziwego umysłu?",
+    "responses": [
+      "Searle: nie; programy tylko przestawiają symbole (składnia), a to nigdy nie wystarcza do znaczenia (semantyka). Teza o „silnej sztucznej inteligencji” jest fałszywa.",
+      "Odpowiedź systemowa: człowiek nie rozumie, ale cały system (człowiek, reguły, kartki) rozumie (funkcjonaliści; `dennett`).",
+      "Odpowiedź robota: umieść program w robocie, który widzi świat i działa w nim, a jego symbole zyskają prawdziwe znaczenie.",
+      "Odpowiedzi symulatora mózgu i innych umysłów: zasymuluj mózg neuron po neuronie albo oceniaj maszyny tak, jak oceniamy ludzi, po zachowaniu."
+    ]
+  },
+  "marys-room": {
+    "name": "Mary w czarno-białym pokoju (argument z wiedzy)",
+    "author": "Frank Jackson (nie ma go wśród naszych 47 filozofów)",
+    "work": "„Epiphenomenal Qualia”, Philosophical Quarterly 32: 127-136; dalszy ciąg: „What Mary Didn't Know” (1986)",
+    "year": "1982",
+    "setup": "Mary jest wybitną uczoną, która całe życie spędziła w czarno-białym pokoju, poznając świat przez czarno-biały ekran. Zna wszystkie fakty fizyczne dotyczące barw i widzenia barw. Potem wypuszczają ją na zewnątrz i po raz pierwszy widzi czerwonego pomidora. Czy dowiaduje się czegoś nowego?",
+    "question": "Czy wszelka wiedza jest wiedzą fizyczną? Jeśli Mary czegoś się dowiaduje, czy świadomość to coś więcej niż to, co fizyczne?",
+    "responses": [
+      "Jackson (1982): tak, dowiaduje się, jak to jest widzieć czerwień, więc fizykalizm jest fałszywy.",
+      "Hipoteza zdolności: zyskuje nowe umiejętności (rozpoznawania, zapamiętywania i wyobrażania sobie czerwieni), a nie nowe fakty (David Lewis, Laurence Nemirow).",
+      "Nowe pojęcie, stary fakt: spotyka znany już fakt pod nowym, doświadczeniowym pojęciem (fizykaliści odwołujący się do pojęć fenomenalnych).",
+      "Dennett: gdyby naprawdę wiedziała wszystko, co fizyczne, nie byłaby zaskoczona; przejrzałaby podstęp z niebieskim bananem (`dennett`)."
+    ]
+  },
+  "nagels-bat": {
+    "name": "Nietoperz Nagela",
+    "author": "Thomas Nagel (nie ma go wśród naszych 47 filozofów)",
+    "work": "„What Is It Like to Be a Bat?”, Philosophical Review 83: 435-456",
+    "year": "1974",
+    "setup": "Nietoperze orientują się w otoczeniu głównie dzięki echolokacji, zmysłowi bardzo odmiennemu od wszystkich naszych. Nagel dowodzi, że nawet pełna wiedza o mózgach nietoperzy nie powiedziałaby nam, jak to jest być nietoperzem dla samego nietoperza. Wyobrażanie sobie, że wisimy głową w dół i jemy owady, mówi nam tylko, jak by to było dla nas zachowywać się jak nietoperz.",
+    "question": "Czy obiektywna nauka, uprawiana z perspektywy trzeciej osoby, może uchwycić subiektywne doświadczenie pierwszej osoby?",
+    "responses": [
+      "Nagel: nasze obecne pojęcia fizyczne nie potrafią wyjaśnić subiektywnego charakteru doświadczenia; Nagel nie twierdzi, że fizykalizm jest fałszywy, tylko że nie rozumiemy jeszcze, jak mógłby być prawdziwy.",
+      "Dualiści skupieni na trudnym problemie i panpsychiści: doświadczenie to dodatkowy fakt, wykraczający poza to, co fizyczne (`chalmers`).",
+      "Fizykaliści: nauka może się wiele dowiedzieć o doświadczeniu nietoperzy; „jak to jest” nie leży poza jej zasięgiem (`dennett`)."
+    ]
+  },
+  "brain-in-a-vat": {
+    "name": "Mózg w naczyniu Putnama",
+    "author": "Hilary Putnam (nie ma go wśród naszych 47 filozofów)",
+    "work": "Rozum, prawda i historia, rozdz. 1 „Mózgi w naczyniu”",
+    "year": "1981",
+    "setup": "Wyobraź sobie, że naukowiec wyjął ci mózg, umieścił go w naczyniu z pożywką i podłączył do komputera, który dostarcza mu dokładnie takich sygnałów, jakie otrzymywałby w normalnym życiu. Wszystko wydaje ci się zupełnie normalne. Putnam idzie dalej: przypuśćmy, że wszyscy zawsze byliśmy mózgami w naczyniu.",
+    "question": "Czy możesz wiedzieć, że nie jesteś mózgiem w naczyniu? A jeśli nie, czy wiesz cokolwiek o świecie?",
+    "responses": [
+      "Sceptycy: nie możesz tego wykluczyć, więc nie wiesz, że masz ręce (współczesna wersja demona Kartezjusza).",
+      "Putnam: zdanie „Jesteśmy mózgami w naczyniu” samo siebie obala, bo słowo „naczynie” w ustach mózgu w naczyniu nie mogłoby odnosić się do prawdziwych naczyń (eksternalizm semantyczny).",
+      "Odpowiedź w duchu Moore'a: wiem, że mam ręce, więc wiem, że nie jestem pozbawionym rąk mózgiem w naczyniu (odpowiedź w stylu G. E. Moore'a).",
+      "Chalmers: nawet gdybyś był mózgiem w naczyniu, większość twoich przekonań byłaby prawdziwa o komputerowym świecie, w którym żyjesz (`chalmers`)."
+    ]
+  },
+  "teletransporter": {
+    "name": "Teleporter Parfita",
+    "author": "Derek Parfit",
+    "work": "Reasons and Persons, część trzecia (rozdz. 10)",
+    "year": "1984",
+    "setup": "Wchodzisz do teleportera na Ziemi; urządzenie zapisuje dokładny stan każdej twojej komórki, niszczy twoje ciało i mózg i przesyła informację na Marsa, gdzie replikator buduje z nowej materii idealną kopię. Osoba na Marsie ma twoje wspomnienia i charakter i czuje się tak, jakby właśnie wyszła z kabiny. W jednym z wariantów (przypadek „linii bocznej”) skaner cię nie niszczy i ty na Ziemi możesz rozmawiać ze swoją repliką na Marsie.",
+    "question": "Czy osoba na Marsie to ty? I czy ma znaczenie, czy to ty?",
+    "responses": [
+      "Ciągłość psychiczna: tak, przeżywasz; to nowy sposób podróżowania (poglądy, których prekursorem jest `locke`).",
+      "Animalizm i teorie cielesne: nie, umierasz, a rodzi się kopia (Eric Olson; po stronie ciała stanąłby `aristotle`).",
+      "Parfit: być może nie ma tu żadnego głębszego faktu; to nie tożsamość się liczy. Liczy się ciągłość psychiczna, a teleportacja ją zachowuje (`parfit`).",
+      "Pogląd odwołujący się do duszy: wszystko zależy od tego, czy twoja dusza podróżuje razem z informacją (Richard Swinburne; `descartes`, w szerokim sensie)."
+    ]
+  },
+  "philosophical-zombies": {
+    "name": "Zombie Chalmersa",
+    "author": "David Chalmers (który rozsławił ten pomysł); sama idea sięga Roberta Kirka (1974)",
+    "work": "Świadomy umysł",
+    "year": "1996",
+    "setup": "Wyobraź sobie istotę fizycznie identyczną z tobą, atom w atom, w świecie o dokładnie takich samych prawach fizyki jak nasz. Zachowuje się dokładnie tak jak ty, a nawet mówi, że jest świadoma, ale nie ma żadnego „jak to jest” być tą istotą: żadnego wewnętrznego doświadczenia.",
+    "question": "Jeśli takiego zombie da się choćby pomyśleć, czy to dowodzi, że świadomość jest czymś ponad to, co fizyczne?",
+    "responses": [
+      "Chalmers: zombie są pomyślalne, więc możliwe, a zatem fizykalizm jest fałszywy; świadomość to dodatkowy fakt (`chalmers`).",
+      "Fizykaliści a posteriori: pomyślalne nie znaczy możliwe, tak jak „wodę bez H2O” da się wyobrazić, choć jest niemożliwa.",
+      "Dennett: zombie nie są naprawdę pomyślalne; tylko nam się wydaje, że je sobie wyobrażamy (`dennett`).",
+      "Robert Kirk, który pierwszy je wprowadził, dziś twierdzi, że jednak nie są pomyślalne (SEP: Kirk 2005, 2008, 2013)."
+    ]
+  },
+  "drowning-child": {
+    "name": "Tonące dziecko Singera",
+    "author": "Peter Singer",
+    "work": "„Famine, Affluence, and Morality”, Philosophy & Public Affairs 1(3): 229-243",
+    "year": "1972",
+    "setup": "Przechodząc obok płytkiego stawu, widzisz tonące małe dziecko. Możesz wejść do wody i je uratować, ale zniszczysz ubranie i się spóźnisz. Singer dowodzi, że jeśli musisz uratować to dziecko, musisz też dawać datki, by ratować dzieci umierające z biedy daleko stąd, bo odległość i liczba innych ludzi, którzy mogliby pomóc, nie mają znaczenia moralnego.",
+    "question": "Czy dalekim nieznajomym jesteśmy winni tyle samo pomocy co dziecku przed naszymi oczami? Czy pomoc biednym to dobroczynność, czy obowiązek?",
+    "responses": [
+      "Singer: obowiązek; jeśli możemy zapobiec czemuś bardzo złemu, nie poświęcając niczego o porównywalnym znaczeniu moralnym, powinniśmy to zrobić (`singer`; efektywni altruiści).",
+      "Zarzut nadmiernych wymagań: trzeba by dawać, aż sami stalibyśmy się prawie tak biedni jak ci, którym pomagamy; moralność nie może żądać aż tyle.",
+      "Zobowiązania szczególne: wolno nam najpierw troszczyć się o rodzinę i własną wspólnotę (`confucius`, troska stopniowana).",
+      "Libertarianie: mamy silne obowiązki, by nie szkodzić, ale nie mamy egzekwowalnego obowiązku pomocy (`nozick`, w szerokim sensie)."
+    ]
+  },
+  "butterfly-dream": {
+    "name": "Zhuangzi i sen o motylu",
+    "author": "Zhuangzi",
+    "work": "Zhuangzi, rozdział 2 („Qiwulun”, tytuł często tłumaczony jako „Rozważania o zrównaniu wszystkich rzeczy”), opowieść zamykająca",
+    "year": "koniec IV w. p.n.e. (w przybliżeniu; rozdział 2 należy do „Rozdziałów wewnętrznych”, których autorem jest zwykle uznawany sam Zhuangzi)",
+    "setup": "Zhuangzi śnił kiedyś, że jest motylem, który radośnie fruwa i nie ma pojęcia, że jest Zhuangzi. Nagle się obudził i oto był, bez żadnej wątpliwości, Zhuangzi. Nie wiedział, czy jest Zhuangzi, któremu śniło się, że jest motylem, czy motylem, któremu śni się, że jest Zhuangzi; „a jednak musi być jakaś różnica” i to właśnie nazywa się przemianą rzeczy.",
+    "question": "Jak odróżnić sen od jawy i czy któraś perspektywa, któreś ja, jest tą prawdziwą?",
+    "responses": [
+      "Odczytanie sceptyczne: nie możemy mieć pewności, która perspektywa jest prawdziwa (por. argument ze snu u Kartezjusza).",
+      "Odczytanie przez przemianę: nie chodzi o wątpienie, lecz o nieustanną przemianę rzeczy; przyjmuj w pełni każdy stan, gdy nadchodzi (SEP: „rzeczy się zmieniają”).",
+      "Kontrast z Kartezjuszem: Kartezjusz posługuje się snami, by szukać pewności; Zhuangzi rozluźnia naszą potrzebę pewności (`descartes`, `zhuangzi`)."
+    ]
+  }
+}

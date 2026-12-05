@@ -201,6 +201,7 @@
   .spine.done { opacity: .9; height: 42px; }
   .spine.skipped { opacity: .5; height: 36px; }
   .spine.here { opacity: 1; height: 54px; box-shadow: 0 0 0 2px var(--kraft), 0 0 0 3px var(--ink); }
+  :global(.dark) .spine:not(.done):not(.here):not(.skipped) { opacity: .42; }
   .legend { display: flex; justify-content: space-between; margin-top: 8px; font-family: var(--font-grot); font-size: 13px; color: var(--muted); font-variant-numeric: tabular-nums; }
 
   .quiz { padding-top: 30px; padding-bottom: 72px; display: grid; grid-template-columns: minmax(0, 1.1fr) minmax(0, 1fr); gap: 48px; align-items: start; }

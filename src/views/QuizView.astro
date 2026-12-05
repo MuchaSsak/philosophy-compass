@@ -1,0 +1,57 @@
+---
+import Base from '../layouts/Base.astro';
+import Quiz from '../components/Quiz.svelte';
+import { branches } from '../data/branches';
+import { questionsFor, explainerFor } from '../data/l10n';
+import { questionSlug } from '../data/slugs';
+import { useT, type Lang } from '../i18n';
+import { url, alternates } from '../lib/routes';
+import type { QuizQuestion } from '../lib/view-types';
+
+const lang = Astro.params.lang as Lang;
+const t = useT(lang);
+/** Research text marks titles as *italic*; the quiz shows plain text. */
+const plain = <T extends string | undefined>(s: T) => (s ? s.replace(/\*([^*]+)\*/g, '$1') : s) as T;
+/** Leaves {placeholders} in place for the island to fill (Lingui would blank them). */
+const keep = (...names: string[]) => Object.fromEntries(names.map((n) => [n, `{${n}}`]));
+
+const questions: QuizQuestion[] = questionsFor(lang).map((q) => {
+  const ex = explainerFor(lang, q.id);
+  return {
+    id: q.id,
+    branch: q.branch,
+    text: q.text,
+    hint: q.hint,
+    explain: plain(ex.explain),
+    more: url(lang, 'questions', questionSlug(q.id)),
+    options: q.options.map((o) => ({ id: o.id, label: o.label, term: o.term, detail: plain(ex.options[o.id]?.detail), analogy: plain(ex.options[o.id]?.analogy) })),
+  };
+});
+
+const ui = {
+  progress: t('Progress'),
+  of: t('Question {n} of {total}', keep('n', 'total')),
+  series: t('{name} series', keep('name')),
+  quiz: t('Quiz'),
+  no: t('No. {n}', keep('n')),
+  readMore: t('More on this question: answers, arguments, who holds them'),
+  whatIs: t('What is {term}?', keep('term')),
+  notSure: t('Not sure'),
+  previous: t('Previous'),
+  whatAsks: t('What this asks'),
+  resumed: t('Picked up where you left off.'),
+  startOver: t('Start over'),
+  resetSure: t('Clear all answers?'),
+  resetYes: t('Yes, clear'),
+  resetNo: t('Keep them'),
+  keys: t('Keys: a letter answers, N for not sure, ← goes back'),
+};
+---
+<Base
+  title={t('Philosophy quiz: 32 questions')}
+  description={t('Answer 32 short questions on reality, knowledge, mind, free will, ethics, God, society and meaning. About 8 minutes, no sign-up.')}
+  alt={alternates('quiz')}
+  section="quiz"
+>
+  <Quiz client:load {questions} branches={branches.map((b) => ({ id: b.id, color: b.color, name: b.name[lang] }))} resultsUrl={url(lang, 'results')} {ui} />
+</Base>

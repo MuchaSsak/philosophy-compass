@@ -1,0 +1,881 @@
+{
+  "metaphysics": {
+    "term": "Metafizyka",
+    "def": "Dział filozofii, który pyta, jaka naprawdę jest rzeczywistość: co istnieje, z czego składają się rzeczy oraz jak działają czas, przyczyny i zmiana.",
+    "trap": "W księgarniach „metafizyczny” znaczy mistyczny albo ezoteryczny w duchu New Age (kryształy, duchy). W filozofii metafizyka to staranne, często bardzo suche badanie podstawowych cech rzeczywistości."
+  },
+  "epistemology": {
+    "term": "Epistemologia (teoria poznania)",
+    "def": "Dział filozofii o wiedzy: czym jest, jak ją zdobywamy i jak odróżnić uzasadnione przekonanie od zwykłej opinii albo szczęśliwego trafu."
+  },
+  "ethics": {
+    "term": "Etyka",
+    "def": "Dział filozofii o tym, co słuszne i niesłuszne, dobre i złe: jak powinniśmy postępować, co jesteśmy sobie nawzajem winni i co sprawia, że życie jest dobre."
+  },
+  "aesthetics": {
+    "term": "Estetyka",
+    "def": "Dział filozofii o pięknie, sztuce i guście: co sprawia, że coś jest piękne albo jest dobrą sztuką, i czy takie oceny mogą być trafne lub błędne.",
+    "trap": "W internecie „estetyka” to styl wizualny albo klimat („estetyka cottagecore”). W filozofii estetyka to nauka o pięknie, sztuce i guście."
+  },
+  "logic": {
+    "term": "Logika",
+    "def": "Nauka o poprawnym rozumowaniu: jakie wnioski naprawdę wynikają z jakich przesłanek i jak rozpoznać argumenty, które tylko wyglądają na przekonujące."
+  },
+  "ontology": {
+    "term": "Ontologia",
+    "def": "Część metafizyki, która pyta, jakie rodzaje rzeczy w ogóle istnieją: przedmioty fizyczne, umysły, liczby, własności, zdarzenia, Bóg?",
+    "analogy": "Spisywanie głównego inwentarza wszechświata, zanim zapytamy, jak zachowują się jego elementy.",
+    "trap": "W informatyce „ontologia” to schemat klasyfikowania danych. To pokrewna idea, ale pytanie filozoficzne brzmi: co naprawdę istnieje."
+  },
+  "a-priori": {
+    "term": "A priori",
+    "def": "Poznawalny niezależnie od doświadczenia: to, że coś jest prawdą, widać samym myśleniem, jak w zdaniach „każdy kawaler jest nieżonaty” czy „7 + 5 = 12”.",
+    "trap": "Potocznie „a priori” znaczy czasem „z góry, bez sprawdzania”. W filozofii to nazwa sposobu poznania: rozumem, a nie zmysłami."
+  },
+  "a-posteriori": {
+    "term": "A posteriori",
+    "def": "Poznawalny tylko dzięki doświadczeniu lub obserwacji, jak w zdaniach „na poziomie morza woda wrze w 100 °C” czy „na dworze pada deszcz”."
+  },
+  "teleology": {
+    "term": "Teleologia",
+    "def": "Wyjaśnianie rzeczy przez ich cel (gr. telos, „cel, kres”): oko istnieje po to, by widzieć, a żołądź rośnie, by stać się dębem."
+  },
+  "mechanism": {
+    "term": "Mechanicyzm",
+    "def": "Pogląd, że przyroda działa jak maszyna: wszystko wyjaśniają ślepe przyczyny fizyczne, które pchają i ciągną, bez żadnych wbudowanych celów.",
+    "analogy": "Mechanizm zegara: zębatki nie dążą do wskazywania godziny, tylko popychają się nawzajem."
+  },
+  "substance": {
+    "term": "Substancja",
+    "def": "Podstawowa, samodzielna rzecz, która ma własności i pozostaje sobą mimo zmian, np. konkretny koń, w odróżnieniu od jego koloru czy wielkości.",
+    "trap": "Potocznie „substancja” to jakiś materiał albo narkotyk („substancje psychoaktywne”). W filozofii to podstawowa rzecz, która jest nośnikiem własności."
+  },
+  "essence": {
+    "term": "Istota (esencja)",
+    "def": "To, co sprawia, że rzecz jest tym, czym jest: cechy, których nie mogłaby stracić, nie przestając być tą rzeczą.",
+    "analogy": "Trójkąt może być czerwony albo niebieski, ale bez trzech boków nie jest trójkątem."
+  },
+  "naturalism": {
+    "term": "Naturalizm",
+    "def": "Pogląd, że przyroda to wszystko, co istnieje: wszystko, także umysł i moralność, da się wyjaśnić bez bogów, dusz czy czegokolwiek nadprzyrodzonego.",
+    "trap": "W sztuce i literaturze „naturalizm” to realistyczne przedstawianie życia. W filozofii to teza o tym, co istnieje i jak to wyjaśniać."
+  },
+  "materialism": {
+    "term": "Materializm",
+    "def": "Pogląd, że wszystko, co istnieje, jest materią albo czymś fizycznym, łącznie z umysłami. Jego współczesna nazwa to „fizykalizm”.",
+    "trap": "Potocznie „materialista” to ktoś skupiony na pieniądzach i rzeczach. Pogląd filozoficzny dotyczy tego, z czego zbudowana jest rzeczywistość, a nie zakupów."
+  },
+  "realism": {
+    "term": "Realizm (co do świata zewnętrznego)",
+    "def": "Pogląd, że świat przedmiotów istnieje niezależnie od naszych umysłów, a zmysły i nauka mogą nam sporo o nim powiedzieć.",
+    "trap": "Potocznie „realista” to ktoś praktyczny, bez złudzeń. Realizm filozoficzny to teza, że coś (świat, liczby, fakty moralne) istnieje niezależnie od nas."
+  },
+  "idealism": {
+    "term": "Idealizm",
+    "def": "Pogląd, że rzeczywistość ma w gruncie rzeczy charakter umysłowy: istnieją umysły i ich idee, a rzeczy materialne zależą od tego, czy ktoś je postrzega lub o nich myśli.",
+    "trap": "Potocznie „idealista” to ktoś o wzniosłych ideałach, marzyciel. Idealizm filozoficzny to pogląd na to, z czego zbudowana jest rzeczywistość: z umysłu, a nie z materii."
+  },
+  "skepticism": {
+    "term": "Sceptycyzm",
+    "def": "Pogląd, że w jakiejś dziedzinie (np. co do świata zewnętrznego) nie mamy wiedzy ani uzasadnionych przekonań, więc powinniśmy wątpić albo wstrzymać się od sądu.",
+    "trap": "Potocznie „sceptyk” to ktoś, kto nie ufa konkretnemu twierdzeniu („sceptyk klimatyczny”). Sceptycy filozoficzni pytają, czy wiedza jest w ogóle możliwa, i zaczynają od własnych przekonań."
+  },
+  "platonism": {
+    "term": "Platonizm (w sprawie obiektów abstrakcyjnych)",
+    "def": "Pogląd, że liczby i inne obiekty abstrakcyjne naprawdę istnieją, poza przestrzenią i czasem i niezależnie od umysłów: matematykę odkrywamy, a nie wymyślamy.",
+    "analogy": "Odkrywcy, którzy kreślą mapę wyspy istniejącej, zanim ktokolwiek do niej dopłynął.",
+    "trap": "„Miłość platoniczna” (uczucie bez erotyki) nie ma z tym nic wspólnego. Poza tym platonizm w sprawie liczb to współczesne stanowisko, szersze niż filozofia samego Platona."
+  },
+  "aristotelian-realism": {
+    "term": "Realizm arystotelesowski (w sprawie liczb i własności)",
+    "def": "Pogląd, że liczby i własności są realne, ale istnieją tylko w rzeczach: liczba trzy tkwi w trzech jabłkach, a nie w jakimś osobnym świecie."
+  },
+  "nominalism": {
+    "term": "Nominalizm",
+    "def": "Pogląd, że istnieją tylko pojedyncze, konkretne rzeczy; obiekty abstrakcyjne, takie jak liczby czy „czerwoność”, to tylko nazwy albo wygodne sposoby mówienia."
+  },
+  "conceptualism": {
+    "term": "Konceptualizm",
+    "def": "Pogląd, że uniwersalia i liczby istnieją tylko jako pojęcia w umysłach: „trzy” to idea, którą tworzymy, a nie rzecz istniejąca gdzieś na zewnątrz."
+  },
+  "fictionalism": {
+    "term": "Fikcjonalizm",
+    "def": "Pogląd, że liczby są pożytecznymi fikcjami: „2 + 2 = 4” jest prawdą w opowieści zwanej matematyką, tak jak „Sherlock mieszka przy Baker Street”."
+  },
+  "cosmological-argument": {
+    "term": "Argument kosmologiczny",
+    "def": "Argument, że istnienie wszechświata wymaga przyczyny lub wyjaśnienia spoza niego samego, a ciąg ten kończy się na koniecznej pierwszej przyczynie: Bogu."
+  },
+  "necessary-being": {
+    "term": "Byt konieczny",
+    "def": "Coś, co nie mogłoby nie istnieć i którego istnienie wynika z jego własnej natury, a nie z czegoś innego. Klasyczną wersją jest „Byt Konieczny” Awicenny."
+  },
+  "brute-fact": {
+    "term": "Nagi fakt (brute fact)",
+    "def": "Fakt, który nie ma żadnego wyjaśnienia: po prostu tak jest. Niektórzy filozofowie, jak Russell, twierdzą, że istnienie wszechświata jest nagim faktem."
+  },
+  "principle-of-sufficient-reason": {
+    "term": "Zasada racji dostatecznej",
+    "def": "Zasada, że nic nie istnieje ani nie dzieje się bez racji, dla której jest tak, a nie inaczej. Kluczowa u Leibniza i Spinozy.",
+    "analogy": "Reguła detektywa: nic nie dzieje się „ot tak”."
+  },
+  "four-causes": {
+    "term": "Cztery przyczyny",
+    "def": "Cztery rodzaje odpowiedzi na pytanie „dlaczego?” według Arystotelesa: z czego rzecz jest zrobiona, jaka jest jej forma, co ją wytworzyło i czemu służy.",
+    "analogy": "Posąg: brąz (materia), kształt (forma), rzeźbiarz (przyczyna sprawcza), oddanie czci bogu (przyczyna celowa, czyli cel)."
+  },
+  "empiricism": {
+    "term": "Empiryzm",
+    "def": "Pogląd, że cała nasza wiedza, albo wszystkie nasze idee, pochodzą ostatecznie z doświadczenia zmysłowego.",
+    "analogy": "Umysł zaczyna jako pusty zeszyt, a wszystko zapisuje w nim doświadczenie."
+  },
+  "rationalism": {
+    "term": "Racjonalizm",
+    "def": "Pogląd, że sam rozum może dać nam ważną wiedzę, niezależnie od zmysłów, i że niektóre idee lub prawdy są wrodzone.",
+    "trap": "Potocznie „racjonalny” znaczy rozsądny, a „racjonalista” bywa określeniem przeciwnika religii. Racjonalizm filozoficzny dotyczy źródeł wiedzy; Kartezjusz i Leibniz, klasyczni racjonaliści, przedstawiali argumenty za istnieniem Boga."
+  },
+  "pragmatism": {
+    "term": "Pragmatyzm",
+    "def": "Amerykański nurt filozofii (od lat 70. XIX wieku), który ocenia idee po ich praktycznych skutkach: znaczenie i prawdziwość przekonania widać w tym, jak sprawdza się ono w doświadczeniu.",
+    "trap": "Potocznie „pragmatyczny” znaczy praktyczny, skłonny do kompromisów. Pragmatyzm to teoria znaczenia i prawdy (Peirce, James, Dewey), a nie postawa „byle zadziałało”."
+  },
+  "fallibilism": {
+    "term": "Fallibilizm",
+    "def": "Pogląd, że możemy coś wiedzieć, choć nasze przekonania w zasadzie mogą okazać się błędne; wiedza nie wymaga pewności.",
+    "analogy": "Lekarz może wiedzieć, że masz grypę, choć nie jest nieomylny."
+  },
+  "infallibilism": {
+    "term": "Infallibilizm",
+    "def": "Pogląd, że wiedza wymaga pewności: jeśli w ogóle możesz się w czymś mylić, to tak naprawdę tego nie wiesz."
+  },
+  "foundationalism": {
+    "term": "Fundacjonalizm",
+    "def": "Pogląd, że wiedza opiera się na fundamentach: niektóre podstawowe przekonania nie potrzebują oparcia w innych, a wszystkie pozostałe opierają się na nich.",
+    "analogy": "Dom: ściany stoją na podłodze, a podłoga na litej skale."
+  },
+  "correspondence-theory": {
+    "term": "Korespondencyjna teoria prawdy",
+    "def": "Twierdzenie jest prawdziwe, gdy zgadza się z faktami: „śnieg jest biały” jest prawdą wtedy i tylko wtedy, gdy śnieg jest biały.",
+    "analogy": "Mapa jest dokładna, gdy pasuje do terenu."
+  },
+  "pragmatist-theory-of-truth": {
+    "term": "Pragmatyczna teoria prawdy",
+    "def": "Pogląd, że prawda to to, co działa: prawdziwe są przekonania, które okazują się użyteczne i sprawdzają się w doświadczeniu, albo te, na które ostatecznie zgodziliby się wszyscy badacze."
+  },
+  "relativism": {
+    "term": "Relatywizm",
+    "def": "Pogląd, że prawda, wiedza lub moralność nie są absolutne, tylko względne: zależą od kultury, osoby albo przyjętych ram.",
+    "trap": "Nie ma związku z teorią względności Einsteina (fizyką relatywistyczną), która jest teorią fizyczną i głosi, że prawa fizyki są takie same dla każdego obserwatora."
+  },
+  "perspectivism": {
+    "term": "Perspektywizm",
+    "def": "Pogląd Nietzschego, że nie istnieje „widok znikąd”: każde poznanie odbywa się z jakiejś perspektywy, kształtowanej przez potrzeby i interesy.",
+    "analogy": "Każde zdjęcie góry zrobiono z jakiegoś miejsca; nie ma zdjęcia zrobionego ze wszystkich miejsc naraz."
+  },
+  "scientific-realism": {
+    "term": "Realizm naukowy",
+    "def": "Pogląd, że nasze najlepsze teorie naukowe są w przybliżeniu prawdziwe, także w odniesieniu do rzeczy, których nie da się zaobserwować, takich jak elektrony czy geny."
+  },
+  "instrumentalism": {
+    "term": "Instrumentalizm",
+    "def": "Pogląd, że teorie naukowe są narzędziami do przewidywania tego, co zaobserwujemy, a nie dosłownymi opisami ukrytej rzeczywistości.",
+    "analogy": "Aplikację pogodową ocenia się po trafności prognoz, a nie po tym, czy „odwzorowuje” niebo."
+  },
+  "problem-of-induction": {
+    "term": "Problem indukcji",
+    "def": "Zagadka Hume'a: oczekujemy, że przyszłość będzie podobna do przeszłości, ale żaden argument nie wykaże tego, nie zakładając tego z góry.",
+    "analogy": "Kurczak Russella, karmiony co rano, spodziewa się śniadania aż do dnia, w którym gospodarz skręca mu kark."
+  },
+  "tabula-rasa": {
+    "term": "Tabula rasa",
+    "def": "Łac. „czysta tablica”: idea, że umysł w chwili narodzin nie zawiera żadnych idei, a wszystko zapisuje na nim doświadczenie. Kojarzona przede wszystkim z Locke'iem."
+  },
+  "innate-ideas": {
+    "term": "Idee wrodzone",
+    "def": "Idee lub wiedza, z którymi się rodzimy, zamiast się ich uczyć, np. (według Kartezjusza) idea Boga albo podstawowe prawdy logiki i matematyki."
+  },
+  "cogito": {
+    "term": "Cogito",
+    "def": "„Myślę, więc jestem” Kartezjusza (cogito, ergo sum): nawet jeśli wątpię we wszystko, samo moje wątpienie dowodzi, że istnieję."
+  },
+  "ockhams-razor": {
+    "term": "Brzytwa Ockhama",
+    "def": "„Nie należy mnożyć bytów ponad potrzebę”: wybieraj wyjaśnienie, które zakłada mniej rzeczy. To praktyczna wskazówka, a nie dowód, że najprostsze wyjaśnienie jest prawdziwe.",
+    "trap": "Popularnie przekręca się ją na „najprostsze wyjaśnienie jest zwykle właściwe”. Brzytwa mówi o tym, by nie zakładać więcej, niż trzeba."
+  },
+  "socratic-method": {
+    "term": "Metoda sokratejska",
+    "def": "Sprawdzanie przekonań przez zadawanie pytań: Sokrates prosił o definicję, a potem wydobywał sprzeczności w odpowiedziach, pokazując rozmówcom, że nie wiedzą tego, co sądzili, że wiedzą.",
+    "trap": "W szkołach „metoda sokratejska” oznacza często po prostu uczenie przez zadawanie pytań. Wersja Sokratesa (elenchos) miała obalać poglądy i wytrącać z pewności siebie."
+  },
+  "socratic-irony": {
+    "term": "Ironia sokratejska",
+    "def": "Zwyczaj Sokratesa, który twierdził, że nic nie wie, i chwalił mądrość innych, podczas gdy jego pytania pokazywały, że nie wiedzą oni tego, co twierdzą, że wiedzą.",
+    "trap": "Potocznie „ironia” to sarkazm albo „ironia losu”, czyli dziwny zbieg okoliczności. Ironia sokratejska to żartobliwa poza niewiedzy, a badacze wciąż spierają się, na ile była szczera."
+  },
+  "epoche": {
+    "term": "Epoché",
+    "def": "Gr. „wstrzymanie”: praktyka pirronistów, którzy powstrzymywali się od sądu, gdy argumenty obu stron wydawały się równie mocne."
+  },
+  "mysticism": {
+    "term": "Mistycyzm",
+    "def": "Przekonanie, że możliwe jest bezpośrednie, wewnętrzne doświadczenie ostatecznej rzeczywistości lub Boga, wykraczające poza zwykłe myślenie i zmysły, często dzięki medytacji lub modlitwie.",
+    "trap": "Potocznie „mistyczny” może znaczyć mglisty albo tajemny, okultystyczny. Filozofowie badają doświadczenie mistyczne jako domniemane źródło wiedzy."
+  },
+  "physicalism": {
+    "term": "Fizykalizm",
+    "def": "Pogląd, że wszystko jest fizyczne albo zależy od tego, co fizyczne; umysł to to, co robi mózg."
+  },
+  "dualism": {
+    "term": "Dualizm (psychofizyczny)",
+    "def": "Pogląd, że umysł i ciało to dwa różne rodzaje rzeczy: niefizyczny umysł, czyli dusza, oraz fizyczne ciało. Klasyczna wersja to dualizm Kartezjusza."
+  },
+  "mind-body-problem": {
+    "term": "Problem psychofizyczny",
+    "def": "Pytanie, jak umysł (myśli, uczucia, przeżycia) ma się do ciała i mózgu: czy to ta sama rzecz, czy coś więcej?"
+  },
+  "panpsychism": {
+    "term": "Panpsychizm",
+    "def": "Pogląd, że umysł lub doświadczenie to podstawowa cecha świata, obecna w jakiejś prostej formie nawet w najmniejszych cząstkach materii."
+  },
+  "functionalism": {
+    "term": "Funkcjonalizm",
+    "def": "Pogląd, że o tym, czym jest stan umysłowy, decyduje to, co robi (jego przyczyny, skutki i powiązania z innymi stanami), a nie to, z czego jest zbudowany.",
+    "analogy": "Pułapka na myszy to wszystko, co łapie myszy, czy jest z drewna, z plastiku, czy z metalu."
+  },
+  "strong-ai": {
+    "term": "Silna sztuczna inteligencja",
+    "def": "Tak Searle nazwał tezę, że komputer z odpowiednim programem dosłownie miałby umysł i rozumiał, a nie tylko symulował rozumienie."
+  },
+  "hard-problem": {
+    "term": "Trudny problem świadomości",
+    "def": "Nazwa nadana przez Chalmersa (1995) zagadce, dlaczego procesom w mózgu w ogóle towarzyszy doświadczenie: dlaczego widzenie czerwieni jest jakoś odczuwane."
+  },
+  "qualia": {
+    "term": "Qualia (jakości fenomenalne)",
+    "def": "Odczuwane jakości doświadczenia: jak to jest czuć smak kawy, widzieć czerwień albo odczuwać ból. Liczba pojedyncza: quale."
+  },
+  "philosophical-zombie": {
+    "term": "Zombie filozoficzny",
+    "def": "Wyobrażona istota fizycznie identyczna z tobą i zachowująca się dokładnie tak jak ty, ale bez żadnych wewnętrznych przeżyć. Służy do sprawdzania fizykalizmu.",
+    "trap": "Nie ma nic wspólnego z zombie z horrorów: zombie filozoficzny wygląda i zachowuje się zupełnie normalnie."
+  },
+  "intentional-stance": {
+    "term": "Nastawienie intencjonalne",
+    "def": "Idea Dennetta, że przewidujemy zachowanie ludzi, zwierząt, a nawet komputerów szachowych, traktując je tak, jakby miały przekonania i pragnienia i rozsądnie według nich działały."
+  },
+  "animalism": {
+    "term": "Animalizm",
+    "def": "Pogląd, że jesteś ludzkim zwierzęciem, więc trwasz tak długo jak ten żywy organizm, bez względu na to, co dzieje się z twoimi wspomnieniami czy osobowością."
+  },
+  "psychological-continuity": {
+    "term": "Teoria ciągłości psychologicznej",
+    "def": "Pogląd, że trwasz w czasie dzięki zachodzącym na siebie łańcuchom wspomnień, cech osobowości i innych powiązań psychicznych, bez względu na to, co dzieje się z twoim ciałem."
+  },
+  "bundle-theory": {
+    "term": "Teoria wiązki (jaźni)",
+    "def": "Pogląd Hume'a, że jaźń wcale nie jest rzeczą, tylko „wiązką czy zbiorem różnych percepcji”, które nieustannie się zmieniają."
+  },
+  "determinism": {
+    "term": "Determinizm",
+    "def": "Pogląd, że każde zdarzenie jest wyznaczone przez wcześniejsze zdarzenia i prawa przyrody: przy danej przeszłości możliwa jest tylko jedna przyszłość."
+  },
+  "indeterminism": {
+    "term": "Indeterminizm",
+    "def": "Pogląd, że nie każde zdarzenie jest z góry przesądzone: niektóre zachodzą przypadkiem albo dzięki wolnym wyborom, które mogły wypaść inaczej."
+  },
+  "fatalism": {
+    "term": "Fatalizm",
+    "def": "Pogląd, że to, co ma się wydarzyć, wydarzy się na pewno, cokolwiek zrobimy. Często mylony z determinizmem, który mówi, że wyniki zależą od przyczyn, w tym od naszych wyborów.",
+    "trap": "Potocznie „fatalistyczny” znaczy zrezygnowany i bierny. Filozofowie odróżniają fatalizm („i tak się stanie”) od determinizmu („dzieje się tak z jakichś przyczyn, a wśród nich są twoje decyzje”)."
+  },
+  "compatibilism": {
+    "term": "Kompatybilizm",
+    "def": "Pogląd, że wolną wolę da się pogodzić z determinizmem: działasz wolnie, gdy działasz z własnych powodów i bez przymusu, nawet jeśli te powody ukształtowały jakieś przyczyny."
+  },
+  "libertarianism-free-will": {
+    "term": "Libertarianizm (w sporze o wolną wolę)",
+    "def": "Pogląd, że mamy wolną wolę i że wolność wymaga, by nasze wybory nie były wyznaczone przez przeszłość: naprawdę mogłeś postąpić inaczej.",
+    "trap": "Ma tę samą nazwę co pogląd polityczny (`libertarianism-politics`), ale nie ma z nim związku: ten dotyczy tego, czy nasze wybory mają przyczyny."
+  },
+  "hard-determinism": {
+    "term": "Twardy determinizm",
+    "def": "Pogląd, że determinizm jest prawdziwy i nie zostawia miejsca na wolną wolę, więc nikt nie jest odpowiedzialny w najgłębszym sensie."
+  },
+  "hard-incompatibilism": {
+    "term": "Twardy inkompatybilizm",
+    "def": "Pogląd, że wolna wola (w sensie potrzebnym, by ktoś zasłużenie ponosił winę) jest niemożliwa bez względu na to, czy determinizm jest prawdziwy, bo przypadek też nie daje nam kontroli."
+  },
+  "theological-determinism": {
+    "term": "Determinizm teologiczny",
+    "def": "Pogląd, że wszystko dzieje się tak, jak Bóg to przewiduje i postanawia, więc nic nie może się wydarzyć inaczej, niż Bóg zarządził."
+  },
+  "occasionalism": {
+    "term": "Okazjonalizm",
+    "def": "Pogląd, że jedyną prawdziwą przyczyną jest Bóg: gdy ogień dotyka bawełny, to Bóg przy tej okazji sprawia, że bawełna płonie; sam ogień nic nie robi."
+  },
+  "moral-realism": {
+    "term": "Realizm moralny",
+    "def": "Pogląd, że istnieją obiektywne fakty moralne: niektóre rzeczy naprawdę są słuszne lub niesłuszne, bez względu na to, co ktokolwiek o nich myśli lub czuje."
+  },
+  "cultural-relativism": {
+    "term": "Relatywizm kulturowy (relatywizm moralny)",
+    "def": "Pogląd, że o tym, co dobre, a co złe, decydują normy każdej kultury, więc moralność żadnej kultury nie jest obiektywnie lepsza od innej.",
+    "trap": "To nie to samo co zasada badawcza antropologów, by zrozumieć kulturę na jej własnych warunkach, zanim się ją oceni; ta metoda nie twierdzi, że wszystkie moralności są równie słuszne."
+  },
+  "expressivism": {
+    "term": "Ekspresywizm",
+    "def": "Pogląd, że wypowiedzi moralne wyrażają postawy, a nie opisują fakty: „okrucieństwo jest złe” działa mniej więcej jak „Precz z okrucieństwem!”."
+  },
+  "sentimentalism": {
+    "term": "Sentymentalizm moralny",
+    "def": "Pogląd, że moralność opiera się na ludzkich uczuciach, takich jak współczucie i aprobata, a nie na samym rozumie. Klasycznym sentymentalistą jest Hume.",
+    "trap": "Potocznie „sentymentalny” znaczy ckliwy albo nostalgiczny. Sentymentalizm moralny to teoria, według której ocena moralna opiera się na emocjach."
+  },
+  "error-theory": {
+    "term": "Teoria błędu",
+    "def": "Pogląd, że twierdzenia moralne próbują stwierdzać obiektywne fakty, ale takich faktów nie ma, więc wszystkie te twierdzenia są fałszywe. Stanowisko J. L. Mackiego."
+  },
+  "nihilism": {
+    "term": "Nihilizm",
+    "def": "Odrzucenie czegoś, co większość ludzi uznaje za oczywiste: że życie ma sens (nihilizm egzystencjalny), że istnieją prawdy moralne (nihilizm moralny) albo że wiedza jest możliwa.",
+    "trap": "Potocznie „nihilista” to ostentacyjny pesymista, któremu na niczym nie zależy. Nietzsche, często nazywany nihilistą, widział w nihilizmie kryzys wartości, który trzeba przezwyciężyć."
+  },
+  "consequentialism": {
+    "term": "Konsekwencjalizm",
+    "def": "Pogląd, że o słuszności czynu decydują wyłącznie jego skutki: słuszny jest czyn, który daje najlepszy wynik ogólny."
+  },
+  "utilitarianism": {
+    "term": "Utylitaryzm",
+    "def": "Odmiana konsekwencjalizmu, według której słuszny jest czyn dający największy łączny dobrostan, przy czym szczęście każdego liczy się tak samo. Założył go Bentham, rozwinął Mill.",
+    "trap": "Potocznie „utylitarny” znaczy praktyczny, użytkowy („utylitarny budynek”). Teoria etyczna dotyczy maksymalizowania szczęścia, a nie wyglądu."
+  },
+  "utility": {
+    "term": "Użyteczność",
+    "def": "W utylitaryzmie dobrostan albo szczęście: wszystko, co jest dobre dla ludzi (i zwierząt). „Zasada użyteczności” Benthama każe ją maksymalizować.",
+    "trap": "Potocznie „użyteczność” to przydatność, a „zakłady użyteczności publicznej” to np. wodociągi czy gazownia. Tutaj chodzi o szczęście albo dobrostan."
+  },
+  "greatest-happiness-principle": {
+    "term": "Zasada największego szczęścia",
+    "def": "Sformułowanie utylitaryzmu przez Milla: czyny są słuszne o tyle, o ile przyczyniają się do szczęścia, a niesłuszne o tyle, o ile prowadzą do czegoś przeciwnego szczęściu."
+  },
+  "higher-and-lower-pleasures": {
+    "term": "Przyjemności wyższe i niższe",
+    "def": "Teza Milla, że przyjemności intelektu, uczuć i wyobraźni są jakościowo lepsze od cielesnych: „lepiej być niezadowolonym Sokratesem niż zadowolonym głupcem”."
+  },
+  "deontology": {
+    "term": "Etyka deontologiczna (deontologia)",
+    "def": "Etyka obowiązku: niektóre czyny są nakazane albo zakazane same w sobie, bez względu na skutki, np. kłamstwo czy zabicie niewinnego. Klasycznym deontologiem jest Kant."
+  },
+  "categorical-imperative": {
+    "term": "Imperatyw kategoryczny",
+    "def": "Najwyższa zasada moralna Kanta: postępuj tylko według takich reguł, co do których możesz chcieć, by kierowali się nimi wszyscy, i nigdy nie traktuj człowieka wyłącznie jako narzędzia."
+  },
+  "virtue-ethics": {
+    "term": "Etyka cnót",
+    "def": "Etyka skupiona na charakterze: słuszne jest to, co zrobiłby mądry, dobry człowiek, a celem jest stać się takim człowiekiem i rozkwitać.",
+    "trap": "Potocznie „cnota” może brzmieć pruderyjnie albo kojarzyć się z „sygnalizowaniem cnoty” (ang. virtue signalling). Tutaj cnoty to zalety charakteru, takie jak odwaga, uczciwość i mądrość praktyczna."
+  },
+  "arete": {
+    "term": "Arete",
+    "def": "Gr. „doskonałość” lub „cnota”: bycie dobrym w byciu tym, czym się jest, od ostrego noża po dzielnego, mądrego człowieka."
+  },
+  "golden-mean": {
+    "term": "Złoty środek",
+    "def": "Idea Arystotelesa, że każda cnota leży między dwiema wadami, nadmiarem i niedoborem: odwaga leży między tchórzostwem a brawurą.",
+    "analogy": "Jak z przyprawianiem potraw: za mało albo za dużo psuje danie, a właściwa ilość zależy od potrawy.",
+    "trap": "To nie „złota proporcja” (złoty podział) z matematyki i nie „zawsze wybieraj średnią”. Właściwy punkt zależy od sytuacji: czasem środkiem jest wielki gniew."
+  },
+  "eudaimonia": {
+    "term": "Eudajmonia",
+    "def": "Gr. „rozkwit” albo „dobre życie”: według Arystotelesa najwyższe dobro człowieka, całe życie przeżyte w działaniu zgodnym z cnotą i rozumem, a nie przelotne uczucie.",
+    "trap": "Zwykle tłumaczona jako „szczęście”, ale to nie nastrój: bliżej jej do „życia, które naprawdę się udało”."
+  },
+  "divine-command-theory": {
+    "term": "Teoria boskich nakazów",
+    "def": "Pogląd, że czyn jest słuszny albo niesłuszny dlatego, że Bóg go nakazuje albo zakazuje."
+  },
+  "euthyphro-dilemma": {
+    "term": "Dylemat Eutyfrona",
+    "def": "Pytanie Platona: czy coś jest dobre dlatego, że nakazuje to Bóg (lub bogowie), czy Bóg nakazuje to dlatego, że jest dobre?"
+  },
+  "contractualism": {
+    "term": "Kontraktualizm",
+    "def": "Pogląd, że czyn jest zły, jeśli zakazywałyby go zasady, których nikt nie mógłby rozsądnie odrzucić. Teoria T. M. Scanlona."
+  },
+  "double-effect": {
+    "term": "Zasada podwójnego skutku",
+    "def": "Zasada, według której wyrządzenie szkody jako przewidzianego skutku ubocznego dobrego działania może być dopuszczalne, choć zamierzanie tej samej szkody jako środka do celu już nie.",
+    "analogy": "Lekarz łagodzący ból może zgodzić się na to, że morfina skróci życie, ale nie może dążyć do śmierci."
+  },
+  "impartialism": {
+    "term": "Impartializm (bezstronność)",
+    "def": "Pogląd, że moralność wymaga przypisywania jednakowej wagi interesom wszystkich, bez faworyzowania siebie ani bliskich."
+  },
+  "ethical-egoism": {
+    "term": "Egoizm etyczny",
+    "def": "Pogląd, że każdy powinien robić to, co leży w jego własnym interesie. Ayn Rand broniła jego „racjonalnej” wersji.",
+    "trap": "To nie egotyzm (próżność) ani egoizm psychologiczny (teza, że ludzie zawsze faktycznie działają samolubnie). Egoizm etyczny mówi o tym, co powinniśmy robić."
+  },
+  "speciesism": {
+    "term": "Szowinizm gatunkowy (gatunkowizm)",
+    "def": "Przypisywanie mniejszej wagi moralnej interesom istoty, np. jej cierpieniu, tylko dlatego, że nie jest człowiekiem. Termin ukuł Richard Ryder, a rozsławił Peter Singer."
+  },
+  "effective-altruism": {
+    "term": "Efektywny altruizm",
+    "def": "Ruch inspirowany głównie przez Petera Singera, który pyta, jak zrobić jak najwięcej dobra swoim czasem i pieniędzmi, i na podstawie dowodów wybiera cele i organizacje charytatywne."
+  },
+  "is-ought-gap": {
+    "term": "Gilotyna Hume'a (przepaść między „jest” a „powinien”)",
+    "def": "Spostrzeżenie Hume'a, że z faktów o tym, co jest, nie da się logicznie wyprowadzić tego, co powinno być, chyba że doda się przesłankę o wartościach.",
+    "analogy": "Samo „palenie powoduje raka” nie daje jeszcze „nie powinieneś palić”; potrzeba też „powinieneś unikać szkody”."
+  },
+  "natural-law": {
+    "term": "Prawo naturalne",
+    "def": "Pogląd, że w naturę człowieka wpisane jest prawo moralne poznawalne rozumem, np. że życie, wiedza i przyjaźń to dobra, do których warto dążyć. Klasyczna wersja: Tomasz z Akwinu.",
+    "trap": "To nie „prawa przyrody” z fizyki. Prawo naturalne to norma moralna oparta na ludzkiej naturze."
+  },
+  "hedonism": {
+    "term": "Hedonizm",
+    "def": "Pogląd, że przyjemność jest jedyną rzeczą dobrą samą w sobie, a ból jedyną złą samą w sobie, więc dobre życie to życie przyjemne.",
+    "trap": "Potocznie „hedonista” to imprezowicz. Epikur, najsłynniejszy starożytny hedonista, zalecał ograniczanie pragnień i proste przyjemności."
+  },
+  "desire-satisfaction": {
+    "term": "Teoria zaspokojenia pragnień",
+    "def": "Pogląd, że twoje życie układa się dobrze w takim stopniu, w jakim dostajesz to, czego chcesz, albo to, czego chciałbyś, gdybyś był w pełni poinformowany."
+  },
+  "objective-list-theory": {
+    "term": "Teoria obiektywnej listy",
+    "def": "Pogląd, że niektóre rzeczy są dla ciebie dobre bez względu na to, czy ich chcesz i czy sprawiają ci przyjemność, np. wiedza, przyjaźń, osiągnięcia i zdrowie."
+  },
+  "theism": {
+    "term": "Teizm",
+    "def": "Wiara w osobowego Boga, który stworzył świat, zna go, troszczy się o niego i może w nim działać, jak w judaizmie, chrześcijaństwie i islamie."
+  },
+  "deism": {
+    "term": "Deizm",
+    "def": "Wiara w Boga, który stworzył świat i jego prawa, ale w niego nie ingeruje: bez cudów i bez objawienia. Popularna w XVIII-wiecznym oświeceniu.",
+    "analogy": "Zegarmistrz, który buduje i nakręca zegarek, a potem pozwala mu chodzić."
+  },
+  "pantheism": {
+    "term": "Panteizm",
+    "def": "Pogląd, że Bóg i wszechświat (albo przyroda) to jedno i to samo, więc Bóg nie jest osobą istniejącą poza światem."
+  },
+  "agnosticism": {
+    "term": "Agnostycyzm",
+    "def": "Pogląd, że nie wiemy albo nie możemy wiedzieć, czy Bóg istnieje, więc nie powinniśmy tego ani twierdzić, ani zaprzeczać."
+  },
+  "atheism": {
+    "term": "Ateizm",
+    "def": "Pogląd, że Bóg nie istnieje (albo że nie ma żadnych bogów). Czasem w luźniejszym znaczeniu: po prostu brak wiary w Boga."
+  },
+  "natural-theology": {
+    "term": "Teologia naturalna",
+    "def": "Próba wykazania, że Bóg istnieje, i ustalenia, jaki jest, za pomocą rozumu i świadectw dostępnych dla każdego, bez opierania się na Piśmie czy objawieniu."
+  },
+  "argument-from-design": {
+    "term": "Argument z projektu (teleologiczny)",
+    "def": "Argument, że porządek i pozorna celowość w przyrodzie, od oczu po prawa fizyki, najlepiej tłumaczy istnienie inteligentnego projektanta."
+  },
+  "ontological-argument": {
+    "term": "Argument ontologiczny",
+    "def": "Argument za istnieniem Boga z samej idei Boga: byt, od którego nic większego nie można pomyśleć, musi istnieć w rzeczywistości, a nie tylko w myśli."
+  },
+  "five-ways": {
+    "term": "Pięć dróg",
+    "def": "Pięć krótkich argumentów Tomasza z Akwinu za istnieniem Boga: z ruchu, z przyczyn, z przygodności, ze stopni doskonałości i z celowego porządku przyrody."
+  },
+  "unmoved-mover": {
+    "term": "Nieruchomy poruszyciel",
+    "def": "U Arystotelesa ostateczna przyczyna wszelkiego ruchu: wieczny, niezmienny byt, który porusza niebiosa nie przez popychanie, lecz jako przedmiot miłości i myśli."
+  },
+  "problem-of-evil": {
+    "term": "Problem zła",
+    "def": "Jeśli Bóg jest wszechmocny, wszechwiedzący i całkowicie dobry, dlaczego istnieją zło i cierpienie? To najczęściej omawiany argument przeciw istnieniu Boga."
+  },
+  "theodicy": {
+    "term": "Teodycea",
+    "def": "Próba usprawiedliwienia Boga wobec zła: wyjaśnienia, dlaczego dobry Bóg dopuszcza cierpienie. Słowo ukuł Leibniz (1710)."
+  },
+  "best-of-all-possible-worlds": {
+    "term": "Najlepszy z możliwych światów",
+    "def": "Teza Leibniza, że doskonały Bóg musiał stworzyć najlepszy możliwy świat, więc nawet zło w nim jest częścią najlepszej całości.",
+    "trap": "Od czasu satyry Woltera „Kandyd” zwrot ten służy do wyśmiewania naiwnego optymizmu („wszystko dzieje się ku najlepszemu”). Teza Leibniza to staranny argument, a nie pogoda ducha."
+  },
+  "fideism": {
+    "term": "Fideizm",
+    "def": "Pogląd, że przekonania religijne opierają się na wierze, a nie na rozumie, i mogą słusznie wykraczać poza to, czego rozum potrafi dowieść, a nawet mu przeczyć."
+  },
+  "evidentialism": {
+    "term": "Ewidencjalizm",
+    "def": "Pogląd, że przekonanie jest uzasadnione tylko wtedy, gdy wspierają je wystarczające dowody; w odniesieniu do religii: wierz w Boga tylko wtedy, gdy dowody to wykazują."
+  },
+  "pascals-wager": {
+    "term": "Zakład Pascala",
+    "def": "Argument Pascala, że racjonalnie jest postawić na Boga: jeśli Bóg istnieje, zyskujesz nieskończenie wiele, a jeśli nie, tracisz niewiele."
+  },
+  "leap-of-faith": {
+    "term": "Skok wiary",
+    "def": "Idea Kierkegaarda, że wiara to namiętne, osobiste zaangażowanie wykraczające poza to, czego może dowieść rozum, a nie wniosek z argumentu."
+  },
+  "will-to-believe": {
+    "term": "Wola wiary",
+    "def": "Argument Williama Jamesa (1896), że gdy dowody nie mogą rozstrzygnąć wyboru żywego, doniosłego i nieuniknionego, takiego jak wiara religijna, wolno nam pozwolić, by zdecydowały nasze uczucia."
+  },
+  "retributivism": {
+    "term": "Retrybutywizm",
+    "def": "Pogląd, że kara jest uzasadniona, ponieważ sprawcy na nią zasługują, proporcjonalnie do wyrządzonego zła, a nie ze względu na jej dobre skutki.",
+    "trap": "To nie zemsta: retrybutywiści podkreślają, że kara musi być proporcjonalna, wymierzona przez sprawiedliwą władzę i nigdy większa, niż na to zasłużono."
+  },
+  "deterrence": {
+    "term": "Odstraszanie",
+    "def": "Uzasadnianie kary jej przyszłymi skutkami: zniechęca ona sprawcę i innych do popełniania przestępstw."
+  },
+  "rehabilitation": {
+    "term": "Resocjalizacja",
+    "def": "Karanie lub leczenie sprawców po to, by ich zmienić, tak aby mogli wrócić do społeczeństwa i więcej nie popełniali przestępstw."
+  },
+  "paternalism": {
+    "term": "Paternalizm",
+    "def": "Ograniczanie czyjejś wolności dla jego własnego dobra, wbrew jego woli. Paternalizm miękki wkracza tylko wtedy, gdy wybór nie jest w pełni świadomy lub dobrowolny.",
+    "analogy": "Miękki: zatrzymanie kogoś, kto wchodzi na most, nie wiedząc, że jest uszkodzony."
+  },
+  "perfectionism": {
+    "term": "Perfekcjonizm (polityczny)",
+    "def": "Pogląd, że państwo może aktywnie wspierać dobre sposoby życia i cnotę, a nie tylko chronić prawa i zachowywać neutralność.",
+    "trap": "Potocznie „perfekcjonizm” to cecha osobowości: wymaganie od siebie bezbłędności. Pogląd filozoficzny dotyczy tego, co rządy mogą wspierać."
+  },
+  "harm-principle": {
+    "term": "Zasada szkody",
+    "def": "Reguła Milla: jedynym dobrym powodem, by użyć władzy wobec kogoś wbrew jego woli, jest zapobieganie szkodzie innych, a nigdy samo chronienie go przed nim samym."
+  },
+  "libertarianism-politics": {
+    "term": "Libertarianizm (polityczny)",
+    "def": "Pogląd polityczny, że ludzie są właścicielami samych siebie i mogą swobodnie korzystać ze swojej własności i zawierać umowy, więc państwo powinno być minimalne lub bardzo ograniczone.",
+    "trap": "Ma tę samą nazwę co pogląd na wolną wolę (`libertarianism-free-will`), ale nie ma z nim związku. W polityce USA tak nazywa się też partia i ruch."
+  },
+  "entitlement-theory": {
+    "term": "Teoria uprawnień",
+    "def": "Teoria sprawiedliwości Nozicka: cokolwiek ludzie ostatecznie posiadają, jest sprawiedliwe, jeśli pochodzi z uczciwego nabycia i dobrowolnych przekazań, bez względu na ogólny rozkład.",
+    "analogy": "Kibice płacą po trochę, by oglądać grę gwiazdora; zdaniem Nozicka zebrana w ten sposób fortuna jest sprawiedliwa."
+  },
+  "difference-principle": {
+    "term": "Zasada różnicy (dyferencji)",
+    "def": "Reguła Rawlsa, że nierówności społeczne i ekonomiczne są sprawiedliwe tylko wtedy, gdy działają na korzyść najmniej uprzywilejowanych członków społeczeństwa."
+  },
+  "original-position": {
+    "term": "Sytuacja pierwotna",
+    "def": "Wyobrażone przez Rawlsa zgromadzenie, na którym ludzie wybierają podstawowe zasady sprawiedliwości społecznej zza zasłony niewiedzy."
+  },
+  "veil-of-ignorance": {
+    "term": "Zasłona niewiedzy",
+    "def": "Narzędzie Rawlsa do myślenia o sprawiedliwości: wybierz reguły społeczne, nie wiedząc, kim będziesz: bogaty czy biedny, uzdolniony czy nie, jakiej płci, rasy czy religii.",
+    "analogy": "Jedno dziecko kroi ciasto, a drugie pierwsze wybiera kawałek: wychodzą sprawiedliwe porcje."
+  },
+  "egalitarianism": {
+    "term": "Egalitaryzm",
+    "def": "Pogląd, że ludzi należy traktować jak równych, co często oznacza, że dochody, majątek lub szanse powinny być dzielone bardziej równo."
+  },
+  "socialism": {
+    "term": "Socjalizm",
+    "def": "Poglądy polityczne i gospodarcze opowiadające się za wspólną, społeczną własnością lub kontrolą środków produkcji, w dążeniu do równości i zaspokojenia potrzeb wszystkich."
+  },
+  "desert": {
+    "term": "Zasługa (i merytokracja)",
+    "def": "Zasługa: otrzymywanie tego, na co się zasłużyło, ze względu na to, co się zrobiło albo jakim się jest. Merytokracja przyznaje nagrody i stanowiska według zasług.",
+    "trap": "Angielskie „just deserts” (to, na co ktoś zasłużył) pisze się jak „desert” (pustynia), a nie jak „dessert” (deser)."
+  },
+  "social-contract": {
+    "term": "Umowa społeczna",
+    "def": "Idea, że władza polityczna, a nawet sama moralność, opiera się na porozumieniu, rzeczywistym lub wyobrażonym, między wolnymi i równymi ludźmi."
+  },
+  "state-of-nature": {
+    "term": "Stan natury",
+    "def": "Życie bez jakiejkolwiek władzy. Hobbes sądził, że byłaby to wojna wszystkich przeciw wszystkim, a życie byłoby „okropne, zwierzęce i krótkie”; Locke i Rousseau byli większymi optymistami."
+  },
+  "general-will": {
+    "term": "Wola powszechna",
+    "def": "Pojęcie, którym Rousseau nazywa to, czego lud jako jedno ciało chce dla dobra wspólnego, w odróżnieniu od sumy prywatnych interesów wszystkich."
+  },
+  "anarchism": {
+    "term": "Anarchizm",
+    "def": "Pogląd, że państwo jest nieprawomocne albo niepotrzebne. Anarchizm filozoficzny: nikt nie ma ogólnego obowiązku posłuszeństwa państwu, choć nie trzeba go znosić.",
+    "trap": "Potocznie „anarchia” oznacza chaos i przemoc. Większość myślicieli anarchistycznych opowiada się za pokojową, dobrowolną współpracą zamiast rządu."
+  },
+  "virtu": {
+    "term": "Virtù",
+    "def": "Słowo Machiavellego na umiejętności, energię i śmiałość przywódcy, który ujarzmia fortunę i utrzymuje władzę, co może wymagać działania wbrew zwykłej moralności.",
+    "trap": "To nie „cnota” w sensie moralnym. A potoczne „makiaweliczny” znaczy przebiegły i intrygancki, co spłaszcza bardziej złożonego myśliciela."
+  },
+  "philosopher-king": {
+    "term": "Król-filozof",
+    "def": "Idealny władca Platona z „Państwa”: ktoś, kto kocha mądrość i zna Dobro, a więc nadaje się do rządzenia."
+  },
+  "invisible-hand": {
+    "term": "Niewidzialna ręka",
+    "def": "Metafora Adama Smitha: ludzie, którzy dbają o własny zysk, mogą bezwiednie przyczyniać się do dobra całego społeczeństwa."
+  },
+  "historical-materialism": {
+    "term": "Materializm historyczny",
+    "def": "Teoria historii Marksa: sposób, w jaki społeczeństwo wytwarza dobra materialne, kształtuje jego prawo, politykę i idee, a społeczeństwa zmieniają się wraz z rozwojem produkcji."
+  },
+  "class-struggle": {
+    "term": "Walka klas",
+    "def": "Teza Marksa, że historię napędza konflikt klas o przeciwstawnych interesach ekonomicznych, np. panów i chłopów pańszczyźnianych albo kapitalistów i robotników."
+  },
+  "alienation": {
+    "term": "Alienacja",
+    "def": "U młodego Marksa wyobcowanie robotników w kapitalizmie: od tego, co wytwarzają, od własnej pracy, od innych ludzi i od własnej ludzkiej natury.",
+    "trap": "Potocznie „wyalienowany” znaczy samotny albo wykluczony. Alienacja u Marksa to stan wynikający ze struktury społecznej, w którym robotnicy mogą tkwić, nawet tego nie odczuwając."
+  },
+  "existentialism": {
+    "term": "Egzystencjalizm",
+    "def": "Nurt XX wieku, mający korzenie w XIX wieku, według którego najpierw istniejemy, a potem musimy stworzyć samych siebie przez wolne wybory, mierząc się z lękiem i pełną odpowiedzialnością.",
+    "trap": "Potoczny „kryzys egzystencjalny” albo „zagrożenie egzystencjalne” to kryzys sensu życia albo zagrożenie dla przetrwania. Egzystencjalizm to konkretna filozofia wolności i wyboru."
+  },
+  "existence-precedes-essence": {
+    "term": "Egzystencja poprzedza esencję",
+    "def": "Hasło Sartre'a: człowiek nie ma z góry danej natury ani celu; najpierw istniejemy, a potem określamy siebie przez to, co wybieramy i robimy.",
+    "analogy": "Nóż do papieru najpierw się projektuje, a dopiero potem wykonuje. Sartre twierdzi, że nas nikt nie zaprojektował."
+  },
+  "bad-faith": {
+    "term": "Zła wiara",
+    "def": "Termin Sartre'a na okłamywanie samego siebie, by uciec od własnej wolności: wmawianie sobie „nie miałem wyboru” albo że jest się na zawsze określonym przez swoją rolę.",
+    "analogy": "Kelner z kawiarni u Sartre'a odgrywa „bycie kelnerem”, jakby nie był nikim więcej.",
+    "trap": "W prawie i biznesie „zła wiara” oznacza nieuczciwe zamiary wobec innych. Zła wiara u Sartre'a to oszukiwanie samego siebie co do własnej wolności."
+  },
+  "the-other": {
+    "term": "Inny",
+    "def": "Inna świadomość, która mnie widzi i ocenia. Beauvoir twierdziła, że społeczeństwo uczyniło kobietę „Inną”: określaną wyłącznie w odniesieniu do mężczyzny."
+  },
+  "absurdism": {
+    "term": "Absurdyzm (absurd)",
+    "def": "Pogląd Camusa, że życie jest absurdalne, bo pragniemy sensu, a wszechświat go nie daje; uczciwą odpowiedzią jest żyć pełnią życia, w buncie, bez fałszywej nadziei.",
+    "trap": "Potocznie „absurdalny” znaczy niedorzeczny. U Camusa absurd to relacja: my domagamy się sensu, a świat milczy."
+  },
+  "amor-fati": {
+    "term": "Amor fati",
+    "def": "Łac. „miłość losu”: ideał Nietzschego, by nie chcieć, żeby cokolwiek było inaczej, i przyjmować wszystko, co się dzieje, łącznie z cierpieniem."
+  },
+  "eternal-recurrence": {
+    "term": "Wieczny powrót",
+    "def": "Myśl Nietzschego: wyobraź sobie, że przeżywasz dokładnie to samo życie raz po raz, bez końca. Przeklinałbyś to czy przyjął z radością? To przede wszystkim sprawdzian, jak w pełni afirmujesz życie."
+  },
+  "will-to-power": {
+    "term": "Wola mocy",
+    "def": "Idea Nietzschego, że istoty żywe dążą przede wszystkim do wzrostu, pokonywania przeszkód i wyrażania swojej siły, a nie tylko do przetrwania czy przyjemności.",
+    "trap": "Często błędnie odczytywana jako żądza panowania nad innymi i nadużywana przez nazistów. U Nietzschego obejmuje też panowanie nad sobą i twórczość."
+  },
+  "ubermensch": {
+    "term": "Nadczłowiek (Übermensch)",
+    "def": "Ideał Nietzschego z „Tako rzecze Zaratustra” (po angielsku często „Superman”): idealny człowiek, który tworzy nowe wartości po „śmierci Boga”.",
+    "trap": "To nie bohater komiksów ani rasistowska „rasa panów”. Naziści wypaczyli myśl Nietzschego, który pogardzał antysemityzmem i niemieckim nacjonalizmem."
+  },
+  "death-of-god": {
+    "term": "Śmierć Boga",
+    "def": "Teza Nietzschego (1882), że wiara w chrześcijańskiego Boga upadła we współczesnej kulturze, a nasze wartości straciły swój dawny fundament.",
+    "trap": "To nie twierdzenie, że jakiś bóg dosłownie umarł; to opis zjawiska kulturowego."
+  },
+  "master-slave-morality": {
+    "term": "Moralność panów i niewolników",
+    "def": "Przeciwstawienie Nietzschego: możni nazywali własną siłę „dobrą”; uciskani, z urazy, uznali silnych za „złych”, a pokorę wychwalali jako dobro."
+  },
+  "ressentiment": {
+    "term": "Resentyment (ressentiment)",
+    "def": "Fr. „uraza”: u Nietzschego skrywana wrogość bezsilnych, która prowadzi ich do wymyślania wartości potępiających silnych."
+  },
+  "pessimism": {
+    "term": "Pesymizm (filozoficzny)",
+    "def": "Pogląd Schopenhauera, że życie napędza ślepe, niekończące się dążenie, więc cierpienie przeważa nad szczęściem i lepiej byłoby nie istnieć.",
+    "trap": "To nie tylko ponury nastrój, ale uargumentowana teza o wartości istnienia."
+  },
+  "will-schopenhauer": {
+    "term": "Wola (Schopenhauer)",
+    "def": "Nazwa, jaką Schopenhauer nadał ślepemu, niespokojnemu dążeniu, które według niego jest wewnętrzną naturą wszystkiego, ukrytą za światem takim, jakim się jawi."
+  },
+  "forms": {
+    "term": "Idee, czyli formy (Platon)",
+    "def": "Doskonałe, niezmienne wzorce Platona, takie jak samo Piękno czy sama Sprawiedliwość, które zwykłe rzeczy niedoskonale naśladują. Poznaje się je rozumem, a nie zmysłami.",
+    "analogy": "Każdy narysowany okrąg jest trochę krzywy; doskonały okrąg, który opisuje geometria, to właśnie idea."
+  },
+  "the-cave": {
+    "term": "Jaskinia Platona",
+    "def": "Alegoria Platona: więźniowie, którzy przez całe życie widzieli tylko cienie na ścianie, biorą je za rzeczywistość; filozofia to bolesna wspinaczka ku światłu dnia."
+  },
+  "nous": {
+    "term": "Nous",
+    "def": "Gr. „umysł” lub „intelekt”: zdolność, która bezpośrednio ujmuje pierwsze zasady. U Anaksagorasa kosmiczny Umysł, który porządkuje świat."
+  },
+  "logos": {
+    "term": "Logos",
+    "def": "Gr. „słowo, rozum, wyjaśnienie”: u Heraklita rozumny porządek kosmosu, u stoików boski rozum przenikający całą przyrodę.",
+    "trap": "Nie ma związku z logo firm. W chrześcijaństwie (Ewangelia Jana) Logos to „Słowo”."
+  },
+  "ataraxia": {
+    "term": "Ataraksja",
+    "def": "Gr. „niezmącenie”: spokój ducha, wolny od niepokoju. Dla epikurejczyków i sceptyków pirrońskich to cel życia."
+  },
+  "apatheia": {
+    "term": "Apatheia",
+    "def": "Stoicka wolność od niszczących namiętności, takich jak strach, wściekłość i pożądliwość, osiągana dzięki trafnym sądom; to nie brak wszelkich uczuć.",
+    "trap": "To nie „apatia” (obojętność). Stoicy zachowywali „dobre uczucia”, takie jak radość i życzliwość; chcieli usunąć tylko te uczucia, które biorą się z fałszywych sądów."
+  },
+  "dichotomy-of-control": {
+    "term": "Dychotomia kontroli",
+    "def": "Punkt wyjścia Epikteta: niektóre rzeczy zależą od nas (nasze sądy i wybory), inne nie (ciało, majątek, reputacja); troszcz się tylko o te pierwsze."
+  },
+  "cynicism": {
+    "term": "Cynizm (starożytny)",
+    "def": "Grecka szkoła, którą rozsławił Diogenes, głosząca, że szczęście daje sama cnota; jej zwolennicy żyli prosto, „zgodnie z naturą”, i wyśmiewali społeczne konwenanse.",
+    "trap": "Współczesny „cynik” to ktoś, kto nie wierzy w szczere intencje innych i lekceważy zasady. Starożytni cynicy (gr. kynikos, „psi”) byli na swój sposób idealistami, którzy bezwstydnie, na oczach wszystkich, żyli zgodnie ze swoimi wartościami."
+  },
+  "stoicism": {
+    "term": "Stoicyzm",
+    "def": "Grecka i rzymska szkoła: cnota jest jedynym prawdziwym dobrem, więc żyj według rozumu, w zgodzie z naturą, i spokojnie przyjmuj to, na co nie masz wpływu.",
+    "trap": "Potocznie „stoicki spokój” oznacza zachowanie zimnej krwi i ukrywanie emocji. Prawdziwi stoicy starali się korygować fałszywe sądy, a nie tłumić uczucia."
+  },
+  "epicureanism": {
+    "term": "Epikureizm",
+    "def": "Szkoła Epikura: celem jest przyjemność, rozumiana jako wolność od bólu i niepokoju, a osiąga się ją przez proste życie, przyjaźń i wolność od lęku przed śmiercią i bogami.",
+    "trap": "Potocznie „epikurejczyk” to smakosz i miłośnik luksusu. Epikur uczył ograniczania pragnień; jego ideałem było spokojne, skromne życie wśród przyjaciół."
+  },
+  "pyrrhonism": {
+    "term": "Pirronizm",
+    "def": "Starożytny sceptycyzm: przeciwstawiaj sobie argumenty, wstrzymuj się od sądu we wszystkim, a przyjdzie spokój ducha. Nazwa pochodzi od Pirrona; nauki te spisał Sekstus Empiryk."
+  },
+  "flying-man": {
+    "term": "Latający człowiek",
+    "def": "Eksperyment myślowy Awicenny: człowiek stworzony w powietrzu, zawieszony tak, że niczego nie odbiera zmysłami, i tak wiedziałby, że istnieje. Zatem jaźń nie jest ciałem."
+  },
+  "monad": {
+    "term": "Monada",
+    "def": "U Leibniza proste, niepodzielne, niematerialne jednostki rzeczywistości: każda jest podobnym do umysłu ośrodkiem postrzegania, który odzwierciedla cały wszechświat z własnego punktu widzenia."
+  },
+  "pre-established-harmony": {
+    "term": "Harmonia przedustawna",
+    "def": "Pogląd Leibniza, że umysły i ciała nie działają na siebie nawzajem; Bóg od początku tak je urządził, by szły w idealnej zgodzie.",
+    "analogy": "Dwa zegary zbudowane tak dobrze, że zawsze wskazują to samo, choć nie łączy ich żaden przewód."
+  },
+  "primary-secondary-qualities": {
+    "term": "Jakości pierwotne i wtórne",
+    "def": "Rozróżnienie Locke'a: kształt, wielkość i ruch naprawdę są w przedmiotach; barwy, smaki i dźwięki to zdolności przedmiotów do wywoływania w nas wrażeń."
+  },
+  "esse-est-percipi": {
+    "term": "Esse est percipi",
+    "def": "Łacińskie hasło Berkeleya „istnieć to być postrzeganym”: rzeczy fizyczne istnieją tylko jako idee w umysłach, a w istnieniu podtrzymuje je postrzeganie Boga."
+  },
+  "thing-in-itself": {
+    "term": "Rzecz sama w sobie (noumen)",
+    "def": "Termin Kanta na rzeczy takie, jakie są same w sobie, niezależnie od tego, jak nam się jawią. Możemy o nich myśleć, ale nigdy ich nie poznamy.",
+    "analogy": "Gdyby wszyscy nosili kolorowe okulary, których nie da się zdjąć, nikt nie poznałby prawdziwych, niezabarwionych kolorów świata."
+  },
+  "phenomenon": {
+    "term": "Fenomen (Kant)",
+    "def": "U Kanta rzecz taka, jaką się nam jawi, ukształtowana przez nasze formy postrzegania (przestrzeń i czas) i nasze pojęcia. Poznać można tylko fenomeny.",
+    "trap": "Potocznie „fenomen” to niezwykłe zjawisko albo wyjątkowa osoba („fenomen internetu”). U Kanta to po prostu zjawisko."
+  },
+  "dialectic": {
+    "term": "Dialektyka",
+    "def": "U Hegla sposób, w jaki rozwijają się myśl i historia: wewnętrzne sprzeczności każdego etapu popychają go ku bogatszemu etapowi, który zachowuje to, co było prawdziwe we wcześniejszych.",
+    "trap": "Często streszcza się ją formułą „teza, antyteza, synteza”, ale to formuła podręcznikowa; SEP (Stanford Encyclopedia of Philosophy) zauważa, że sam Hegel odrzucał wtłaczanie rozwoju w mechaniczną triadę. U Sokratesa i Platona „dialektyka” to rozumowanie przez pytania i odpowiedzi."
+  },
+  "geist": {
+    "term": "Duch (Geist)",
+    "def": "Niem. „duch” lub „umysł”: u Hegla wspólne, rozwijające się życie rozumu w ludzkiej kulturze i historii, które stopniowo poznaje samo siebie.",
+    "trap": "Nie chodzi o ducha w sensie zjawy, jak w słowie „poltergeist”. Heglowski Duch jest bliższy „zbiorowemu umysłowi ludzkości”."
+  },
+  "dao": {
+    "term": "Dao (Tao)",
+    "def": "Chiń. „droga”: dla konfucjanistów właściwy sposób życia i rządzenia, dla taoistów bezimienne źródło i naturalny bieg wszystkich rzeczy."
+  },
+  "wu-wei": {
+    "term": "Wu wei",
+    "def": "Taoistyczne „niedziałanie”, czyli działanie bez wysiłku: spontaniczne i zgodne z Dao, bez forsowania czegokolwiek. To nie lenistwo.",
+    "analogy": "Kucharz Ding z opowieści Zhuangzi, którego nóż przesuwa się między stawami wołu, nigdy nie trafiając w kość."
+  },
+  "de": {
+    "term": "De",
+    "def": "Chiń. „cnota” lub „moc”: wewnętrzna siła człowieka albo rzeczy. W „Daodejing” moc, która płynie z podążania za Dao."
+  },
+  "ren": {
+    "term": "Ren",
+    "def": "Konfucjańskie „człowieczeństwo” lub „życzliwość”: pełnia cnoty, czyli troska o innych, zakorzeniona w miłości rodzinnej i wyrażana przez rytuał."
+  },
+  "li": {
+    "term": "Li (rytuał)",
+    "def": "Konfucjańska „rytualna stosowność”: zwyczaje, maniery i obrzędy, od pogrzebów po powitania, które kształtują i wyrażają szacunek między ludźmi.",
+    "trap": "Zapis „li” oznacza też inne chińskie słowa, np. li „zasada” w późniejszym neokonfucjanizmie, zapisywane innym znakiem."
+  },
+  "junzi": {
+    "term": "Junzi",
+    "def": "Konfucjański „człowiek wzorowy” (pierwotnie „syn władcy”): ktoś szlachetny z charakteru, a nie z urodzenia, kto doskonali cnotę i prowadzi innych własnym przykładem."
+  },
+  "filial-piety": {
+    "term": "Nabożność synowska (xiao)",
+    "def": "Konfucjańska cnota szacunku, troski i lojalności wobec rodziców i przodków, uważana za korzeń człowieczeństwa."
+  },
+  "graded-care": {
+    "term": "Stopniowana troska (graded care)",
+    "def": "Konfucjański pogląd, że troska słusznie zaczyna się od rodziny i rozchodzi na innych, coraz słabsza, zamiast być jednakowa dla wszystkich.",
+    "analogy": "Kręgi na wodzie po wrzuceniu kamienia: najsilniejsze blisko środka, coraz słabsze dalej."
+  },
+  "jian-ai": {
+    "term": "Jian ai (bezstronna troska)",
+    "def": "Ideał, który głosił Mozi: bezstronna, obejmująca wszystkich troska; traktuj rodziny i państwa innych tak jak własne. Często tłumaczone jako „miłość powszechna”."
+  },
+  "karma": {
+    "term": "Karma",
+    "def": "W tradycjach indyjskich zasada, że zamierzone czyny przynoszą działającemu odpowiednie skutki, w tym życiu albo w przyszłych wcieleniach.",
+    "trap": "Potocznie „karma” to natychmiastowa kosmiczna odpłata („karma wraca”). W buddyzmie i hinduizmie to prawo moralnej przyczyny i skutku, które kształtuje kolejne odrodzenia."
+  },
+  "samsara": {
+    "term": "Samsara",
+    "def": "W myśli indyjskiej cykl narodzin, śmierci i odrodzeń, podtrzymywany przez karmę, pragnienie i niewiedzę; wyzwolenie oznacza wyrwanie się z niego."
+  },
+  "nirvana": {
+    "term": "Nirwana",
+    "def": "W buddyzmie „zdmuchnięcie” pragnienia, nienawiści i złudzenia, które kończy cierpienie i uwalnia od odrodzeń.",
+    "trap": "Potocznie „nirwana” to błogość albo raj (albo zespół). Słowo to oznacza wygaśnięcie, jak gasnący płomień."
+  },
+  "dukkha": {
+    "term": "Dukkha",
+    "def": "W języku pali „cierpienie” albo „niezadowolenie”: pierwsza szlachetna prawda mówi, że życie, jakie zwykle wiedziemy, naznaczone jest stresem, stratą i niezadowoleniem."
+  },
+  "four-noble-truths": {
+    "term": "Cztery szlachetne prawdy",
+    "def": "Sedno nauki Buddy: życie wiąże się z cierpieniem; cierpienie bierze się z pragnienia; może ono ustać; drogą do jego ustania jest Szlachetna Ośmioraka Ścieżka.",
+    "analogy": "Metoda lekarza: objaw, przyczyna, istnieje lekarstwo, leczenie."
+  },
+  "anatta": {
+    "term": "Anatta (nie-ja)",
+    "def": "Buddyjska nauka, że nie istnieje trwałe, niezmienne ja; człowiek to zmieniający się strumień procesów cielesnych i umysłowych.",
+    "analogy": "Rzeka zachowuje swoją nazwę, choć żadna kropla wody w niej nie zostaje."
+  },
+  "dependent-origination": {
+    "term": "Współzależne powstawanie",
+    "def": "Buddyjska nauka, że wszystko powstaje w zależności od warunków i nic nie istnieje samo z siebie: gdy jest to, jest i tamto; gdy to ustaje, ustaje i tamto."
+  },
+  "middle-way": {
+    "term": "Droga środka",
+    "def": "Ścieżka Buddy między skrajnościami: między pobłażaniem sobie a surowym umartwianiem się oraz między wiarą w wieczne ja a wiarą w unicestwienie po śmierci."
+  },
+  "brahman": {
+    "term": "Brahman",
+    "def": "W Upaniszadach i wedancie ostateczna rzeczywistość: jedna, niezmienna podstawa wszystkiego. Dla Śankary czysta świadomość bez części i bez cech.",
+    "trap": "To nie bramini (kapłańska warna) ani bóg Brahma."
+  },
+  "atman": {
+    "term": "Atman",
+    "def": "Prawdziwe ja w myśli hinduskiej. Według szkoły adwajta wedanta atman jest tożsamy z Brahmanem: „ty jesteś tym” (tat tvam asi)."
+  },
+  "maya": {
+    "term": "Maja",
+    "def": "W szkole adwajta wedanta moc pozoru, dzięki której jeden Brahman wydaje się światem wielu odrębnych rzeczy i jaźni.",
+    "analogy": "W półmroku sznur bierze się za węża (klasyczny przykład z tradycji adwajty).",
+    "trap": "Zwykle tłumaczona jako „złudzenie”, ale dla Śankary świat nie jest po prostu fałszywy: jest realny na potrzeby codziennego życia, tylko nie ostatecznie."
+  },
+  "moksha": {
+    "term": "Moksza",
+    "def": "Wyzwolenie z cyklu odrodzeń. Według szkoły adwajta wedanta przychodzi ono wraz z uświadomieniem sobie, że własne ja (atman) jest Brahmanem."
+  }
+}

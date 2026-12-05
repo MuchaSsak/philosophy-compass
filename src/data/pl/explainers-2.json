@@ -1,0 +1,597 @@
+{
+ "trolley": {
+  "explain": "Te dwie zagadki pytają, czy ma znaczenie, JAK doprowadzasz do lepszego wyniku. W obu przypadkach ginie jedna osoba zamiast pięciu, a jednak większość ludzi uważa, że pociągnięcie dźwigni jest dopuszczalne, a zepchnięcie mężczyzny już nie. Filozofowie szukają zasady, która stoi za tą różnicą, albo próbują pokazać, że to tylko skrzywienie naszych osądów.",
+  "options": {
+   "both": {
+    "term": "odpowiedź konsekwencjalistyczna (utylitarystyczna)",
+    "detail": "Uratowanie pięciu osób kosztem jednej jest słuszne w obu przypadkach; sposób nie ma znaczenia moralnego.",
+    "for": "Skutki są identyczne, więc odmienne traktowanie obu przypadków wydaje się wynikać z odruchowej niechęci, a nie z zasady.",
+    "against": "Traktuje tęgiego mężczyznę jak zwykły przedmiot do wykorzystania i pomija jego prawa; większość ludzi uważa to za głęboko złe.",
+    "who": "konsekwentni utylitaryści czynów; Joshua Greene (*Moral Tribes*, 2013) twierdzi, że opór przed zepchnięciem to emocjonalne skrzywienie osądu. W 2020 r. 22,0% zepchnęłoby mężczyznę."
+   },
+   "lever": {
+    "term": "zasada podwójnego skutku / zakaz traktowania człowieka jako środka",
+    "detail": "Wolno odwrócić zagrożenie tak, że jedna osoba zginie jako skutek uboczny; nie wolno użyć czyjegoś ciała jako środka.",
+    "for": "Wyjaśnia powszechną intuicję: przy zwrotnicy śmierć jednej osoby jest przewidzianym skutkiem ubocznym, a przy zepchnięciu jest częścią planu.",
+    "against": "W wariancie Thomson z pętlą tor zawraca, więc to ciało tej jednej osoby zatrzymuje wagonik, a mimo to wielu ludziom przestawienie zwrotnicy nadal wydaje się dopuszczalne.",
+    "who": "Tomasz z Akwinu (źródło zasady podwójnego skutku, *Suma teologiczna* II-II, q. 64, a. 7), Kant (zakaz traktowania człowieka jako środka), Philippa Foot, Frances Kamm; w 2020 r. 63,4% przestawiłoby zwrotnicę, a 56,0% nie zepchnęłoby mężczyzny."
+   },
+   "neither": {
+    "term": "rozróżnienie między czynieniem a dopuszczaniem (nieingerencja)",
+    "detail": "Zabicie jest gorsze niż pozwolenie umrzeć; nie wolno mi sprawić, że umrze ktoś, kto inaczej by przeżył.",
+    "for": "Skręcając wagonik, stajesz się zabójcą kogoś, komu nic nie groziło, a śmierć pięciu osób nie byłaby twoim dziełem.",
+    "against": "Bierne przyglądanie się śmierci pięciu osób, gdy można je uratować mniejszym kosztem, wydaje się raczej bezduszne niż niewinne.",
+    "who": "Judith Jarvis Thomson w późniejszych pracach („Turning the Trolley”, *Philosophy & Public Affairs* 36, 2008, uznała, że przypadkowemu świadkowi nie wolno przestawić zwrotnicy); niektórzy rygorystyczni deontolodzy; w 2020 r. 13,3% odpowiedziało, że nie należy przestawiać zwrotnicy."
+   }
+  },
+  "experiments": [
+   "Pierwotny dylemat wagonika: Philippa Foot, „The Problem of Abortion and the Doctrine of the Double Effect”, *Oxford Review* 5 (1967). Motorniczy rozpędzonego tramwaju może jedynie skręcić z jednego wąskiego toru na drugi; na jednym torze pracuje pięciu mężczyzn, na drugim jeden, a każdy, kto będzie na torze, na który wjedzie tramwaj, zginie. (U Foot to motorniczy wybiera, kogo zabić, a nie przypadkowy świadek.)",
+   "Świadek przy zwrotnicy i kładka: Judith Jarvis Thomson ukuła angielską nazwę „trolley problem” („Killing, Letting Die, and the Trolley Problem”, *The Monist* 59, 1976), a w artykule „The Trolley Problem” (*Yale Law Journal* 94, 1985) opisała świadka, który może przestawić zwrotnicę, oraz mężczyznę na kładce, którego ciało zatrzymałoby wagonik, gdyby go zepchnąć; w tym samym artykule pojawia się wariant z pętlą. (SEP, hasło „Doctrine of Double Effect”: „przykłady z Thomson, 1985, oparte na przykładach z Foot 1967”.)"
+  ]
+ },
+ "circle": {
+  "explain": "Jeśli możesz uratować własną siostrę albo dwoje obcych ludzi, czy musisz liczyć wszystkich jednakowo? To pytanie dotyczy tego, czy moralność jest bezstronna i traktuje każdego tak samo, czy też szczególne więzi rodzą szczególne obowiązki. Spierano się o to już w starożytnych Chinach (moiści przeciw konfucjanistom), a spór wciąż ma znaczenie dla dobroczynności, patriotyzmu i życia rodzinnego.",
+  "options": {
+   "equal": {
+    "term": "impartializm (powszechna troska u Mozi; bezstronność utylitarystyczna)",
+    "detail": "Dobro każdego liczy się tak samo; to, że ktoś jest moim krewnym, nie sprawia, że jego cierpienie ma większe znaczenie.",
+    "analogy": "Jak u uczciwego sędziego: to, czyja to sprawa, nie powinno zmieniać wyroku.",
+    "for": "Z „punktu widzenia wszechświata” (Henry Sidgwick) ból mojej rodziny nie jest ważniejszy niż ból kogokolwiek innego.",
+    "against": "Mężczyzna, który przystaje, by rozważyć, czy ratować żonę, czy obcą osobę, ma „o jedną myśl za dużo” (Bernard Williams, 1976).",
+    "who": "Mozi, William Godwin, Henry Sidgwick, Peter Singer, ruch efektywnego altruizmu."
+   },
+   "graded": {
+    "term": "troska stopniowana / stronniczość moralna (konfucjańska „miłość ze zróżnicowaniem”)",
+    "detail": "Najwięcej jesteśmy winni rodzinie i przyjaciołom, potem wspólnocie, a potem wszystkim innym; troska powinna rozchodzić się kręgami na zewnątrz.",
+    "analogy": "Jak kręgi na wodzie po wrzuceniu kamienia: najsilniejsze przy środku, sięgają daleko, ale coraz słabiej.",
+    "for": "Miłość i lojalność wobec konkretnych ludzi są częścią dobrego ludzkiego życia, a nie uprzedzeniem, które trzeba korygować.",
+    "against": "Faworyzowanie „swoich” może przerodzić się w nepotyzm, plemienność i obojętność wobec obcych w rozpaczliwym położeniu.",
+    "who": "Konfucjusz, Mencjusz (który atakował głoszoną przez Mozi troskę „bez rozróżnień”), Arystoteles (o przyjaźni), stoik Hierokles (obraz koncentrycznych kręgów), Bernard Williams, przedstawiciele etyki troski, np. Nel Noddings."
+   },
+   "self": {
+    "term": "egoizm etyczny",
+    "detail": "Każdy powinien dążyć do własnego długofalowego interesu; pomaganie innym jest słuszne, gdy ci służy.",
+    "for": "Każdy z nas ma tylko jedno życie, a poświęcanie go dla innych traktuje nas samych jak zwykłe środki.",
+    "against": "Wydaje się, że dopuszcza okropne czyny wobec innych zawsze wtedy, gdy przyniosą ci korzyść i ujdą ci na sucho.",
+    "who": "Ayn Rand (*Cnota egoizmu*, 1964), Max Stirner; Yang Zhu w nieprzychylnej relacji Mencjusza."
+   }
+  },
+  "experiments": [
+   "Tonące dziecko: Peter Singer, „Famine, Affluence, and Morality”, *Philosophy & Public Affairs* 1 (1972). Idąc obok płytkiego stawu, widzisz tonące małe dziecko; powinieneś wejść do wody, choć ubłocisz ubranie, a Singer dowodzi, że odległość nie ma znaczenia moralnego.",
+   "Fénelon i pokojówka: William Godwin, *An Enquiry Concerning Political Justice* (1793), księga II, rozdz. 2. W pożarze możesz uratować albo arcybiskupa Fénelona, który ma właśnie napisać wielkie dzieło, albo jego pokojówkę (w pierwszym wydaniu: być może twoją własną matkę); Godwin twierdzi, że sprawiedliwość wymaga uratowania Fénelona.",
+   "„O jedną myśl za dużo”: Bernard Williams, „Persons, Character and Morality” (1976; w tomie *Moral Luck*, 1981). Mężczyzna może uratować tylko jedną z dwóch osób w niebezpieczeństwie, a jedną z nich jest jego żona; Williams twierdzi, że szukanie bezstronnego uzasadnienia dla ratowania jej to „o jedną myśl za dużo”."
+  ]
+ },
+ "animals": {
+  "explain": "Większość ludzi je mięso, a zarazem większość uważa, że zwierzęta mogą cierpieć i że zadawanie niepotrzebnego cierpienia jest złe. To pytanie dotyczy tego, czy zabijanie lub wykorzystywanie zwierząt jako pożywienia jest moralnie dopuszczalne. Ponieważ tak wiele zwierząt hoduje się i zabija na żywność, stawka jest wysoka bez względu na to, która odpowiedź jest słuszna.",
+  "options": {
+   "fine": {
+    "term": "dopuszczalność jedzenia zwierząt (wszystkożerność; wyjątkowość człowieka)",
+    "detail": "Ludzie mogą hodować i jeść zwierzęta; zwierzęta liczą się mniej niż ludzie albo nie mają praw, które by tego zakazywały.",
+    "for": "Jedzenie zwierząt jest naturalne, odżywcze i obecne niemal w każdej kulturze, a zwierzęta nie mają rozumu ani zdolności do moralnego działania.",
+    "against": "Jeśli cierpienie ma znaczenie, to niezdolność istoty do rozumowania nie sprawia, że jej ból liczy się mniej („Czy potrafią cierpieć?”).",
+    "who": "Arystoteles (*Polityka* I.8: zwierzęta istnieją dla pożytku ludzi), Tomasz z Akwinu, Kartezjusz, Kant (wobec zwierząt mamy tylko obowiązki pośrednie), Peter Carruthers; w 2020 r. 48,0% wybrało wszystkożerność (obejmuje to też wiele odpowiedzi `suffering`)."
+   },
+   "suffering": {
+    "term": "welfaryzm (humanitarne wykorzystywanie zwierząt)",
+    "detail": "Wykorzystywanie zwierząt jako pożywienia może być dopuszczalne, ale zadawanie im niepotrzebnego cierpienia, jak w przemysłowej hodowli, jest złe.",
+    "for": "Uwzględnia zarówno to, że zwierzęta czują ból, jak i to, że ludzie mają uzasadnione interesy związane z jedzeniem i tradycją.",
+    "against": "Zabicie zdrowego zwierzęcia, które chce żyć dalej, wydaje się mu szkodzić, nawet jeśli jest bezbolesne, więc „humanitarność” może nie rozstrzygać sprawy.",
+    "who": "Jeremy Bentham (zabijanie na pożywienie dopuszczalne, okrucieństwo nie), Roger Scruton, Michael Pollan; podstawa większości przepisów o dobrostanie zwierząt."
+   },
+   "wrong": {
+    "term": "etyczny wegetarianizm / weganizm (prawa zwierząt lub wyzwolenie zwierząt)",
+    "detail": "Życie i interesy zwierząt są zbyt ważne, by zabijać je lub wykorzystywać jako pożywienie, skoro możemy dobrze żyć bez tego.",
+    "for": "Zwierzęta są „podmiotami życia” z własnym dobrostanem, a przyjemność smaku nie może usprawiedliwić odebrania im życia (Tom Regan).",
+    "against": "Krytycy twierdzą, że prawa przysługują podmiotom moralnym, a niektóre formy hodowli dają zwierzętom życie warte przeżycia, którego inaczej by nie miały.",
+    "who": "Pitagoras, Plutarch („O jedzeniu mięsa”), Porfiriusz, Mahawira i tradycja dżinijska, wielu myślicieli hinduistycznych i buddyjskich, Tom Regan (*The Case for Animal Rights*, 1983), Peter Singer (*Wyzwolenie zwierząt*, 1975, ze względu na cierpienie), Christine Korsgaard; w 2020 r. 26,5% za wegetarianizmem i 18,4% za weganizmem."
+   }
+  },
+  "experiments": [
+   "„Czy potrafią cierpieć?”: Jeremy Bentham, *Wprowadzenie do zasad moralności i prawodawstwa* (1789), rozdz. 17, przypis: „Pytanie nie brzmi: czy potrafią rozumować? ani: czy potrafią mówić? lecz: czy potrafią cierpieć?”",
+   "Argument z przypadków marginalnych (Singer, Regan; nazwa pochodzi od Jana Narvesona, 1977): niektórzy ludzie, na przykład noworodki, nie mają rozumu, a jednak wyraźnie liczą się moralnie, więc brak rozumu nie może być tym, co wyklucza zwierzęta."
+  ]
+ },
+ "god": {
+  "explain": "Czy Bóg istnieje, a jeśli tak, to jaki? Odpowiedzi rozciągają się od osobowego Stwórcy, który troszczy się o każdego z nas, przez odległą pierwszą przyczynę albo Boga tożsamego z naturą, aż po przekonanie, że Boga w ogóle nie ma; agnostycyzm wstrzymuje się od sądu. To jedno z najstarszych i najbardziej osobistych pytań filozofii.",
+  "options": {
+   "theism": {
+    "term": "teizm",
+    "detail": "Jeden osobowy Bóg, wszechmocny, wszechwiedzący i dobry, stworzył świat i troszczy się o niego.",
+    "for": "To, że wszechświat istnieje, jest uporządkowany i zawiera świadomość oraz moralność, wydaje się najlepiej wyjaśniać istnienie Boga.",
+    "against": "Problem zła: dlaczego dobry i wszechmocny Bóg miałby dopuszczać tak wiele cierpienia?",
+    "who": "Augustyn, Awicenna, al-Ghazali, Tomasz z Akwinu, Kartezjusz, Leibniz, Pascal, Kierkegaard; dziś Alvin Plantinga, Richard Swinburne; 18,9% w 2020 r."
+   },
+   "distant": {
+    "term": "deizm (i bogowie, którzy nie ingerują)",
+    "detail": "Bóg lub bogowie istnieją, ale nie ingerują w świat: nie ma cudów ani wysłuchanych modlitw; świat działa według własnych praw.",
+    "analogy": "Jak zegarmistrz, który nakręcił zegarek, a potem zostawił go, by chodził sam.",
+    "for": "Przyjmuje pierwszą przyczynę lub projektanta, a zarazem pasuje do świata, który zdaje się działać wyłącznie według praw natury.",
+    "against": "Bóg, który nigdy nie działa, nie robi żadnej wykrywalnej różnicy, więc po co w ogóle w niego wierzyć?",
+    "who": "Arystoteles (nieruchomy poruszyciel, „myśl myśląca samą siebie”, *Metafizyka* Λ), Epikur (szczęśliwi bogowie, których nie obchodzimy), Wolter, Thomas Paine, Thomas Jefferson."
+   },
+   "nature": {
+    "term": "panteizm",
+    "detail": "Bóg nie jest osobą poza światem: Bóg to natura, całość rzeczywistości albo bezosobowa rzeczywistość ostateczna.",
+    "for": "Oddaje poczucie, że wszechświat jako całość jest święty, bez zakładania osobnej, nadprzyrodzonej istoty.",
+    "against": "Jeśli „Bóg” znaczy po prostu „wszystko”, to zdaniem krytyków panteizm jest ateizmem ubranym w pobożne słowa (Schopenhauer: „tylko uprzejma forma ateizmu”).",
+    "who": "Spinoza („Bóg, czyli natura”), stoicy, Einstein („Wierzę w Boga Spinozy”); Śankara (brahman jako jedyna rzeczywistość) i taoistyczne Dao to idee pokrewne, ale nie tożsame."
+   },
+   "agnostic": {
+    "term": "agnostycyzm",
+    "detail": "Dowody nie rozstrzygają sprawy w żadną stronę, więc nie powinniśmy ani twierdzić, ani zaprzeczać, że Bóg istnieje.",
+    "for": "Po obu stronach są poważne argumenty, a pytanie może wykraczać poza to, co ludzki rozum jest w stanie rozstrzygnąć.",
+    "against": "Ateiści odpowiadają, że brak dobrych dowodów wystarcza, by nie wierzyć, jak w przypadku każdego innego nieuzasadnionego twierdzenia (czajniczek Russella).",
+    "who": "Protagoras („o bogach nie mogę wiedzieć, czy istnieją, czy nie”), T. H. Huxley (który ukuł słowo „agnostyk”, 1869), Kant w odniesieniu do rozumu teoretycznego, Bertrand Russell (w ścisłym sensie filozoficznym); 7,2% „agnostycyzm/niezdecydowani” w 2020 r."
+   },
+   "atheism": {
+    "term": "ateizm",
+    "detail": "Boga nie ma; świat najlepiej rozumieć bez żadnej istoty boskiej.",
+    "for": "Naturalne wyjaśnienia wciąż się sprawdzają, a cierpienie, ukrytość Boga i różnorodność religii przemawiają przeciw jego istnieniu.",
+    "against": "Teiści odpowiadają, że wyjaśnianie musi się gdzieś kończyć, a Bóg istniejący z konieczności zamyka ten łańcuch lepiej niż wszechświat jako nagi fakt.",
+    "who": "szkoła Ćarwaka (starożytne Indie), baron d'Holbach, Marks, Nietzsche, Russell (w praktyce), Sartre, Beauvoir, Ayn Rand, Daniel Dennett; 67,0% w 2020 r."
+   }
+  },
+  "experiments": [
+   "Problem zła: dylemat przypisywany Epikurowi przez Laktancjusza (*O gniewie Bożym* 13, ok. 313 n.e.): albo Bóg chce usunąć zło i nie może, albo może i nie chce, albo ani nie chce, ani nie może, albo i chce, i może; Hume formułuje go na nowo w *Dialogach o religii naturalnej* (1779), część X.",
+   "Czajniczek Russella: Bertrand Russell, „Is There a God?” (tekst napisany w 1952 r. dla magazynu *Illustrated*, wówczas nieopublikowany). Gdyby twierdził, że między Ziemią a Marsem krąży wokół Słońca porcelanowy czajniczek, zbyt mały, by dostrzegł go jakikolwiek teleskop, nikt nie mógłby tego obalić, ale żądanie, by w to uwierzyć, byłoby absurdalne."
+  ]
+ },
+ "faith": {
+  "explain": "Nawet jeśli nie możesz mieć pewności, czy Bóg istnieje, jak powinieneś decydować, w co wierzyć? Jedni twierdzą, że staranne argumenty mogą to rozstrzygnąć; inni, że wiara słusznie wykracza poza rozum; jeszcze inni, że przekonania muszą iść za świadectwami; a niektórzy, że to pytanie odciąga uwagę od tego, jak żyć. Chodzi tu o etykę przekonań, a nie tylko o samą odpowiedź.",
+  "options": {
+   "proof": {
+    "term": "teologia naturalna",
+    "detail": "Rozum może wykazać istnienie Boga za pomocą argumentów z istnienia świata, jego porządku i moralności, bez odwoływania się do objawienia.",
+    "for": "Jeśli Bóg stworzył świat, jego istnienie i porządek powinny nosić ślady, które rozum potrafi odczytać.",
+    "against": "Hume i Kant twierdzili, że te argumenty wykraczają poza wszystko, co może ustalić doświadczenie.",
+    "who": "Arystoteles, Awicenna, Tomasz z Akwinu (pięć dróg), Leibniz, William Paley, Richard Swinburne, William Lane Craig."
+   },
+   "faith": {
+    "term": "fideizm; argumenty pragmatyczne (zakład Pascala, wola wiary)",
+    "detail": "Przekonanie o istnieniu Boga słusznie opiera się na wierze, zaufaniu lub zaangażowaniu, które wykraczają poza to, co mogą wykazać argumenty.",
+    "analogy": "Jak zaufanie do przyjaciela, zanim masz dowód: czasem zaufanie musi przyjść pierwsze.",
+    "for": "Gdy świadectwa nie mogą rozstrzygnąć doniosłego pytania, którego nie da się uniknąć, możemy pozwolić, by rozstrzygnęła je nasza natura uczuciowa (William James, „The Will to Believe”, 1896).",
+    "against": "Wiara wykraczająca poza świadectwa mogłaby usprawiedliwić dowolne przekonanie, także przekonania konkurencyjnych religii i sekt.",
+    "who": "Pascal, Kierkegaard („skok wiary”), William James, Wittgenstein w niektórych interpretacjach."
+   },
+   "evidence": {
+    "term": "ewidencjalizm (tu z werdyktem, że świadectw nie wystarcza)",
+    "detail": "Wierz tylko w takim stopniu, na jaki pozwalają świadectwa; a świadectwa na rzecz istnienia Boga jak dotąd nie uzasadniają wiary.",
+    "for": "„Zawsze, wszędzie i dla każdego niesłuszne jest wierzyć w cokolwiek na podstawie niewystarczających świadectw” (W. K. Clifford, 1877).",
+    "against": "Słusznie ufamy pamięci, spostrzeżeniom i istnieniu innych umysłów, choć ich nie udowadniamy; dlaczego żądać dowodu tylko w sprawie Boga? (Alvin Plantinga).",
+    "who": "W. K. Clifford, Bertrand Russell, J. L. Mackie, Antony Flew (przed późnym zwrotem ku deizmowi)."
+   },
+   "irrelevant": {
+    "term": "agnostycyzm praktyczny / obojętność religijna („pytania bez odpowiedzi” Buddy)",
+    "detail": "To, czy Bóg istnieje, nie ma większego znaczenia; liczy się to, jak żyjemy, działamy i traktujemy innych.",
+    "analogy": "Jak człowiek trafiony zatrutą strzałą, który nie chce się leczyć, dopóki nie dowie się, kto ją wystrzelił.",
+    "for": "Niekończące się spory o pytania, których nie potrafimy rozstrzygnąć, odciągają od pilnego zadania: dobrze żyć i zmniejszać cierpienie.",
+    "against": "Jeśli Bóg istnieje, zmienia to wszystko w tym, jak należy żyć, więc trudno uznać to pytanie za nieistotne.",
+    "who": "Budda, Konfucjusz („szanuj duchy i bóstwa, ale trzymaj się od nich z daleka”, *Dialogi konfucjańskie* 6.22), Protagoras, Marek Aureliusz („opatrzność albo atomy”: tak czy inaczej żyj dobrze)."
+   }
+  },
+  "experiments": [
+   "Zakład Pascala: Blaise Pascal, *Myśli* (wyd. 1670), fragment „Infini rien”. Rozum nie może rozstrzygnąć, czy Bóg istnieje, ale musisz się założyć; jeśli postawisz na Boga i wygrasz, zyskujesz nieskończone szczęście, a jeśli przegrasz, tracisz niewiele.",
+   "Armator: W. K. Clifford, „The Ethics of Belief”, *Contemporary Review* (1877). Armator tłumi wątpliwości co do starego statku i szczerze dochodzi do przekonania, że statek jest bezpieczny; ten tonie razem z emigrantami na pokładzie, a Clifford twierdzi, że armator jest winny, bo nie miał prawa do takiego przekonania.",
+   "Zatruta strzała: *Cūḷamālukya Sutta*, Majjhima Nikāya 63 (kanon palijski). Człowiek zraniony zatrutą strzałą nie pozwala się leczyć, dopóki nie dowie się, kto ją wystrzelił, z jakiego rodu pochodzi strzelec i z czego zrobiono łuk; umarłby wcześniej. Budda porównuje to do żądania odpowiedzi na pytania spekulatywne, zanim podejmie się praktykę."
+  ]
+ },
+ "afterlife": {
+  "explain": "Śmierć jest pewna, ale nie wiadomo, co oznacza. Czy nasze „ja” po prostu się kończy, czy coś przetrwa, a może wracamy do czegoś większego? Odpowiedzi zależą od tego, jak rozumiemy jaźń, umysł i Boga, i kształtują to, jak ludzie stawiają czoło śmierci i żałobie. Epikur dowodził, że nawet jeśli śmierć jest końcem, nie powinna nas przerażać.",
+  "options": {
+   "nothing": {
+    "term": "unicestwienie (mortalizm)",
+    "detail": "Śmierć to ostateczny koniec ciebie: doświadczanie po prostu ustaje, tak jak przed twoimi narodzinami jeszcze się nie zaczęło.",
+    "analogy": "Jak czas przed twoimi narodzinami: nie ciemność, nie strach, po prostu nic.",
+    "for": "Umysł zależy od mózgu: uszkodź mózg, a umysł się zmieni, więc gdy mózg umiera, umysł się kończy.",
+    "against": "Jeśli świadomość nie jest czysto fizyczna albo jeśli Bóg istnieje, śmierć mózgu nie musi oznaczać końca jaźni.",
+    "who": "Epikur, Lukrecjusz, szkoła Ćarwaka, Hume, Russell, Sartre, Camus, większość fizykalistów."
+   },
+   "soul": {
+    "term": "nieśmiertelność osobowa (nieśmiertelna dusza; zmartwychwstanie ciała)",
+    "detail": "Ty, ta sama osoba, istniejesz dalej po śmierci jako nieśmiertelna dusza albo dzięki wskrzeszeniu do nowego życia.",
+    "for": "Jeśli umysł jest niefizyczny albo jeśli Bóg jest sprawiedliwy i kochający, należy się spodziewać osobowego życia po śmierci.",
+    "against": "Pamięć i osobowość zależą od mózgu; nie wiadomo, co z „ciebie” zachowałaby dusza bez ciała.",
+    "who": "Platon (*Fedon*), Augustyn, Awicenna, Tomasz z Akwinu (dusza i zmartwychwstanie), Kartezjusz, Kant (jako postulat rozumu praktycznego), tradycja chrześcijańska i islamska."
+   },
+   "rebirth": {
+    "term": "odrodzenie / reinkarnacja (sansara)",
+    "detail": "Po śmierci odradzasz się w innym życiu, ukształtowanym przez twoje czyny (karmę), aż być może osiągniesz wyzwolenie.",
+    "for": "Wyjaśnia nierówności w życiu jako sprawiedliwe skutki dawnych czynów, a wiele tradycji donosi o wspomnieniach z poprzednich wcieleń.",
+    "against": "Prawie nigdy nie pamiętamy poprzednich wcieleń, więc w jakim sensie odrodzona istota byłaby mną?",
+    "who": "Pitagoras, Platon (mit Era), tradycje hinduistyczne, w tym Śankara, Budda (odrodzenie bez trwałego „ja”), tradycja dżinijska."
+   },
+   "merge": {
+    "term": "powrót do całości (kosmiczna ciągłość; w adwajcie wyzwolenie jako jedność z brahmanem)",
+    "detail": "Twoje odrębne „ja” rozpływa się z powrotem w naturze, kosmosie lub boskości, jak kropla wracająca do morza.",
+    "analogy": "Jak fala, która opada z powrotem w ocean: fala się kończy, woda nie.",
+    "for": "Jesteśmy częściami większej całości; śmierć kończy odrębną formę, a nie to, z czego jesteśmy zrobieni.",
+    "against": "Jeśli nie ma „mnie”, by tego doświadczyć, stopienie się z całością wydaje się nie do odróżnienia od unicestwienia.",
+    "who": "stoicy (Marek Aureliusz: znikniesz w tym, co cię zrodziło), Zhuangzi (po śmierci żony), Spinoza (coś z umysłu jest wieczne, *Etyka* V, tw. 23), adwajta wedanta."
+   },
+   "unknown": {
+    "term": "agnostycyzm wobec śmierci",
+    "detail": "Nikt stamtąd nie wrócił, by nam powiedzieć, więc nie możemy wiedzieć, co dzieje się po śmierci.",
+    "for": "Wszystkie świadectwa pochodzą od żywych; pewne twierdzenia w którąkolwiek stronę wykraczają poza to, co ktokolwiek może sprawdzić.",
+    "against": "Jeśli umysł to działający mózg, świadectwa jednak wskazują jeden kierunek, a słowo „niepoznawalne” to niedopowiedzenie.",
+    "who": "Sokrates (*Obrona Sokratesa* 40c: śmierć to albo sen bez snów, albo podróż w inne miejsce), Konfucjusz („skoro nie rozumiesz jeszcze życia, jak możesz rozumieć śmierć?”, *Dialogi konfucjańskie* 11.12), Montaigne."
+   }
+  },
+  "experiments": [
+   "Argument Epikura: *List do Menoikeusa* (ok. 300 p.n.e.). „Śmierć jest dla nas niczym”: gdy my jesteśmy, nie ma śmierci, a gdy jest śmierć, nie ma nas.",
+   "Argument Lukrecjusza z symetrii: *O naturze rzeczy*, księga III (I w. p.n.e.). Nie opłakujemy nieskończonego czasu sprzed naszych narodzin, a czas po śmierci jest jego lustrzanym odbiciem."
+  ]
+ },
+ "human-nature": {
+  "explain": "Czy ludzie są z natury życzliwi i skłonni do współpracy, z natury samolubni, czy ani tacy, ani tacy, dopóki nie ukształtuje ich społeczeństwo? Ten dawny spór, kluczowy dla filozofii chińskiej (Mencjusz kontra Xunzi) i dla zachodniej myśli politycznej (Hobbes kontra Rousseau), wpływa na to, jak myślimy o wychowaniu, prawie i rządzeniu.",
+  "options": {
+   "good": {
+    "term": "przyrodzona dobroć natury ludzkiej (Mencjusz; Rousseau)",
+    "detail": "Rodzimy się z prawdziwymi zalążkami życzliwości i sumienia; złych ludzi tworzą deprawujące okoliczności.",
+    "analogy": "Jak kiełki: dobrze rosną, gdy się o nie dba, ale można je zadeptać.",
+    "for": "Niemal każdy, kto nagle zobaczyłby dziecko, które zaraz wpadnie do studni, poczułby niepokój i współczucie (Mencjusz 2A6).",
+    "against": "Okrucieństwo, którego pełna jest historia, i to, ile wysiłku kosztuje nauczenie dzieci dzielenia się, sugerują, że dobroć nie jest po prostu wrodzona.",
+    "who": "Mencjusz, Rousseau, Wang Yangming."
+   },
+   "selfish": {
+    "term": "przyrodzony egoizm (Xunzi; Hobbes)",
+    "detail": "Z natury dbamy o własny interes i rywalizujemy; prawa, rytuały i wychowanie muszą nas powściągać i przekształcać.",
+    "for": "Bez władzy państwowej, jak dowodził Hobbes, życie byłoby „samotne, biedne, ohydne, zwierzęce i krótkie” (*Lewiatan*, 1651, rozdz. 13).",
+    "against": "Ludzie, nawet niemowlęta, a także inne naczelne okazują spontaniczną empatię i skłonność do współpracy.",
+    "who": "Xunzi („natura ludzka jest zła; dobro jest wynikiem świadomego wysiłku”), Hobbes (badacze spierają się, czy był ścisłym egoistą), Machiavelli; Augustyn w sensie teologicznym (natura upadła)."
+   },
+   "blank": {
+    "term": "czysta karta (tabula rasa) / konstrukcja społeczna",
+    "detail": "Nie rodzimy się ani dobrzy, ani źli; wychowanie, kultura i okoliczności czynią nas tym, kim się stajemy.",
+    "analogy": "Jak woda: płynie na wschód albo na zachód, zależnie od tego, gdzie otworzysz kanał.",
+    "for": "Ludzie wychowani w różnych kulturach i warunkach wyrastają na osoby o uderzająco różnych nawykach moralnych.",
+    "against": "Badania bliźniąt i dzieci adoptowanych pokazują spore wrodzone różnice w temperamencie i osobowości (Steven Pinker, *Tabula rasa*, 2002).",
+    "who": "Gaozi (Mencjusz 6A, obraz wody), Locke (umysł jako „biały papier”, choć chodziło mu o idee, a nie o charakter), Marks (istota człowieka to „całokształt stosunków społecznych”, *Tezy o Feuerbachu*, 1845), Sartre („egzystencja poprzedza esencję”), Beauvoir („kobietą się nie rodzi, kobietą się staje”)."
+   },
+   "mixed": {
+    "term": "mieszana natura ludzka",
+    "detail": "Mamy zarówno dobre, jak i złe skłonności; charakter zależy od tego, które z nich rozwijamy przez nawyk i wybór.",
+    "for": "Pasuje zarówno do codziennego doświadczenia, jak i do nauki: jesteśmy zdolni do wielkiej dobroci i do wielkiego okrucieństwa.",
+    "against": "„Jedno i drugie” niewiele wyjaśnia, dopóki nie powie, które skłonności są silniejsze i kiedy.",
+    "who": "Arystoteles (cnota nabywana przez przyzwyczajenie), Yang Xiong („natura ludzka to mieszanina dobra i zła”), Kant (dyspozycja do dobra i skłonność do zła; „z krzywego drewna człowieczeństwa nie zrobiono nigdy niczego prostego”), Hume, Darwin."
+   }
+  },
+  "experiments": [
+   "Dziecko przy studni: *Mencjusz* 2A6 (IV w. p.n.e.). Każdy, kto nagle zobaczyłby dziecko, które zaraz wpadnie do studni, poczułby przerażenie i niepokój, i to nie po to, by zyskać przychylność rodziców czy pochwałę sąsiadów, lecz spontanicznie.",
+   "Pierścień Gygesa: Platon, *Państwo* II, 359c-360d. Glaukon opowiada o pasterzu, który znajduje pierścień czyniący go niewidzialnym, a potem uwodzi królową, zabija króla i przejmuje tron: czy ktokolwiek pozostałby sprawiedliwy, gdyby miał pewność, że nigdy nie zostanie przyłapany?",
+   "Stan natury: Thomas Hobbes, *Lewiatan* (1651), rozdz. 13. Wyobraź sobie ludzi, nad którymi nie ma żadnej władzy: równi, rywalizujący i pełni lęku, popadają w „wojnę każdego przeciwko każdemu”."
+  ]
+ },
+ "justice": {
+  "explain": "Jedni są bogaci, inni biedni. Kiedy jest to sprawiedliwe, a kiedy nie? To pytanie dotyczy zasady, która powinna rozstrzygać, kto co dostaje: swobodna wymiana, pomoc najgorzej sytuowanym, potrzeba, zasługa czy największe łączne szczęście. Stoi ono za sporami o podatki, pomoc społeczną, płace i dziedziczenie.",
+  "options": {
+   "market": {
+    "term": "libertarianizm (teoria uprawnień Nozicka)",
+    "detail": "Podział jest sprawiedliwy, jeśli wyrósł z uczciwie nabytej pierwotnej własności dzięki dobrowolnym wymianom i darowiznom, bez względu na to, jaki rozkład z tego wyniknie.",
+    "for": "Każdy z góry ustalony wzorzec sprawiedliwych udziałów da się utrzymać tylko przez ciągłe ingerowanie w swobodne wybory ludzi (argument Nozicka z Wiltem Chamberlainem).",
+    "against": "Ludzie nie wybierają punktu startu: talent, majątek rodziny i szczęście kształtują wyniki w tym samym stopniu co swobodne wybory.",
+    "who": "John Locke (własność z pracy), Robert Nozick, Friedrich Hayek (częściowo), Ayn Rand, Murray Rothbard; w 2020 r. 13,4% wybrało libertarianizm."
+   },
+   "fairness": {
+    "term": "sprawiedliwość jako bezstronność (zasada dyferencji Rawlsa; liberalny egalitaryzm)",
+    "detail": "Nierówności są sprawiedliwe tylko wtedy, gdy przynoszą korzyść najgorzej sytuowanym i idą w parze z równymi wolnościami oraz uczciwą równością szans.",
+    "analogy": "Jak krojenie tortu, gdy nie wiesz, który kawałek przypadnie tobie.",
+    "for": "Wybierając reguły za „zasłoną niewiedzy”, bez wiedzy o swoim miejscu w społeczeństwie, chroniłbyś najgorszą pozycję.",
+    "against": "Libertarianie odpowiadają, że takie podejście traktuje talenty i zarobki ludzi jak wspólną pulę i pomija to, że ludzie są właścicielami własnych wysiłków.",
+    "who": "John Rawls, Thomas Nagel, T. M. Scanlon; w innych odmianach egalitaryści szczęścia, np. Ronald Dworkin i G. A. Cohen; w 2020 r. 44,1% wybrało egalitaryzm."
+   },
+   "need": {
+    "term": "podział według potrzeb (zasada socjalistyczna / komunistyczna)",
+    "detail": "Dobra powinny trafiać do tych, którzy ich potrzebują: „Od każdego według jego zdolności, każdemu według jego potrzeb”.",
+    "for": "Potrzeby takie jak jedzenie, zdrowie i dach nad głową znaczą dla przyzwoitego życia więcej niż to, co ktoś „zarobił”.",
+    "against": "Krytycy twierdzą, że zerwanie związku między wysiłkiem a nagrodą osłabia motywację do pracy i innowacji.",
+    "who": "Karol Marks (*Krytyka programu gotajskiego*, 1875; Louis Blanc używał tego hasła wcześniej), Piotr Kropotkin, pierwsza wspólnota chrześcijańska (Dzieje Apostolskie 4,35), G. A. Cohen; w 2020 r. 53,0% wybrało socjalizm."
+   },
+   "merit": {
+    "term": "sprawiedliwość według zasług (merytokracja)",
+    "detail": "Każdy powinien dostać to, na co zasługuje, proporcjonalnie do swojego wkładu, wysiłku lub zasług.",
+    "for": "Odpowiada silnej codziennej intuicji: ci, którzy pracują ciężej lub wnoszą więcej, powinni dostać więcej.",
+    "against": "Talent, a nawet zdolność do wysiłku, zależą częściowo od szczęścia, na które nikt nie zasłużył (Rawls).",
+    "who": "Arystoteles (sprawiedliwość rozdzielcza „według zasługi”, *Etyka nikomachejska* V.3), konfucjańska merytokracja w rządzeniu, David Miller."
+   },
+   "welfare": {
+    "term": "sprawiedliwość utylitarystyczna",
+    "detail": "Najsprawiedliwszy jest taki podział, który daje ludziom łącznie najwięcej szczęścia, przy czym dobro każdego liczy się tak samo.",
+    "for": "Dodatkowy funt czy dolar pomaga biednemu bardziej niż bogatemu, więc takie podejście często przemawia za bardziej równym podziałem.",
+    "against": "Mogłoby usprawiedliwić poświęcenie mniejszości zawsze, gdy rośnie łączne szczęście: „nie traktuje poważnie odrębności osób” (Rawls).",
+    "who": "Jeremy Bentham, John Stuart Mill, Henry Sidgwick, John Harsanyi, Peter Singer."
+   }
+  },
+  "experiments": [
+   "Sytuacja pierwotna / zasłona niewiedzy: John Rawls, *Teoria sprawiedliwości* (1971). Wybierz podstawowe zasady swojego społeczeństwa, nie wiedząc, jakie zajmiesz w nim miejsce, do jakiej klasy czy warstwy będziesz należeć, jakie masz wrodzone talenty ani jak wyobrażasz sobie dobre życie.",
+   "Wilt Chamberlain: Robert Nozick, *Anarchia, państwo i utopia* (1974). Zacznij od dowolnego podziału, który uważasz za sprawiedliwy; milion kibiców płaci dobrowolnie po 25 centów, by oglądać grę Wilta Chamberlaina, więc ten zarabia 250 000 dolarów. Jeśli punkt wyjścia był sprawiedliwy, a każdy krok dobrowolny, jak wynik może być niesprawiedliwy?"
+  ]
+ },
+ "liberty": {
+  "explain": "Czy prawo powinno zabraniać ci jazdy bez kasku, zażywania niebezpiecznych narkotyków albo ryzykownych wyborów, które szkodzą tylko tobie? To pytanie o paternalizm: kiedy, jeśli w ogóle, państwo może ograniczać twoją wolność dla twojego dobra. Pojawia się w sporach o pasy bezpieczeństwa, narkotyki, hazard, podatki od cukru i pomoc w umieraniu.",
+  "options": {
+   "never": {
+    "term": "antypaternalizm (zasada szkody Milla)",
+    "detail": "Państwo może ograniczać twoją wolność tylko po to, by zapobiec krzywdzie innych; nad sobą jesteś suwerenem.",
+    "for": "Ty najlepiej znasz własne życie i wartości, a władzę chronienia ludzi „dla ich własnego dobra” łatwo nadużyć.",
+    "against": "Niektóre wybory zapadają w niewiedzy, w nałogu albo w chwili rozpaczy; uszanowanie ich nie musi oznaczać uszanowania człowieka.",
+    "who": "John Stuart Mill (*O wolności*, 1859: „Nad sobą, nad swoim ciałem i umysłem jednostka jest suwerenem”), Joel Feinberg, Robert Nozick, Ayn Rand."
+   },
+   "sometimes": {
+    "term": "paternalizm miękki (i ograniczony paternalizm twardy)",
+    "detail": "Tylko po to, by upewnić się, że ryzykowny wybór jest świadomy i naprawdę dobrowolny, albo ewentualnie by zapobiec poważnej, nieodwracalnej szkodzie.",
+    "for": "Nawet Mill dopuszczał zatrzymanie kogoś, kto ma wejść na niebezpieczny most, jeśli nie ma czasu go ostrzec: przecież ten ktoś nie chce spaść.",
+    "against": "Kto decyduje, co jest „świadome” albo „poważne”? Wyjątki mogą się rozrastać, aż z wolności zostanie niewiele.",
+    "who": "Joel Feinberg (paternalizm miękki, *Harm to Self*, 1986), Mill (przypadek mostu), Gerald Dworkin, Cass Sunstein i Richard Thaler („impulsy”, ang. nudges; paternalizm libertariański)."
+   },
+   "virtue": {
+    "term": "perfekcjonizm / paternalizm (twardy)",
+    "detail": "Dobre prawo powinno pomagać ludziom dobrze żyć i stawać się dobrymi, nawet przez ograniczanie wyborów, które szkodzą tylko im samym.",
+    "for": "Państwo i tak kształtuje charakter, przez szkoły i prawo; powinno więc mierzyć w prawdziwy rozkwit człowieka.",
+    "against": "Ludzie głęboko różnią się w poglądach na dobre życie, a państwo narzucające jedną wizję zagraża wolności i pluralizmowi.",
+    "who": "Platon, Arystoteles (prawo powinno czynić obywateli dobrymi), Konfucjusz, Tomasz z Akwinu, Patrick Devlin (moralizm prawny), Joseph Raz (perfekcjonizm liberalny)."
+   }
+  },
+  "experiments": [
+   "Niebezpieczny most: John Stuart Mill, *O wolności* (1859), rozdz. 5. Jeśli urzędnik widzi kogoś, kto ma wejść na most znany z tego, że jest niebezpieczny, a nie ma czasu, by go ostrzec, może go chwycić i zawrócić bez rzeczywistego naruszenia jego wolności, „wolność polega bowiem na robieniu tego, czego się pragnie, a on nie pragnie wpaść do rzeki”."
+  ]
+ },
+ "authority": {
+  "explain": "Rządy stanowią prawo, ściągają podatki i mogą używać siły. Co daje im do tego prawo, a nie tylko władzę? To problem prawomocności władzy politycznej. Od odpowiedzi zależy, kiedy musimy przestrzegać prawa, a kiedy opór lub rewolucja mogą być usprawiedliwione.",
+  "options": {
+   "consent": {
+    "term": "umowa społeczna / teoria zgody",
+    "detail": "Rząd jest prawomocny, ponieważ ludzie zgadzają się na niego, jawnie lub milcząco, jak w umowie społecznej.",
+    "for": "Ludzie są z natury wolni i równi, więc nikt nie może nimi rządzić inaczej niż za ich własną zgodą.",
+    "against": "Mało kto naprawdę kiedykolwiek wyraził zgodę; „milcząca zgoda” przez to, że ktoś zostaje w kraju, przypomina zgodę na władzę kapitana statku, na który wniesiono nas we śnie (Hume).",
+    "who": "Hobbes (na swój sposób), Locke, Rousseau („Człowiek urodził się wolny, a wszędzie jest w kajdanach”, *Umowa społeczna*, 1762), Kant (umowa hipotetyczna), Rawls (w zmienionej postaci)."
+   },
+   "wisdom": {
+    "term": "rządy mądrych i cnotliwych (epistokracja; konfucjańskie rządy przez cnotę)",
+    "detail": "Prawo do rządzenia należy do mądrych i dobrych, którzy wiedzą, co jest naprawdę najlepsze dla wspólnoty.",
+    "analogy": "Jak na statku: chcesz, by sterował wyszkolony nawigator, a nie ten, kto wygra głosowanie.",
+    "for": "Dobre rządzenie wymaga wiedzy i dobrego charakteru; chirurgów ani pilotów nie wybieramy według popularności.",
+    "against": "Kto zdecyduje, kto jest najmądrzejszy, i kto upilnuje strażników? Rządy „najlepszych” łatwo stają się rządami możnych.",
+    "who": "Platon (filozofowie-królowie), Konfucjusz i Mencjusz (rządy przez cnotę; zły władca może utracić mandat Niebios), al-Farabi (*al-Madina al-fadila*, „Cnotliwe miasto”), Jason Brennan (epistokracja, współcześnie)."
+   },
+   "results": {
+    "term": "teorie korzyści (instrumentalne teorie prawomocności)",
+    "detail": "Państwo jest prawomocne, jeśli utrzymuje pokój i poprawia życie ludzi; jego władza bierze się z tego, co osiąga.",
+    "for": "Przestrzegamy prawa, bo uporządkowane społeczeństwo służy naszym interesom, a nie dlatego, że cokolwiek podpisaliśmy (Hume, „Of the Original Contract”, 1748).",
+    "against": "Życzliwy dyktator, który zapewnia dobre wyniki, uchodziłby za prawomocnego, co pomija prawo ludzi do rządzenia sobą.",
+    "who": "Hume, Bentham, Machiavelli (w duchu realizmu), Joseph Raz (pokrewna jest jego „usługowa koncepcja” autorytetu)."
+   },
+   "none": {
+    "term": "anarchizm i radykalna krytyka państwa",
+    "detail": "Żadne państwo nie ma naprawdę prawa, by nam rozkazywać; państwa opierają się na sile i zwykle służą tym, którzy mają władzę.",
+    "for": "Twoja autonomia oznacza, że sam osądzasz; posłuszeństwo tylko dlatego, że ktoś tak każe, to rezygnacja z niej (Robert Paul Wolff, In Defense of Anarchism, 1970).",
+    "against": "Bez wspólnej władzy współpraca, obrona i wymiar sprawiedliwości rozpadają się w konflikt (Hobbes).",
+    "who": "William Godwin, Pierre-Joseph Proudhon, Lew Tołstoj, Robert Paul Wolff; Marks i Engels (państwo jako narzędzie panowania klasowego, które powinno obumrzeć)."
+   }
+  },
+  "experiments": [
+   "Okręt państwa: Platon, *Państwo* VI, 488a-489a. Żeglarze kłócą się o to, kto ma sterować, choć żaden nie uczył się nawigacji, a prawdziwego nawigatora lekceważą jako bezużytecznego „gwiazdopatrza”.",
+   "Statek Hume'a: David Hume, „Of the Original Contract” (1748). Mówienie, że biedny chłop zgadza się na swój rząd, bo mógłby opuścić kraj, przypomina twierdzenie, że człowiek zgadza się na władzę kapitana, bo zostaje na statku, „choć wniesiono go na pokład we śnie i musiałby skoczyć do oceanu i zginąć, gdyby tylko go opuścił”."
+  ]
+ },
+ "punishment": {
+  "explain": "Gdy ktoś popełnia przestępstwo, dlaczego państwo miałoby zadawać mu cierpienie? Bo na to zasługuje, by chronić wszystkich innych, by go zresocjalizować, a może powinniśmy znacznie mniej polegać na karaniu? Od odpowiedzi zależą wyroki, więzienia i spór o karę śmierci.",
+  "options": {
+   "deserve": {
+    "term": "retrybutywizm (sprawiedliwość odpłacająca)",
+    "detail": "Sprawcy zła zasługują na cierpienie proporcjonalne do wyrządzonego zła; kara jest sprawiedliwością, a nie środkiem do czegoś innego.",
+    "for": "Traktuje sprawców jak odpowiedzialne podmioty i ogranicza karę do tego, co odpowiada przestępstwu, a nie do tego, co najlepiej odstrasza.",
+    "against": "Zadawanie komuś cierpienia tylko dlatego, że „zasłużył”, może wyglądać jak przebrana zemsta, która nikomu nie pomaga.",
+    "who": "Kant, Hegel (kara „znosi” przestępstwo), F. H. Bradley, Michael Moore; starożytne lex talionis („oko za oko”)."
+   },
+   "prevent": {
+    "term": "odstraszanie (konsekwencjalistyczna teoria kary)",
+    "detail": "Kara jest uzasadniona, bo zapobiega przyszłym przestępstwom: odstrasza innych i samego sprawcę oraz chroni społeczeństwo.",
+    "for": "Kara zadaje cierpienie, więc jest uzasadniona tylko wtedy, gdy zapobiega większej szkodzie, niż sama wyrządza (Bentham).",
+    "against": "W zasadzie mogłaby usprawiedliwić ukaranie niewinnego kozła ofiarnego, gdyby wystarczająco skutecznie odstraszało to od przestępstw.",
+    "who": "Protagoras (w *Protagorasie* Platona, 324a-b: nikt nie karze ze względu na przeszłość), Hobbes, Cesare Beccaria (*O przestępstwach i karach*, 1764), Bentham, Mill."
+   },
+   "reform": {
+    "term": "resocjalizacja i sprawiedliwość naprawcza",
+    "detail": "Kara powinna zmienić sprawcę i naprawić szkodę wyrządzoną ofiarom i społeczności.",
+    "for": "Większość więźniów kiedyś wyjdzie na wolność; uczynienie z nich praworządnych sąsiadów najlepiej chroni wszystkich.",
+    "against": "Mogłoby to usprawiedliwić bezterminowe przetrzymywanie kogoś, dopóki nie zostanie „wyleczony”, a niektórych szkód nie da się nigdy naprawić.",
+    "who": "Platon (Gorgiasz: kara jako lekarstwo dla duszy), Karl Menninger oraz sprawiedliwość naprawcza (Howard Zehr, John Braithwaite)."
+   },
+   "example": {
+    "term": "zapobieganie zamiast karania",
+    "detail": "Surowe kary uczą ludzi, jak ich unikać; lepiej dawać przykład, wychowywać i usuwać przyczyny przestępczości, a karać tylko w ostateczności.",
+    "for": "Konfucjusz: ludzie rządzeni za pomocą kar unikają ich, ale nie czują wstydu; ludzie prowadzeni cnotą i rytuałem sami się poprawiają (Dialogi konfucjańskie 2.3).",
+    "against": "Niektórzy ludzie nie reagują na przykład ani na wychowanie, a ofiary i społeczeństwo potrzebują ochrony już teraz.",
+    "who": "Konfucjusz, Mencjusz, Laozi (Daodejing 57), Marks (przestępczość ma przyczyny społeczne), Tołstoj, współcześni zwolennicy zniesienia więzień (abolicjonizm penalny)."
+   }
+  },
+  "experiments": [
+   "Wyspa Kanta: Immanuel Kant, *Metafizyka moralności* (1797), „Nauka prawa”, Uwaga ogólna E. Nawet gdyby społeczeństwo obywatelskie postanowiło się rozwiązać (lud zamieszkujący wyspę postanawia się rozproszyć), najpierw trzeba by stracić ostatniego mordercę przebywającego w więzieniu, aby każdy otrzymał to, na co zasługują jego czyny.",
+   "Wrobienie niewinnego: klasyczny zarzut wobec czystej teorii odstraszania, np. szeryf H. J. McCloskeya, który może powstrzymać krwawe zamieszki tylko przez wrobienie niewinnego człowieka („An Examination of Restricted Utilitarianism”, *Philosophical Review*, 1957)."
+  ]
+ },
+ "meaning": {
+  "explain": "Czy życie ma sens, a jeśli tak, to skąd się on bierze? Jedni uważają, że sens nadaje Bóg, inni, że sami go tworzymy, jeszcze inni, że odnajdujemy go w kochaniu, poznawaniu i robieniu wartościowych rzeczy, a niektórzy, że żadnego sensu nie ma. Od odpowiedzi zależy, do czego dążysz i jak stawiasz czoło trudnościom i śmierci.",
+  "options": {
+   "given": {
+    "term": "supernaturalizm (teoria oparta na Bogu lub celu)",
+    "detail": "Życie ma sens wyznaczony przez Boga lub wyższy porządek: cel, który mamy odkryć i wypełnić.",
+    "for": "Jeśli zostaliśmy stworzeni w jakimś celu, nasze życie należy do większej opowieści, która nadaje mu trwałe znaczenie.",
+    "against": "Cel narzucony przez kogoś innego, nawet przez Boga, mógłby raczej czynić z nas narzędzia, niż nadawać sens naszemu życiu (ten zarzut podnosił Kurt Baier, 1957).",
+    "who": "Augustyn („niespokojne jest serce nasze, dopóki nie spocznie w Tobie”, *Wyznania* I.1), Tomasz z Akwinu, Pascal, Kierkegaard, Tołstoj (*Spowiedź*), William Lane Craig."
+   },
+   "made": {
+    "term": "subiektywizm / egzystencjalizm",
+    "detail": "Życie nie ma wbudowanego sensu; tworzymy go sami przez własne wolne wybory, zobowiązania i przedsięwzięcia.",
+    "for": "Nic poza nami nie dyktuje, co jest ważne, więc jesteśmy wolni i odpowiedzialni za to, by nasze życie było naprawdę nasze.",
+    "against": "Jeśli sens daje dowolne wybrane przedsięwzięcie, życie spędzone na liczeniu źdźbeł trawy byłoby równie sensowne jak życie poświęcone leczeniu chorób.",
+    "who": "Sartre („egzystencja poprzedza esencję”), Beauvoir, Nietzsche (tworzenie wartości), Richard Taylor (w rozważaniach o Syzyfie), Harry Frankfurt (sens w tym, na czym nam zależy); 33,0% w 2020 r."
+   },
+   "living": {
+    "term": "naturalizm obiektywny (sens w wartościowej działalności)",
+    "detail": "Sens bierze się z zaangażowania w rzeczy naprawdę warte zachodu, takie jak miłość, wiedza, twórczość i pomaganie innym; Bóg nie jest do tego potrzebny.",
+    "for": "Niektóre życia, na przykład oddanego rodzica czy wielkiego naukowca, wydają się sensowne w sposób, w jaki nie jest sensowne życie spędzone na niekończącym się oglądaniu telewizji.",
+    "against": "Kto decyduje, które zajęcia są obiektywnie „wartościowe”, i dlaczego moje życie miałoby trzymać się tej listy?",
+    "who": "Arystoteles, Konfucjusz, Susan Wolf („sens pojawia się, gdy subiektywne upodobanie spotyka się z obiektywną atrakcyjnością”, *Meaning in Life and Why It Matters*, 2010), Thaddeus Metz, Peter Singer."
+   },
+   "absurd": {
+    "term": "absurdyzm",
+    "detail": "Pragniemy sensu, ale wszechświat milczy; uczciwą odpowiedzią jest żyć pełnią życia, bez złudnej nadziei, w buncie.",
+    "analogy": "Jak Syzyf, który bez końca wtacza swój głaz: „Trzeba wyobrażać sobie Syzyfa szczęśliwym”.",
+    "for": "Uczciwie przyjmuje brak kosmicznego sensu, a zarazem odrzuca zarówno rozpacz, jak i ucieczkę w pocieszające przekonania.",
+    "against": "Jeśli w skali kosmosu nic nie ma znaczenia, dlaczego miałyby je mieć bunt, uczciwość czy pasja?",
+    "who": "Albert Camus (*Mit Syzyfa*, 1942); Thomas Nagel („The Absurd”, 1971) w łagodniejszej, ironicznej formie."
+   },
+   "none": {
+    "term": "nihilizm (egzystencjalny)",
+    "detail": "Życie nie ma żadnego sensu ani ostatecznej wartości; poszukiwanie sensu opiera się na złudzeniu.",
+    "for": "We wszechświecie bez celu każde ludzkie dążenie jest tymczasowe i w końcu zostanie wymazane.",
+    "against": "Nawet jeśli w skali kosmosu nic nie ma znaczenia, rzeczy wyraźnie mają znaczenie dla nas i dla ludzi, na których wpływają nasze czyny.",
+    "who": "niewielu broni go otwarcie; bliski mu jest Emil Cioran; niedaleko od niego leży pesymizm Schopenhauera; Nietzsche opisywał nihilizm jako kryzys, który trzeba przezwyciężyć. `absurd` + `none` ≈ PhilPapers „nonexistent” (sens nie istnieje), 16,1%."
+   }
+  },
+  "experiments": [
+   "Mit Syzyfa: Albert Camus, *Mit Syzyfa* (1942). Bogowie skazali Syzyfa na wtaczanie głazu na szczyt góry, skąd ten zawsze stacza się z powrotem, i tak bez końca.",
+   "Syzyf Taylora: Richard Taylor, *Good and Evil* (1970), rozdz. 18. Załóżmy, że bogowie z litości zaszczepili Syzyfowi dziwne, palące pragnienie toczenia kamieni: czy jego życie miałoby teraz sens?",
+   "Wędrowiec w studni: Lew Tołstoj, *Spowiedź* (napisana w latach 1879-1880), opowiadając na nowo wschodnią przypowieść. Wędrowiec uciekający przed dzikim zwierzęciem chowa się w wyschniętej studni, na której dnie czai się smok, czepia się gałązki, którą przegryzają dwie myszy, i zlizuje krople miodu z jej liści."
+  ]
+ },
+ "wellbeing": {
+  "explain": "Co sprawia, że życie jest dobre dla tego, kto je przeżywa, nie moralnie dobre, ale dobre DLA niego? Czy chodzi o dobre samopoczucie, o otrzymywanie tego, czego się chce, czy o posiadanie rzeczy, które są dla nas dobre bez względu na to, czy ich chcemy, jak przyjaźń i wiedza? To teoria dobrostanu, ważna zarówno dla osobistych wyborów, jak i dla polityki publicznej.",
+  "options": {
+   "pleasure": {
+    "term": "hedonizm w teorii dobrostanu",
+    "detail": "Twoje życie układa się dobrze w takim stopniu, w jakim jest w nim przyjemność, a brak bólu; nic innego nie jest dobre dla ciebie samo w sobie.",
+    "for": "Wszystko inne, co cenimy (pieniądze, sława, a nawet przyjaźń), wydaje się cenne ze względu na to, jak się dzięki temu czujemy.",
+    "against": "Maszyna doświadczeń Nozicka: większość z nas nie dałaby się do niej podłączyć, więc chcemy czegoś więcej niż przyjemnych przeżyć.",
+    "who": "Arystyp, Epikur (przyjemność jako spokój ducha), Bentham, Mill (przyjemności wyższe i niższe), Henry Sidgwick, Fred Feldman; 12,7% w 2020 r."
+   },
+   "desire": {
+    "term": "teoria zaspokojenia pragnień (preferencji)",
+    "detail": "Twoje życie układa się dobrze w takim stopniu, w jakim dostajesz to, czego chcesz, albo to, czego chciałbyś, gdybyś miał pełną wiedzę.",
+    "for": "Uwzględnia to, że ludzie się różnią: co jest dla ciebie dobre, zależy od tego, na czym ci zależy, a nie od czyjejś listy.",
+    "against": "Niektóre pragnienia są błahe albo autodestrukcyjne; ktoś, kogo jedynym pragnieniem jest liczenie źdźbeł trawy, wcale nie musi żyć dobrze (Rawls).",
+    "who": "Hobbes (dobre jest to, czego pragniemy), R. M. Hare, Richard Brandt, Peter Singer (wcześniejszy utylitaryzm preferencji), większość ekonomistów; 18,6% w 2020 r."
+   },
+   "flourishing": {
+    "term": "teoria listy obiektywnej / eudajmonizm (perfekcjonizm)",
+    "detail": "Niektóre rzeczy są dla ciebie dobre bez względu na to, czy ich chcesz: wiedza, przyjaźń, osiągnięcia, zdrowie, korzystanie z własnych zdolności.",
+    "for": "Wyjaśnia, dlaczego życie z prawdziwymi przyjaciółmi i prawdziwymi osiągnięciami jest lepsze od życia w przyjemnych złudzeniach.",
+    "against": "Kto układa tę listę i czy coś może być dla ciebie dobre, jeśli tego nienawidzisz? Grozi to paternalizmem.",
+    "who": "Arystoteles (eudajmonia), Tomasz z Akwinu, John Finnis, Martha Nussbaum (podejście oparte na zdolnościach), Derek Parfit (który nazwał „teorie listy obiektywnej”, 1984); 53,2% w 2020 r., czyli większość."
+   },
+   "peace": {
+    "term": "spokój ducha (stoicki, epikurejski, buddyjski)",
+    "detail": "Dobre życie to spokojny umysł, wolny od pożądania i lęku, którego nic z zewnątrz nie może odebrać.",
+    "for": "Dobra zewnętrzne zawsze można stracić, więc tylko dobrze uporządkowany umysł daje szczęście, którego nikt nie może odebrać.",
+    "against": "Zdaje się z tego wynikać, że ktoś torturowany może żyć dobrze, jeśli zachowuje spokój, co Arystoteles uważał za absurd (Etyka nikomachejska I.5).",
+    "who": "Epiktet, Seneka i Marek Aureliusz (z cnotą jako jedynym dobrem), Epikur (ataraksja), Pirron, Budda, Zhuangzi."
+   },
+   "god": {
+    "term": "szczęśliwość (beatitudo; oglądanie Boga)",
+    "detail": "Najlepsze życie to poznawanie i kochanie Boga, najwyższego dobra; inne dobra liczą się jako kroki w tę stronę.",
+    "for": "Tylko nieskończone dobro mogłoby w pełni zaspokoić tęsknotę, której nie uciszy żadne skończone dobro.",
+    "against": "Zależy od istnienia Boga, a wiele żyć wydaje się układać dobrze bez żadnej myśli o Bogu.",
+    "who": "Augustyn („niespokojne jest serce nasze, dopóki nie spocznie w Tobie”, Wyznania I.1), Tomasz z Akwinu, Awicenna, al-Ghazali, Pascal."
+   }
+  },
+  "experiments": [
+   "Maszyna doświadczeń (Nozick, 1974): zob. `experience-machine`.",
+   "Liczący źdźbła trawy: John Rawls, *Teoria sprawiedliwości* (1971), § 65. Wyobraź sobie błyskotliwą osobę, której jedyną przyjemnością jest liczenie źdźbeł trawy na skwerach w parkach i na starannie przystrzyżonych trawnikach.",
+   "Sokrates i głupiec: John Stuart Mill, *Utylitaryzm* (1863), rozdz. 2: „Lepiej być niezadowolonym człowiekiem niż zadowoloną świnią; lepiej być niezadowolonym Sokratesem niż zadowolonym głupcem”."
+  ]
+ },
+ "experience-machine": {
+  "explain": "Ten eksperyment myślowy sprawdza, czy liczą się dla nas tylko przeżycia. Maszyna sprawiłaby, że czułbyś się dokładnie tak, jakbyś przeżywał wspaniałe życie, i nie wiedziałbyś, że jesteś do niej podłączony. Jeśli mimo to odmawiasz, najwyraźniej zależy ci na czymś więcej niż na tym, jak odczuwasz życie: na tym, by naprawdę coś robić i naprawdę być z innymi.",
+  "options": {
+   "yes": {
+    "term": "eksperiencjalizm (hedonizm w teorii dobrostanu)",
+    "detail": "Jeśli życie w maszynie odczuwa się równie dobrze albo lepiej, nic nie tracisz: liczy się to, jak odczuwasz swoje życie.",
+    "for": "Skoro nigdy nie dostrzegłbyś różnicy, „rzeczywistość”, z której rezygnujesz, nigdy nie mogłaby zrobić ci żadnej różnicy.",
+    "against": "Chcemy naprawdę coś robić i być określonym człowiekiem, a nie tylko mieć takie przeżycia (Nozick).",
+    "who": "niektórzy hedoniści, np. Roger Crisp („Hedonism Reconsidered”, 2006), twierdzą, że odmowa wynika z uprzedzenia, a nie z rzeczywistej wartości; 13,3% filozofów w 2020 r."
+   },
+   "no": {
+    "term": "odrzucenie eksperiencjalizmu („liczy się rzeczywistość”)",
+    "detail": "Dobre życie musi być prawdziwe: prawdziwe osiągnięcia, prawdziwe relacje, naprawdę bycie określonym człowiekiem.",
+    "for": "Nozick: chcemy coś robić, a nie tylko czuć, że to robimy, i chcemy kontaktu z rzeczywistością, a nie ze światem stworzonym przez ludzi.",
+    "against": "Efekt status quo: gdy ludziom mówi się, że już są w takiej maszynie, wielu woli pozostać podłączonymi (Felipe De Brigard, 2010).",
+    "who": "Robert Nozick, w duchu Arystoteles, zwolennicy teorii listy obiektywnej; 76,9% w 2020 r."
+   }
+  },
+  "experiments": [
+   "Maszyna doświadczeń: Robert Nozick, *Anarchia, państwo i utopia* (1974), s. 42-45: „Przypuśćmy, że istnieje maszyna doświadczeń, która dałaby ci każde doświadczenie, jakiego zapragniesz. Superneuropsycholodzy mogliby tak stymulować twój mózg, że myślałbyś i czuł, że piszesz wielką powieść, zawierasz przyjaźń albo czytasz ciekawą książkę. Przez cały ten czas unosiłbyś się w zbiorniku z elektrodami podłączonymi do mózgu”. Nie wiedziałbyś, że jesteś w zbiorniku.",
+   "Odwrócona maszyna: Felipe De Brigard, „If You Like It, Does It Matter If It's Real?”, *Philosophical Psychology* 23 (2010). Uczestnicy, którym powiedziano, że całe dotychczasowe życie spędzili w maszynie doświadczeń, i zaproponowano im powrót do „rzeczywistości”, często woleli zostać w maszynie."
+  ]
+ },
+ "existence": {
+  "explain": "Biorąc pod uwagę wszystko, zarówno radość, jak i cierpienie, czy to dobrze, że w ogóle istnieje życie i świat? Optymiści mówią, że tak, pesymiści, że cierpienie przeważa nad dobrem, a inni, że werdykt zależy od tego, co z tym zrobimy. To pytanie dotyka tego, jak znosimy ból, czy mieć dzieci i co czujemy wobec własnego życia.",
+  "options": {
+   "good": {
+    "term": "optymizm metafizyczny (dobroć bytu)",
+    "detail": "Samo istnienie jest dobre; nawet świat z cierpieniem jest lepszy niż nic, a bycie jest darem.",
+    "for": "Byt jest warunkiem wszelkiego dobra: nic nie może być dobre, jeśli nic nie istnieje.",
+    "against": "*Kandyd* Woltera (1759), napisany po trzęsieniu ziemi w Lizbonie, wyśmiewa twierdzenie, że to „najlepszy ze wszystkich możliwych światów”.",
+    "who": "Platon (idea Dobra), Augustyn („wszystko, co istnieje, jest dobre”, *Wyznania* VII.12), Tomasz z Akwinu (byt i dobro są zamienne), Leibniz (najlepszy z możliwych światów)."
+   },
+   "affirm": {
+    "term": "amor fati (afirmacja życia u Nietzschego); stoicka akceptacja losu",
+    "detail": "Powiedz „tak” życiu jako całości, razem z cierpieniem; nie chcąc, by cokolwiek było inaczej, kochasz swój los.",
+    "for": "Cierpienie jest wplecione we wszystko, co wielkie i ukochane; odrzucenie go oznaczałoby odrzucenie samego życia.",
+    "against": "Wydaje się, że wymaga to afirmowania nawet okropieństw, takich jak cierpienie niewinnych dzieci.",
+    "who": "Nietzsche (*Wiedza radosna* § 276, 1882; „moja formuła na wielkość człowieka to amor fati”, *Ecce homo*), Epiktet i Marek Aureliusz, Zhuangzi w niektórych interpretacjach."
+   },
+   "suffering": {
+    "term": "pesymizm (Schopenhauer); buddyjska nauka o dukkha i wyzwoleniu; antynatalizm",
+    "detail": "Życie jest przesiąknięte cierpieniem i niezaspokojonym pożądaniem; mądrzy szukają wyzwolenia z niego, a nie więcej życia.",
+    "for": "Ból jest intensywniejszy niż przyjemność, pragnienia nie mają końca, a każde zaspokojenie ustępuje miejsca nowemu pożądaniu albo nudzie.",
+    "against": "Większość ludzi, nawet w trudnym położeniu, uważa swoje życie za warte przeżycia; na jakiej podstawie pesymista miałby podważać ich ocenę?",
+    "who": "Budda (pierwsza szlachetna prawda; buddyzm dąży do wyzwolenia, a nie do rozpaczy), Schopenhauer, Philipp Mainländer, David Benatar (*Better Never to Have Been*, 2006)."
+   },
+   "made": {
+    "term": "neutralność wartościująca / melioryzm",
+    "detail": "Istnienie samo w sobie nie jest ani dobre, ani złe; jego wartość zależy od tego, co z niego zrobimy my i samo życie.",
+    "for": "To, czy życie układa się dobrze, zależy w ogromnym stopniu od okoliczności i wyborów, więc żaden jeden werdykt nie pasuje do całego istnienia.",
+    "against": "Niektóre dobra i zła, jak męka tortur, wydają się dobre lub złe same w sobie, a nie tylko przez to, co z nich robimy.",
+    "who": "Sartre i Beauvoir, William James (melioryzm: świat można uczynić lepszym, *Pragmatyzm*, 1907, wykład 8), po części Camus."
+   }
+  },
+  "experiments": [
+   "Wieczny powrót: Fryderyk Nietzsche, *Wiedza radosna* § 341 (1882). Demon mówi ci, że musisz przeżyć to życie jeszcze raz, niezliczoną ilość razy, każdy ból i każdą radość w tej samej kolejności: przekląłbyś go czy nazwałbyś to boskim?",
+   "Asymetria Benatara: David Benatar, *Better Never to Have Been* (2006). Brak bólu jest dobry, nawet jeśli nie istnieje nikt, kto mógłby się z niego cieszyć, ale brak przyjemności jest zły tylko wtedy, gdy ktoś jest jej pozbawiony; dlatego zaistnienie jest zawsze krzywdą.",
+   "Porównanie Schopenhauera: *Parerga i paralipomena* (1851), „O cierpieniu świata”: porównaj uczucia zwierzęcia, które pożera inne, z uczuciami zwierzęcia pożeranego."
+  ]
+ },
+ "beauty": {
+  "explain": "Jeśli ty uważasz piosenkę za piękną, a twój przyjaciel za nudną, czy któreś z was się myli? To pytanie dotyczy tego, czy piękno jest rzeczywistą cechą rzeczy, czysto osobistym gustem, czy czymś pomiędzy. Ma znaczenie dla krytyki sztuki i edukacji oraz dla tego, czy „dobry gust” w ogóle coś znaczy.",
+  "options": {
+   "objective": {
+    "term": "realizm estetyczny (obiektywizm)",
+    "detail": "Niektóre rzeczy naprawdę są piękne, bez względu na to, co ktokolwiek myśli, dzięki takim cechom jak harmonia, proporcja i ład.",
+    "for": "Niektóre dzieła, od Bacha po Partenon, budzą podziw przez stulecia i w różnych kulturach, jakby ten podziw odpowiadał czemuś rzeczywistemu.",
+    "against": "Ludzie i kultury głęboko różnią się w ocenie piękna, a żaden przyrząd go nie zmierzy.",
+    "who": "Platon (idea Piękna, *Uczta*), Plotyn, Tomasz z Akwinu (integralność, proporcja, jasność), Thomas Reid, G. E. Moore; w 2020 r. 43,5% wybrało „obiektywne”."
+   },
+   "shared": {
+    "term": "norma smaku (Hume); „subiektywna powszechność” (Kant); intersubiektywizm",
+    "detail": "Piękno się odczuwa, a nie mierzy, a jednak dobrzy znawcy, wprawni i otwarci, zwykle się zgadzają, i to z powodów, o których można dyskutować.",
+    "analogy": "Jak degustacja wina: to sprawa osobista, a jednak doświadczeni degustatorzy dostrzegają rzeczy, które umykają początkującym.",
+    "for": "Wyjaśnia zarówno to, dlaczego gust wydaje się osobisty, jak i to, dlaczego wciąż spieramy się o sztukę i uważamy, że niektórzy krytycy oceniają lepiej.",
+    "against": "Kto jest „dobrym znawcą”? Norma może po cichu stać się gustem uprzywilejowanej grupy.",
+    "who": "David Hume („Of the Standard of Taste”, 1757), Kant (*Krytyka władzy sądzenia*, 1790), Frank Sibley."
+   },
+   "subjective": {
+    "term": "subiektywizm estetyczny",
+    "detail": "Piękno jest całkowicie w oku patrzącego; nazwanie czegoś pięknym tylko informuje, że ci się to podoba, albo wyraża to upodobanie.",
+    "for": "Żaden fakt nie rozstrzyga sporów o gust i właśnie dlatego „o gustach się nie dyskutuje” jest przysłowiem.",
+    "against": "Wtedy zdanie „Szekspir pisze lepiej niż przypadkowy grafoman” nie byłoby bardziej trafne niż zdanie przeciwne; Hume porównywał to do twierdzenia, że kretowisko jest równie wysokie jak góra.",
+    "who": "A. J. Ayer (słowa estetyczne „wyrażają pewne uczucia”, *Język, prawda i logika*, 1936), wielu ludzi w codziennych rozmowach; Hume przedstawia ten pogląd („Piękno nie jest cechą samych rzeczy”), zanim go zniuansuje; w 2020 r. 40,6% wybrało „subiektywne”."
+   }
+  },
+  "experiments": [
+   "Krewni Sancza: David Hume, „Of the Standard of Taste” (1757), za *Don Kichotem* Cervantesa. Dwaj krewni próbują wina z beczki; jeden wyczuwa w nim lekki posmak skóry, drugi żelaza, i obaj zostają wyśmiani, dopóki po opróżnieniu beczki nie okazuje się, że na dnie leży stary klucz na skórzanym rzemyku."
+  ]
+ }
+}

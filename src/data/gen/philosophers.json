@@ -62,7 +62,7 @@
      "designed": 0.75
     },
     "confidence": "medium",
-    "basis": "Xen. Mem. I.4.4-7: eyelids \"as with folding doors\" etc. were made \"for some useful end\" by a provident maker; Sedley 2007 (Creationism and Its Critics) credits Socrates with the first design argument; Phaedo 96a-99c is Plato's version"
+    "basis": "unchanged: Xenophon's Socrates argues that eyelids, eyebrows and other parts were made for a useful end by a provident maker (Mem. I.4.4-7); Sedley 2007 credits him with the first design argument; `evolved` does not apply"
    },
    "numbers": null,
    "source": {
@@ -71,7 +71,7 @@
      "insight": 0.25
     },
     "confidence": "medium",
-    "basis": "knowledge sought by question-and-answer testing of definitions (elenchus); also trusted his \"divine sign\", dreams and oracles (Apology 31c-d, 33c); recollection (Meno 81c-86b) is likely Plato's addition"
+    "basis": "unchanged: knowledge is sought by question-and-answer testing of definitions (elenchus); the widened `insight` now also covers his divine sign, oracles and dreams (Apology 31c-d, 33c), but these guide action rather than ground knowledge, so it stays minor; recollection (Meno 81c-86b) is Plato's"
    },
    "certainty": {
     "scores": {
@@ -90,17 +90,17 @@
    },
    "science": {
     "scores": {
-     "partial": 0.5
+     "partial": 0.75
     },
     "confidence": "low",
-    "basis": "Xen. Mem. I.1.11-15: natural speculation is beyond human reach and its experts disagree \"as madmen do\"; Apology 19c-d disclaims it; anachronistic framing"
+    "basis": "raised from 0.5, since the narrowed `partial` fits Xenophon's Socrates well: astronomy should be learned only far enough \"to discover the hour of the night or the season of the month or year\", while \"the machinery by which the divine power formed its several operations\" was \"beyond man's faculties to discover\" (Mem. IV.7.2-6, Dakyns, https://www.gutenberg.org/cache/epub/1177/pg1177.txt; also Mem. I.1.11-15); anachronistic framing"
    },
    "consciousness": {
     "scores": {
      "soul": 0.75
     },
     "confidence": "medium",
-    "basis": "\"care for the soul\" above the body (Apology 29d-30b; Crito 47d-48a); the strong dualist proofs (Phaedo 78b-84b) are Plato's"
+    "basis": "unchanged: care for the soul comes before the body (Apology 29d-30b; Crito 47d-48a); no hylomorphism; the strong dualist proofs (Phaedo 78b-84b) are Plato's, and Apology 40c leaves survival open"
    },
    "machines": null,
    "self": {
@@ -118,7 +118,7 @@
      "objective": 1
     },
     "confidence": "high",
-    "basis": "there are moral truths to be found, independent of the gods' or the crowd's opinion (Euthyphro 10a-11b; Crito 46b-49e)"
+    "basis": "unchanged: moral truths hold independently of the gods' or the crowd's opinion (Euthyphro 10a-11b; Crito 46b-49e)"
    },
    "right-action": {
     "scores": {
@@ -182,7 +182,7 @@
      "consent": 0.5
     },
     "confidence": "medium",
-    "basis": "rulers are \"those who have the special knowledge how to rule\", not those chosen by lot (Xen. Mem. III.9.10-11; I.2.9); by staying in Athens a citizen has agreed to obey its laws (Crito 51d-52d), an early consent argument"
+    "basis": "unchanged: rule belongs to those who know how to rule, not to those chosen by lot (Xen. Mem. III.9.10-11; I.2.9); the Laws' speech in the Crito (51d-52d) is an early tacit-consent argument; nothing supports the widened `none`"
    },
    "punishment": {
     "scores": {
@@ -190,7 +190,7 @@
      "example": 0.25
     },
     "confidence": "medium",
-    "basis": "punishment cures the soul like medicine (Gorgias 476a-479e); an unwitting wrongdoer should be taught and warned, not punished (Apology 26a)"
+    "basis": "unchanged: punishment cures the soul like medicine (Gorgias 476a-479e); an unwitting wrongdoer should be taught and warned, not punished (Apology 26a), which also fits the reworded `example`"
    },
    "meaning": {
     "scores": {
@@ -202,11 +202,11 @@
    },
    "wellbeing": {
     "scores": {
-     "flourishing": 0.5,
+     "flourishing": 0.75,
      "peace": 0.5
     },
     "confidence": "medium",
-    "basis": "virtue and wisdom are the chief good; \"no evil can happen to a good man, either in life or after death\" (Apology 41c-d, Jowett; 30c-d); scholars split on whether virtue alone suffices for happiness (Vlastos vs. Irwin); the Stoics took him as their model"
+    "basis": "`peace` lost its \"and virtue\" clause, so the Socratic good, virtue and wisdom as the health of the soul (\"not life, but a good life, is to be chiefly valued\", Crito 48b, Jowett, https://www.gutenberg.org/cache/epub/1657/pg1657.txt), now sits better under `flourishing`; the calm nothing outside can touch remains strong: \"no evil can happen to a good man, either in life or after death\" (Apology 41c-d, Jowett, https://www.gutenberg.org/cache/epub/1656/pg1656.txt)"
    },
    "experience-machine": {
     "scores": {
@@ -292,7 +292,7 @@
      "natural": 0.25
     },
     "confidence": "high",
-    "basis": "the cosmos is the work of a divine craftsman aiming at the best; god gave us sight so we could study the orderly heavens (Timaeus 29e-30c, 46c-47c); Phaedo 97b-99c; the cosmos is a living, ensouled being (Timaeus 30b)"
+    "basis": "unchanged: the divine craftsman aims at the best and gave us sight to study the heavens (Timaeus 29e-30c, 46c-47c; Phaedo 97b-99c); the cosmos is a living, ensouled being (Timaeus 30b)"
    },
    "numbers": {
     "scores": {
@@ -307,7 +307,7 @@
      "insight": 0.25
     },
     "confidence": "high",
-    "basis": "learning as recollection (Meno 81c-86b; Phaedo 72e-77a) and dialectic; the ascent ends in a sudden vision of Beauty and the Good (Symposium 210e; Republic VII 516b, 517b-c); Seventh Letter 341c-d (disputed)"
+    "basis": "unchanged: recollection (Meno 81c-86b; Phaedo 72e-77a) and dialectic; the widening of `insight` to revelation adds nothing, and the sudden vision at the top of the ascent (Symposium 210e; Republic VII 516b, 517b-c) is an intellectual seeing, scored as before"
    },
    "certainty": {
     "scores": {
@@ -329,14 +329,14 @@
      "models": 0.5
     },
     "confidence": "medium",
-    "basis": "study of the sensible world gives only a likely account (eikos logos/mythos, Timaeus 29b-d); true knowledge is of Forms beyond observation, so astronomy should study ideal motions, not the visible stars (Republic VII 529a-530c); anachronistic framing"
+    "basis": "unchanged, and the narrowed `partial` fits even better: study of the visible world gives only a likely account (Timaeus 29b-d), while what things ultimately are, the Forms, lies beyond observation, so astronomy should study ideal motions (Republic VII 529a-530c); `models` for the merely likely story told about appearances; anachronistic framing"
    },
    "consciousness": {
     "scores": {
      "soul": 1
     },
     "confidence": "high",
-    "basis": "the soul is akin to the invisible and divine, distinct from and ruling the body (Phaedo 78b-84b; Republic X 608c-611b)"
+    "basis": "unchanged: the soul is akin to the invisible and divine, distinct from and ruling the body (Phaedo 78b-84b; Republic X 608c-611b); not hylomorphism"
    },
    "machines": {
     "scores": {
@@ -366,7 +366,7 @@
      "objective": 1
     },
     "confidence": "high",
-    "basis": "the Form of the Good is the source of all value (Republic VI 505a-509b); Euthyphro 10a-11b"
+    "basis": "unchanged: the Form of the Good is the source of all value (Republic VI 505a-509b; Euthyphro 10a-11b)"
    },
    "right-action": {
     "scores": {
@@ -434,15 +434,16 @@
      "wisdom": 1
     },
     "confidence": "high",
-    "basis": "philosopher-kings (Republic V 473c-d; VI 484a-487a)"
+    "basis": "unchanged: philosopher-kings (Republic V 473c-d; VI 484a-487a)"
    },
    "punishment": {
     "scores": {
      "reform": 1,
-     "prevent": 0.5
+     "prevent": 0.5,
+     "example": 0.25
     },
     "confidence": "high",
-    "basis": "punishment is \"not because he did wrong, for that which is done can never be undone, but in order that in future times, he, and those who see him corrected, may utterly hate injustice\" (Laws XI 934a-b, Jowett); curable souls are healed, incurables made examples (Gorgias 525b-c; Laws IX 862d-863a)"
+    "basis": "punishment is \"not because he did wrong, for that which is done can never be undone, but in order that in future times, he, and those who see him corrected, may utterly hate injustice\" (Laws XI 934a-b); the widened `reform` also matches Laws IX 862b-c: the lawgiver must \"make the hurt good by law\", and after compensation \"seek to win over the doers and sufferers of the several hurts from feelings of enmity to those of friendship\"; small `example`: laws open with persuasive preambles because legislators have \"two instruments which they might use in legislation--persuasion and force\" (IV 722b), and \"There is a sense of disgrace in legislating\" against crime at all (IX 853b-c) (all Jowett, https://www.gutenberg.org/cache/epub/1750/pg1750.txt)"
    },
    "meaning": {
     "scores": {
@@ -455,10 +456,11 @@
    "wellbeing": {
     "scores": {
      "flourishing": 0.75,
-     "peace": 0.25
+     "peace": 0.25,
+     "god": 0.25
     },
     "confidence": "medium",
-    "basis": "happiness is the just, harmonious soul (Republic IX 580a-c, 583b-588a); the best life mixes knowledge with pure pleasures (Philebus 61b-64a); scholars debate whether virtue alone suffices"
+    "basis": "happiness is the just, harmonious soul (Republic IX 580a-c, 583b-588a) and the mixed life of knowledge and pure pleasures (Philebus 61b-64a); some sympathy for the new `god`: the best life is \"in the contemplation of beauty absolute\", through which one may \"become the friend of God and be immortal, if mortal man may\" (Symposium 211d-212a, Jowett, https://www.gutenberg.org/cache/epub/1600/pg1600.txt), and the aim is to become like god (Theaetetus 176a-b); but Beauty and the Good are not a personal God"
    },
    "experience-machine": {
     "scores": {
@@ -556,7 +558,7 @@
      "natural": 1
     },
     "confidence": "high",
-    "basis": "nature acts for an end, like craft but without deliberation (Physics II.8 198b10-199b33; Parts of Animals I.1)"
+    "basis": "unchanged: nature acts for an end, like craft but without deliberation (Physics II.8 198b10-199b33; Parts of Animals I.1); the founding text of `natural`"
    },
    "numbers": {
     "scores": {
@@ -571,7 +573,7 @@
      "reason": 0.25
     },
     "confidence": "medium",
-    "basis": "perception, memory and experience lead by induction to first principles, which intellect (nous) then grasps (Posterior Analytics II.19 100a3-b17; Met. I.1 980a27-981a12); the Kantian \"both\" fits poorly: the mind receives forms rather than imposing them (De Anima III.4)"
+    "basis": "unchanged: perception, memory and experience lead by induction to first principles grasped by intellect (Posterior Analytics II.19 100a3-b17; Met. I.1 980a27-981a12)"
    },
    "certainty": {
     "scores": {
@@ -593,15 +595,15 @@
      "real": 0.75
     },
     "confidence": "medium",
-    "basis": "demonstrative science grasps real causes and essences (Posterior Analytics I.2; Physics II.3); the modern \"unobservables\" framing is anachronistic"
+    "basis": "unchanged: demonstrative science grasps real causes and essences (Posterior Analytics I.2; Physics II.3); the narrowed `partial` does not fit; anachronistic framing"
    },
    "consciousness": {
     "scores": {
-     "brain": 0.5,
-     "soul": 0.5
+     "form": 1,
+     "soul": 0.25
     },
-    "confidence": "low",
-    "basis": "hylomorphism: the soul is the first actuality (the form) of a natural body that has organs (De Anima II.1 412a27-b6), so emotions are bodily processes with a meaning (I.1 403a25-b2); but intellect has no bodily organ (III.4 429a24-27); scholars split (functionalist reading, Nussbaum & Putnam 1992, vs. Burnyeat 1992); no option fits well"
+    "confidence": "high",
+    "basis": "the new `form` is his own view: the soul is \"the first grade of actuality of a natural organized body\", so asking whether soul and body are one is \"as meaningless as to ask whether the wax and the shape given to it by the stamp are one\" (De Anima II.1 412b4-8, J. A. Smith, https://classics.mit.edu/Aristotle/soul.2.ii.html); small `soul` for the intellect: \"mind is separable from it\", and \"Mind in this sense of it is separable, impassible, unmixed\" (III.4 429b5, III.5 430a17-18, Smith, https://classics.mit.edu/Aristotle/soul.3.iii.html)"
    },
    "machines": {
     "scores": {
@@ -645,7 +647,7 @@
      "objective": 1
     },
     "confidence": "high",
-    "basis": "natural justice \"everywhere has the same force and does not exist by people's thinking this or that\" (NE V.7 1134b18-24); the good is fixed by the human function (NE I.7)"
+    "basis": "unchanged: natural justice has the same force everywhere (NE V.7 1134b18-24); the good is fixed by the human function (NE I.7)"
    },
    "right-action": {
     "scores": {
@@ -719,16 +721,16 @@
      "results": 0.5
     },
     "confidence": "medium",
-    "basis": "correct constitutions rule for the common advantage, deviant ones for the rulers' own (Politics III.6-7 1279a17-b10); the best is rule of the virtuous, though the many together may judge better than the few (III.11 1281a40-b10)"
+    "basis": "unchanged: correct constitutions rule for the common advantage (Politics III.6-7 1279a17-b10); the best is rule of the virtuous, though the many together may judge well (III.11 1281a40-b10)"
    },
    "punishment": {
     "scores": {
-     "reform": 0.5,
+     "reform": 0.75,
      "prevent": 0.5,
      "deserve": 0.25
     },
     "confidence": "medium",
-    "basis": "\"punishment... is a kind of cure\" (NE II.3 1104b16-18); most people obey from fear of penalties, not shame (NE X.9 1179b11-13, 1180a4-12); punishment is for the sufferer's sake, revenge for the doer's (Rhetoric I.10 1369b12-14); corrective justice restores equality (NE V.4)"
+    "basis": "the widened `reform` (\"repair the harm\") now takes in corrective justice: in a wrong such as wounding, \"the judge tries to equalize by means of the penalty, taking away from the gain of the assailant\" (NE V.4 1132a6-10, Ross, https://classics.mit.edu/Aristotle/nicomachaen.5.v.html), restoring what the victim lost; punishment is a kind of cure (NE II.3 1104b16-18); most people obey from fear of penalties (NE X.9 1179b11-13, 1180a4-12); scholars disagree whether corrective justice is compensatory or retributive, hence 0.75"
    },
    "meaning": {
     "scores": {
@@ -740,10 +742,11 @@
    },
    "wellbeing": {
     "scores": {
-     "flourishing": 1
+     "flourishing": 1,
+     "god": 0.25
     },
     "confidence": "high",
-    "basis": "eudaimonia (NE I.7, X.6-8), needing also friends and some external goods (NE I.8 1099a31-b8; IX.9)"
+    "basis": "eudaimonia (NE I.7, X.6-8), needing friends and some external goods (NE I.8; IX.9); some sympathy for the new `god`: \"the activity of God, which surpasses all others in blessedness, must be contemplative\", and the philosopher \"is the dearest to the gods\" (NE X.8 1178b21-23, 1179a22-32, Ross, https://classics.mit.edu/Aristotle/nicomachaen.10.x.html); but his god does not love humans in return"
    },
    "experience-machine": {
     "scores": {
@@ -831,7 +834,7 @@
      "practice": 0.5
     },
     "confidence": "low",
-    "basis": "answers clever arguments with the senses and deeds (\"I do not see them\" to a proof he had horns; walking to refute denial of motion, DL VI.38-39); \"there was nothing whatever in life which could be brought to perfection without practice\" (VI.70-71, Yonge)"
+    "basis": "unchanged: answers clever arguments with the senses and deeds (DL VI.38-39) and holds that nothing in life is perfected without practice (VI.70-71)"
    },
    "certainty": null,
    "truth": null,
@@ -847,7 +850,7 @@
      "objective": 0.75
     },
     "confidence": "medium",
-    "basis": "nature is the true standard, convention is not: \"he opposed... nature to law\" (DL VI.38); used foreign customs to show conventions are arbitrary (VI.73), but in the service of one natural standard for all"
+    "basis": "unchanged: nature is the true standard and convention is not (DL VI.38, VI.73); his defacing of the currency (VI.20-21) overturns custom in the name of nature, not as a free creation of values, so the widened `invented` does not fit"
    },
    "right-action": {
     "scores": {
@@ -900,10 +903,10 @@
    "authority": {
     "scores": {
      "wisdom": 0.5,
-     "none": 0.25
+     "none": 0.5
     },
     "confidence": "low",
-    "basis": "when sold as a slave he named his skill as \"that of governing men\" (DL VI.74); argued that law and the city are needed for order (VI.72) yet called himself a citizen of the cosmos; his lost Republic was attacked as a scandalous utopia without money or weapons (Philodemus, On the Stoics)"
+    "basis": "the widened `none` now fits a real strand: seeing temple officials lead off a steward who had stolen a goblet, he said \"The great thieves are carrying off the little thief\" (DL VI.45); noble birth and reputation are \"veils, as it were, for wickedness\" (VI.72); \"A Citizen of the world\" (VI.63); against this, asked his skill when sold as a slave he said \"That of governing men\" (VI.74), and he argued that \"law is order\" (VI.72, possibly ironic) (Yonge, https://www.gutenberg.org/cache/epub/57342/pg57342.txt)"
    },
    "punishment": null,
    "meaning": {
@@ -919,7 +922,7 @@
      "peace": 1
     },
     "confidence": "high",
-    "basis": "self-sufficiency and freedom from wants: \"the very contempt of pleasure... is very pleasant\" (DL VI.71, Yonge); philosophy made him \"prepared for every kind of fortune\" (VI.63)"
+    "basis": "unchanged, and the reworded option fits Cynic self-sufficiency: \"the very contempt of pleasure, if we only inure ourselves to it, is very pleasant\" (DL VI.71); philosophy made him \"prepared for every kind of fortune\" (VI.63) (Yonge)"
    },
    "experience-machine": {
     "scores": {
@@ -1008,10 +1011,11 @@
    },
    "purpose": {
     "scores": {
-     "none": 1
+     "none": 1,
+     "evolved": 0.25
     },
     "confidence": "high",
-    "basis": "\"naught is born in body so that we may use the same, but birth engenders use\" (Lucretius IV.823-857, Leonard); the world was not made for us (V.156-234)"
+    "basis": "the strict `none` is his: \"naught is born in body so that we may use the same, but birth engenders use\" (Lucretius IV.823-857, Leonard, https://www.gutenberg.org/cache/epub/785/pg785.txt); small `evolved`: creatures unable to feed or breed died out, and the surviving kinds were \"preserved alive / By cunning, or by valour, or at least / By speed of foot or wing\" (Lucretius V.837-877, Leonard), an early selection idea, though organs are still not \"for\" anything"
    },
    "numbers": {
     "scores": {
@@ -1025,7 +1029,7 @@
      "experience": 1
     },
     "confidence": "high",
-    "basis": "the \"canon\": sensations, preconceptions and feelings are the criteria of truth (DL X.31), and preconceptions are built from repeated perceptions"
+    "basis": "unchanged: the canon of sensations, preconceptions and feelings (DL X.31)"
    },
    "certainty": {
     "scores": {
@@ -1047,14 +1051,14 @@
      "models": 0.25
     },
     "confidence": "medium",
-    "basis": "confident about unseen atoms and void, inferred from phenomena (Ep. Hdt. 38-44); but for sky phenomena accepts several explanations that fit the appearances (Ep. Pyth. 86-88); natural science exists to free us from fear (KD 11-12)"
+    "basis": "unchanged: confident about unseen atoms and void (Ep. Hdt. 38-44), several admissible explanations for sky phenomena (Ep. Pyth. 86-88); the narrowed `partial` does not fit an atomist who thinks we know what things ultimately are"
    },
    "consciousness": {
     "scores": {
      "brain": 1
     },
     "confidence": "high",
-    "basis": "the soul is a body of fine atoms spread through the whole body (Ep. Hdt. 63-67; Lucretius III.94-416); he places the mind in the chest, not the brain (Lucretius III.140), so \"brain\" holds only as \"physicalism\""
+    "basis": "unchanged: the soul is a body of fine atoms spread through the body (Ep. Hdt. 63-67; Lucretius III.94-416)"
    },
    "machines": null,
    "self": {
@@ -1093,7 +1097,7 @@
      "culture": 0.25
     },
     "confidence": "low",
-    "basis": "pleasure is the natural good, judged by feeling as the standard (Ep. Men. 129); justice is a pact neither to harm nor be harmed, not a thing in itself, the same for all in general but varying by place and time (KD 31, 33, 36-38)"
+    "basis": "unchanged: pleasure is the natural good, judged by feeling (Ep. Men. 129); justice is a pact, varying by place and time (KD 31, 33, 36-38); the widened `invented` still does not fit, since the natural good of pleasure is a fact for him"
    },
    "right-action": {
     "scores": {
@@ -1164,14 +1168,14 @@
      "results": 0.5
     },
     "confidence": "medium",
-    "basis": "justice is a compact (KD 33), laws bind only while useful to the community (KD 37-38), and rule or kingship is a good only insofar as it gives security from other people (KD 6-7)"
+    "basis": "unchanged: justice is a compact (KD 33), laws bind while useful (KD 37-38), rule is good insofar as it gives security (KD 6-7)"
    },
    "punishment": {
     "scores": {
      "prevent": 0.75
     },
     "confidence": "high",
-    "basis": "injustice is bad only because of the fear of being caught and punished (KD 34-35); penalties exist to deter (Hermarchus in Porphyry, On Abstinence I.7-12)"
+    "basis": "unchanged: injustice is bad only because of the fear of being caught (KD 34-35); penalties exist to deter (Hermarchus in Porphyry, On Abstinence I.7-12)"
    },
    "meaning": {
     "scores": {
@@ -1183,10 +1187,10 @@
    "wellbeing": {
     "scores": {
      "pleasure": 1,
-     "peace": 0.5
+     "peace": 0.75
     },
     "confidence": "high",
-    "basis": "pleasure is \"the beginning and end\" of the happy life (Ep. Men. 128, Yonge), meaning absence of pain in body and trouble in mind (ataraxia) (Ep. Men. 131-132); the wise man is happy even under torture (DL X.118)"
+    "basis": "`pleasure` stays top: \"pleasure is the beginning and end of living happily\" (DL X.128, Ep. Men., Yonge, https://www.gutenberg.org/cache/epub/57342/pg57342.txt); `peace` raised from 0.5 because the reworded option now names Epicurean ataraxia: the goal is freedom from trouble in the mind (Ep. Men. 128, 131-132), and the wise man is happy even under torture (DL X.118)"
    },
    "experience-machine": {
     "scores": {
@@ -1284,10 +1288,11 @@
    "truth": null,
    "science": {
     "scores": {
-     "models": 0.75
+     "models": 0.75,
+     "partial": 0.5
     },
     "confidence": "medium",
-    "basis": "accepts \"recollective\" signs that link observed things (smoke and fire) but suspends on \"indicative\" signs claiming hidden natures (PH II.97-102); sides with the Empiric and Methodic doctors against theory-driven medicine (PH I.236-241); anachronistic framing"
+    "basis": "`models` kept: \"recollective\" signs linking observed things are accepted, \"indicative\" signs claiming hidden natures are not (PH II.97-102); the narrowed `partial` (how the world behaves, not what it ultimately is) is now also close, but a Pyrrhonist would not assert that hidden natures are out of reach, only suspend on them; anachronistic framing"
    },
    "consciousness": null,
    "machines": null,
@@ -1301,7 +1306,7 @@
      "invented": 0.25
     },
     "confidence": "low",
-    "basis": "Pyrrho \"used to say that nothing was honourable, or disgraceful, or just, or unjust... but that men did everything in consequence of custom and law\" (DL IX.61, Yonge); the Sceptic suspends on anything good or bad by nature (PH I.145-163 Tenth Mode; III.168-238) and follows ancestral customs and laws without belief (PH I.23-24); Bett 2000 reads Pyrrho himself as more assertive"
+    "basis": "unchanged: Pyrrho said nothing is just or unjust by nature and people act by custom and law (DL IX.61); the Sceptic suspends on anything good or bad by nature (PH I.145-163; III.168-238)"
    },
    "right-action": null,
    "trolley": null,
@@ -1336,10 +1341,10 @@
    "meaning": null,
    "wellbeing": {
     "scores": {
-     "peace": 0.75
+     "peace": 1
     },
     "confidence": "high",
-    "basis": "\"the aim of the Sceptic is ataraxia [tranquillity] in matters of opinion, and moderation of feeling in those things that are inevitable\" (PH I.25-30, M. M. Patrick 1899), reached by suspension rather than by virtue, so the option's \"and virtue\" does not fit"
+    "basis": "raised from 0.75: the first pass held back only because the old option said \"and virtue\"; the reworded option names Pyrrhonian tranquillity: the Sceptic's aim is untroubledness in matters of opinion and moderate feeling in what cannot be avoided (PH I.25-30)"
    },
    "experience-machine": null,
    "existence": null,
@@ -1417,7 +1422,7 @@
      "natural": 0.5
     },
     "confidence": "high",
-    "basis": "providence shaped everything for gods and humans (Cicero, On the Nature of the Gods II.133-162; Epictetus, Discourses I.6, I.16); because God is immanent \"craftsmanlike fire\", design and natural purpose coincide"
+    "basis": "unchanged: providence shaped everything for gods and humans (Cicero, On the Nature of the Gods II.133-162; Epictetus, Discourses I.6, I.16); the immanent craftsmanlike fire makes design and natural purpose coincide"
    },
    "numbers": {
     "scores": {
@@ -1433,7 +1438,7 @@
      "reason": 0.25
     },
     "confidence": "high",
-    "basis": "at birth the mind is like a sheet of paper ready for writing, filled by sense impressions and the concepts formed from them (Aetius IV.11.1-4 = LS 39E); reason itself grows out of these preconceptions"
+    "basis": "unchanged: the mind starts like a blank sheet filled by impressions and concepts (Aetius IV.11.1-4 = LS 39E); Stoic divination is not treated as the ground of knowledge, so the widened `insight` stays at 0"
    },
    "certainty": {
     "scores": {
@@ -1454,7 +1459,7 @@
      "real": 0.75
     },
     "confidence": "low",
-    "basis": "Stoic physics claims to describe the real structure of the cosmos (breath, tension, fire; DL VII.132-160); Marcus thanks the gods he did not get absorbed in \"the investigation of appearances in the heavens\" (I.17, Long); anachronistic framing"
+    "basis": "unchanged: Stoic physics claims to describe the real structure of the cosmos (DL VII.132-160); anachronistic framing"
    },
    "consciousness": {
     "scores": {
@@ -1462,7 +1467,7 @@
      "everywhere": 0.25
     },
     "confidence": "medium",
-    "basis": "the soul is a body, warm breath (pneuma), with its ruling part in the heart (DL VII.156-159); divine breath pervades the whole cosmos, a rational living being (VII.142-143), but stones have only cohesion, so not true panpsychism; Marcus treats the mind as a fragment of god distinct from flesh and breath (II.2, XII.3, XII.26)"
+    "basis": "unchanged: the soul is warm breath, a body (DL VII.156-159); divine breath pervades the rational cosmos (VII.142-143); `everywhere` now also covers dual-aspect views, but the Stoic active and passive principles are both bodies, so it stays minor; not hylomorphism"
    },
    "machines": null,
    "self": {
@@ -1501,7 +1506,7 @@
      "objective": 1
     },
     "confidence": "high",
-    "basis": "\"that common law is identical with that right reason which pervades everything, being the same with Jupiter\" (DL VII.88, Yonge)"
+    "basis": "unchanged: common law is right reason pervading everything (DL VII.88)"
    },
    "right-action": {
     "scores": {
@@ -1573,15 +1578,16 @@
      "wisdom": 0.75
     },
     "confidence": "medium",
-    "basis": "only the wise are truly free and truly kings (DL VII.121-122); Marcus' ideal is \"a polity in which there is the same law for all... equal rights and equal freedom of speech\" (I.14, Long) under a wise ruler"
+    "basis": "unchanged: only the wise are truly kings (DL VII.121-122); Marcus' ideal of equal law under a wise ruler (Med. I.14)"
    },
    "punishment": {
     "scores": {
      "reform": 0.75,
-     "prevent": 0.75
+     "prevent": 0.75,
+     "example": 0.5
     },
     "confidence": "high",
-    "basis": "\"no wise man punishes any one because he has sinned, but that he may sin no more\" (Seneca, On Anger I.19.7, Stewart, quoting Plato); law aims \"either that it may correct him whom it punishes, or that his punishment may render other men better, or that, by bad men being put out of the way, the rest may live without fear\" (On Mercy I.22.1, Stewart)"
+    "basis": "first-pass basis kept (Seneca, On Anger I.19.7; On Mercy I.22.1: correction of the offender, example to others, protection); the reworded `example` now fits On Mercy I.22.2-I.23: \"It is conducive, however, to good morals in a state, that punishment should seldom be inflicted\", \"A good king establishes a good standard of morals for his kingdom and drives away vices if he is long-suffering with them\", and \"sins which are frequently punished are frequently committed\" (Stewart, https://www.gutenberg.org/cache/epub/64576/pg64576.txt); Marcus on wrongdoers: \"Teach them then, and show them without being angry\" (Med. VI.27, Long)"
    },
    "meaning": {
     "scores": {
@@ -1592,10 +1598,11 @@
    },
    "wellbeing": {
     "scores": {
-     "peace": 1
+     "peace": 1,
+     "god": 0.25
     },
     "confidence": "high",
-    "basis": "virtue is the only good and enough for happiness; freedom from destructive passions (DL VII.101-103, 117, 127; Epictetus, Handbook 1-5)"
+    "basis": "unchanged top: virtue is the only good and enough for happiness, with freedom from destructive passions (DL VII.101-103, 117, 127; Epictetus, Handbook 1-5), which the reworded `peace` names; small `god`: \"Live with the gods. And he does live with the gods who constantly shows to them that his own soul is satisfied with that which is assigned to him\" (Med. V.27, Long, https://www.gutenberg.org/cache/epub/15877/pg15877.txt), though the Stoic god is nature's reason, not the God of beatitude"
    },
    "experience-machine": {
     "scores": {
@@ -1688,7 +1695,7 @@
      "none": 0.5
     },
     "confidence": "low",
-    "basis": "Explains things by conditions (dependent origination), not goals, and rejects a creator-designer (AN 3.61); but karma builds a moral order into nature, so not bare mechanism either."
+    "basis": "unchanged: things are explained by conditions (dependent origination), with no creator-designer (AN 3.61); karma as a moral order keeps it from bare mechanism; `evolved` does not apply"
    },
    "numbers": null,
    "source": {
@@ -1697,7 +1704,7 @@
      "experience": 0.5
     },
     "confidence": "high",
-    "basis": "Liberating knowledge comes from direct meditative seeing (SEP: he called reports that he reasoned his way there \"libelous\"); also \"When you know for yourselves\", not by tradition, scripture or logical conjecture (Kalama Sutta AN 3.65, Thanissaro transl.), read as empiricism by Jayatilleke."
+    "basis": "unchanged: liberating knowledge comes from direct meditative seeing (SEP \"Buddha\"); know for yourselves rather than by tradition or scripture (Kalama Sutta AN 3.65); he rejects Vedic revelation as a ground (Tevijja Sutta DN 13), so the widening of `insight` changes nothing"
    },
    "certainty": {
     "scores": {
@@ -1718,10 +1725,10 @@
    "science": null,
    "consciousness": {
     "scores": {
-     "soul": 0.5
+     "soul": 0.75
     },
     "confidence": "low",
-    "basis": "Mind (nama) is distinct from body (rupa) and continues into rebirth, so not physicalism (he rejects the annihilationist view that the soul simply is the body), but it is a stream of events, not a soul; Yogacara later makes mind fundamental."
+    "basis": "raised from 0.5: the widened `soul` explicitly covers a non-physical mental stream; consciousness is not the body and must \"descend into the mother's womb\" for a new life to form (DN 15, Thanissaro, https://www.accesstoinsight.org/tipitaka/dn/dn.15.0.than.html); held below 1 and at low confidence because he set aside both \"The soul & the body are the same\" and \"The soul is one thing and the body another\" as undeclared (MN 63, Thanissaro, https://www.accesstoinsight.org/tipitaka/mn/mn.063.than.html)"
    },
    "machines": null,
    "self": {
@@ -1759,7 +1766,7 @@
      "objective": 1
     },
     "confidence": "high",
-    "basis": "Wholesome and unwholesome acts (rooted in non-greed/greed etc.) are objectively so, and karma works as a natural law whatever anyone believes (SEP \"Buddha\" sec. 4)."
+    "basis": "unchanged: wholesome and unwholesome acts are objectively so, and karma works whatever anyone believes (SEP \"Buddha\" sec. 4)"
    },
    "right-action": {
     "scores": {
@@ -1844,15 +1851,15 @@
      "wisdom": 0.5
     },
     "confidence": "medium",
-    "basis": "The first king was the Mahasammata, \"the great elect\", chosen by the people to keep order in return for a share of rice (Aggañña Sutta, DN 27); yet the ideal ruler governs by righteousness (DN 26)."
+    "basis": "unchanged: the first king, the \"great elect\", was chosen by the people (Aggañña Sutta, DN 27); the ideal ruler governs by righteousness (DN 26)"
    },
    "punishment": {
     "scores": {
-     "reform": 0.5,
-     "example": 0.5
+     "example": 0.75,
+     "reform": 0.5
     },
     "confidence": "medium",
-    "basis": "Advises curing crime by removing poverty rather than by executions (DN 5); the murderer Angulimala is transformed, not punished (MN 86); \"do not kill, nor cause slaughter\" (Dhp 129)."
+    "basis": "the reworded `example` (\"fix the causes of crime\") is now exact: in a story the Buddha tells, a royal chaplain warns that bandits' \"licence cannot be satisfactorily put a stop to\" by \"degradation and banishment, and fines and bonds and death\", and the king instead gives \"food and seed-corn\", \"capital\" and \"wages and food\", after which \"the country became quiet and at peace\" (Kutadanta Sutta, DN 5.11, Rhys Davids 1899, https://archive.sacred-texts.com/bud/dob/dob-05tx.htm); crime spreads from poverty (DN 26); `reform`: the murderer Angulimala is transformed, not punished (MN 86)"
    },
    "meaning": {
     "scores": {
@@ -1866,7 +1873,7 @@
      "peace": 1
     },
     "confidence": "high",
-    "basis": "The highest good is the peace of nirvana and freedom from craving; pleasure is unstable and itself a kind of suffering (option names Buddhist detachment)."
+    "basis": "unchanged: the highest good is the peace of nirvana and freedom from craving; the reworded option names Buddhist calm"
    },
    "experience-machine": {
     "scores": {
@@ -1962,16 +1969,16 @@
      "designed": 0.75
     },
     "confidence": "medium",
-    "basis": "Argues that unconscious matter (Samkhya's pradhana) cannot be the world's cause \"on account of the orderly arrangement (of the world)\", which needs an intelligent cause (BSB 2.2.1)."
+    "basis": "unchanged: unconscious matter cannot be the world's cause given the world's orderly arrangement, which needs an intelligent cause (BSB 2.2.1)"
    },
    "numbers": null,
    "source": {
     "scores": {
-     "insight": 0.75,
+     "insight": 1,
      "experience": 0.25
     },
-    "confidence": "medium",
-    "basis": "Brahman is known only from scripture (the Upanishads), leading to direct realization beyond ordinary thinking; perception is valid only for everyday things; \"mere reasoning\" has \"no proper foundation\" (BSB 2.1.11). The options lack \"scripture/revelation\"."
+    "confidence": "high",
+    "basis": "raised from 0.75 because `insight` now includes revelation: \"the comprehension of Brahman is effected by the ascertainment, consequent on discussion, of the sense of the Vedânta-texts, not either by inference or by the other means of right knowledge\", since \"Brahman is not an object of the senses\" (BSB 1.1.2, Thibaut, https://archive.sacred-texts.com/hin/sbe34/sbe34008.htm); \"through Scripture only as a means of knowledge Brahman is known\" (BSB 1.1.3, https://archive.sacred-texts.com/hin/sbe34/sbe34009.htm); inference only confirms scripture, and perception governs everyday things"
    },
    "certainty": {
     "scores": {
@@ -1993,14 +2000,14 @@
      "partial": 0.75
     },
     "confidence": "medium",
-    "basis": "Anachronistic, but clearly implied: perception and inference cover only the everyday world, and Brahman lies beyond them, knowable only through scripture (BSB 2.1.11)."
+    "basis": "unchanged, and a closer fit under the new wording: perception and inference cover the everyday world, while what it ultimately is, Brahman, \"has no connection with those other means of knowledge\" (BSB 1.1.2, Thibaut); anachronistic framing"
    },
    "consciousness": {
     "scores": {
      "all": 1
     },
     "confidence": "high",
-    "basis": "Pure consciousness is the one fundamental reality and matter is its appearance through maya (IEP: consciousness is Brahman's \"very nature\")."
+    "basis": "unchanged: pure consciousness is the one fundamental reality and matter its appearance (IEP \"Vedanta, Advaita\")"
    },
    "machines": null,
    "self": {
@@ -2031,7 +2038,7 @@
      "objective": 0.75
     },
     "confidence": "medium",
-    "basis": "Right and wrong (dharma) are fixed by the eternal Veda, not by opinion; qualified because ethics belongs to the everyday level and the liberated knower is beyond merit and demerit."
+    "basis": "unchanged: dharma is fixed by the eternal Veda; qualified because ethics belongs to the everyday level"
    },
    "right-action": {
     "scores": {
@@ -2096,10 +2103,11 @@
    },
    "wellbeing": {
     "scores": {
-     "peace": 1
+     "peace": 1,
+     "god": 0.5
     },
-    "confidence": "high",
-    "basis": "The best state is the bliss and stillness of the Self, free of desire and unaffected by what happens outside."
+    "confidence": "medium",
+    "basis": "`peace` kept: the liberated state is the Self's stillness and bliss, unaffected by anything outside; new `god` at 0.5 because liberation is knowledge of Brahman (BSB 1.1.1-4), a \"knowing God\" in an impersonal sense, while the personal Lord belongs to the everyday level (IEP \"Vedanta, Advaita\") and love of God is not the goal"
    },
    "experience-machine": {
     "scores": {
@@ -2184,7 +2192,7 @@
      "practice": 0.5
     },
     "confidence": "medium",
-    "basis": "Knowledge comes from study and observation: \"I am not one who was born in the possession of knowledge\" (7.19); thinking all night \"was of no use. The better plan is to learn\" (15.30); learning is tested in conduct (1.1). Note \"learning\" means study of tradition, which the options lack."
+    "basis": "unchanged: knowledge comes from study and observation, tested in conduct (7.19, 15.30, 1.1); no appeal to revelation"
    },
    "certainty": {
     "scores": {
@@ -2214,7 +2222,7 @@
      "culture": 0.25
     },
     "confidence": "medium",
-    "basis": "The Way and humaneness bind everyone, but the forms of ritual can change with custom (he accepts a cheaper silk cap instead of linen, 9.3)."
+    "basis": "unchanged: the Way binds everyone, though ritual forms can change with custom (9.3)"
    },
    "right-action": {
     "scores": {
@@ -2291,14 +2299,14 @@
      "results": 0.25
     },
     "confidence": "high",
-    "basis": "The ruler's right rests on virtue: like \"the north polar star\", around which the other stars turn (2.1); the option names Confucian rule by virtue. The people's trust is essential (12.7)."
+    "basis": "unchanged: the ruler's right rests on virtue, like the north polar star (2.1); the people's trust is essential (12.7)"
    },
    "punishment": {
     "scores": {
      "example": 1
     },
     "confidence": "high",
-    "basis": "Laws and punishments make people evade without shame; virtue and ritual give them \"the sense of shame\" (2.3); \"why should you use killing at all?\" (12.19). The option names him."
+    "basis": "unchanged and confirmed: \"If the people be led by laws, and uniformity sought to be given them by punishments, they will try to avoid the punishment, but have no sense of shame\" (2.3); \"What is necessary, however, is to cause the people to have no litigations\" (12.13); \"why should you use killing at all?\" (12.19); \"To put the people to death without having instructed them;-- this is called cruelty\" (20.2) (Legge, https://www.gutenberg.org/cache/epub/4094/pg4094.txt)"
    },
    "meaning": {
     "scores": {
@@ -2314,7 +2322,7 @@
      "peace": 0.5
     },
     "confidence": "medium",
-    "basis": "A good life is learning, friendship and virtue (1.1); with \"coarse rice\" and \"water to drink\" he still has joy, while unjust riches are \"as a floating cloud\" (7.15)."
+    "basis": "unchanged: a good life is learning, friendship and virtue (1.1); joy even \"With coarse rice to eat\" (7.15); \"The superior man is satisfied and composed; the mean man is always full of distress\" (7.36, Legge)"
    },
    "experience-machine": {
     "scores": {
@@ -2399,7 +2407,7 @@
      "designed": 0.75
     },
     "confidence": "medium",
-    "basis": "Heaven \"set the sun, moon, and stars on their regular paths\", \"established the four seasons and weather so that crops could grow\" and provides people's sustenance (SEP sec. 8, summarizing Books 26-28): nature is arranged by a purposeful power."
+    "basis": "unchanged: Heaven set the sun, moon and seasons so that crops grow and people are fed (SEP \"Mohism\" sec. 8)"
    },
    "numbers": null,
    "source": {
@@ -2408,7 +2416,7 @@
      "practice": 0.5
     },
     "confidence": "medium",
-    "basis": "Three standards for any doctrine: the deeds of the ancient sage-kings, what people have actually seen and heard, and whether it benefits the people in practice (SEP sec. 4)."
+    "basis": "unchanged: the three standards (sage-kings' deeds, what people have seen and heard, benefit in practice; SEP sec. 4); Heaven's intent is a standard, not a revelation, so `insight` stays at 0"
    },
    "certainty": null,
    "truth": {
@@ -2443,7 +2451,7 @@
      "objective": 1
     },
     "confidence": "high",
-    "basis": "Customs can be wrong: the Gai Shu tribe that ate its firstborn was \"deeming their habits convenient and their customs righteous\" (Book 25); Heaven's intent is an objective standard like a wheelwright's compass (SEP sec. 3)."
+    "basis": "unchanged: customs can be wrong (the Gai Shu tribe, Book 25); Heaven's intent is an objective standard (SEP sec. 3)"
    },
    "right-action": {
     "scores": {
@@ -2528,7 +2536,7 @@
      "wisdom": 0.5
     },
     "confidence": "medium",
-    "basis": "The state exists to end the chaos of conflicting moralities, and \"the most worthy, sagely, and intelligent person\" is installed as ruler; \"no social contract is envisioned\", legitimacy rests on securing order (SEP sec. 6)."
+    "basis": "unchanged: the state ends the chaos of conflicting moralities, under the most worthy ruler; no social contract (SEP sec. 6)"
    },
    "punishment": {
     "scores": {
@@ -2536,7 +2544,7 @@
      "deserve": 0.25
     },
     "confidence": "high",
-    "basis": "\"Rewards and punishments are justified instrumentally, by their role in encouraging good behavior and discouraging bad\" (SEP sec. 6); Heaven and ghosts also punish the wicked."
+    "basis": "unchanged: rewards and punishments are justified instrumentally (SEP sec. 6); Heaven and ghosts punish the wicked"
    },
    "meaning": {
     "scores": {
@@ -2610,7 +2618,7 @@
      "natural": 0.5
     },
     "confidence": "low",
-    "basis": "No designer: \"Heaven and earth do not act from (the impulse of) any wish to be benevolent\" (ch. 5); yet all things follow their own natural course and \"return to its root\" (ch. 16), a tendency rather than Aristotle's goals."
+    "basis": "unchanged: no designer (ch. 5), yet all things follow their course and return to their root (ch. 16)"
    },
    "numbers": null,
    "source": {
@@ -2618,7 +2626,7 @@
      "insight": 1
     },
     "confidence": "high",
-    "basis": "\"Without going outside his door, one understands (all that takes place) under the sky\" (ch. 47); learning adds daily, but following the Dao means to \"diminish (his doing)\" daily (ch. 48)."
+    "basis": "unchanged: one understands the world without going out of the door (ch. 47); following the Dao means diminishing daily (ch. 48)"
    },
    "certainty": null,
    "truth": null,
@@ -2635,7 +2643,7 @@
      "culture": 0.25
     },
     "confidence": "low",
-    "basis": "The Dao is a real standard for living, but conventional morals are a sign of decline: \"When the Great Tao ... ceased to be observed, benevolence and righteousness came into vogue\" (ch. 18)."
+    "basis": "unchanged: the Dao is a real standard, but benevolence and righteousness are signs of decline (ch. 18)"
    },
    "right-action": {
     "scores": {
@@ -2697,14 +2705,14 @@
      "none": 0.25
     },
     "confidence": "medium",
-    "basis": "Rule belongs to the sage who governs by non-action; the best rulers are those the people hardly know exist (ch. 17). Sometimes read as proto-anarchist."
+    "basis": "unchanged: rule belongs to the sage who governs by non-action (ch. 17, 57); the widened `none` matches his attacks on actual rulers, who \"may be called robbers and boasters\" (ch. 53), and whose taxes cause the people's famine (ch. 75), but he never denies that a sage may rightly rule (Legge, https://www.gutenberg.org/cache/epub/216/pg216.txt)"
    },
    "punishment": {
     "scores": {
      "example": 1
     },
     "confidence": "high",
-    "basis": "\"The people do not fear death; to what purpose is it to (try to) frighten them with death?\" (ch. 74); more laws breed more crime (ch. 57). The option names Laozi."
+    "basis": "unchanged and confirmed: \"the more display there is of legislation, the more thieves and robbers there are\" (ch. 57); \"to what purpose is it to (try to) frighten them with death?\" (ch. 74) (Legge)"
    },
    "meaning": {
     "scores": {
@@ -2715,10 +2723,10 @@
    },
    "wellbeing": {
     "scores": {
-     "peace": 0.75
+     "peace": 1
     },
     "confidence": "medium",
-    "basis": "Contentment and tranquillity: \"no calamity greater than to be discontented with one's lot\" (ch. 46); qualified because the ideal is simplicity and stillness rather than Stoic virtue."
+    "basis": "raised from 0.75: the first pass held back because the old option stressed virtue; the reworded option fits his contentment: \"no calamity greater than to be discontented with one's lot\", \"the sufficiency of contentment is an enduring and unchanging sufficiency\" (ch. 46, Legge)"
    },
    "experience-machine": {
     "scores": {
@@ -2801,7 +2809,7 @@
      "natural": 0.25
     },
     "confidence": "low",
-    "basis": "Usefulness is a human standpoint (the useless tree, ch. 1 and 4); things simply transform. Each thing does have its own \"Heavenly\" constitution (ch. 17), a weak natural tendency."
+    "basis": "unchanged: usefulness is a human standpoint (the useless tree, ch. 1, 4); each thing has its own \"Heavenly\" constitution (ch. 17)"
    },
    "numbers": null,
    "source": {
@@ -2810,7 +2818,7 @@
      "practice": 0.5
     },
     "confidence": "medium",
-    "basis": "Real understanding comes from \"the fasting of the mind\" (ch. 4) and \"sitting and forgetting\" (ch. 6), and from wordless skill, like Cook Ding's carving (ch. 3), not from book learning."
+    "basis": "unchanged: \"the fasting of the mind\" (ch. 4), \"sitting and forgetting\" (ch. 6), and wordless skill like Cook Ding's (ch. 3)"
    },
    "certainty": {
     "scores": {
@@ -2863,7 +2871,7 @@
      "invented": 0.25
     },
     "confidence": "medium",
-    "basis": "\"The first principles of benevolence and righteousness and the paths of approval and disapproval are inextricably mixed and confused\" (ch. 2): Confucians and Mohists each call right what the other calls wrong."
+    "basis": "unchanged: Confucians and Mohists each call right what the other calls wrong (ch. 2)"
    },
    "right-action": {
     "scores": {
@@ -2909,19 +2917,26 @@
    },
    "authority": {
     "scores": {
-     "none": 0.75
+     "none": 0.75,
+     "wisdom": 0.25
     },
     "confidence": "medium",
-    "basis": "He refuses office (the turtle that would rather drag its tail in the mud, ch. 17) and treats rulership with suspicion; often called China's first anarchist (Graham), though some chapters accept sage rule."
+    "basis": "the widened `none` matches the outer ch. 10 exactly: \"Here is one who steals a hook (for his girdle);--he is put to death for it: here is another who steals a state;--he becomes its prince\" (Legge, https://archive.sacred-texts.com/tao/sbe39/sbe39131.htm); ch. 11: \"I have heard of letting the world be, and exercising forbearance; I have not heard of governing the world\" (https://archive.sacred-texts.com/tao/sbe39/sbe39132.htm); small `wisdom`: Inner ch. 7 still says that if one will \"allow all things to take their natural course\", then \"the world will be governed\" (https://archive.sacred-texts.com/tao/sbe39/sbe39128.htm)"
    },
-   "punishment": null,
+   "punishment": {
+    "scores": {
+     "example": 0.5
+    },
+    "confidence": "low",
+    "basis": "was null; the reworded `example` (fix the causes of crime) matches the outer chapters: \"if an end were put to sageness and wisdom put away, the great robbers would cease to arise\" (ch. 10), and \"Always occupied with rewards and punishments, what leisure have men had to rest in the instincts of the nature with which they are endowed?\" (ch. 11) (Legge); low because these are outer chapters, and Inner ch. 6 points the other way: the True Men of old treated punishments as the substance of government (https://archive.sacred-texts.com/tao/sbe39/sbe39127.htm)"
+   },
    "meaning": null,
    "wellbeing": {
     "scores": {
-     "peace": 0.75
+     "peace": 1
     },
     "confidence": "medium",
-    "basis": "Equanimity: of the perfect man, \"Neither death nor life makes any change in him\" (ch. 2); plus a playful joy in life that Stoic \"virtue\" does not capture."
+    "basis": "raised from 0.75: without the virtue clause the option fits his equanimity: of the perfect man, \"Neither death nor life makes any change in him\" (ch. 2, Legge, https://archive.sacred-texts.com/tao/sbe39/sbe39123.htm); his playful joy in life is still not captured by any option"
    },
    "experience-machine": null,
    "existence": {
@@ -3014,7 +3029,7 @@
      "natural": 0.5
     },
     "confidence": "high",
-    "basis": "Everything is ordered by God in measure, number and weight (Wisdom 11:20, a verse he often uses), and God planted \"seed-principles\" (rationes seminales) in nature that unfold over time: built-in tendencies, designed by God."
+    "basis": "unchanged: everything is ordered by God in measure, number and weight (Wisdom 11:20), and God planted seed-principles (rationes seminales) that unfold over time"
    },
    "numbers": {
     "scores": {
@@ -3026,10 +3041,10 @@
    "source": {
     "scores": {
      "reason": 0.75,
-     "insight": 0.5
+     "insight": 0.75
     },
-    "confidence": "high",
-    "basis": "Eternal truths are seen by the mind in God's inner light (\"illumination\", SEP sec. 5.2), not drawn from the senses; truth is found by turning inward to God, with faith first: \"faith seeking understanding\" (SEP sec. 5.3)."
+    "confidence": "medium",
+    "basis": "`insight` raised from 0.5 because it now includes revelation: philosophy seeks \"an understanding of the truths we accept from the authority of the biblical revelation\", and reason must be \"tied to the authority of Scripture and the Creed\" (SEP \"Augustine\" sec. 5, citing Contra Academicos 3.43, https://plato.stanford.edu/entries/augustine/); his \"inner teacher\" and illumination make God's light the source of understanding (De magistro; SEP sec. 5.2); `reason` stays, since his is \"a distinctly non-empiricist epistemology\" of a priori truths such as those of number (SEP sec. 5.2; De libero arbitrio 2)"
    },
    "certainty": {
     "scores": {
@@ -3050,14 +3065,14 @@
      "partial": 0.75
     },
     "confidence": "medium",
-    "basis": "Anachronistic, but clearly implied: knowledge of the bodily world (scientia) is real but lower than wisdom (sapientia) about eternal things, which needs illumination and faith (SEP sec. 5.1, 5.3)."
+    "basis": "unchanged, and a close fit under the new wording: astronomers \"foretold, many years before, eclipses of those luminaries, the sun and moon\", \"But they knew not the way, Thy Word, by Whom Thou madest these things which they number\" (Confessions 5.3, Pusey, https://www.gutenberg.org/cache/epub/3296/pg3296.txt); anachronistic framing"
    },
    "consciousness": {
     "scores": {
      "soul": 1
     },
     "confidence": "high",
-    "basis": "The mind is an immaterial soul distinct from the body; the mind knows itself with certainty and knows it is not a body (De Trinitate 10; SEP sec. 6.1)."
+    "basis": "unchanged: the mind is an immaterial soul that knows it is not a body (De Trinitate 10; SEP sec. 6.1); not hylomorphic, since the soul rules and uses the body"
    },
    "machines": {
     "scores": {
@@ -3095,7 +3110,7 @@
      "objective": 1
     },
     "confidence": "high",
-    "basis": "Right and wrong rest on God's eternal law, the same for all, and on the objective order of goods."
+    "basis": "unchanged: right and wrong rest on God's eternal law and the objective order of goods"
    },
    "right-action": {
     "scores": {
@@ -3177,7 +3192,7 @@
      "none": 0.25
     },
     "confidence": "medium",
-    "basis": "Without justice, \"what are kingdoms but great robberies?\" (City of God 4.4); government secures earthly peace after the Fall, since God meant man to rule beasts, \"not man over man\" (City of God 19.15)."
+    "basis": "unchanged: \"Justice being taken away, then, what are kingdoms but great robberies?\" (City of God 4.4, New Advent, https://www.newadvent.org/fathers/120104.htm) gives some weight to the widened `none`, but it is conditional on the absence of justice, and the heavenly city makes use of the earthly city's peace (City of God 19.17, per SEP)"
    },
    "punishment": {
     "scores": {
@@ -3185,7 +3200,7 @@
      "deserve": 0.5
     },
     "confidence": "medium",
-    "basis": "He begged a judge not to execute violent Donatists but to be \"moved by the wounds which these deeds have inflicted on their own souls to exercise a desire to heal them\" (Letter 133); he also defends just and eternal punishment."
+    "basis": "unchanged: he begged a judge to heal rather than execute violent Donatists (Letter 133); he also defends just and eternal punishment"
    },
    "meaning": {
     "scores": {
@@ -3196,11 +3211,11 @@
    },
    "wellbeing": {
     "scores": {
-     "flourishing": 0.5,
-     "peace": 0.5
+     "god": 1,
+     "flourishing": 0.25
     },
-    "confidence": "low",
-    "basis": "A eudaimonist: happiness is possessing the highest good, which is God (\"Happy is he who has God\", De beata vita 11), fully reached only after this life (SEP sec. 7.1); he criticises the Stoic claim that virtue alone makes us happy now."
+    "confidence": "high",
+    "basis": "the new `god` is his view: \"Happy is he who has God\" (De beata vita 11), also \"enjoyment of God\" (City of God 8.8) and \"contemplation of God\" (De libero arbitrio 2.35), and \"The only proper object of enjoyment is God\", to enjoy meaning to cling to something with love for its own sake (SEP \"Augustine\" sec. 7.1); \"this is the happy life, to rejoice to Thee, of Thee, for Thee; this is it, and there is no other\" (Confessions 10.22, Pusey); `flourishing` keeps a trace of his eudaimonist frame"
    },
    "experience-machine": {
     "scores": {
@@ -3297,7 +3312,7 @@
      "designed": 0.5
     },
     "confidence": "high",
-    "basis": "Aristotelian final causes run through nature, and the whole order flows from God's knowledge of the good; his providence is God's knowing the best order, not a craftsman's plan."
+    "basis": "unchanged: Aristotelian final causes run through nature, and the whole order flows from God's knowledge of the good"
    },
    "numbers": {
     "scores": {
@@ -3313,7 +3328,7 @@
      "insight": 0.25
     },
     "confidence": "high",
-    "basis": "Human knowledge needs the senses, but the intellect then grasps universal truths by \"hitting upon the middle term\" with help from the Active Intellect (SEP sec. 3, which calls his theory \"empirical\"); prophets do this almost instantly (intuition, hads)."
+    "basis": "unchanged: the senses supply material, and the intellect grasps universals by \"hitting upon the middle term\" with the Active Intellect's help (SEP \"Ibn Sina\" sec. 3); prophetic intuition adds only a little to the widened `insight`, since on Gutas' reading it \"is a mental act of conjunction with the active intellect\", not mystical disclosure (IEP \"Avicenna\", sec. 8, https://iep.utm.edu/avicenna-ibn-sina/)"
    },
    "certainty": {
     "scores": {
@@ -3335,14 +3350,14 @@
      "partial": 0.25
     },
     "confidence": "low",
-    "basis": "Anachronistic; he treats Aristotelian natural science as true knowledge of things' natures and expects later thinkers to \"repair\" and extend it (SEP sec. 2); metaphysics goes beyond physics but by the same reasoning."
+    "basis": "unchanged: he treats Aristotelian natural science as true knowledge of natures, to be repaired and extended (SEP sec. 2); anachronistic framing"
    },
    "consciousness": {
     "scores": {
      "soul": 1
     },
     "confidence": "high",
-    "basis": "The rational soul is an immaterial substance; the \"flying man\" shows we can know our self exists with no awareness of any body (SEP \"Arabic and Islamic Psychology\")."
+    "basis": "unchanged, and the new `form` does not apply: he views the body as \"irreconcilably other than the purely immaterial soul, such that the latter cannot be an essential form of the former\", the soul being \"in an accidental relation to a particular body\" (SEP \"Arabic and Islamic Psychology and Philosophy of Mind\", https://plato.stanford.edu/entries/arabic-islamic-mind/); the flying man"
    },
    "machines": {
     "scores": {
@@ -3380,7 +3395,7 @@
      "culture": 0.5
     },
     "confidence": "low",
-    "basis": "In his logic, \"justice is good\" is a \"widely accepted\" premise (mashhurat) learned from upbringing and consensus, not self-evident; yet his ethics roots goodness in the soul's real perfection and the prophet's law. Scholars disagree on how to reconcile these."
+    "basis": "unchanged: \"justice is good\" is a widely accepted premise (mashhurat) in his logic, yet his ethics roots goodness in the soul's real perfection"
    },
    "right-action": {
     "scores": {
@@ -3443,7 +3458,7 @@
      "consent": 0.25
     },
     "confidence": "medium",
-    "basis": "Rule belongs first to the prophet, whose knowledge gives him \"a legitimate ground for gaining consent\" (SEP sec. 4); his successor (caliph) should excel in practical wisdom, designated by the predecessor or chosen by consensus of the elders."
+    "basis": "unchanged: rule belongs first to the prophet-lawgiver, then to a successor who excels in practical wisdom (SEP sec. 4)"
    },
    "punishment": null,
    "meaning": {
@@ -3455,11 +3470,12 @@
    },
    "wellbeing": {
     "scores": {
+     "god": 0.75,
      "flourishing": 0.75,
      "pleasure": 0.25
     },
     "confidence": "medium",
-    "basis": "Happiness is the mind's perfection; intellectual pleasure is the highest pleasure, far above bodily ones (SEP sec. 3-4)."
+    "basis": "`flourishing` kept: happiness is Aristotle's contemplative activity, \"real happiness is the perfection of the rational soul through knowledge\" (SEP's summary of Metaphysics of The Cure IX.7); new `god` at 0.75 because that knowledge culminates after death when the soul can \"behold the intelligibles through their causes and become just like the celestial spheres\", which Avicenna calls \"happiness in philosophical terms and paradise in religious\" (SEP \"Ibn Sina\" sec. 3, https://plato.stanford.edu/entries/ibn-sina/), and each celestial intelligence \"looks to the Principle as to its object of love and assimilation\" (SEP \"Ibn Sina's Metaphysics\", https://plato.stanford.edu/entries/ibn-sina-metaphysics/); intellectual pleasure is the highest pleasure; how far the love-mysticism at the end of Pointers is his own is disputed (Gutas vs. Nasr, IEP sec. 8)"
    },
    "experience-machine": {
     "scores": {
@@ -3557,7 +3573,7 @@
      "designed": 1
     },
     "confidence": "high",
-    "basis": "God planned the universe like the builder of a water-clock and \"employs it in order to pursue a certain goal\" (SEP sec. 6); things have purposes only because God gave them, not by their own natures."
+    "basis": "unchanged: God planned the universe like the builder of a water-clock, for a goal (SEP \"al-Ghazali\" sec. 6)"
    },
    "numbers": null,
    "source": {
@@ -3566,7 +3582,7 @@
      "reason": 0.25
     },
     "confidence": "high",
-    "basis": "The Sufis have \"knowledge of the truth by means of ecstasy\", with \"visions beyond the reach of intellect\"; his own deliverance came not from proofs but from God's light (Deliverance, Field transl.); \"inspiration\" (ilham) is one of the most important sources of knowledge (SEP sec. 5); logic and demonstration keep a real role."
+    "basis": "unchanged, and the widened `insight` (now including revelation and prophecy) fits even better: his deliverance came from \"the light which God caused to penetrate into my heart\", and the Sufi way gives \"visions beyond the reach of intellect\" (Deliverance from Error, Field 1909, https://www.gutenberg.org/cache/epub/58977/pg58977.txt); logic and demonstration keep a role (SEP sec. 4)"
    },
    "certainty": {
     "scores": {
@@ -3584,18 +3600,18 @@
    },
    "science": {
     "scores": {
-     "partial": 0.75,
+     "partial": 1,
      "real": 0.25
     },
     "confidence": "medium",
-    "basis": "He accepts mathematics and astronomy as demonstrative, but natural regularities are God's custom rather than necessary causes, and prophecy and mystical insight reach truths \"beyond the reach of intellect\" (Deliverance; Incoherence, discussion 17)."
+    "basis": "raised from 0.75: the narrowed `partial` describes his view of natural science closely: \"observation cannot prove causal connections. Observation can only conclude that the cause and its effect occur concomitantly\" (SEP \"al-Ghazali\" sec. 7, on Incoherence discussion 17, https://plato.stanford.edu/entries/al-ghazali/); regularities are God's \"habit\", and whether real secondary causes lie behind them he left undecided (SEP sec. 7); mathematics and astronomy remain demonstrative (Deliverance), hence a little `real`"
    },
    "consciousness": {
     "scores": {
      "soul": 0.75
     },
     "confidence": "medium",
-    "basis": "The heart or soul is a spiritual substance, the true self (Revival, \"Wonders of the Heart\"); qualified because in the Incoherence (discussion 18) he denies that the philosophers had demonstrated its immateriality."
+    "basis": "unchanged: the heart or soul is a spiritual substance (Revival, \"Wonders of the Heart\"); qualified because he denies the philosophers proved its immateriality (Incoherence, discussion 18)"
    },
    "machines": null,
    "self": {
@@ -3626,7 +3642,7 @@
      "objective": 0.75
     },
     "confidence": "medium",
-    "basis": "Right and wrong hold for everyone no matter what humans think, but as an Ash'arite he grounds them in God's command, not in facts reason can see on its own."
+    "basis": "unchanged: right and wrong hold for everyone, grounded (as an Ash'arite) in God's command"
    },
    "right-action": {
     "scores": {
@@ -3695,7 +3711,7 @@
      "wisdom": 0.25
     },
     "confidence": "low",
-    "basis": "He defended the Abbasid caliph's legitimacy as backed by the Seljuq sultans' power because order is better than strife (al-Iqtisad; see Hillenbrand 1988; not checked online); the caliph should also be learned and pious."
+    "basis": "unchanged: he defended the caliph's legitimacy as backed by Seljuq power because order beats strife (al-Iqtisad; Hillenbrand 1988; not checked online)"
    },
    "punishment": null,
    "meaning": {
@@ -3707,11 +3723,12 @@
    },
    "wellbeing": {
     "scores": {
-     "peace": 0.5,
-     "flourishing": 0.5
+     "god": 1,
+     "peace": 0.25,
+     "flourishing": 0.25
     },
-    "confidence": "low",
-    "basis": "Happiness is knowing and loving God, reached by detachment from worldly cravings (zuhd) and by cultivating virtues; the Revival \"severely criticizes the coveting of worldly matters\" (SEP sec. 5)."
+    "confidence": "high",
+    "basis": "the new `god` is his explicit view: \"Love of God is the highest stage of our soul's progress and her summum bonum. Repentance, patience, piety, and other virtues are all preliminary steps\" (Revival, book on love, in Syed Nawab Ali's free rendering, 1921, https://www.gutenberg.org/cache/epub/73140/pg73140.txt); detachment from worldly cravings (zuhd) and the virtues are means to it (SEP sec. 5)"
    },
    "experience-machine": {
     "scores": {
@@ -3815,7 +3832,7 @@
      "designed": 0.75
     },
     "confidence": "high",
-    "basis": "Natural things act for ends (Aristotelian teleology), and the Fifth Way argues that things lacking knowledge act for an end only because directed by an intelligent being, God (ST I q. 2 a. 3)."
+    "basis": "unchanged: natural things act for ends, and things lacking knowledge act for an end only as directed by an intelligent being (Fifth Way, ST I q. 2 a. 3)"
    },
    "numbers": {
     "scores": {
@@ -3828,10 +3845,11 @@
    "source": {
     "scores": {
      "experience": 0.75,
-     "both": 0.5
+     "both": 0.5,
+     "insight": 0.5
     },
     "confidence": "high",
-    "basis": "All our knowledge starts from the senses, but the active intellect must make sense-images \"actually intelligible ... by a process of abstraction\" (ST I q. 84 a. 6): experience shaped by an active mind."
+    "basis": "`insight` added because it now covers revelation: \"it was necessary for the salvation of man that certain truths which exceed human reason should be made known to him by divine revelation\" (ST I q. 1 a. 1, English Dominican transl., https://www.newadvent.org/summa/1001.htm); ordinary knowledge starts from the senses and is made intelligible by the active intellect's abstraction (ST I q. 84 a. 6), so `experience` stays top, as in the brief's example split"
    },
    "certainty": {
     "scores": {
@@ -3850,18 +3868,19 @@
    },
    "science": {
     "scores": {
-     "partial": 0.75,
-     "real": 0.5
+     "real": 0.5,
+     "partial": 0.5
     },
-    "confidence": "medium",
-    "basis": "Anachronistic but clearly implied: natural reason gives real knowledge of the world, yet \"certain truths which exceed human reason\" are known only by revelation (ST I q. 1 a. 1)."
+    "confidence": "low",
+    "basis": "the first-pass basis for `partial` (truths beyond reason known by revelation) no longer defines the option; his Aristotelian science is realist, since \"the proper object of the human intellect, which is united to a body, is a quiddity or nature existing in corporeal matter\" (ST I q. 84 a. 7, https://www.newadvent.org/summa/1084.htm), yet \"substantial forms, which in themselves are unknown to us, are known by their accidents\" (ST I q. 77 a. 1 ad 7, https://www.newadvent.org/summa/1077.htm; cf. q. 29 a. 1 ad 3), and God's essence lies beyond natural knowledge: a genuine split; anachronistic framing"
    },
    "consciousness": {
     "scores": {
-     "soul": 0.75
+     "form": 1,
+     "soul": 0.5
     },
     "confidence": "high",
-    "basis": "The soul is the form of the body (hylomorphism, not Descartes' dualism), but the intellect works \"without a bodily organ\" and survives death (ST I q. 75 a. 2); hence qualified dualism."
+    "basis": "the new `form` is his view: \"the intellect which is the principle of intellectual operation is the form of the human body\", and \"the soul is essentially the form of the body\" (ST I q. 76 a. 1 and ad 4, https://www.newadvent.org/summa/1076.htm); `soul` at 0.5 because the intellectual soul is \"a principle both incorporeal and subsistent\" that cannot \"understand by means of a bodily organ\" (ST I q. 75 a. 2, https://www.newadvent.org/summa/1075.htm) and survives death"
    },
    "machines": {
     "scores": {
@@ -3900,7 +3919,7 @@
      "objective": 1
     },
     "confidence": "high",
-    "basis": "Natural law: the first precept \"good is to be done and pursued, and evil is to be avoided\" (ST I-II q. 94 a. 2) binds all humans, knowable by reason."
+    "basis": "unchanged: natural law's first precept binds all and is knowable by reason (ST I-II q. 94 a. 2)"
    },
    "right-action": {
     "scores": {
@@ -3984,7 +4003,7 @@
      "results": 0.25
     },
     "confidence": "medium",
-    "basis": "Law-making \"belongs either to the whole people or to a public personage who has care of the whole people\" (ST I-II q. 90 a. 3); the best polity mixes kingship, aristocracy of the virtuous, and rulers \"chosen by all\" (ST I-II q. 105 a. 1); all government aims at the common good."
+    "basis": "unchanged: law-making belongs to the whole people or to one who has care of them (ST I-II q. 90 a. 3); the best polity mixes kingship, rule of the virtuous and rulers chosen by all (ST I-II q. 105 a. 1)"
    },
    "punishment": {
     "scores": {
@@ -3993,7 +4012,7 @@
      "reform": 0.5
     },
     "confidence": "medium",
-    "basis": "Punishment restores the order of justice that sin disturbs (ST I-II q. 87 a. 1), deters others, since punishing a few \"fills the rest with fear\" (ST II-II q. 108), and may be \"medicinal\" for the offender (ST I-II q. 87)."
+    "basis": "unchanged: punishment restores the order of justice (ST I-II q. 87 a. 1), deters others (ST II-II q. 108) and may be medicinal; restitution to victims is treated separately as an act of commutative justice (ST II-II q. 62), so the widened `reform` does not rise"
    },
    "meaning": {
     "scores": {
@@ -4004,10 +4023,11 @@
    },
    "wellbeing": {
     "scores": {
-     "flourishing": 0.75
+     "god": 1,
+     "flourishing": 0.5
     },
     "confidence": "high",
-    "basis": "Happiness is the perfection of our highest powers, imperfect in this life (virtue, knowledge, friendship) and perfect in seeing God; not wealth, honour or pleasure, which is only \"a proper accident resulting from happiness\" (ST I-II q. 2 a. 6)."
+    "basis": "the new `god` is his view: \"Final and perfect happiness can consist in nothing else than the vision of the Divine Essence\" (ST I-II q. 3 a. 8, https://www.newadvent.org/summa/2003.htm); \"God alone constitutes man's happiness\" (ST I-II q. 2 a. 8, https://www.newadvent.org/summa/2002.htm); `flourishing` for the imperfect happiness of this life in virtue and contemplation (ST I-II q. 3, q. 5)"
    },
    "experience-machine": {
     "scores": {
@@ -4093,7 +4113,7 @@
      "experience": 0.5
     },
     "confidence": "low",
-    "basis": "Not an epistemologist, but his political knowledge rests on \"long experience in contemporary affairs, and a continual study of antiquity\" (Prince, dedication) and the \"effectual truth\" of things (Prince XV); method, not theory."
+    "basis": "Not an epistemologist; his political knowledge rests on \"long experience in contemporary affairs, and a continual study of antiquity\" (Prince, dedication) and the \"effectual truth\" of things (Prince XV). No appeal to revelation, so the widened `insight` does not apply."
    },
    "certainty": null,
    "truth": null,
@@ -4169,14 +4189,14 @@
      "consent": 0.25
     },
     "confidence": "medium",
-    "basis": "Judges states by whether they secure order, safety and greatness (The Prince throughout); in the Discourses prefers republics resting on the people, who are \"wiser and more constant than a prince\" (Discourses I.58)."
+    "basis": "Judges states by whether they secure order, safety and greatness (The Prince throughout); the Discourses prefer republics resting on the people, \"wiser and more constant than a prince\" (Discourses I.58). He describes states founded by force but never denies their right to rule, so not the widened `none`."
    },
    "punishment": {
     "scores": {
      "prevent": 1
     },
     "confidence": "high",
-    "basis": "Punishment is for example and order: a few exemplary executions prevent disorders that would \"injure the whole people\" (Prince XVII); periodic exemplary punishments renew republics (Discourses III.1)."
+    "basis": "A few exemplary executions prevent disorders that would \"injure the whole people\" (Prince XVII); periodic exemplary punishments renew republics (Discourses III.1). The opposite of the new `example` (punishment as a last resort)."
    },
    "meaning": null,
    "wellbeing": null,
@@ -4261,7 +4281,7 @@
      "designed": 0.25
     },
     "confidence": "medium",
-    "basis": "Mechanist: nature works by efficient causes (matter in motion); final causes have a place only in beings with sense and will (De Corpore II.10.7); God remains the first cause of all."
+    "basis": "Mechanist: nature works by efficient causes (matter in motion); final causes have a place only in beings with sense and will (De Corpore II.10.7); God remains the first cause of all. Fits the strict `none`; pre-Darwinian, so no `evolved`."
    },
    "numbers": {
     "scores": {
@@ -4276,7 +4296,7 @@
      "reason": 0.25
     },
     "confidence": "medium",
-    "basis": "\"there is no conception in a mans mind, which hath not at first ... been begotten upon the organs of Sense\" (Leviathan I.1); but science proceeds deductively from definitions, geometry-style (I.5)."
+    "basis": "\"there is no conception in a mans mind, which hath not at first ... been begotten upon the organs of Sense\" (Leviathan I.1); science proceeds deductively from definitions, geometry-style (I.5). Scripture is received on the sovereign's authority (III.32-33), not as a separate source of knowledge, so no `insight`."
    },
    "certainty": {
     "scores": {
@@ -4299,14 +4319,14 @@
      "models": 0.5
     },
     "confidence": "low",
-    "basis": "Confident the world is bodies in motion, yet holds that in physics we can only show what \"may be\" the causes of appearances, unlike geometry and civil science which we make ourselves (De Corpore IV.25.1; SEP Hobbes)."
+    "basis": "Confident the world is bodies in motion, yet in physics we can only show what \"may be\" the causes of appearances, unlike geometry and civil science which we make ourselves (De Corpore IV.25.1; SEP Hobbes). Possible hypotheses, i.e. `models`, rather than the narrowed `partial`."
    },
    "consciousness": {
     "scores": {
      "brain": 1
     },
     "confidence": "high",
-    "basis": "Thoroughgoing materialist: sensation is motion in the organs and brain; \"Incorporeall Substance\" is a contradiction in terms (Leviathan I.1, I.4, IV.46)."
+    "basis": "Sensation is motion in the organs and brain; \"Incorporeall Substance\" is a contradiction in terms (Leviathan I.1, I.4, IV.46)."
    },
    "machines": {
     "scores": {
@@ -4345,7 +4365,7 @@
      "objective": 0.25
     },
     "confidence": "medium",
-    "basis": "\"whatsoever is the object of any mans Appetite or Desire; that is it, which he for his part calleth Good\" (Leviathan I.6); just and unjust exist only once a common power makes law (I.13); yet \"The Lawes of Nature are Immutable and Eternall\", theorems of reason (I.15)."
+    "basis": "\"whatsoever is the object of any mans Appetite or Desire; that is it, which he for his part calleth Good\" (Leviathan I.6); just and unjust exist only once a common power makes law (I.13); yet \"The Lawes of Nature are Immutable and Eternall\" (I.15). Conventionalism, not error theory or value creation, so the widened `invented` stays at 0."
    },
    "right-action": {
     "scores": {
@@ -4431,7 +4451,7 @@
      "reform": 0.25
     },
     "confidence": "high",
-    "basis": "\"the aym of Punishment is not a revenge, but terrour\" (Leviathan II.28); punishment is inflicted \"to the end that the will of men may thereby the better be disposed to obedience\" (II.28); revenge must look to future good and \"correction of the offender\" (I.15)."
+    "basis": "\"the aym of Punishment is not a revenge, but terrour\" (Leviathan II.28); revenge must look to future good and \"correction of the offender\" (I.15)."
    },
    "meaning": {
     "scores": {
@@ -4446,7 +4466,7 @@
      "desire": 1
     },
     "confidence": "high",
-    "basis": "Felicity is \"Continuall successe in obtaining those things which a man from time to time desireth\" (Leviathan I.6); life is a restless progress of desire (I.11)."
+    "basis": "Felicity is \"Continuall successe in obtaining those things which a man from time to time desireth\" (Leviathan I.6)."
    },
    "experience-machine": null,
    "existence": {
@@ -4543,7 +4563,7 @@
      "designed": 0.25
     },
     "confidence": "medium",
-    "basis": "\"we will entirely reject from our philosophy the search of final causes\" (Principles I.28, Veitch tr., from the French); God has purposes, but they are hidden from us, so physics uses efficient causes only (Med IV)."
+    "basis": "\"we will entirely reject from our philosophy the search of final causes\" (Principles I.28, Veitch tr.); God has purposes, but they are hidden from us, so physics uses efficient causes only (Med IV). Mechanism in physics, not a denial that God has ends, hence designed=0.25."
    },
    "numbers": {
     "scores": {
@@ -4558,7 +4578,7 @@
      "reason": 1
     },
     "confidence": "high",
-    "basis": "The paradigm rationalist: the wax is truly known by the intellect, not by the senses or imagination (Med II); ideas of God, self and mathematics are innate (Med III; Discourse IV)."
+    "basis": "The wax is truly known by the intellect, not the senses (Med II); ideas of God, self and mathematics are innate (Med III; Discourse IV). Revealed mysteries are believed (Principles I.25) but God's existence is known by reason, so no `insight`."
    },
    "certainty": {
     "scores": {
@@ -4580,7 +4600,7 @@
      "models": 0.25
     },
     "confidence": "medium",
-    "basis": "Mechanical physics reveals the real structure of bodies (extension in motion), but for particular hidden mechanisms he claims only \"moral certainty\", i.e. a plausible model (Principles IV.204-206)."
+    "basis": "Mechanical physics reveals the real structure of bodies (extension in motion), but for particular hidden mechanisms he claims only \"moral certainty\" (Principles IV.204-206)."
    },
    "consciousness": {
     "scores": {
@@ -4625,7 +4645,7 @@
      "objective": 0.75
     },
     "confidence": "medium",
-    "basis": "Moral and other \"eternal truths\" hold for everyone, but only because God freely willed them (letters to Mersenne 1630; Sixth Replies); he wrote little metaethics."
+    "basis": "Moral and other \"eternal truths\" hold for everyone, but only because God freely willed them (letters to Mersenne 1630; Sixth Replies); little metaethics."
    },
    "right-action": {
     "scores": {
@@ -4697,7 +4717,7 @@
      "flourishing": 0.25
     },
     "confidence": "medium",
-    "basis": "Third maxim: \"to endeavor always to conquer myself rather than fortune, and change my desires rather than the order of the world\" (Discourse III); happiness is contentment of mind from virtue (letter to Elisabeth, 4 Aug 1645)."
+    "basis": "Third maxim: \"to endeavor always to conquer myself rather than fortune, and change my desires rather than the order of the world\" (Discourse III); happiness is contentment of mind from virtue (letter to Elisabeth, 4 Aug 1645). Fits the narrowed `peace` (calm nothing outside can take away)."
    },
    "experience-machine": {
     "scores": {
@@ -4798,16 +4818,17 @@
      "none": 0.25
     },
     "confidence": "low",
-    "basis": "As a physicist he mocked explaining nature by its \"horror of a vacuum\" (Preface to the Treatise on the Vacuum; experiments of 1647-48); yet he reads nature as God's work and an image of grace. Little direct discussion."
+    "basis": "As a physicist he mocked explaining nature by its \"horror of a vacuum\" (Preface to the Treatise on the Vacuum; experiments of 1647-48); yet he reads nature as God's work. Little direct discussion; pre-Darwinian."
    },
    "numbers": null,
    "source": {
     "scores": {
-     "insight": 0.5,
-     "experience": 0.5
+     "insight": 0.75,
+     "experience": 0.5,
+     "reason": 0.25
     },
-    "confidence": "low",
-    "basis": "First principles are known by \"the heart\", intuitively, not by reasoning (Pensées 277, 282); in physics he made experiment the judge of theory (Preface to the Treatise on the Vacuum; Puy-de-Dôme experiment, 1648). No single source."
+    "confidence": "medium",
+    "basis": "\"We know truth, not only by the reason, but also by the heart, and it is in this last way that we know first principles\" (Pensées 282); faith is \"God felt by the heart, not by the reason\" (278); \"We know God only by Jesus Christ\" (546), whom prophecy and Scripture reveal; in physics experiment is the judge (Puy-de-Dôme, 1648). Heart and revelation now fall under the widened `insight`. https://www.gutenberg.org/cache/epub/18269/pg18269.txt"
    },
    "certainty": {
     "scores": {
@@ -4830,7 +4851,7 @@
      "real": 0.25
     },
     "confidence": "high",
-    "basis": "\"The last proceeding of reason is to recognise that there is an infinity of things which are beyond it\" (Pensées 267); a leading experimental scientist, but the orders of mind and charity lie beyond physics (792)."
+    "basis": "Man can only \"perceive the appearance of the middle of things, in an eternal despair of knowing either their beginning or their end\" (Pensées 72); \"The last proceeding of reason is to recognise that there is an infinity of things which are beyond it\" (267). A leading experimental scientist, so science is reliable about how things behave."
    },
    "consciousness": {
     "scores": {
@@ -4876,7 +4897,7 @@
      "culture": 0.25
     },
     "confidence": "medium",
-    "basis": "Real natural law exists, but human justice in practice is custom: \"A strange justice that is bounded by a river! Truth on this side of the Pyrenees, error on the other side\" (Pensées 294)."
+    "basis": "Real natural law exists, but human justice in practice is custom: \"Truth on this side of the Pyrenees, error on the other side\" (Pensées 294)."
    },
    "right-action": {
     "scores": {
@@ -4928,10 +4949,11 @@
    "liberty": null,
    "authority": {
     "scores": {
-     "results": 0.75
+     "results": 0.75,
+     "none": 0.25
     },
     "confidence": "medium",
-    "basis": "Rule by custom keeps the peace: choosing \"the eldest son of a queen to rule a State\" is unreasonable in itself but wise because the alternative is civil war (Pensées 320); \"being unable to make what is just strong, we have made what is strong just\" (298)."
+    "basis": "Unable to make justice strong, \"men have made it just to obey might ... so that the just and the strong should unite, and there should be peace, which is the sovereign good\" (Pensées 299); \"Might is the sovereign of the world, and not opinion\" (303); hereditary rule is wise because the alternative is civil war (320). States rest on force (the `none` half) but are to be obeyed for peace."
    },
    "punishment": null,
    "meaning": {
@@ -4941,7 +4963,13 @@
     "confidence": "high",
     "basis": "\"Misery of man without God. Happiness of man with God\" (Pensées 60); \"the infinite abyss can only be filled by an infinite and immutable object, that is to say, only by God Himself\" (425)."
    },
-   "wellbeing": null,
+   "wellbeing": {
+    "scores": {
+     "god": 1
+    },
+    "confidence": "high",
+    "basis": "\"Misery of man without God. Happiness of man with God\" (Pensées 60); \"the infinite abyss can only be filled by an infinite and immutable object, that is to say, only by God Himself. He only is our true good\" (425); he rejects pleasure, desire and Stoic self-sufficiency alike (Conversation with M. de Sacy). The new `god` option names him."
+   },
    "experience-machine": {
     "scores": {
      "no": 0.75
@@ -5036,7 +5064,7 @@
      "none": 1
     },
     "confidence": "high",
-    "basis": "\"nature has no particular goal in view, and that final causes are mere human figments\" (Ethics I, Appendix, Elwes tr.)."
+    "basis": "\"nature has no particular goal in view, and that final causes are mere human figments\" (Ethics I, Appendix, Elwes tr.): the strict `none` exactly."
    },
    "numbers": {
     "scores": {
@@ -5052,7 +5080,7 @@
      "insight": 0.25
     },
     "confidence": "high",
-    "basis": "Sense-based \"imagination\" is \"the only source of falsity\", while reason and \"intuitive knowledge\" (the third kind) are necessarily true (Ethics II P40 Sch2, P41); intuition here is rational insight, not mysticism."
+    "basis": "Sense-based \"imagination\" is \"the only source of falsity\", while reason and \"intuitive knowledge\" are necessarily true (Ethics II P40 Sch2, P41); intuition is rational insight, and prophecy works through imagination (TTP ch. 1-2), so revelation adds no weight to `insight`."
    },
    "certainty": {
     "scores": {
@@ -5077,11 +5105,10 @@
    },
    "consciousness": {
     "scores": {
-     "everywhere": 0.75,
-     "brain": 0.25
+     "everywhere": 1
     },
-    "confidence": "medium",
-    "basis": "Mind and body are \"one and the same thing\" under two attributes (Ethics III P2 Sch); all individual things \"though in different degrees, are animated\" (II P13 Sch). Panpsychist reading is common but debated; not reductive physicalism."
+    "confidence": "high",
+    "basis": "\"a mode of extension and the idea of that mode are one and the same thing, though expressed in two ways\" (Ethics II P7 Note); \"mind and body are one and the same thing, conceived first under the attribute of thought, secondly, under the attribute of extension\" (III P2 Note); all individuals \"in different degrees, are animated\" (II P13 Note). SEP Neutral Monism (sec. 2): \"best to classify Spinoza as a double aspect theorist\", which the widened `everywhere` now covers. https://www.gutenberg.org/cache/epub/3800/pg3800.txt"
    },
    "machines": {
     "scores": {
@@ -5121,7 +5148,7 @@
      "objective": 0.5
     },
     "confidence": "medium",
-    "basis": "\"we deem a thing good because we desire it\" (Ethics III P39 Sch, citing III P9 Sch); good and bad are \"modes of thinking\" (IV Preface); yet \"good\" is what \"we certainly know to be useful to us\" by a model of human nature (IV Def1). Readers split between subjectivist and naturalist-realist readings (SEP Spinoza's moral philosophy)."
+    "basis": "\"we deem a thing good because we desire it\" (Ethics III P39 Sch); good and bad are \"modes of thinking\" (IV Preface); yet \"good\" is what \"we certainly know to be useful to us\" by a model of human nature (IV Def1). Subjectivist and naturalist-realist readings split (SEP Spinoza's moral philosophy)."
    },
    "right-action": {
     "scores": {
@@ -5198,7 +5225,7 @@
      "results": 0.5
     },
     "confidence": "medium",
-    "basis": "Sovereign right comes from individuals transferring their power, and democracy is \"the most natural\" form (TTP ch. 16, 20); right extends as far as power, and the state's aim is peace, security and \"liberty\" (TTP ch. 20; Political Treatise ch. 2, 5)."
+    "basis": "Sovereign right comes from individuals transferring their power, and democracy is \"the most natural\" form (TTP ch. 16, 20); right extends as far as power, and the state's aim is peace, security and liberty (TTP ch. 20; Political Treatise ch. 2, 5). Not a critic of the state as such, so not `none`."
    },
    "punishment": {
     "scores": {
@@ -5216,11 +5243,12 @@
    },
    "wellbeing": {
     "scores": {
-     "flourishing": 0.5,
-     "peace": 0.5
+     "god": 1,
+     "peace": 0.5,
+     "flourishing": 0.25
     },
-    "confidence": "medium",
-    "basis": "\"Blessedness is not the reward of virtue, but virtue itself\" (Ethics V P42), i.e. the active power of understanding; the wise man \"possesses true acquiescence of his spirit\" (V P42 Sch); moderate pleasures are fine (IV P45 Sch2)."
+    "confidence": "high",
+    "basis": "\"The mind's highest good is the knowledge of God, and the mind's highest virtue is to know God\" (Ethics IV P28); from the third kind of knowledge \"arises the intellectual love of God\" (V P32 Cor); \"our salvation, or blessedness, or freedom, consists ... in the constant and eternal love towards God\" (V P36 Note); the wise man \"possesses true acquiescence of his spirit\" (V P42 Note); blessedness is virtue itself (V P42). God here is God-or-Nature, not a person."
    },
    "experience-machine": {
     "scores": {
@@ -5322,7 +5350,7 @@
      "designed": 0.75
     },
     "confidence": "medium",
-    "basis": "Rejects scholastic substantial forms (Essay III.6), but sees wise design in nature, e.g. our senses fitted by God to our needs (II.23.12) and the argument to an intelligent maker (IV.10)."
+    "basis": "Rejects scholastic substantial forms (Essay III.6), but sees wise design in nature, e.g. our senses fitted by God to our needs (II.23.12) and the argument to an intelligent maker (IV.10). Pre-Darwinian."
    },
    "numbers": {
     "scores": {
@@ -5334,10 +5362,11 @@
    },
    "source": {
     "scores": {
-     "experience": 1
+     "experience": 1,
+     "insight": 0.25
     },
     "confidence": "high",
-    "basis": "\"Whence has it all the MATERIALS of reason and knowledge? To this I answer, in one word, from EXPERIENCE\" (Essay II.1.2); attacks innate ideas (Book I)."
+    "basis": "\"Whence has it all the MATERIALS of reason and knowledge? To this I answer, in one word, from EXPERIENCE\" (Essay II.1.2). Things beyond our faculties \"ABOVE REASON, are, when revealed, THE PROPER MATTER OF FAITH\" (IV.18.7), but faith is assent rather than knowledge and reason judges what counts as revelation (IV.18.10), so only 0.25. https://www.gutenberg.org/cache/epub/10616/pg10616.txt"
    },
    "certainty": {
     "scores": {
@@ -5356,11 +5385,11 @@
    },
    "science": {
     "scores": {
-     "models": 0.5,
-     "partial": 0.5
+     "partial": 0.75,
+     "models": 0.5
     },
     "confidence": "medium",
-    "basis": "\"how far soever human industry may advance useful and experimental philosophy in physical things, SCIENTIFICAL will still be out of our reach\", since the inner constitution of bodies is hidden from us (Essay IV.3.26)."
+    "basis": "\"how far soever human industry may advance useful and experimental philosophy in physical things, SCIENTIFICAL will still be out of our reach: because we want perfect and adequate ideas of those very bodies which are nearest to us\" (Essay IV.3.26); we know nominal essences and observed regularities, not the real inner constitution of bodies (III.6). The narrowed `partial` names this view."
    },
    "consciousness": {
     "scores": {
@@ -5368,7 +5397,7 @@
      "brain": 0.25
     },
     "confidence": "high",
-    "basis": "Thinks an immaterial thinking substance most probable (Essay II.23, IV.10), but famously grants that God could \"superadd to matter A FACULTY OF THINKING\" (IV.3.6)."
+    "basis": "Thinks an immaterial thinking substance most probable (Essay II.23, IV.10), but grants that God could \"superadd to matter A FACULTY OF THINKING\" (IV.3.6)."
    },
    "machines": {
     "scores": {
@@ -5405,7 +5434,7 @@
      "objective": 0.75
     },
     "confidence": "high",
-    "basis": "Divine law is \"the only true touchstone of moral rectitude\" (Essay II.28.8) and morality is \"capable of demonstration\" like mathematics (IV.3.18); but there are no innate moral principles, and customs differ widely (I.3)."
+    "basis": "Divine law is \"the only true touchstone of moral rectitude\" (Essay II.28.8) and morality is \"capable of demonstration\" (IV.3.18); no innate moral principles (I.3)."
    },
    "right-action": {
     "scores": {
@@ -5485,10 +5514,11 @@
    "punishment": {
     "scores": {
      "prevent": 0.75,
+     "reform": 0.5,
      "deserve": 0.25
     },
     "confidence": "high",
-    "basis": "Punishment is \"what is proportionate to his transgression, which is so much as may serve for reparation and restraint: for these two are the only reasons\" for punishing (Second Treatise sec. 8)."
+    "basis": "Punishment is \"what is proportionate to his transgression, which is so much as may serve for reparation and restraint: for these two are the only reasons, why one man may lawfully do harm to another\" (Second Treatise sec. 8); it should \"make him repent\" and \"deter him, and by his example others\"; the injured party has \"a particular right to seek reparation\" (sec. 10-11). Reparation now counts under the widened `reform`. https://www.gutenberg.org/cache/epub/7370/pg7370.txt"
    },
    "meaning": {
     "scores": {
@@ -5504,7 +5534,7 @@
      "desire": 0.25
     },
     "confidence": "high",
-    "basis": "\"Things then are good or evil, only in reference to pleasure or pain\" (Essay II.20.2); happiness is what moves all desire (II.21.42), and \"The mind has a different relish, as well as the palate\" (II.21.55), so people seek it in different things."
+    "basis": "\"Things then are good or evil, only in reference to pleasure or pain\" (Essay II.20.2); happiness moves all desire (II.21.42), and \"The mind has a different relish, as well as the palate\" (II.21.55). Heaven's joys are the greatest pleasures, not a contemplative beatitude, so no `god`."
    },
    "experience-machine": null,
    "existence": null,
@@ -5594,7 +5624,7 @@
      "natural": 0.5
     },
     "confidence": "medium",
-    "basis": "Defends final causes against Descartes and Spinoza (Discourse on Metaphysics sec. 19-22); every monad is an \"entelechy\" with an inner striving (Monadology sec. 18-19), and the realms of efficient and final causes run in harmony by God's design (sec. 79)."
+    "basis": "Defends final causes against Descartes and Spinoza (Discourse on Metaphysics sec. 19-22); every monad is an \"entelechy\" with an inner striving (Monadology sec. 18-19), and efficient and final causes run in harmony by God's design (sec. 79)."
    },
    "numbers": {
     "scores": {
@@ -5610,7 +5640,7 @@
      "both": 0.25
     },
     "confidence": "high",
-    "basis": "Necessary truths cannot come from experience (Monadology sec. 29-33); the mind is like veined marble whose grain shapes what is carved, and nothing is in the intellect that was not first in the senses \"except the intellect itself\" (New Essays, Preface and II.1.2)."
+    "basis": "Necessary truths cannot come from experience (Monadology sec. 29-33); nothing is in the intellect that was not first in the senses \"except the intellect itself\" (New Essays II.1.2). Faith and reason agree (Theodicy, Preliminary Dissertation), so no separate `insight`."
    },
    "certainty": {
     "scores": {
@@ -5629,20 +5659,20 @@
    },
    "science": {
     "scores": {
-     "real": 0.5,
-     "partial": 0.5
+     "partial": 0.75,
+     "real": 0.5
     },
     "confidence": "medium",
-    "basis": "Everything in bodies happens mechanically, but the laws of mechanics rest on metaphysical principles (force, sufficient reason) that physics cannot reach (Discourse on Metaphysics sec. 18-22; Monadology sec. 17, 79)."
+    "basis": "Everything in bodies happens mechanically, but the laws of mechanics rest on metaphysical principles (force, entelechies, sufficient reason) that physics cannot reach (Discourse on Metaphysics sec. 18-22; Monadology sec. 17, 79); bodies are \"well founded phenomena\" of monads (SEP Leibniz, sec. 5). Science gets the phenomena right, not what things ultimately are."
    },
    "consciousness": {
     "scores": {
-     "all": 0.5,
+     "all": 0.75,
      "everywhere": 0.5,
-     "soul": 0.25
+     "soul": 0.5
     },
     "confidence": "medium",
-    "basis": "Everything is ultimately made of perceiving monads, even \"bare\" ones with unconscious perceptions (Monadology sec. 14-19), so mind is fundamental; soul and body run in \"pre-established harmony\" without interacting (sec. 78-81), often taught as a form of dualism."
+    "basis": "Everything real is perceiving monads, bodies being their phenomena (Monadology sec. 14-19; SEP Leibniz, sec. 5): mind is fundamental. \"in the smallest particle of matter there is a world of creatures, living beings, animals, entelechies, souls\" (sec. 66) supports the panpsychist reading; the human mind is an immaterial soul in pre-established harmony with its body (sec. 78-81), which the widened `soul` covers. https://www.rbjones.com/rbjpub/philos/classics/leibniz/monad.htm"
    },
    "machines": {
     "scores": {
@@ -5680,7 +5710,7 @@
      "objective": 1
     },
     "confidence": "high",
-    "basis": "Against Hobbes and Pufendorf's voluntarism, justice and goodness are eternal truths that God's will follows rather than creates (Discourse on Metaphysics sec. 2; SEP Leibniz's ethics)."
+    "basis": "Justice and goodness are eternal truths that God's will follows rather than creates, against Hobbes and Pufendorf (Discourse on Metaphysics sec. 2; SEP Leibniz's Ethics)."
    },
    "right-action": {
     "scores": {
@@ -5729,7 +5759,7 @@
      "wisdom": 0.5
     },
     "confidence": "low",
-    "basis": "Rejects Hobbes's view that justice is whatever the powerful decide; rulers should practise the charity of the wise (Meditation on the Common Concept of Justice, c. 1702-03; SEP Leibniz's ethics). Little systematic political theory."
+    "basis": "Rejects Hobbes's view that justice is whatever the powerful decide; rulers should practise the charity of the wise (Meditation on the Common Concept of Justice; SEP Leibniz's Ethics). Little systematic political theory."
    },
    "punishment": {
     "scores": {
@@ -5738,7 +5768,7 @@
      "reform": 0.5
     },
     "confidence": "medium",
-    "basis": "Accepts improvement and example, and also a justice \"which has for its goal neither improvement nor example, nor even redress\", grounded \"in the fitness of things\", which \"The Socinians, Hobbes and some others do not admit\" (Theodicy sec. 73, Huggard tr.)."
+    "basis": "Accepts improvement and example, and also a justice \"which has for its goal neither improvement nor example, nor even redress\", grounded \"in the fitness of things\" (Theodicy sec. 73, Huggard tr.). Improvement and redress both sit under the widened `reform`."
    },
    "meaning": {
     "scores": {
@@ -5750,10 +5780,11 @@
    "wellbeing": {
     "scores": {
      "flourishing": 0.75,
+     "god": 0.5,
      "pleasure": 0.25
     },
     "confidence": "medium",
-    "basis": "Pleasure is the feeling of perfection, and our happiness lies in continual progress to new pleasures and perfections, never in a final standstill (Principles of Nature and Grace sec. 17-18)."
+    "basis": "Happiness is continual progress to new pleasures and perfections (Principles of Nature and Grace sec. 17-18); \"Knowledge of the perfection of others, of the perfection of the universe, and of God, the perfect being, is inherently pleasurable\" (SEP Leibniz's Ethics); the good \"love and imitate ... the Author of all good, finding pleasure in the contemplation of His perfections, as is the way of genuine 'pure love'\" (Monadology sec. 90, Latta tr.)."
    },
    "experience-machine": null,
    "existence": {
@@ -5861,7 +5892,7 @@
      "reason": 0.25
     },
     "confidence": "high",
-    "basis": "All ideas come from sense or reflection, in Locke's empiricist line (Principles sec. 1); but minds and God are known by \"notions\" and by inference, not by sensory ideas (sec. 27, 140-142, 1734 additions)."
+    "basis": "All ideas come from sense or reflection (Principles sec. 1); minds and God are known by \"notions\" and inference (sec. 27, 140-142). God is inferred from the ideas we receive, not known by revelation, so no `insight`."
    },
    "certainty": {
     "scores": {
@@ -5882,14 +5913,14 @@
      "models": 1
     },
     "confidence": "high",
-    "basis": "Laws of nature are regularities among ideas, not hidden causes (Principles sec. 101-117); in De Motu, forces are mathematical hypotheses useful for calculation, an instrumentalist approach (SEP Berkeley, sec. 4.2)."
+    "basis": "Laws of nature are regularities among ideas, not hidden causes (Principles sec. 101-117); in De Motu forces are mathematical hypotheses useful for calculation (SEP Berkeley, sec. 4.2). Instrumentalism, not the narrowed `partial`."
    },
    "consciousness": {
     "scores": {
      "all": 1
     },
     "confidence": "high",
-    "basis": "Only minds and their ideas exist; the mind is \"This perceiving, active being ... MIND, SPIRIT, SOUL, or MYSELF\", \"a thing entirely distinct\" from ideas (Principles sec. 2); matter is how God's ideas appear to us."
+    "basis": "Only minds and their ideas exist; the mind is \"This perceiving, active being ... MIND, SPIRIT, SOUL, or MYSELF\" (Principles sec. 2); matter is how God's ideas appear to us."
    },
    "machines": {
     "scores": {
@@ -5926,7 +5957,7 @@
      "objective": 1
     },
     "confidence": "high",
-    "basis": "Moral rules are eternal, unalterable laws of nature, known by reason and given by God (Passive Obedience, 1712; SEP Consequentialism, rule)."
+    "basis": "Moral rules are eternal, unalterable laws of nature, known by reason and given by God (Passive Obedience, 1712)."
    },
    "right-action": {
     "scores": {
@@ -5976,7 +6007,7 @@
      "results": 0.5
     },
     "confidence": "low",
-    "basis": "Non-resistance to the supreme power is an absolute moral rule because obeying such rules serves the general good (Passive Obedience); he rejects resting obligation on contract or consent. Fits the options poorly."
+    "basis": "Non-resistance to the supreme power is an absolute moral rule because obeying such rules serves the general good (Passive Obedience); he rejects contract and consent. Fits the options poorly."
    },
    "punishment": null,
    "meaning": {
@@ -5991,7 +6022,7 @@
      "flourishing": 0.5
     },
     "confidence": "low",
-    "basis": "In Alciphron II he argues that the pleasures of reason and virtue outrank sensual pleasures, against Mandeville and the freethinkers; little else."
+    "basis": "In Alciphron II the pleasures of reason and virtue outrank sensual pleasures; in Passive Obedience happiness is \"what we most want\" and we should aim at God \"rewarding us with eternal happiness\" (SEP Berkeley, supplement on Passive Obedience), a reward view rather than beatitude, so `god` is not scored."
    },
    "experience-machine": null,
    "existence": {
@@ -6089,7 +6120,7 @@
      "designed": 0.25
     },
     "confidence": "medium",
-    "basis": "The Dialogues (II-VIII) take apart the design argument and suggest order could arise from matter itself (VIII); yet Philo finally grants that \"the cause or causes of order in the universe probably bear some remote analogy to human intelligence\" (XII)."
+    "basis": "The Dialogues (II-VIII) take apart the design argument and suggest order could arise from matter itself (VIII); yet Philo grants that \"the cause or causes of order in the universe probably bear some remote analogy to human intelligence\" (XII). Pre-Darwinian, so no `evolved`."
    },
    "numbers": {
     "scores": {
@@ -6104,7 +6135,7 @@
      "experience": 1
     },
     "confidence": "high",
-    "basis": "\"all our ideas or more feeble perceptions are copies of our impressions or more lively ones\" (Enquiry II); knowledge of cause and effect \"arises entirely from experience\" (IV.1). Only relations of ideas (maths, logic) are known a priori."
+    "basis": "\"all our ideas or more feeble perceptions are copies of our impressions or more lively ones\" (Enquiry II); causal knowledge \"arises entirely from experience\" (IV.1). Only relations of ideas are known a priori."
    },
    "certainty": {
     "scores": {
@@ -6123,18 +6154,19 @@
    },
    "science": {
     "scores": {
-     "models": 0.5,
-     "partial": 0.5
+     "partial": 0.75,
+     "models": 0.5
     },
     "confidence": "medium",
-    "basis": "Science reduces events to a few general causes, but \"These ultimate springs and principles are totally shut up from human curiosity and enquiry\" (Enquiry IV.1); causation is known only as regular succession (VII)."
+    "basis": "Science reduces events to a few general causes, but \"These ultimate springs and principles are totally shut up from human curiosity and enquiry\" (Enquiry IV.1); causation is known only as regular succession (VII). This is the narrowed `partial`; regularity talk keeps `models` at 0.5. https://www.gutenberg.org/cache/epub/9662/pg9662.txt"
    },
    "consciousness": {
     "scores": {
-     "brain": 0.5
+     "brain": 0.5,
+     "everywhere": 0.25
     },
     "confidence": "medium",
-    "basis": "Rejects the soul as an unknowable substance and argues \"that motion may be, and actually is, the cause of thought and perception\" (Treatise 1.4.5); stops short of declaring mind to be matter."
+    "basis": "Rejects the soul-substance and argues \"that motion may be, and actually is, the cause of thought and perception\" (Treatise 1.4.5). The mind is \"nothing but a heap or collection of different perceptions\" and there is \"no absurdity in separating any particular perception from the mind\" (1.4.2), which H. H. Price and others read as neutral monism while others resist it (SEP Neutral Monism, sec. 2)."
    },
    "machines": null,
    "self": {
@@ -6170,7 +6202,7 @@
      "feelings": 1
     },
     "confidence": "high",
-    "basis": "Morality \"is more properly felt than judged of\" (Treatise 3.1.2); calling an act vicious means only that \"from the constitution of your nature you have a feeling or sentiment of blame from the contemplation of it\" (3.1.1). Human feelings are broadly shared, so he is not a cultural relativist."
+    "basis": "Morality \"is more properly felt than judged of\" (Treatise 3.1.2); vice is a \"feeling or sentiment of blame\" from the constitution of our nature (3.1.1)."
    },
    "right-action": {
     "scores": {
@@ -6247,7 +6279,7 @@
      "consent": 0.25
     },
     "confidence": "high",
-    "basis": "Almost all governments \"have been founded originally, either on usurpation or conquest, or both, without any pretence of a fair consent\" (\"Of the Original Contract\"); allegiance rests on utility and habit, though consent is the best foundation where it exists."
+    "basis": "Almost all governments were founded \"either on usurpation or conquest, or both, without any pretence of a fair consent\" (\"Of the Original Contract\"); allegiance rests on utility and habit. He does not infer that states lack all right, so not `none`."
    },
    "punishment": {
     "scores": {
@@ -6255,7 +6287,7 @@
      "deserve": 0.25
     },
     "confidence": "medium",
-    "basis": "\"All laws being founded on rewards and punishments\", they presuppose that motives \"both produce the good and prevent the evil actions\" (Enquiry VIII.2); blame attaches to lasting character, which natural resentment answers (Treatise 2.3.2)."
+    "basis": "Laws presuppose that motives \"both produce the good and prevent the evil actions\" (Enquiry VIII.2); blame attaches to lasting character, which natural resentment answers (Treatise 2.3.2)."
    },
    "meaning": {
     "scores": {
@@ -6270,7 +6302,7 @@
      "flourishing": 0.5
     },
     "confidence": "medium",
-    "basis": "\"Human happiness ... seems to consist in three ingredients; action, pleasure, and indolence\" (\"Of Refinement in the Arts\"); \"Inward peace of mind, consciousness of integrity\" are requisite to happiness (EPM IX.2)."
+    "basis": "Happiness consists in \"action, pleasure, and indolence\" (\"Of Refinement in the Arts\"); \"Inward peace of mind, consciousness of integrity\" are requisite (EPM IX.2)."
    },
    "experience-machine": null,
    "existence": null,
@@ -6361,7 +6393,7 @@
      "natural": 0.25
     },
     "confidence": "medium",
-    "basis": "The order and harmony of nature show an intelligent will (Emile IV, the Vicar's second article of faith); \"nature\" is also his standard of what is good and healthy (Emile I)."
+    "basis": "The order and harmony of nature show an intelligent will (Emile IV, the Vicar's second article of faith); \"nature\" is also his standard of the healthy and good (Emile I)."
    },
    "numbers": null,
    "source": {
@@ -6370,7 +6402,7 @@
      "insight": 0.5
     },
     "confidence": "low",
-    "basis": "Children should learn from things and the senses, not books (Emile II-III); in morals and religion the Vicar follows the \"inner light\" of feeling and conscience over reasoning (Emile IV)."
+    "basis": "Children learn from things and the senses, not books (Emile II-III); in morals and religion the Vicar follows the inner light of feeling and conscience over reasoning (Emile IV). He rejects revelation and miracles, so the widening of `insight` adds nothing; the inner light alone keeps it at 0.5."
    },
    "certainty": {
     "scores": {
@@ -6392,14 +6424,14 @@
      "partial": 0.75
     },
     "confidence": "medium",
-    "basis": "The sciences and arts arise from and feed our vices (Discourse on the Sciences and Arts, 1750); the deepest truths are felt by the heart, not reached by science (Emile IV)."
+    "basis": "\"Experiment and observation have acquainted us with the laws of motion; these laws determine the results without showing their causes; they are quite inadequate to explain the system of the world and the course of the universe\" (Emile IV, Savoyard Vicar, Foxley tr.); Newton cannot \"show us the hand that launched the planets\". The narrowed `partial` fits. https://www.gutenberg.org/cache/epub/5427/pg5427.txt"
    },
    "consciousness": {
     "scores": {
      "soul": 1
     },
     "confidence": "high",
-    "basis": "\"No material creature is in itself active, and I am active ... I feel it\" (Emile IV); man is free and so \"animated by an immaterial substance\" (the Vicar's third article)."
+    "basis": "\"No material creature is in itself active, and I am active\" (Emile IV); man is \"animated by an immaterial substance\" (the Vicar's third article). The Vicar rejects the thought that \"every elementary atom is a sensitive being\", so no `everywhere`."
    },
    "machines": {
     "scores": {
@@ -6517,18 +6549,20 @@
    },
    "authority": {
     "scores": {
-     "consent": 1
+     "consent": 1,
+     "none": 0.25
     },
     "confidence": "high",
-    "basis": "Legitimate authority rests only on the social contract, by which each puts himself \"under the supreme direction of the general will\" (Social Contract I.6); force creates no right (I.3)."
+    "basis": "Legitimate authority rests only on the social contract (Social Contract I.6); force creates no right (I.3). Actual states began in a fraud of the rich: law \"bound new fetters on the poor, and gave new powers to the rich\" (Discourse on Inequality, Part II): sympathy with the critique in `none`, though a legitimate state is possible. https://www.gutenberg.org/cache/epub/46333/pg46333.txt"
    },
    "punishment": {
     "scores": {
      "prevent": 0.5,
+     "example": 0.5,
      "reform": 0.25
     },
-    "confidence": "low",
-    "basis": "\"There is not a single ill-doer who could not be turned to some good. The State has no right to put to death, even for the sake of making an example, any one whom it can leave alive without danger\" (Social Contract II.5)."
+    "confidence": "medium",
+    "basis": "The criminal \"must be removed by exile as a violator of the compact, or by death as a public enemy\" (Social Contract II.5); yet \"frequent punishments are always a sign of weakness or remissness on the part of the government\", \"In a well-governed State, there are few punishments, not because there are many pardons, but because criminals are rare\", and \"There is not a single ill-doer who could not be turned to some good\" (II.5)."
    },
    "meaning": {
     "scores": {
@@ -6544,7 +6578,7 @@
      "flourishing": 0.25
     },
     "confidence": "medium",
-    "basis": "\"True happiness consists in decreasing the difference between our desires and our powers, in establishing a perfect equilibrium between the power and the will\" (Emile II)."
+    "basis": "\"True happiness consists in decreasing the difference between our desires and our powers, in establishing a perfect equilibrium between the power and the will\" (Emile II); the narrowed `peace` still fits best."
    },
    "experience-machine": null,
    "existence": {
@@ -6625,7 +6659,7 @@
      "experience": 0.5
     },
     "confidence": "low",
-    "basis": "Reason is the God-given faculty by which we know truth and duty (VRW ch. 1-2); yet character is shaped by experience and the \"early association of ideas\", in Locke's manner (VRW ch. 6)."
+    "basis": "Reason is the God-given faculty by which we know truth and duty (VRW ch. 1-2); character is shaped by experience and the \"early association of ideas\" (ch. 6). Religion must be rational, not \"blind obedience\" (ch. 3, 5), so the widened `insight` does not apply."
    },
    "certainty": null,
    "truth": {
@@ -6653,7 +6687,7 @@
      "objective": 1
     },
     "confidence": "high",
-    "basis": "\"how can they [virtues] differ, if virtue has only one eternal standard?\" (VRW ch. 2); morality rests on reason and God's unchanging attributes, not on custom or sex."
+    "basis": "\"how can they differ, if virtue has only one eternal standard?\" (VRW ch. 2); morality rests on reason and God's attributes, not custom or sex."
    },
    "right-action": {
     "scores": {
@@ -6721,7 +6755,7 @@
      "consent": 0.75
     },
     "confidence": "medium",
-    "basis": "Defends Price's view of a people's right to choose and remove their governors against Burke's appeal to inherited tradition; only institutions that pass the test of reason and natural rights merit respect (A Vindication of the Rights of Men, 1790; SEP Wollstonecraft)."
+    "basis": "Defends Price's view of a people's right to choose and remove their governors against Burke (A Vindication of the Rights of Men, 1790; SEP Wollstonecraft); attacks hereditary privilege but not the state as such."
    },
    "punishment": null,
    "meaning": {
@@ -6737,7 +6771,7 @@
      "flourishing": 0.75
     },
     "confidence": "medium",
-    "basis": "Happiness lies in the exercise of reason and virtue and in independence, not in pleasure or being admired (VRW ch. 1-4)."
+    "basis": "\"the perfection of our nature and capability of happiness, must be estimated by the degree of reason, virtue, and knowledge\" (VRW ch. 1); happiness lies in exercising reason and virtue and in independence. No contemplative ideal of knowing God, so `god` is not scored."
    },
    "experience-machine": null,
    "existence": null,
@@ -6823,7 +6857,7 @@
      "none": 0.25
     },
     "confidence": "medium",
-    "basis": "We cannot \"hope to understand the production of even a blade of grass by mere mechanical causes\", so organisms must be judged as natural purposes (Critique of Judgment sec. 75, Bernard tr.); but this is a regulative way of judging, not knowledge that nature has purposes or a designer (sec. 61-78)."
+    "basis": "We cannot \"hope to understand the production of even a blade of grass by mere mechanical causes\", so organisms must be judged as natural purposes (Critique of Judgment sec. 75, Bernard tr.); but this is a regulative way of judging, not knowledge of purposes or a designer (sec. 61-78)."
    },
    "numbers": {
     "scores": {
@@ -6837,7 +6871,7 @@
      "both": 1
     },
     "confidence": "high",
-    "basis": "\"Thoughts without content are void; intuitions without conceptions, blind\" (Critique of Pure Reason A51/B75, Meiklejohn tr.): knowledge needs both sense and the mind's own forms."
+    "basis": "\"Thoughts without content are void; intuitions without conceptions, blind\" (Critique of Pure Reason A51/B75, Meiklejohn tr.)."
    },
    "certainty": {
     "scores": {
@@ -6855,18 +6889,18 @@
    },
    "science": {
     "scores": {
-     "partial": 0.75,
+     "partial": 1,
      "real": 0.5
     },
     "confidence": "high",
-    "basis": "Science gives real, objective knowledge of appearances, but God, freedom and the soul lie beyond it: \"I must, therefore, abolish knowledge, to make room for belief\" (Critique of Pure Reason B xxx)."
+    "basis": "The narrowed `partial` names his view: science gives objective knowledge of appearances, never of things in themselves, and God, freedom and the soul lie beyond it: \"I must, therefore, abolish knowledge, to make room for belief\" (Critique of Pure Reason B xxx). As an \"empirical realist\" (Refutation of Idealism) he keeps real=0.5."
    },
    "consciousness": {
     "scores": {
      "soul": 0.25
     },
     "confidence": "low",
-    "basis": "The Paralogisms deny that we can know the mind is a simple, immaterial substance (Critique of Pure Reason A341-405); only practical reason gives grounds to believe in a soul. No option says \"we cannot know\", so most of his view falls outside the options."
+    "basis": "The Paralogisms deny that we can know the mind is a simple, immaterial substance (Critique of Pure Reason A341-405); only practical reason gives grounds to believe in a soul. Most of his view (\"we cannot know\") lies outside the options."
    },
    "machines": {
     "scores": {
@@ -6904,7 +6938,7 @@
      "objective": 1
     },
     "confidence": "high",
-    "basis": "The moral law binds all rational beings unconditionally, from pure practical reason, independent of feeling or culture (Groundwork I-II). Realist vs constructivist readings are debated."
+    "basis": "The moral law binds all rational beings unconditionally, from pure practical reason, independent of feeling or culture (Groundwork I-II). Realist vs constructivist readings are debated; not `invented`."
    },
    "right-action": {
     "scores": {
@@ -6986,7 +7020,7 @@
      "consent": 0.75
     },
     "confidence": "high",
-    "basis": "Legitimacy is tested by the idea of an original contract: no law may be made that \"a whole people could not possibly give its consent to\" (Theory and Practice 8:297, quoted in SEP Kant's Social and Political Philosophy); a hypothetical, not actual, consent, and no right to revolt."
+    "basis": "No law may be made that \"a whole people could not possibly give its consent to\" (Theory and Practice 8:297, quoted in SEP Kant's Social and Political Philosophy); hypothetical consent, no right to revolt."
    },
    "punishment": {
     "scores": {
@@ -6994,7 +7028,7 @@
      "prevent": 0.25
     },
     "confidence": "high",
-    "basis": "Punishment \"can have as its justification only the guilt of the criminal\"; using it for deterrence or reform alone treats the criminal \"merely as a means\" (Doctrine of Right 6:331, as summarised in SEP Kant's Social and Political Philosophy); the island example (6:333) insists the last murderer be executed. Byrd argues deterrence still has a role."
+    "basis": "Punishment \"can have as its justification only the guilt of the criminal\" (Doctrine of Right 6:331, as summarised in SEP); the island example (6:333)."
    },
    "meaning": {
     "scores": {
@@ -7009,7 +7043,7 @@
      "desire": 0.75
     },
     "confidence": "medium",
-    "basis": "\"Happiness is the satisfaction of all our desires\" (Critique of Pure Reason A806/B834); but the highest good is virtue plus happiness in proportion to it, and morality is about being worthy of happiness."
+    "basis": "\"Happiness is the satisfaction of all our desires\" (Critique of Pure Reason A806/B834); the highest good is virtue plus proportionate happiness, and morality concerns being worthy of happiness."
    },
    "experience-machine": {
     "scores": {
@@ -7118,7 +7152,7 @@
      "both": 0.25
     },
     "confidence": "medium",
-    "basis": "Knowledge is achieved by speculative reason, though reason develops through the \"experience of consciousness\" (Phenomenology); rejects Kant's merely subjective synthesis and Schelling's intuition (\"the night in which all cows are black\", Phen. Preface)."
+    "basis": "Knowledge is achieved by speculative reason developing through the \"experience of consciousness\" (Phenomenology); he rejects immediate intuition and feeling as a source (\"the night in which all cows are black\", Phen. Preface), so no `insight`."
    },
    "certainty": {
     "scores": {
@@ -7139,14 +7173,15 @@
      "partial": 0.75
     },
     "confidence": "medium",
-    "basis": "Empirical science works with the finite \"understanding\"; only speculative philosophy grasps the whole truth (Enc., Philosophy of Nature §246)."
+    "basis": "Empirical science works with the finite \"understanding\" and lays out the laws of appearances; only speculative philosophy grasps the whole truth (Enc., Philosophy of Nature §246)."
    },
    "consciousness": {
     "scores": {
-     "all": 0.75
+     "all": 0.75,
+     "form": 0.25
     },
     "confidence": "medium",
-    "basis": "Spirit (Geist) is what is ultimately real; nature is \"the Idea in the form of otherness\" (Enc. §247). Non-metaphysical readers resist calling this idealism about matter."
+    "basis": "\"Mind is the existent truth of matter\" and \"matter itself has no truth\" (Enc. §389): idealism. Yet \"The soul is no separate immaterial entity\" (§389), and Aristotle's books on the soul are \"still by far the most admirable, perhaps even the sole, work of philosophical value on this topic\" (§378), which gives the new `form` some weight. https://www.marxists.org/reference/archive/hegel/works/sp/susoul.htm"
    },
    "machines": null,
    "self": null,
@@ -7241,7 +7276,7 @@
      "wisdom": 0.5
     },
     "confidence": "low",
-    "basis": "Explicitly rejects the social contract (PR §258 Remark); legitimacy comes from the rationality of the state, run by a constitutional monarch and an educated civil service (PR §§273, 291). Options fit poorly."
+    "basis": "Rejects the social contract (PR §258 Remark); legitimacy comes from the rationality of the state, with a constitutional monarch and an educated civil service (PR §§273, 291). Options fit poorly."
    },
    "punishment": {
     "scores": {
@@ -7263,7 +7298,7 @@
      "flourishing": 0.75
     },
     "confidence": "medium",
-    "basis": "The good life is freedom realised through work, recognition and ethical life, not pleasure; \"periods of happiness are blank pages\" in history (Philosophy of History, Intro)."
+    "basis": "The good life is freedom realised through work, recognition and ethical life; \"periods of happiness are blank pages\" in history (Philosophy of History, Intro)."
    },
    "experience-machine": {
     "scores": {
@@ -7358,7 +7393,7 @@
      "natural": 0.75
     },
     "confidence": "medium",
-    "basis": "WWR II ch. 26 \"On Teleology\": teleology is \"a perfectly safe guide in considering the whole of organised nature\", but purposiveness comes from the blind will, not a designing mind (rejects physico-theology)."
+    "basis": "WWR II ch. 26 \"On Teleology\": teleology is a safe guide in considering organised nature, but purposiveness comes from the blind will, not a designing mind; pre-Darwinian (Origin appeared the year before his death)."
    },
    "numbers": {
     "scores": {
@@ -7373,7 +7408,7 @@
      "insight": 0.25
     },
     "confidence": "medium",
-    "basis": "All knowledge starts in perception, which the mind's a priori forms (space, time, causality) shape (WWR I §4); aesthetic contemplation of the Ideas and inner awareness of will go beyond concepts (WWR I §§34, 18)."
+    "basis": "All knowledge starts in perception shaped by the mind's a priori forms (WWR I §4); aesthetic contemplation of the Ideas and inner awareness of will go beyond concepts (WWR I §§18, 34)."
    },
    "certainty": {
     "scores": {
@@ -7394,15 +7429,16 @@
      "partial": 1
     },
     "confidence": "high",
-    "basis": "Natural science explains only the order of appearances; the inner nature of forces stays unexplained, so metaphysics is needed (WWR I §17; WWR II ch. 17)."
+    "basis": "Natural science explains only the order of appearances; the inner nature of forces stays unexplained, so metaphysics is needed (WWR I §17; WWR II ch. 17). The narrowed `partial` fits exactly."
    },
    "consciousness": {
     "scores": {
-     "brain": 0.5,
-     "everywhere": 0.5
+     "everywhere": 0.75,
+     "brain": 0.25,
+     "all": 0.25
     },
     "confidence": "medium",
-    "basis": "The intellect is \"a function of the brain\" (WWR II ch. 22), yet will (not consciousness) is the inner essence of everything, stones included (WWR I §23); often classed with panpsychists."
+    "basis": "\"The act of will and the movement of the body are not two different things ... they are one and the same, but they are given in entirely different ways\" (WWR I §18): a dual-aspect view, extended to all nature, since will \"denotes that which is the inner nature of everything in the world\" (§23). The knowing intellect is \"a function of the brain\" (WWR II ch. 22), and the perceived world is representation for a subject (WWR I §1). https://www.gutenberg.org/cache/epub/38427/pg38427.txt"
    },
    "machines": null,
    "self": {
@@ -7435,7 +7471,7 @@
      "objective": 0.25
     },
     "confidence": "medium",
-    "basis": "Morality rests on compassion, a felt incentive (On the Basis of Morality §16), but compassion reflects the metaphysical truth that all beings share one will (§22)."
+    "basis": "Morality rests on compassion, a felt incentive (On the Basis of Morality §16), which reflects the metaphysical truth that all beings share one will (§22)."
    },
    "right-action": {
     "scores": {
@@ -7516,7 +7552,7 @@
      "prevent": 1
     },
     "confidence": "high",
-    "basis": "Revenge looks to the past, whereas looking to the future \"is the character of punishment\" (WWR I §65; theory of deterrent law in §62)."
+    "basis": "Revenge looks to the past, whereas looking to the future \"is the character of punishment\" (WWR I §65; deterrent law in §62)."
    },
    "meaning": {
     "scores": {
@@ -7532,7 +7568,7 @@
      "pleasure": 0.25
     },
     "confidence": "medium",
-    "basis": "Happiness is only the absence of pain (WWR I §58); the wise aim at painlessness, calm and inner riches (Aphorisms on the Wisdom of Life); the will-less state is highest."
+    "basis": "Happiness is only the absence of pain (WWR I §58); the wise aim at painlessness and calm; the will-less state is highest (WWR I §68)."
    },
    "experience-machine": null,
    "existence": {
@@ -7618,7 +7654,13 @@
    },
    "purpose": null,
    "numbers": null,
-   "source": null,
+   "source": {
+    "scores": {
+     "insight": 0.75
+    },
+    "confidence": "medium",
+    "basis": "Decisive truth comes by revelation: genuine Christianity \"emphatically does rest on such a revelation\", and faith in the God-man \"is given directly to the disciple\" (SEP Kierkegaard, on Philosophical Fragments, Climacus); objective historical knowledge is \"only an approximation\" (Postscript). He calls this faith rather than knowledge, hence 0.75 not 1. Named in the brief for the widened `insight`."
+   },
    "certainty": {
     "scores": {
      "fallible": 0.75
@@ -7635,17 +7677,17 @@
    },
    "science": {
     "scores": {
-     "partial": 1
+     "partial": 0.75
     },
-    "confidence": "medium",
-    "basis": "Signed journals (1846, Papirer VII-1 A 182-200) warn that natural science cannot touch the ethical-religious and becomes a distraction from it."
+    "confidence": "low",
+    "basis": "Signed journals (1846, Papirer VII-1 A 182-200) hold that natural science cannot touch spirit or the God-relationship and becomes a distraction from it: the deepest reality lies beyond science. Under the narrowed `partial` the fit is looser than in the first pass; not checked against the journal text."
    },
    "consciousness": {
     "scores": {
      "soul": 0.75
     },
     "confidence": "medium",
-    "basis": "A human being is a synthesis of psyche and body held together by spirit (The Concept of Anxiety, Haufniensis); \"a human being is spirit\" (The Sickness unto Death, Anti-Climacus, a voice he called his ideal)."
+    "basis": "A human being is a synthesis of psyche and body held together by spirit (The Concept of Anxiety, Haufniensis); \"a human being is spirit\" (The Sickness unto Death, Anti-Climacus)."
    },
    "machines": null,
    "self": {
@@ -7675,7 +7717,7 @@
      "objective": 0.75
     },
     "confidence": "medium",
-    "basis": "The love commandment is an eternal \"you shall\", binding whatever anyone feels (Works of Love, signed)."
+    "basis": "The love commandment is an eternal \"you shall\", binding whatever anyone feels (Works of Love, signed). Later existentialists' value creation is not his view."
    },
    "right-action": {
     "scores": {
@@ -7737,10 +7779,10 @@
    },
    "wellbeing": {
     "scores": {
-     "peace": 0.5
+     "god": 1
     },
-    "confidence": "low",
-    "basis": "A life of pleasure ends in despair (Either/Or I; Sickness unto Death); the good is the God-relationship, \"purity of heart is to will one thing\" (Upbuilding Discourses in Various Spirits, 1847). No option names this."
+    "confidence": "medium",
+    "basis": "The good of a life is the God-relationship: Climacus makes \"an eternal happiness\" the absolute telos (Postscript, Part Two); the signed \"Purity of Heart is to Will One Thing\" (Upbuilding Discourses in Various Spirits, 1847) asks the reader to will the Good, God, alone; a life of pleasure ends in despair (Either/Or I; Sickness unto Death). Named in the brief for `god`; no primary text fetched in this pass."
    },
    "experience-machine": {
     "scores": {
@@ -7833,10 +7875,10 @@
    "purpose": {
     "scores": {
      "designed": 0.5,
-     "none": 0.25
+     "evolved": 0.25
     },
     "confidence": "medium",
-    "basis": "\"The adaptations in Nature afford a large balance of probability in favour of creation by intelligence ... no more than a probability\" (Theism, Part I, on marks of design), while granting natural selection might explain them."
+    "basis": "\"in the present state of our knowledge, the adaptations in Nature afford a large balance of probability in favour of creation by intelligence. It is equally certain that this is no more than a probability\" (Theism, Part I, 1874); \"the survival of the fittest\" is a principle \"the reality of which cannot be called in question\", and stretched to explain the eye the theory \"is not so absurd as it looks\" and would \"greatly attenuate the evidence\" for creation. https://archive.org/stream/threeessaysonrel00mill/threeessaysonrel00mill_djvu.txt"
    },
    "numbers": {
     "scores": {
@@ -7868,17 +7910,18 @@
    },
    "science": {
     "scores": {
-     "real": 0.75
+     "partial": 0.75,
+     "real": 0.5
     },
     "confidence": "medium",
-    "basis": "Science uncovers structure already in nature: \"Kinds have a real existence in nature\" (System I.7); his phenomenalism makes this realism uneasy (SEP \"Mill\" §3.7)."
+    "basis": "\"on the inmost nature ... of the thinking principle, as well as on the inmost nature of matter, we are, and with our faculties must always remain, entirely in the dark\" (System of Logic I.3); we \"know nothing of bodies but the sensations which they excite\" (the \"Relativity of Human Knowledge\"). He rejects believing in unobservables just because they explain (SEP Mill §3.2), but \"Kinds have a real existence in nature\" (System I.7). https://www.gutenberg.org/cache/epub/27942/pg27942.txt"
    },
    "consciousness": {
     "scores": {
      "all": 0.5
     },
     "confidence": "low",
-    "basis": "Phenomenalist: matter is possibilities of sensation and mind a \"series of feelings\" with an \"inexplicable\" unity (Examination of Hamilton chs. 11-12); left the mind-brain question open."
+    "basis": "Phenomenalist: matter is a \"Permanent Possibility of Sensation\" and mind a series of feelings with an inexplicable unity (Examination of Hamilton chs. 11-12; SEP Mill §3.6); left the mind-brain question open."
    },
    "machines": null,
    "self": {
@@ -7909,7 +7952,7 @@
      "objective": 0.75
     },
     "confidence": "medium",
-    "basis": "Happiness is the one thing desirable as an end, argued from what people actually desire (Utilitarianism ch. 4); scholars debate whether he is a naturalist realist or treats ethics as an \"Art\" of imperatives (System VI.12)."
+    "basis": "Happiness is the one thing desirable as an end, argued from what people actually desire (Utilitarianism ch. 4); scholars debate realist vs \"Art\" readings (System VI.12)."
    },
    "right-action": {
     "scores": {
@@ -7994,14 +8037,14 @@
      "consent": 0.25
     },
     "confidence": "medium",
-    "basis": "Government is judged by how far it improves the people and uses their good qualities (Considerations on Representative Government, 1861); \"society is not founded on a contract\" (On Liberty ch. 4); he backed representative democracy, with extra votes for the educated."
+    "basis": "Government is judged by how far it improves the people (Considerations on Representative Government, 1861); \"society is not founded on a contract\" (On Liberty ch. 4)."
    },
    "punishment": {
     "scores": {
      "prevent": 1
     },
     "confidence": "high",
-    "basis": "Utilitarian, forward-looking justification; in Parliament (1868) he defended capital punishment for murder as the most effective, least cruel deterrent."
+    "basis": "Forward-looking utilitarian justification; in Parliament (1868) he defended capital punishment for murder as the most effective, least cruel deterrent."
    },
    "meaning": {
     "scores": {
@@ -8016,7 +8059,7 @@
      "flourishing": 0.5
     },
     "confidence": "medium",
-    "basis": "Hedonist about the good, but with higher pleasures (Utilitarianism ch. 2) and individuality as part of well-being (On Liberty ch. 3); scholars debate how hedonist he remains."
+    "basis": "Hedonist with higher pleasures (Utilitarianism ch. 2) and individuality as part of well-being (On Liberty ch. 3)."
    },
    "experience-machine": {
     "scores": {
@@ -8106,10 +8149,11 @@
    },
    "purpose": {
     "scores": {
-     "none": 0.75
+     "evolved": 0.75,
+     "none": 0.25
     },
     "confidence": "high",
-    "basis": "On Darwin: \"for the first time, 'teleology' in natural science is not only dealt a mortal blow but its rational meaning is empirically explained\" (letter to Lassalle, 16 January 1861)."
+    "basis": "On Darwin: \"for the first time, 'teleology' in natural science is not only dealt a mortal blow but its rational meaning is empirically explained\" (letter to Lassalle, 16 January 1861): the old teleology is dead, but its rational kernel, function explained by selection, survives. https://www.marxists.org/archive/marx/works/1861/letters/61_01_16.htm"
    },
    "numbers": null,
    "source": {
@@ -8141,7 +8185,7 @@
      "brain": 0.75
     },
     "confidence": "medium",
-    "basis": "\"Life is not determined by consciousness, but consciousness by life\"; consciousness is \"from the very beginning a social product\" (German Ideology I); materialist but not a reductive brain theory."
+    "basis": "\"Life is not determined by consciousness, but consciousness by life\"; consciousness is \"from the very beginning a social product\" (German Ideology I)."
    },
    "machines": null,
    "self": null,
@@ -8166,7 +8210,7 @@
      "objective": 0.25
     },
     "confidence": "medium",
-    "basis": "The justice of transactions rests on their fitting the mode of production (Capital vol. 3, ch. 21); \"Law, morality, religion\" are \"bourgeois prejudices\" to the proletarian (Manifesto ch. 1). Wood vs Husami debate whether he still implicitly condemns capitalism as unjust."
+    "basis": "The justice of transactions rests on their fitting the mode of production (Capital vol. 3, ch. 21); morality is ideology, \"bourgeois prejudices\" to the proletarian (Manifesto ch. 1). SEP Marx §4: \"no settled scholarly consensus\"; values as products of a mode of production fit `culture` better than individual value creation."
    },
    "right-action": null,
    "trolley": null,
@@ -8213,18 +8257,18 @@
    "liberty": null,
    "authority": {
     "scores": {
-     "none": 0.5
+     "none": 1
     },
-    "confidence": "medium",
-    "basis": "\"Political power ... is merely the organised power of one class for oppressing another\"; in communism \"the public power will lose its political character\" (Manifesto ch. 2). Not an anarchist: he fought Bakunin and accepted a transitional workers' state."
+    "confidence": "high",
+    "basis": "\"The executive of the modern state is but a committee for managing the common affairs of the whole bourgeoisie\" (Manifesto ch. 1); \"Political power, properly so called, is merely the organised power of one class for oppressing another\" (ch. 2). The widened `none` names the Marxist critique. Not an anarchist: he accepted a transitional workers' state, but as class rule meant to disappear. https://www.marxists.org/archive/marx/works/1848/communist-manifesto/ch01.htm"
    },
    "punishment": {
     "scores": {
-     "prevent": 0.25,
-     "example": 0.25
+     "example": 1,
+     "prevent": 0.25
     },
-    "confidence": "low",
-    "basis": "Rejects Hegel's retributivism as the old \"jus talionis\"; punishment \"is nothing but a means of society to defend itself\"; urges \"an alteration of the system that breeds these crimes\" (\"Capital Punishment\", New-York Daily Tribune, 1853). No option names \"remove the causes of crime\"."
+    "confidence": "high",
+    "basis": "History and statistics \"prove with the most complete evidence that since Cain the world has neither been intimidated nor ameliorated by punishment\"; Hegel's theory is the old \"jus talionis\"; punishment \"is nothing but a means of society to defend itself\"; so \"is there not a necessity for deeply reflecting upon an alteration of the system that breeds these crimes, instead of glorifying the hangman\" (\"Capital Punishment\", New-York Daily Tribune, 1853). Earlier, approving the French materialists: \"crime must not be punished in the individual, but the anti-social sources of crime must be destroyed\" (The Holy Family, ch. VI.3.d). https://www.marxists.org/archive/marx/works/1853/02/18.htm"
    },
    "meaning": {
     "scores": {
@@ -8239,7 +8283,7 @@
      "flourishing": 1
     },
     "confidence": "high",
-    "basis": "A society \"in which the free development of each is the condition for the free development of all\" (Manifesto ch. 2); the \"realm of freedom\" begins beyond necessary labour (Capital vol. 3, ch. 48)."
+    "basis": "A society \"in which the free development of each is the condition for the free development of all\" (Manifesto ch. 2); the \"realm of freedom\" beyond necessary labour (Capital vol. 3, ch. 48)."
    },
    "experience-machine": {
     "scores": {
@@ -8340,7 +8384,7 @@
      "none": 1
     },
     "confidence": "high",
-    "basis": "GS 109: \"Let us be on our guard against thinking that the world is a living being\"; nature has no design, only necessities; purposes are interpretations imposed by power (GM II 12)."
+    "basis": "Nature has no design, only necessities (GS 109); whatever exists \"will always be put to new purposes by a force superior to itself\", and genealogists wrongly thought punishment was invented for punishing \"in the same way that the hand had been previously thought to have been invented for the purpose of grasping\" (GM II 12-13, Samuel tr.). Functions are later interpretations imposed by power, not built in by selection, so not `evolved`. https://www.gutenberg.org/cache/epub/52319/pg52319.txt"
    },
    "numbers": {
     "scores": {
@@ -8354,7 +8398,7 @@
      "experience": 0.75
     },
     "confidence": "medium",
-    "basis": "\"Reason is the cause of our falsifying the evidence of the senses. In so far as the senses show us a state of Becoming, of transiency, and of change, they do not lie\" (Twilight, \"'Reason' in Philosophy\" 2)."
+    "basis": "\"In so far as the senses show us a state of Becoming, of transiency, and of change, they do not lie\" (Twilight, \"'Reason' in Philosophy\" 2)."
    },
    "certainty": {
     "scores": {
@@ -8376,7 +8420,7 @@
      "models": 0.5
     },
     "confidence": "low",
-    "basis": "Physics is only an interpretation and arrangement of the world, not an explanation (BGE 14); still praises scientific method and \"the sense for facts\" (Antichrist 59)."
+    "basis": "Physics is only an interpretation and arrangement of the world, not an explanation (BGE 14); still praises scientific method (Antichrist 59). He rejects any \"what the world ultimately is\", so not the narrowed `partial`."
    },
    "consciousness": {
     "scores": {
@@ -8384,7 +8428,7 @@
      "everywhere": 0.25
     },
     "confidence": "medium",
-    "basis": "\"Body am I entirely, and nothing more; and soul is only the name of something in the body\" (Zarathustra I, \"The Despisers of the Body\", trans. Common); BGE 36 floats the hypothesis that the world seen from inside is \"will to power\"."
+    "basis": "\"Body am I entirely, and nothing more; and soul is only the name of something in the body\" (Zarathustra I, \"The Despisers of the Body\"); BGE 36 floats the hypothesis that the world seen from inside is \"will to power\"."
    },
    "machines": null,
    "self": {
@@ -8416,7 +8460,7 @@
      "invented": 1
     },
     "confidence": "high",
-    "basis": "\"There are no such things as moral facts\" (Twilight, \"The 'Improvers' of Mankind\" 1); \"There is no such thing as moral phenomena, but only a moral interpretation of phenomena\" (BGE 108)."
+    "basis": "\"there are no such things as moral facts\" (Twilight, \"The 'Improvers' of Mankind\" 1); the real philosophers' \"'knowing' is CREATING, their creating is a law-giving\" (BGE 211, Zimmern tr.): both halves of the widened `invented`."
    },
    "right-action": {
     "scores": {
@@ -8466,12 +8510,19 @@
    "liberty": null,
    "authority": {
     "scores": {
-     "wisdom": 0.5
+     "wisdom": 0.5,
+     "none": 0.25
     },
     "confidence": "low",
-    "basis": "\"The real philosophers, however, are commanders and law-givers\" (BGE 211); praises a natural order of rank (Antichrist 57). Hostile to the modern state."
+    "basis": "\"THE REAL PHILOSOPHERS, HOWEVER, ARE COMMANDERS AND LAW-GIVERS\" (BGE 211); states begin in conquest: \"Such is the origin of the 'State.' That fantastic theory that makes it begin with a contract is, I think, disposed of\" (GM II 17); the modern state is \"the coldest of all cold monsters\" (Zarathustra I). He admires rule by the strong rather than condemning it, so `none` only 0.25."
    },
-   "punishment": null,
+   "punishment": {
+    "scores": {
+     "reform": 0.5
+    },
+    "confidence": "low",
+    "basis": "Daybreak 202: treat the criminal \"like a lunatic ... with medical skill and good will\", show him \"the possibility and the means of curing him\", and how he may atone \"by benefiting some one else, perhaps the community at large\", instead of balancing guilt by punishment (Kennedy tr.). Later, punishment has no single purpose (GM II 13) and a strong society might let offenders go unpunished (GM II 10). https://www.gutenberg.org/cache/epub/39955/pg39955.txt"
+   },
    "meaning": {
     "scores": {
      "made": 0.75
@@ -8484,7 +8535,7 @@
      "flourishing": 0.75
     },
     "confidence": "medium",
-    "basis": "\"Man does not aspire to happiness; only the Englishman does that\" (Twilight, \"Maxims\" 12); \"What is happiness? - The feeling that power is increasing, - that resistance has been overcome\" (Antichrist 2)."
+    "basis": "Happiness is \"The feeling that power is increasing\" and that resistance has been overcome (Antichrist 2); \"Man does not aspire to happiness; only the Englishman does that\" (Twilight, \"Maxims\" 12). Growth and power, not calm or contemplation of God."
    },
    "experience-machine": {
     "scores": {
@@ -8580,11 +8631,11 @@
    },
    "purpose": {
     "scores": {
-     "none": 0.5,
+     "evolved": 0.75,
      "designed": 0.25
     },
-    "confidence": "low",
-    "basis": "After Darwin \"the abstract word 'design' is a blank cartridge\"; only a hope-giving \"promise\" survives (Pragmatism ch. 3)."
+    "confidence": "medium",
+    "basis": "\"darwinism has once for all displaced design from the minds of the 'scientific'\"; \"Darwin opened our minds to the power of chance-happenings to bring forth 'fit' results\"; \"the abstract word 'design' is a blank cartridge\", though a \"promise\" may remain (Pragmatism ch. 3). https://www.gutenberg.org/cache/epub/5116/pg5116.txt"
    },
    "numbers": {
     "scores": {
@@ -8596,10 +8647,11 @@
    "source": {
     "scores": {
      "practice": 1,
-     "experience": 0.5
+     "experience": 0.5,
+     "insight": 0.25
     },
     "confidence": "high",
-    "basis": "Ideas are tools whose meaning and truth lie in their practical consequences (Pragmatism chs. 2, 6); \"I am, therefore, myself a complete empiricist so far as my theory of human knowledge goes\" (\"The Will to Believe\" §VI)."
+    "basis": "Ideas are tools whose meaning and truth lie in their practical consequences (Pragmatism chs. 2, 6); \"a complete empiricist\" in theory of knowledge (\"The Will to Believe\" §VI). Mystical states \"usually are, and have the right to be, absolutely authoritative over the individuals to whom they come\", but \"No authority emanates from them\" for outsiders (Varieties, Lectures XVI-XVII). https://www.gutenberg.org/cache/epub/621/pg621.txt"
    },
    "certainty": {
     "scores": {
@@ -8617,18 +8669,19 @@
    },
    "science": {
     "scores": {
-     "partial": 0.75,
-     "models": 0.5
+     "models": 0.75,
+     "partial": 0.5
     },
     "confidence": "medium",
-    "basis": "Scientific laws \"are only approximations ... a man-made language, a conceptual shorthand\" (Pragmatism ch. 2); religious experience reaches truths science does not (Varieties, Postscript)."
+    "basis": "\"no theory is absolutely a transcript of reality\"; theories \"are only a man-made language, a conceptual shorthand ... in which we write our reports of nature\" (Pragmatism ch. 2); religious experience points to a \"more\" that science does not reach (Varieties, Conclusion and Postscript)."
    },
    "consciousness": {
     "scores": {
-     "everywhere": 0.5
+     "everywhere": 0.75,
+     "soul": 0.25
     },
-    "confidence": "low",
-    "basis": "Shifting views (SEP: at times materialist, dualist, phenomenologist); late radical empiricism is neutral monism, which the bank lacks; A Pluralistic Universe (1909) embraces Fechner's idea that the universe is \"everywhere alive and conscious\"."
+    "confidence": "medium",
+    "basis": "Radical empiricism: \"only one primal stuff or material in the world ... 'pure experience'\", each bit \"counted twice over\", figuring \"in one context as an object ... in another as a state of mind\" (\"Does Consciousness Exist?\", 1904, in Essays in Radical Empiricism); SEP Neutral Monism counts him among the three classic neutral monists; A Pluralistic Universe (1909) leans panpsychist. Human Immortality (1898) allows consciousness to be transmitted, not produced, by the brain. https://www.gutenberg.org/cache/epub/32547/pg32547.txt"
    },
    "machines": null,
    "self": {
@@ -8659,7 +8712,7 @@
      "objective": 0.5
     },
     "confidence": "medium",
-    "basis": "No good or obligation exists without some sentient being's demand (MPML, 1891), yet ethics is an objective inquiry like physics: \"there can be no final truth in ethics any more than in physics, until the last man has had his experience and said his say\"."
+    "basis": "No good or obligation exists without some sentient being's demand (MPML, 1891), yet ethics is an objective inquiry: \"there can be no final truth in ethics any more than in physics, until the last man has had his experience and said his say\"."
    },
    "right-action": {
     "scores": {
