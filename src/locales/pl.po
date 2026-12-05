@@ -85,11 +85,6 @@ msgid "A rough map of two old divides. Across: is nature all there is, or is the
 msgstr "Przybliżona mapa dwóch dawnych sporów. W poziomie: czy istnieje tylko przyroda, czy coś więcej (Bóg, dusza, świat idei)? W pionie: czy prawdę i wartości odkrywamy, czy sami je tworzymy? Każda odpowiedź trochę przesuwa Twoją kropkę; każdy myśliciel stoi tam, gdzie stawiają go jego poglądy."
 
 #. js-lingui-explicit-id
-#: src/pages/[lang]/index.astro
-msgid "About 8 minutes · no sign-up · answers stay on your device"
-msgstr "Około 8 minut · bez rejestracji · odpowiedzi zostają na Twoim urządzeniu"
-
-#. js-lingui-explicit-id
 #: src/views/QuestionView.astro
 #: src/views/ResultsView.astro
 msgid "About the survey"
@@ -132,8 +127,8 @@ msgstr "Spośród naszych 47"
 
 #. js-lingui-explicit-id
 #: src/views/QuizView.astro
-msgid "Answer 32 short questions on reality, knowledge, mind, free will, ethics, God, society and meaning. About 8 minutes, no sign-up."
-msgstr "Odpowiedz na 32 krótkie pytania o rzeczywistość, poznanie, umysł, wolną wolę, etykę, Boga, społeczeństwo i sens życia. Około 8 minut, bez rejestracji."
+msgid "Answer 32 short questions on reality, knowledge, mind, free will, ethics, God, society and meaning. No sign-up."
+msgstr "Odpowiedz na 32 krótkie pytania o rzeczywistość, poznanie, umysł, wolną wolę, etykę, Boga, społeczeństwo i sens życia. Bez rejestracji."
 
 #. js-lingui-explicit-id
 #: src/pages/[lang]/index.astro
@@ -142,8 +137,8 @@ msgstr "Odpowiedz na 32 krótkie pytania o najważniejsze tematy filozofii. Pote
 
 #. js-lingui-explicit-id
 #: src/views/ResultsView.astro
-msgid "Answer the 32 questions to see which philosophers think like you. It takes about 8 minutes."
-msgstr "Odpowiedz na 32 pytania i zobacz, którzy filozofowie myślą jak Ty. To zajmuje około 8 minut."
+msgid "Answer the 32 questions to see which philosophers think like you."
+msgstr "Odpowiedz na 32 pytania i zobacz, którzy filozofowie myślą jak Ty."
 
 #. js-lingui-explicit-id
 #: src/views/PhilosopherView.astro
@@ -538,6 +533,11 @@ msgstr "Bez AI, bez reklam, bez konta. Każdy pogląd pochodzi z pism samych my�
 #: src/views/ResultsView.astro
 msgid "No results yet"
 msgstr "Nie ma jeszcze wyniku"
+
+#. js-lingui-explicit-id
+#: src/pages/[lang]/index.astro
+msgid "No sign-up · answers stay on your device"
+msgstr "Bez rejestracji · odpowiedzi zostają na Twoim urządzeniu"
 
 #. js-lingui-explicit-id
 #: src/views/QuestionView.astro

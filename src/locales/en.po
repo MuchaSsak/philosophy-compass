@@ -85,11 +85,6 @@ msgid "A rough map of two old divides. Across: is nature all there is, or is the
 msgstr "A rough map of two old divides. Across: is nature all there is, or is there more (God, a soul, a realm of ideas)? Up and down: are truth and value found, there to be discovered, or made by us? Each answer moves your dot a little; each thinker sits where their recorded views put them."
 
 #. js-lingui-explicit-id
-#: src/pages/[lang]/index.astro
-msgid "About 8 minutes · no sign-up · answers stay on your device"
-msgstr "About 8 minutes · no sign-up · answers stay on your device"
-
-#. js-lingui-explicit-id
 #: src/views/QuestionView.astro
 #: src/views/ResultsView.astro
 msgid "About the survey"
@@ -132,8 +127,8 @@ msgstr "Among our 47"
 
 #. js-lingui-explicit-id
 #: src/views/QuizView.astro
-msgid "Answer 32 short questions on reality, knowledge, mind, free will, ethics, God, society and meaning. About 8 minutes, no sign-up."
-msgstr "Answer 32 short questions on reality, knowledge, mind, free will, ethics, God, society and meaning. About 8 minutes, no sign-up."
+msgid "Answer 32 short questions on reality, knowledge, mind, free will, ethics, God, society and meaning. No sign-up."
+msgstr "Answer 32 short questions on reality, knowledge, mind, free will, ethics, God, society and meaning. No sign-up."
 
 #. js-lingui-explicit-id
 #: src/pages/[lang]/index.astro
@@ -142,8 +137,8 @@ msgstr "Answer 32 short questions on the biggest topics in philosophy. Then see 
 
 #. js-lingui-explicit-id
 #: src/views/ResultsView.astro
-msgid "Answer the 32 questions to see which philosophers think like you. It takes about 8 minutes."
-msgstr "Answer the 32 questions to see which philosophers think like you. It takes about 8 minutes."
+msgid "Answer the 32 questions to see which philosophers think like you."
+msgstr "Answer the 32 questions to see which philosophers think like you."
 
 #. js-lingui-explicit-id
 #: src/views/PhilosopherView.astro
@@ -538,6 +533,11 @@ msgstr "No AI, no ads, no account. Every view below comes from the thinkers' own
 #: src/views/ResultsView.astro
 msgid "No results yet"
 msgstr "No results yet"
+
+#. js-lingui-explicit-id
+#: src/pages/[lang]/index.astro
+msgid "No sign-up · answers stay on your device"
+msgstr "No sign-up · answers stay on your device"
 
 #. js-lingui-explicit-id
 #: src/views/QuestionView.astro
