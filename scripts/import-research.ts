@@ -12,7 +12,8 @@ import { join } from 'node:path';
 
 const R = '.claude/project-info/research';
 const OUT = 'src/data/gen';
-const read = (f: string) => readFileSync(join(R, f), 'utf8').replace(/\r\n/g, '\n');
+// Owner's rule: no em dash anywhere in shipped text; research prose has a few, so they become " - ".
+const read = (f: string) => readFileSync(join(R, f), 'utf8').replace(/\r\n/g, '\n').replace(/\s*—\s*/g, ' - ');
 mkdirSync(OUT, { recursive: true });
 
 /** Splits markdown into blocks at a heading level ("## "). */
