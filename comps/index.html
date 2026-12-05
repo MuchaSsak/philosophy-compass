@@ -1,0 +1,136 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Philosophy Compass looks</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Hanken+Grotesk:wght@400..700&display=swap" rel="stylesheet">
+<style>
+/* VOICE: a calm review sheet; the comps carry the colour.
+   IDEA: a contact sheet from a design studio, one row per direction.
+   PICTURE: the real screenshots, desktop beside phone.
+   COLOUR and TYPE: neutral ground, ink, one blue accent; Hanken Grotesk.
+   LAYOUT: ask and pick first, then one band per direction, questions last. */
+:root{color-scheme:light dark;--bg:light-dark(#f4f3f0,#151719);--card:light-dark(#fff,#1d2023);--ink:light-dark(#17191c,#ecebe8);--muted:light-dark(#5d6168,#a3a7ad);--line:light-dark(#dedcd7,#2c3034);--acc:light-dark(#2f5d86,#8db4d8)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.55 "Hanken Grotesk",system-ui,sans-serif;overflow-x:clip}
+.band{padding:clamp(28px,4vw,56px) max(5vw,16px);max-width:1320px;margin:0 auto}
+.meta{font-size:14px;color:var(--muted);margin:0}
+h1{font-size:clamp(32px,5vw,50px);line-height:1.05;letter-spacing:-.02em;margin:10px 0 12px;text-wrap:balance}
+.lede{max-width:62ch;margin:0;color:var(--muted)}
+.pick{margin-top:26px;background:var(--card);border:1px solid var(--line);border-radius:10px;padding:20px 22px;max-width:780px}
+.pick b{color:var(--acc)}
+.dir{border-top:1px solid var(--line)}
+.dir h2{font-size:clamp(26px,3vw,36px);line-height:1.1;margin:0;letter-spacing:-.015em}
+.kind{display:inline-block;font-size:13px;font-weight:600;color:var(--muted);border:1px solid var(--line);border-radius:99px;padding:2px 10px;margin-bottom:10px}
+.kind.lead{color:var(--acc);border-color:var(--acc)}
+.tag{margin:8px 0 0;font-size:18px;max-width:60ch}
+.shots{display:grid;grid-template-columns:minmax(0,3fr) minmax(0,1fr);gap:14px;margin-top:22px;align-items:start}
+.shots figure{margin:0;display:grid;gap:10px}
+.shots img{width:100%;height:auto;display:block;border-radius:8px;border:1px solid var(--line);background:var(--card)}
+figcaption{font-size:13px;color:var(--muted)}
+.facts{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:12px 28px;margin-top:22px}
+.facts div{border-top:1px solid var(--line);padding-top:10px}
+.facts h3{font-size:14px;margin:0 0 4px;color:var(--muted);font-weight:600}
+.facts p{margin:0;font-size:15px}
+.sw{display:flex;gap:6px;margin-top:6px;flex-wrap:wrap}
+.sw i{width:30px;height:30px;border-radius:6px;border:1px solid var(--line)}
+.raise{margin:16px 0 0;padding:0;list-style:none;display:grid;gap:6px;font-size:15px}
+.raise li{padding-left:18px;position:relative}
+.raise li::before{content:"";position:absolute;left:0;top:.62em;width:8px;height:8px;border-radius:50%;background:var(--acc)}
+.live{display:inline-flex;align-items:center;gap:8px;margin-top:20px;height:44px;padding:0 18px;border-radius:8px;background:var(--ink);color:var(--bg);font-weight:600;text-decoration:none}
+.quiet{display:grid;gap:10px;margin-top:8px}
+.quiet div{background:var(--card);border:1px solid var(--line);border-radius:10px;padding:14px 18px;font-size:15px}
+.quiet b{display:block}
+ol{padding-left:22px;max-width:70ch}
+li{margin:6px 0}
+@media(max-width:700px){.shots{grid-template-columns:1fr}}
+</style>
+</head>
+<body>
+<section class="band">
+  <p class="meta">Philosophy Compass · look, round 1 · 5 December 2026</p>
+  <h1>Three directions. Pick one, or mix.</h1>
+  <p class="lede">Each is a working comp of the quiz screen and the results. Open them live on desktop and on your phone: click an answer to see it move, and try the moon icon for dark mode. All three keep your brief: a blue tint over a subtle brown, and no reused fonts from Denomination Compass.</p>
+  <div class="pick"><b>My pick: A, the Gallery.</b> It has the clearest system: every branch of philosophy owns a wall colour, so you always know which "room" you are in, and every thinker gets the same museum label (born, died, known for, main work), which suits a site that wants to be accurate, not cute. B is the warmest and most familiar; C is the most precise and would make the reference pages (glossary, big questions) very easy to browse.</div>
+</section>
+
+<section class="band dir">
+  <span class="kind lead">A · the lead direction</span>
+  <h2>The Gallery of Thought</h2>
+  <p class="tag">The quiz is a walk through nine painted rooms of a museum of ideas. Each thinker hangs with a museum label; your result is the exhibition curated from your answers.</p>
+  <div class="shots">
+    <figure><img src="shots/r1/gallery-1440-hero.jpg" alt="Gallery comp, quiz screen on desktop"><img src="shots/r1/gallery-1440-focus.jpg" alt="Gallery comp, results on desktop"><figcaption>Desktop, 1440 px: quiz, then results</figcaption></figure>
+    <figure><img src="shots/r1/gallery-390-hero.jpg" alt="Gallery comp, quiz on a phone"><figcaption>Phone, 390 px</figcaption></figure>
+  </div>
+  <div class="facts">
+    <div><h3>Signature</h3><p>A floor plan of the nine rooms as the progress bar: rooms you passed are hatched, the room you stand in is lit, and the whole wall changes colour when you walk into the next branch.</p></div>
+    <div><h3>Type</h3><p>Source Serif 4 for questions and names (wall text), Schibsted Grotesk for labels and buttons.</p></div>
+    <div><h3>Palette</h3><p>Warm plaster ground, blue-black ink, nine pigment walls.</p><div class="sw"><i style="background:#ece7df"></i><i style="background:#1b232b"></i><i style="background:#2f4b63"></i><i style="background:#3e6461"></i><i style="background:#6a3c35"></i><i style="background:#5c4a36"></i><i style="background:#4d3b2d"></i></div></div>
+    <div><h3>Cost and risk</h3><p>Light: no images, a few KB of SVG. Risk: nine wall colours need discipline, and a museum can feel cool if the copy is stiff.</p></div>
+  </div>
+  <ul class="raise" aria-label="What it took from the other options">
+    <li>From a guide map: each wall is one flat colour that owns its region, no gradients or glows.</li>
+    <li>From a character catalogue: every thinker carries the same fixed facts everywhere, so lists stay comparable.</li>
+    <li>From a ticket wallet: nothing you answered disappears; past rooms stay stamped on the plan and your answers stay listed.</li>
+    <li>From a type specimen: the results compass will sit on a visible fine grid.</li>
+  </ul>
+  <a class="live" href="gallery.html">Open A live</a>
+</section>
+
+<section class="band dir">
+  <span class="kind">B · my second choice, the familiar one</span>
+  <h2>The Paperback Shelf</h2>
+  <p class="tag">Philosophy as most people first meet it: a shelf of colour-banded paperbacks. Each question is a cover in its branch's series colour; your result is the stack of books you would take home.</p>
+  <div class="shots">
+    <figure><img src="shots/r1/paperback-1440-hero.jpg" alt="Paperback comp, quiz screen on desktop"><img src="shots/r1/paperback-1440-focus.jpg" alt="Paperback comp, results on desktop"><figcaption>Desktop, 1440 px</figcaption></figure>
+    <figure><img src="shots/r1/paperback-390-hero.jpg" alt="Paperback comp, quiz on a phone"><figcaption>Phone, 390 px</figcaption></figure>
+  </div>
+  <div class="facts">
+    <div><h3>Signature</h3><p>Progress as a shelf of 32 spines, coloured by series; answered spines stand up, the current one is pulled out. Results as book spines whose height is your match.</p></div>
+    <div><h3>Type</h3><p>Literata (made for reading books on screens) with Archivo in condensed caps for the cover bands.</p></div>
+    <div><h3>Palette</h3><p>Kraft paper and bookcloth with a series blue.</p><div class="sw"><i style="background:#e7ddcd"></i><i style="background:#f7f3eb"></i><i style="background:#1a2531"></i><i style="background:#3f6d9a"></i><i style="background:#8a4a3c"></i><i style="background:#3e5e44"></i></div></div>
+    <div><h3>Cost and risk</h3><p>Light. Risk: it is the most expected look for a "books and ideas" site, and it must not imitate any real publisher's covers.</p></div>
+  </div>
+  <a class="live" href="paperback.html">Open B live</a>
+</section>
+
+<section class="band dir">
+  <span class="kind">C · the strongest alternative</span>
+  <h2>The Tabbed Reference</h2>
+  <p class="tag">A field manual of philosophy with coloured divider tabs. Each branch is a tab whose height matches how many questions it holds; each question is a page clipped into that section.</p>
+  <div class="shots">
+    <figure><img src="shots/r1/tabbed-1440-hero.jpg" alt="Tabbed comp, quiz screen on desktop"><img src="shots/r1/tabbed-1440-focus.jpg" alt="Tabbed comp, results on desktop"><figcaption>Desktop, 1440 px</figcaption></figure>
+    <figure><img src="shots/r1/tabbed-390-hero.jpg" alt="Tabbed comp, quiz on a phone"><figcaption>Phone, 390 px</figcaption></figure>
+  </div>
+  <div class="facts">
+    <div><h3>Signature</h3><p>The tab rail down the edge is progress and navigation at once; the current tab sticks out and its colour becomes the whole board. Changes snap in two quick steps, like turning a page, instead of easing.</p></div>
+    <div><h3>Type</h3><p>EB Garamond for questions and text, Hanken Grotesk for labels, JetBrains Mono only for keyboard hints.</p></div>
+    <div><h3>Palette</h3><p>Section boards in blues and earths on a warm grey ground.</p><div class="sw"><i style="background:#e4ded4"></i><i style="background:#2e4a7a"></i><i style="background:#2f6e73"></i><i style="background:#9a5238"></i><i style="background:#6e5338"></i><i style="background:#5c4733"></i></div></div>
+    <div><h3>Cost and risk</h3><p>Light. Risk: more "manual" than "museum", so slightly technical in feel; the board colours are strong on phones.</p></div>
+  </div>
+  <a class="live" href="tabbed.html">Open C live</a>
+</section>
+
+<section class="band dir">
+  <h2>Also considered</h2>
+  <div class="quiet">
+    <div><b>The standard quiz app</b>A neutral page, one accent colour, rounded cards and a thin progress bar, done well. Always available if you prefer the familiar route.</div>
+    <div><b>Set aside</b>A zoo guide map, an airline ticket wallet, a character catalogue, a Crouwel type specimen and a split-flap departure board: none fit philosophy, but A borrowed one discipline from four of them (listed under A).</div>
+  </div>
+</section>
+
+<section class="band dir">
+  <h2>What I need from you</h2>
+  <ol>
+    <li>Which direction: A, B or C? Or a mix, for example A's rooms with C's tab rail.</li>
+    <li>Anything you dislike in the one you pick (colours, fonts, density).</li>
+    <li>Dark mode follows your system setting with a toggle, as on Denomination Compass. Keep that?</li>
+  </ol>
+  <p class="meta">The comps use sample results; real scores come from the research now in progress.</p>
+</section>
+</body>
+</html>

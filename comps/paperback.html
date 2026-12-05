@@ -1,0 +1,160 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Comp B · Paperback Library · Philosophy Compass</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@62..125,400..800&family=Literata:opsz,wght@7..72,300..700&display=swap" rel="stylesheet">
+<style>
+  :root {
+    --kraft: #e7ddcd; --kraft-2: #dbcfbb; --paper: #f7f3eb; --ink: #1a2531; --muted: #5b6672; --line: #cfc2ad;
+    --blue: #3f6d9a; --band: var(--blue);
+    --serif: "Literata", Georgia, serif; --grot: "Archivo", system-ui, sans-serif;
+    color-scheme: light;
+  }
+  html.dark { --kraft: #161b21; --kraft-2: #1e252d; --paper: #222a33; --ink: #ece6dc; --muted: #a4adb7; --line: #33404c; --blue: #7ea6cf; color-scheme: dark; }
+  * { box-sizing: border-box; }
+  html { background: var(--kraft); color: var(--ink); font-family: var(--serif); -webkit-font-smoothing: antialiased; }
+  body { margin: 0; }
+  ::selection { background: color-mix(in oklab, var(--blue) 30%, transparent); }
+  :focus-visible { outline: 2px solid var(--blue); outline-offset: 3px; }
+  button { font: inherit; color: inherit; }
+  header { border-bottom: 1px solid var(--line); }
+  .bar { max-width: 1200px; margin: 0 auto; height: 62px; display: flex; align-items: center; gap: 30px; padding: 0 24px; font-family: var(--grot); }
+  .mark { display: flex; align-items: center; gap: 10px; font-weight: 750; font-stretch: 85%; font-size: 17px; letter-spacing: .01em; text-transform: uppercase; text-decoration: none; color: inherit; }
+  .mark i { width: 18px; height: 26px; background: var(--blue); border-radius: 1px; box-shadow: 4px 0 0 -1px var(--ink); }
+  nav { display: flex; gap: 22px; font-size: 14px; color: var(--muted); }
+  nav a { color: inherit; text-decoration: none; }
+  nav a[aria-current] { color: var(--ink); font-weight: 600; }
+  .tools { margin-left: auto; display: flex; gap: 4px; }
+  .ib { width: 36px; height: 36px; border: 0; background: none; border-radius: 6px; color: var(--muted); cursor: pointer; display: grid; place-items: center; font-family: var(--grot); font-weight: 600; }
+  .ib:hover { background: var(--kraft-2); color: var(--ink); }
+
+  /* shelf progress: one spine per question */
+  .shelf { max-width: 1200px; margin: 0 auto; padding: 22px 24px 0; }
+  .spines { display: flex; align-items: flex-end; gap: 3px; height: 54px; border-bottom: 3px solid var(--ink); }
+  .spine { flex: 1; height: 34px; background: var(--c); opacity: .28; border-radius: 1px 1px 0 0; transition: height .35s cubic-bezier(.16,1,.3,1), opacity .35s; }
+  .spine.done { opacity: .9; height: 42px; }
+  .spine.here { opacity: 1; height: 54px; box-shadow: 0 0 0 2px var(--kraft), 0 0 0 3px var(--ink); }
+  .shelf-legend { display: flex; justify-content: space-between; margin-top: 8px; font-family: var(--grot); font-size: 12.5px; color: var(--muted); font-variant-numeric: tabular-nums; }
+
+  /* the question as a cover */
+  .quiz { max-width: 1200px; margin: 0 auto; padding: 30px 24px 70px; display: grid; grid-template-columns: minmax(0, 1.1fr) minmax(0, 1fr); gap: 48px; align-items: start; }
+  .cover { background: var(--paper); border-radius: 2px; box-shadow: 0 1px 1px rgb(40 30 15 / .12), 0 22px 40px -24px rgb(40 30 15 / .5); overflow: hidden; }
+  .cover .top { background: var(--band); color: #f7f3eb; padding: 14px 22px; display: flex; justify-content: space-between; font-family: var(--grot); font-weight: 700; font-stretch: 80%; text-transform: uppercase; letter-spacing: .06em; font-size: 14px; transition: background-color .5s; }
+  .cover .mid { padding: 40px 30px 44px; min-height: 280px; display: flex; flex-direction: column; justify-content: center; }
+  .cover h1 { margin: 0; font-weight: 500; font-size: clamp(2rem, 1.3rem + 2.4vw, 3.3rem); line-height: 1.08; letter-spacing: -.015em; text-wrap: balance; }
+  .cover p { margin: 18px 0 0; color: var(--muted); font-size: 17px; line-height: 1.55; max-width: 44ch; }
+  .cover .bot { height: 14px; background: var(--band); transition: background-color .5s; }
+  .opts { display: flex; flex-direction: column; gap: 10px; padding-top: 6px; }
+  .opt { text-align: left; display: flex; gap: 14px; background: var(--paper); border: 1px solid var(--line); border-radius: 2px; padding: 15px 18px; cursor: pointer; transition: border-color .15s, transform .15s; }
+  .opt:hover { border-color: var(--ink); transform: translateX(3px); }
+  .opt .k { font-family: var(--grot); font-weight: 700; font-size: 13px; color: var(--band); width: 18px; flex: none; padding-top: 2px; }
+  .opt b { display: block; font-weight: 600; font-size: 17px; line-height: 1.3; }
+  .opt small { display: block; margin-top: 3px; font-size: 14px; color: var(--muted); }
+  .opt[aria-pressed="true"] { background: var(--ink); color: var(--paper); border-color: var(--ink); }
+  .opt[aria-pressed="true"] small, .opt[aria-pressed="true"] .k { color: color-mix(in oklab, var(--paper) 75%, transparent); }
+  .skip { background: none; border: 1px dashed var(--muted); border-radius: 2px; padding: 13px; font-family: var(--grot); font-weight: 600; cursor: pointer; color: var(--ink); }
+  .row { display: flex; justify-content: space-between; font-family: var(--grot); font-size: 13px; color: var(--muted); margin-top: 4px; }
+  .row button { background: none; border: 0; color: inherit; cursor: pointer; padding: 6px 0; }
+
+  /* results */
+  .res { background: var(--paper); border-top: 1px solid var(--line); border-bottom: 1px solid var(--line); }
+  .res-in { max-width: 1200px; margin: 0 auto; padding: 64px 24px; }
+  .res h2 { font-family: var(--grot); font-weight: 800; font-stretch: 75%; text-transform: uppercase; font-size: clamp(2.2rem, 1.4rem + 3vw, 3.8rem); line-height: .95; margin: 0; letter-spacing: -.005em; }
+  .res .sub { margin: 12px 0 34px; color: var(--muted); font-size: 16px; }
+  .tag { font-family: var(--grot); font-size: 12px; font-weight: 600; text-transform: none; letter-spacing: 0; color: var(--muted); border: 1px solid var(--line); border-radius: 99px; padding: 2px 8px; vertical-align: 10px; font-stretch: 100%; }
+  .stack { display: grid; grid-template-columns: 300px minmax(0, 1fr); gap: 44px; align-items: end; }
+  .book { background: var(--kraft); border-radius: 2px; overflow: hidden; box-shadow: 0 30px 50px -28px rgb(40 30 15 / .6); }
+  .book .top { background: #3e5e44; color: #f7f3eb; padding: 12px 18px; font-family: var(--grot); font-weight: 700; font-stretch: 80%; text-transform: uppercase; letter-spacing: .06em; font-size: 13px; display: flex; justify-content: space-between; }
+  .book .mid { background: var(--paper); margin: 0; padding: 34px 22px 30px; text-align: center; }
+  .book .mid strong { display: block; font-size: 66px; font-weight: 500; line-height: 1; font-variant-numeric: tabular-nums; }
+  .book .mid h3 { margin: 18px 0 4px; font-size: 30px; font-weight: 600; }
+  .book .mid p { margin: 0; color: var(--muted); font-size: 15px; }
+  .book .bot { background: #3e5e44; height: 64px; display: flex; align-items: center; justify-content: center; color: #f7f3eb; font-family: var(--grot); font-size: 13px; letter-spacing: .04em; }
+  .row-spines { display: flex; align-items: flex-end; gap: 6px; height: 330px; border-bottom: 4px solid var(--ink); }
+  .bk { flex: 1; min-width: 0; background: var(--c); color: #f7f3eb; border-radius: 2px 2px 0 0; height: 0; transition: height 1s cubic-bezier(.16,1,.3,1); display: flex; flex-direction: column; justify-content: space-between; align-items: center; padding: 10px 0; }
+  .bk span { writing-mode: vertical-rl; transform: rotate(180deg); font-family: var(--grot); font-weight: 700; font-stretch: 78%; text-transform: uppercase; letter-spacing: .05em; font-size: 14px; white-space: nowrap; }
+  .bk b { font-family: var(--grot); font-size: 13px; font-weight: 700; }
+  .series { margin-top: 48px; display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 14px; }
+  .series div { border: 1px solid var(--line); border-top: 8px solid var(--c); padding: 14px 16px; background: var(--kraft); border-radius: 2px; }
+  .series small { font-family: var(--grot); font-size: 12px; text-transform: uppercase; letter-spacing: .07em; color: var(--muted); font-weight: 600; }
+  .series b { display: block; font-size: 20px; font-weight: 600; margin-top: 4px; }
+  .series span { font-size: 14px; color: var(--muted); }
+  footer { max-width: 1200px; margin: 0 auto; padding: 22px 24px 40px; font-family: var(--grot); font-size: 13.5px; color: var(--muted); display: flex; justify-content: space-between; }
+  @media (max-width: 900px) {
+    nav { display: none; }
+    .quiz { grid-template-columns: 1fr; gap: 20px; padding-top: 20px; }
+    .cover .mid { min-height: 0; padding: 28px 20px 30px; }
+    .stack { grid-template-columns: 1fr; }
+    .row-spines { height: 240px; }
+    .series { grid-template-columns: 1fr; }
+    .spines { gap: 2px; }
+  }
+  @media (prefers-reduced-motion: reduce) { * { transition-duration: .01ms !important; } }
+  html.shot * { transition: none !important; }
+</style>
+</head>
+<body>
+<header><div class="bar">
+  <a class="mark" href="#"><i></i>Philosophy Compass</a>
+  <nav aria-label="Main"><a href="#" aria-current="page">Quiz</a><a href="#">Philosophers</a><a href="#">Big questions</a><a href="#">Schools</a><a href="#">Thought experiments</a><a href="#">Glossary</a></nav>
+  <div class="tools"><button class="ib" aria-label="Language">EN</button><button class="ib" id="theme" aria-label="Toggle dark mode"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M21 12.8A9 9 0 1 1 11.2 3a7 7 0 0 0 9.8 9.8z"/></svg></button></div>
+</div></header>
+
+<div class="shelf"><div class="spines" id="spines" role="progressbar" aria-label="Progress" aria-valuemin="0" aria-valuemax="32"></div><div class="shelf-legend"><span id="series"></span><span id="count"></span></div></div>
+
+<section class="quiz" aria-label="Quiz">
+  <div class="cover"><div class="top"><span id="branch"></span><span id="no"></span></div><div class="mid"><h1 id="qtext"></h1><p id="qhint"></p></div><div class="bot"></div></div>
+  <div><div class="opts" id="opts"></div><div class="row"><button id="back">Previous</button><button>What this asks</button></div></div>
+</section>
+
+<section class="res" data-shot-focus aria-labelledby="rh"><div class="res-in">
+  <h2 id="rh">Your shelf <span class="tag">sample result</span></h2>
+  <p class="sub">Seven thinkers whose books you would argue with least, tallest first.</p>
+  <div class="stack">
+    <article class="book"><div class="top"><span>Modern · empiricism</span><span>No. 28</span></div><div class="mid"><strong id="pct">81%</strong><h3>David Hume</h3><p>1711-1776 · Edinburgh</p><p style="margin-top:14px">Skeptic who said reason is the slave of the passions.</p></div><div class="bot">Open his page</div></article>
+    <div class="row-spines" id="shelf2"></div>
+  </div>
+  <div class="series" id="pos"></div>
+</div></section>
+<footer><span>Made by Mateusz Muszarski</span><span>Privacy policy</span></footer>
+
+<script>
+const shot = new URLSearchParams(location.search).has('shot');
+if (shot) document.documentElement.classList.add('shot');
+document.getElementById('theme').onclick = () => document.documentElement.classList.toggle('dark');
+const branches = [['Reality', 4, '#4d6a86'], ['Knowledge', 4, '#3f7f7a'], ['Mind', 4, '#5d5a8a'], ['Freedom', 2, '#3f6d9a'], ['Ethics', 5, '#8a4a3c'], ['God', 3, '#7a6040'], ['Society', 5, '#46658a'], ['Meaning', 4, '#6f6a45'], ['Beauty', 1, '#8a5a6c']];
+const colorOf = []; branches.forEach(([n, c, col], k) => { for (let j = 0; j < c; j++) colorOf.push([k, col]); });
+const qs = [
+  { no: 13, text: 'Is everything that happens fixed by what came before?', hint: 'Every event, including your choices, as the result of earlier causes.', opts: [['Yes, every event follows from earlier causes', 'Causal determinism'], ['No, some events are not fixed in advance', 'Indeterminism'], ['Everything happens as God knows and wills it', 'Theological determinism']] },
+  { no: 14, text: 'Do you have free will?', hint: 'Whatever you said about causes, can your choices still be yours?', opts: [['Yes: acting on your own reasons, unforced, is freedom', 'Compatibilism'], ['Yes, and my choice was not settled in advance', 'Libertarianism, the metaphysical kind'], ['No: free will is an illusion', 'Hard determinism']] },
+  { no: 15, text: 'Are some things right or wrong no matter what anyone thinks?', hint: 'Moral facts, or human standards?', opts: [['Yes: some moral truths hold for everyone', 'Moral realism'], ['It depends on the culture', 'Cultural relativism'], ['Morality grows out of feelings, not facts', 'Sentimentalism'], ['No: morality is a human invention', 'Error theory']] },
+];
+let i = 1;
+function render() {
+  const q = qs[i]; const [bk, col] = colorOf[q.no - 1];
+  document.documentElement.style.setProperty('--band', col);
+  document.getElementById('spines').innerHTML = colorOf.map(([k, c], j) => `<i class="spine ${j < q.no - 1 ? 'done' : ''} ${j === q.no - 1 ? 'here' : ''}" style="--c:${c}"></i>`).join('');
+  document.getElementById('series').textContent = `${branches[bk][0]} series`;
+  document.getElementById('count').textContent = `${q.no} of 32`;
+  document.getElementById('branch').textContent = branches[bk][0];
+  document.getElementById('no').textContent = `No. ${q.no}`;
+  document.getElementById('qtext').textContent = q.text;
+  document.getElementById('qhint').textContent = q.hint;
+  const o = document.getElementById('opts'); o.innerHTML = '';
+  q.opts.forEach(([b, s], k) => { const el = document.createElement('button'); el.className = 'opt'; el.setAttribute('aria-pressed', 'false'); el.innerHTML = `<span class="k">${'ABCD'[k]}</span><span><b>${b}</b><small>${s}</small></span>`; el.onclick = () => { el.setAttribute('aria-pressed', 'true'); setTimeout(() => { i = (i + 1) % qs.length; render(); }, 300); }; o.append(el); });
+  const sk = document.createElement('button'); sk.className = 'skip'; sk.textContent = 'Not sure'; sk.onclick = () => { i = (i + 1) % qs.length; render(); }; o.append(sk);
+}
+document.getElementById('back').onclick = () => { i = (i + 2) % qs.length; render(); };
+render();
+const rank = [['Hume', 81, '#3f6d9a'], ['Mill', 77, '#8a4a3c'], ['Epicurus', 74, '#6f6a45'], ['Spinoza', 71, '#4d6a86'], ['Russell', 70, '#3f7f7a'], ['Aristotle', 64, '#7a6040'], ['Kant', 58, '#5d5a8a']];
+document.getElementById('shelf2').innerHTML = rank.map(([n, p, c]) => `<div class="bk" style="--c:${c}" data-h="${p}"><b>${p}</b><span>${n}</span></div>`).join('');
+setTimeout(() => document.querySelectorAll('.bk').forEach((b) => b.style.height = b.dataset.h + '%'), shot ? 0 : 250);
+const pos = [['Reality', 'Realist', '80% of philosophers agree'], ['Knowledge', 'Empiricist', '44% agree'], ['Mind', 'Physicalist', '52% agree'], ['Freedom', 'Compatibilist', '59% agree'], ['Ethics', 'Virtue ethics', '37% agree'], ['God', 'Agnostic', '13% agree']];
+document.getElementById('pos').innerHTML = pos.map(([b, p, s], k) => `<div style="--c:${branches[k][2]}"><small>${b}</small><b>${p}</b><span>${s}</span></div>`).join('');
+</script>
+</body>
+</html>

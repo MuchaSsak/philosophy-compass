@@ -1,0 +1,245 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Comp A · Gallery of Thought · Philosophy Compass</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Schibsted+Grotesk:wght@400..800&family=Source+Serif+4:opsz,wght@8..60,300..700&display=swap" rel="stylesheet">
+<style>
+  :root {
+    --plaster: #ece7df; --plaster-2: #e2dcd2; --label: #f8f5ef; --ink: #1b232b; --muted: #59626c;
+    --line: #d2cabd; --walnut: #4d3b2d; --brass: #a88a4e;
+    --wall: #2f4b63; --wall-ink: #f3efe7; --wall-muted: #c4cdd6;
+    --serif: "Source Serif 4", Georgia, serif; --sans: "Schibsted Grotesk", system-ui, sans-serif;
+    --shadow: 0 1px 1px rgb(20 28 36 / .12), 0 6px 14px -8px rgb(20 28 36 / .35);
+    color-scheme: light;
+  }
+  html.dark {
+    --plaster: #14191e; --plaster-2: #1b2128; --label: #222a32; --ink: #ebe6dd; --muted: #a3abb4;
+    --line: #2e3740; --walnut: #2a2119; --brass: #c9a96a; --wall-ink: #f3efe7; --wall-muted: #c4cdd6;
+    --shadow: 0 1px 1px rgb(0 0 0 / .4), 0 8px 18px -10px rgb(0 0 0 / .8);
+    color-scheme: dark;
+  }
+  * { box-sizing: border-box; }
+  html { background: var(--plaster); color: var(--ink); font-family: var(--sans); -webkit-font-smoothing: antialiased; }
+  body { margin: 0; }
+  ::selection { background: color-mix(in oklab, var(--wall) 30%, transparent); }
+  :focus-visible { outline: 2px solid var(--brass); outline-offset: 3px; border-radius: 4px; }
+  a { color: inherit; }
+  button { font: inherit; color: inherit; }
+
+  /* shell */
+  header { position: sticky; top: 0; z-index: 10; background: color-mix(in oklab, var(--plaster) 92%, transparent); backdrop-filter: blur(8px); border-bottom: 1px solid var(--line); }
+  .bar { max-width: 1240px; margin: 0 auto; height: 60px; display: flex; align-items: center; gap: 28px; padding: 0 24px; }
+  .mark { display: flex; align-items: center; gap: 10px; font-weight: 700; letter-spacing: -.01em; text-decoration: none; font-size: 15px; }
+  .mark svg { width: 26px; height: 26px; }
+  nav { display: flex; gap: 22px; font-size: 14px; font-weight: 500; color: var(--muted); }
+  nav a { text-decoration: none; padding: 6px 0; border-bottom: 2px solid transparent; }
+  nav a[aria-current] { color: var(--ink); border-color: var(--ink); }
+  .tools { margin-left: auto; display: flex; gap: 6px; }
+  .icon-btn { width: 36px; height: 36px; display: grid; place-items: center; border: 0; background: none; border-radius: 8px; cursor: pointer; color: var(--muted); }
+  .icon-btn:hover { background: var(--plaster-2); color: var(--ink); }
+
+  /* the room: question wall */
+  .room { background: var(--wall); color: var(--wall-ink); transition: background-color .6s cubic-bezier(.2,.7,.2,1); }
+  .room-in { max-width: 1240px; margin: 0 auto; padding: 28px 24px 56px; display: grid; grid-template-columns: minmax(0, 1fr) 380px; gap: 56px; }
+  .plan { grid-column: 1 / -1; display: flex; align-items: center; gap: 16px; }
+  .plan svg { flex: 1; min-width: 0; height: 46px; }
+  .plan .where { font-size: 13px; color: var(--wall-muted); white-space: nowrap; font-variant-numeric: tabular-nums; }
+  .plan .where b { color: var(--wall-ink); font-weight: 600; }
+  .q { padding-top: 34px; }
+  .q h1 { font-family: var(--serif); font-weight: 400; font-optical-sizing: auto; font-size: clamp(2.1rem, 1.2rem + 3vw, 3.9rem); line-height: 1.04; letter-spacing: -.02em; margin: 0; text-wrap: balance; max-width: 16ch; }
+  .q p { margin: 18px 0 0; max-width: 52ch; font-size: 17px; line-height: 1.55; color: var(--wall-muted); }
+  .q .why { margin-top: 22px; display: inline-flex; gap: 8px; align-items: center; background: none; border: 1px solid color-mix(in oklab, var(--wall-ink) 35%, transparent); color: var(--wall-ink); padding: 8px 14px; border-radius: 999px; font-size: 14px; cursor: pointer; }
+  .q .why:hover { background: color-mix(in oklab, var(--wall-ink) 10%, transparent); }
+  .opts { padding-top: 34px; display: flex; flex-direction: column; gap: 10px; }
+  .opt { display: grid; grid-template-columns: 28px 1fr; gap: 14px; align-items: start; text-align: left; background: var(--label); color: var(--ink); border: 0; border-radius: 3px; padding: 15px 18px 16px; box-shadow: var(--shadow); cursor: pointer; transition: transform .18s cubic-bezier(.2,.7,.2,1), box-shadow .18s; }
+  .opt:hover { transform: translateY(-2px); box-shadow: 0 2px 2px rgb(20 28 36 / .14), 0 12px 22px -10px rgb(20 28 36 / .45); }
+  .opt .k { font-size: 12px; font-weight: 700; color: var(--muted); border: 1px solid var(--line); border-radius: 3px; height: 24px; display: grid; place-items: center; margin-top: 1px; }
+  .opt b { display: block; font-weight: 600; font-size: 16px; line-height: 1.3; }
+  .opt span.t { display: block; margin-top: 4px; font-size: 13.5px; line-height: 1.45; color: var(--muted); }
+  .opt[aria-pressed="true"] { background: var(--ink); color: var(--plaster); }
+  .opt[aria-pressed="true"] .k { color: var(--plaster); border-color: color-mix(in oklab, var(--plaster) 40%, transparent); }
+  .opt[aria-pressed="true"] span.t { color: color-mix(in oklab, var(--plaster) 75%, transparent); }
+  .skip { margin-top: 4px; background: none; border: 1px dashed color-mix(in oklab, var(--wall-ink) 45%, transparent); color: var(--wall-ink); padding: 13px; border-radius: 3px; font-weight: 600; cursor: pointer; }
+  .skip:hover { background: color-mix(in oklab, var(--wall-ink) 8%, transparent); }
+  .nav-q { display: flex; justify-content: space-between; margin-top: 6px; font-size: 13px; color: var(--wall-muted); }
+  .nav-q button { background: none; border: 0; color: inherit; cursor: pointer; padding: 6px 0; }
+
+  /* results */
+  .res { max-width: 1240px; margin: 0 auto; padding: 72px 24px 40px; }
+  .res > h2 { font-family: var(--serif); font-weight: 400; font-size: clamp(2rem, 1.4rem + 2vw, 3rem); letter-spacing: -.02em; margin: 0 0 6px; }
+  .res > p.sub { margin: 0 0 36px; color: var(--muted); font-size: 15px; }
+  .sample { font-size: 12px; font-weight: 600; color: var(--muted); border: 1px solid var(--line); padding: 2px 8px; border-radius: 99px; margin-left: 8px; vertical-align: 4px; }
+  .grid { display: grid; grid-template-columns: 420px minmax(0, 1fr); gap: 40px; align-items: start; }
+  .tomb { background: var(--label); box-shadow: var(--shadow); border-radius: 3px; padding: 26px 28px 24px; position: relative; }
+  .tomb .pct { position: absolute; right: 24px; top: 22px; text-align: right; }
+  .tomb .pct strong { display: block; font-family: var(--serif); font-size: 46px; line-height: 1; font-weight: 500; font-variant-numeric: tabular-nums; }
+  .tomb .pct small { font-size: 12px; color: var(--muted); }
+  .tomb h3 { font-family: var(--serif); font-size: 34px; line-height: 1.05; font-weight: 500; margin: 0; letter-spacing: -.015em; }
+  .tomb dl { margin: 14px 0 0; display: grid; grid-template-columns: auto 1fr; gap: 4px 14px; font-size: 14px; }
+  .tomb dt { color: var(--muted); }
+  .tomb dd { margin: 0; }
+  .tomb blockquote { margin: 20px 0 0; padding-top: 18px; border-top: 1px solid var(--line); font-family: var(--serif); font-size: 19px; line-height: 1.4; font-style: italic; }
+  .tomb cite { display: block; font-style: normal; font-family: var(--sans); font-size: 12.5px; color: var(--muted); margin-top: 8px; }
+  .tomb .go { margin-top: 20px; display: flex; gap: 10px; flex-wrap: wrap; }
+  .btn { display: inline-flex; align-items: center; height: 42px; padding: 0 18px; border-radius: 3px; font-weight: 600; font-size: 14px; text-decoration: none; border: 1px solid var(--ink); cursor: pointer; background: none; }
+  .btn.primary { background: var(--ink); color: var(--plaster); }
+  table { width: 100%; border-collapse: collapse; font-size: 14.5px; }
+  th { text-align: left; font-weight: 600; font-size: 12.5px; color: var(--muted); padding: 0 10px 10px; border-bottom: 1px solid var(--ink); }
+  td { padding: 12px 10px; border-bottom: 1px solid var(--line); vertical-align: middle; }
+  td.n { width: 28px; color: var(--muted); font-variant-numeric: tabular-nums; }
+  td.who b { font-weight: 600; }
+  td.who span { display: block; font-size: 12.5px; color: var(--muted); }
+  td.agree { width: 38%; }
+  .meter { height: 8px; background: var(--plaster-2); border-radius: 2px; overflow: hidden; }
+  .meter i { display: block; height: 100%; background: var(--wall-c, var(--ink)); width: 0; transition: width 1.2s cubic-bezier(.16,1,.3,1); }
+  td.p { width: 56px; text-align: right; font-weight: 600; font-variant-numeric: tabular-nums; }
+  .rooms { margin-top: 56px; display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 1px; background: var(--line); border: 1px solid var(--line); }
+  .rooms > div { background: var(--plaster); padding: 18px 20px 20px; display: grid; grid-template-columns: 34px 1fr; gap: 2px 14px; }
+  .rooms i { grid-row: span 3; width: 34px; height: 34px; border-radius: 2px; box-shadow: inset 0 0 0 1px rgb(0 0 0 / .08); margin-top: 3px; }
+  .rooms small { font-size: 12.5px; color: var(--muted); }
+  .rooms b { font-family: var(--serif); font-size: 21px; font-weight: 500; }
+  .rooms span { font-size: 13px; color: var(--muted); }
+  footer { margin-top: 64px; background: var(--walnut); color: #e9e2d6; }
+  footer div { max-width: 1240px; margin: 0 auto; padding: 22px 24px; font-size: 13.5px; display: flex; justify-content: space-between; }
+
+  @media (max-width: 900px) {
+    nav { display: none; }
+    .room-in { grid-template-columns: minmax(0, 1fr); gap: 0; padding: 18px 18px 36px; }
+    .plan .where { display: none; }
+    .q { padding-top: 22px; }
+    .opts { padding-top: 26px; }
+    .grid { grid-template-columns: 1fr; }
+    .rooms { grid-template-columns: 1fr; }
+    td.agree { display: none; }
+    .res { padding: 48px 18px 24px; }
+  }
+  @media (prefers-reduced-motion: reduce) { * { transition-duration: .01ms !important; animation-duration: .01ms !important; } }
+  html.shot * { transition: none !important; animation: none !important; }
+</style>
+</head>
+<body>
+<header>
+  <div class="bar">
+    <a class="mark" href="#">
+      <svg viewBox="0 0 26 26" aria-hidden="true"><rect x="1" y="1" width="24" height="24" rx="2" fill="none" stroke="currentColor" stroke-width="1.6"/><path d="M1 13h9M16 13h9M13 1v8M13 17v8" stroke="currentColor" stroke-width="1.6"/><circle cx="13" cy="13" r="2.4" fill="var(--brass)"/></svg>
+      Philosophy Compass
+    </a>
+    <nav aria-label="Main">
+      <a href="#" aria-current="page">Quiz</a><a href="#">Philosophers</a><a href="#">Big questions</a><a href="#">Schools</a><a href="#">Thought experiments</a><a href="#">Glossary</a>
+    </nav>
+    <div class="tools">
+      <button class="icon-btn" aria-label="Language">EN</button>
+      <button class="icon-btn" id="theme" aria-label="Toggle dark mode"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M21 12.8A9 9 0 1 1 11.2 3a7 7 0 0 0 9.8 9.8z"/></svg></button>
+    </div>
+  </div>
+</header>
+
+<section class="room" id="room" aria-label="Quiz">
+  <div class="room-in">
+    <div class="plan">
+      <svg id="plan" viewBox="0 0 1000 46" preserveAspectRatio="none" role="img" aria-label="Your way through the nine rooms"></svg>
+      <span class="where" id="where"></span>
+    </div>
+    <div class="q">
+      <h1 id="qtext"></h1>
+      <p id="qhint"></p>
+      <button class="why" aria-expanded="false"><svg width="16" height="16" viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.7"><circle cx="10" cy="10" r="7.6"/><path d="M10 9v4.5" stroke-linecap="round"/><circle cx="10" cy="6.4" r=".9" fill="currentColor" stroke="none"/></svg>What this asks</button>
+    </div>
+    <div>
+      <div class="opts" id="opts"></div>
+      <div class="nav-q"><button id="back">Previous</button><span id="count"></span></div>
+    </div>
+  </div>
+</section>
+
+<section class="res" data-shot-focus aria-labelledby="res-h">
+  <h2 id="res-h">Your exhibition <span class="sample">sample result</span></h2>
+  <p class="sub">The thinkers whose positions sit closest to your answers, hung in order.</p>
+  <div class="grid">
+    <article class="tomb">
+      <div class="pct"><strong id="top-pct">81%</strong><small>match</small></div>
+      <h3>David Hume</h3>
+      <dl>
+        <dt>Born</dt><dd>1711, Edinburgh, Scotland</dd>
+        <dt>Died</dt><dd>1776, Edinburgh</dd>
+        <dt>Known for</dt><dd>Empiricism, skepticism, the problem of induction</dd>
+        <dt>Main work</dt><dd><i>A Treatise of Human Nature</i>, 1739</dd>
+      </dl>
+      <blockquote>“Reason is, and ought only to be the slave of the passions.”<cite>Treatise 2.3.3</cite></blockquote>
+      <div class="go"><a class="btn primary" href="#">Visit Hume</a><button class="btn">Share result</button></div>
+    </article>
+    <table aria-label="All matches">
+      <thead><tr><th></th><th>Thinker</th><th>Agreement</th><th style="text-align:right">Match</th></tr></thead>
+      <tbody id="rank"></tbody>
+    </table>
+  </div>
+  <div class="rooms" id="rooms"></div>
+</section>
+<footer><div><span>Made by Mateusz Muszarski</span><span>Privacy policy</span></div></footer>
+
+<script>
+const shot = new URLSearchParams(location.search).has('shot');
+if (shot) document.documentElement.classList.add('shot');
+document.getElementById('theme').onclick = () => document.documentElement.classList.toggle('dark');
+const rooms = [
+  { id: 'reality', name: 'Reality', n: 4, wall: '#3d4f5e' }, { id: 'knowledge', name: 'Knowledge', n: 4, wall: '#3e6461' },
+  { id: 'mind', name: 'Mind', n: 4, wall: '#4a4867' }, { id: 'freedom', name: 'Freedom', n: 2, wall: '#2f4b63' },
+  { id: 'ethics', name: 'Ethics', n: 5, wall: '#6a3c35' }, { id: 'god', name: 'God', n: 3, wall: '#5c4a36' },
+  { id: 'society', name: 'Society', n: 5, wall: '#3f5a74' }, { id: 'meaning', name: 'Meaning', n: 4, wall: '#5a5440' },
+  { id: 'beauty', name: 'Beauty', n: 1, wall: '#6b4e5a' },
+];
+const qs = [
+  { room: 3, no: 13, text: 'Is everything that happens fixed by what came before?', hint: 'Every event, including your choices, as the result of earlier causes.', opts: [
+    ['Yes, every event follows from earlier causes', 'Causal determinism'], ['No, some events are not fixed in advance', 'Indeterminism: chance or free choice'], ['Everything happens as God knows and wills it', 'Theological determinism']] },
+  { room: 3, no: 14, text: 'Do you have free will?', hint: 'Whatever you said about causes, can your choices still be yours?', opts: [
+    ['Yes: acting on your own reasons, unforced, is freedom', 'Compatibilism: freedom fits with causes'], ['Yes, and my choice was not settled in advance', 'Libertarianism, the metaphysical kind'], ['No: free will is an illusion', 'Hard determinism']] },
+  { room: 4, no: 15, text: 'Are some things right or wrong no matter what anyone thinks?', hint: 'Moral facts, or human standards?', opts: [
+    ['Yes: some moral truths hold for everyone', 'Moral realism'], ['It depends on the culture', 'Cultural relativism'], ['Morality grows out of feelings, not facts', 'Sentimentalism'], ['No: morality is a human invention', 'Error theory']] },
+];
+let i = 1;
+const total = 32;
+function plan(current) {
+  const sum = rooms.reduce((a, r) => a + r.n, 0); let x = 0; const gap = 6; let s = '';
+  rooms.forEach((r, k) => {
+    const w = (1000 - gap * 8) * r.n / sum;
+    const done = k < current, here = k === current;
+    s += `<rect x="${x + .75}" y="8" width="${w - 1.5}" height="30" fill="${done ? 'rgb(255 255 255 / .28)' : here ? '#f3efe7' : 'none'}" stroke="rgb(255 255 255 / ${here ? .95 : .45})" stroke-width="1.5" vector-effect="non-scaling-stroke"/>`;
+    if (done) for (let h = x + 8; h < x + w - 2; h += 9) s += `<line x1="${h}" y1="10" x2="${h - 6}" y2="36" stroke="rgb(255 255 255 / .35)" vector-effect="non-scaling-stroke"/>`;
+    x += w + gap;
+  });
+  return s;
+}
+function render() {
+  const q = qs[i], r = rooms[q.room];
+  document.getElementById('room').style.background = r.wall;
+  document.getElementById('plan').innerHTML = plan(q.room);
+  document.getElementById('where').innerHTML = `<b>${r.name}</b> · room ${q.room + 1} of 9`;
+  document.getElementById('qtext').textContent = q.text;
+  document.getElementById('qhint').textContent = q.hint;
+  document.getElementById('count').textContent = `${q.no} of ${total}`;
+  const o = document.getElementById('opts'); o.innerHTML = '';
+  q.opts.forEach(([b, t], k) => {
+    const el = document.createElement('button'); el.className = 'opt'; el.setAttribute('aria-pressed', 'false');
+    el.innerHTML = `<span class="k">${'ABCD'[k]}</span><span><b>${b}</b><span class="t">${t}</span></span>`;
+    el.onclick = () => { el.setAttribute('aria-pressed', 'true'); setTimeout(() => { i = (i + 1) % qs.length; render(); }, 320); };
+    o.append(el);
+  });
+  const sk = document.createElement('button'); sk.className = 'skip'; sk.textContent = 'Not sure'; sk.onclick = () => { i = (i + 1) % qs.length; render(); }; o.append(sk);
+}
+document.getElementById('back').onclick = () => { i = (i + qs.length - 1) % qs.length; render(); };
+addEventListener('keydown', (e) => { const n = 'abcd'.indexOf(e.key.toLowerCase()); const b = document.querySelectorAll('.opt')[n]; if (b) b.click(); });
+render();
+
+const rank = [['David Hume', '1711-1776 · Scotland', 81, 3], ['John Stuart Mill', '1806-1873 · England', 77, 6], ['Epicurus', '341-270 BCE · Athens', 74, 0], ['Baruch Spinoza', '1632-1677 · Dutch Republic', 71, 1], ['Bertrand Russell', '1872-1970 · Wales', 70, 2], ['Aristotle', '384-322 BCE · Athens', 64, 4], ['Immanuel Kant', '1724-1804 · Prussia', 58, 6]];
+document.getElementById('rank').innerHTML = rank.map(([n, d, p, c], k) => `<tr><td class="n">${k + 1}</td><td class="who"><b>${n}</b><span>${d}</span></td><td class="agree"><div class="meter" style="--wall-c:${rooms[c].wall}"><i data-w="${p}"></i></div></td><td class="p">${p}%</td></tr>`).join('');
+const fill = () => document.querySelectorAll('.meter i').forEach((m) => m.style.width = m.dataset.w + '%');
+if (shot) fill(); else setTimeout(fill, 200);
+const pos = [['Reality', 'Realist', '80% of philosophers agree'], ['Knowledge', 'Empiricist', '44% agree'], ['Mind', 'Physicalist', '52% agree'], ['Freedom', 'Compatibilist', '59% agree'], ['Ethics', 'Virtue ethics', '37% agree'], ['God', 'Agnostic', '13% agree'], ['Society', 'Harm principle', 'no survey data'], ['Meaning', 'Made, not found', '33% agree'], ['Beauty', 'Shared standard', 'no survey data']];
+document.getElementById('rooms').innerHTML = pos.map(([b, p, s], k) => `<div><i style="background:${rooms[k].wall}"></i><small>${b}</small><b>${p}</b><span>${s}</span></div>`).join('');
+</script>
+</body>
+</html>
