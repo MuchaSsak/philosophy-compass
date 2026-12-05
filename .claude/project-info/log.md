@@ -9,3 +9,4 @@
 ## [2026-12-05] init | Created project-info: README, project-brief, brand, requirements, structure, technologies, data-model, i18n, seo, compliance-and-data, design, conventions, working-agreement, lessons, open-questions, log. Sources: owner's brief and answers, repo, research/.
 ## [2026-12-05] results | Key hint removed from the quiz; "Your results" links + home button when a result is saved; dark-mode band contrast fixed; "not in our 47" research remarks no longer shown (l10n.ts dropOur47).
 ## [2026-12-05] portraits | 46 free-licence portraits from Wikimedia Commons on profiles and the philosophers list (scripts/portraits.ts, owner's request); "about 8 minutes" copy removed; profile quote side stripe removed.
+## [2026-12-05] experiments | Figures on 8 thought-experiment pages (own SVGs + Pascal table after SEP), EN + PL.

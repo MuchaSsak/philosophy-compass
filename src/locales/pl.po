@@ -75,6 +75,36 @@ msgid "47 great thinkers, from the Buddha and Plato to Rawls and Chalmers, in pl
 msgstr "47 wielkich myślicieli, od Buddy i Platona po Rawlsa i Chalmersa, prostym językiem."
 
 #. js-lingui-explicit-id
+#: src/components/ExperimentFigure.astro
+msgid "A brain in a vat of nutrients, wired to a computer that feeds it the signals of an ordinary world."
+msgstr "Mózg w kadzi z pożywką, podłączony do komputera, który przesyła mu sygnały zwykłego świata."
+
+#. js-lingui-explicit-id
+#: src/components/ExperimentFigure.astro
+msgid "A brain kept alive in a vat of nutrients"
+msgstr "Mózg utrzymywany przy życiu w kadzi z pożywką"
+
+#. js-lingui-explicit-id
+#: src/components/ExperimentFigure.astro
+msgid "A closed room: a question in Chinese goes in through a slot, a man inside follows an English rulebook, an answer in Chinese comes out."
+msgstr "Zamknięty pokój: przez szczelinę wpada pytanie po chińsku, człowiek w środku postępuje według angielskich reguł, na zewnątrz wychodzi odpowiedź po chińsku."
+
+#. js-lingui-explicit-id
+#: src/components/ExperimentFigure.astro
+msgid "A donkey stands exactly halfway between two identical bales of hay."
+msgstr "Osioł stoi dokładnie w połowie drogi między dwiema identycznymi wiązkami siana."
+
+#. js-lingui-explicit-id
+#: src/components/ExperimentFigure.astro
+msgid "A low wall; people carry objects past above it"
+msgstr "Niski mur; ludzie przenoszą nad nim przedmioty"
+
+#. js-lingui-explicit-id
+#: src/components/ExperimentFigure.astro
+msgid "A question in Chinese goes in"
+msgstr "Do środka trafia pytanie po chińsku"
+
+#. js-lingui-explicit-id
 #: src/views/ResultsView.astro
 msgid "A rough map of two big divides. Each answer moves your dot; each thinker sits where their recorded views put them."
 msgstr "Przybliżona mapa dwóch wielkich sporów. Każda odpowiedź przesuwa Twoją kropkę; każdy myśliciel stoi tam, gdzie stawiają go jego poglądy."
@@ -83,6 +113,26 @@ msgstr "Przybliżona mapa dwóch wielkich sporów. Każda odpowiedź przesuwa Tw
 #: src/views/AboutView.astro
 msgid "A rough map of two old divides. Across: is nature all there is, or is there more (God, a soul, a realm of ideas)? Up and down: are truth and value found, there to be discovered, or made by us? Each answer moves your dot a little; each thinker sits where their recorded views put them."
 msgstr "Przybliżona mapa dwóch dawnych sporów. W poziomie: czy istnieje tylko przyroda, czy coś więcej (Bóg, dusza, świat idei)? W pionie: czy prawdę i wartości odkrywamy, czy sami je tworzymy? Każda odpowiedź trochę przesuwa Twoją kropkę; każdy myśliciel stoi tam, gdzie stawiają go jego poglądy."
+
+#. js-lingui-explicit-id
+#: src/components/ExperimentFigure.astro
+msgid "A rulebook in English says which symbols to send back"
+msgstr "Reguły po angielsku mówią, jakie znaki odesłać"
+
+#. js-lingui-explicit-id
+#: src/components/ExperimentFigure.astro
+msgid "A runaway trolley heads for five workers; a bystander at a switch can send it onto a side track with one worker."
+msgstr "Rozpędzony wagonik jedzie na pięciu robotników; świadek przy zwrotnicy może skierować go na boczny tor, na którym jest jeden robotnik."
+
+#. js-lingui-explicit-id
+#: src/components/ExperimentFigure.astro
+msgid "A runaway trolley heads for five workers; a bystander on a footbridge could push a heavy man off into its path."
+msgstr "Rozpędzony wagonik jedzie na pięciu robotników; świadek na kładce mógłby zepchnąć pod niego ciężkiego mężczyznę."
+
+#. js-lingui-explicit-id
+#: src/components/ExperimentFigure.astro
+msgid "A ship whose planks are replaced one by one becomes ship A; the old planks, kept and reassembled, become ship B."
+msgstr "Statek, w którym deski wymienia się po kolei, staje się statkiem A; stare deski, zachowane i złożone z powrotem, tworzą statek B."
 
 #. js-lingui-explicit-id
 #: src/views/QuestionView.astro
@@ -126,6 +176,16 @@ msgid "Among our 47"
 msgstr "Spośród naszych 47"
 
 #. js-lingui-explicit-id
+#: src/components/ExperimentFigure.astro
+msgid "An answer good enough to fool native speakers comes out"
+msgstr "Wychodzi odpowiedź, która zmyliłaby rodzimych użytkowników języka"
+
+#. js-lingui-explicit-id
+#: src/components/ExperimentFigure.astro
+msgid "and puts them back together in the same order (ship B)"
+msgstr "i składa je z powrotem w tym samym porządku (statek B)"
+
+#. js-lingui-explicit-id
 #: src/views/QuizView.astro
 msgid "Answer 32 short questions on reality, knowledge, mind, free will, ethics, God, society and meaning. No sign-up."
 msgstr "Odpowiedz na 32 krótkie pytania o rzeczywistość, poznanie, umysł, wolną wolę, etykę, Boga, społeczeństwo i sens życia. Bez rejestracji."
@@ -156,12 +216,32 @@ msgid "archived copy"
 msgstr "kopia archiwalna"
 
 #. js-lingui-explicit-id
+#: src/components/ExperimentFigure.astro
+msgid "Bet against God"
+msgstr "Zakład przeciw Bogu"
+
+#. js-lingui-explicit-id
+#: src/components/ExperimentFigure.astro
+msgid "Bet on God"
+msgstr "Zakład na Boga"
+
+#. js-lingui-explicit-id
+#: src/components/ExperimentFigure.astro
+msgid "Betting on God is never worse and may be infinitely better. Table after the Stanford Encyclopedia of Philosophy entry on Pascal's wager (section 2); readers disagree whether misery here means an infinite or a finite loss."
+msgstr "Zakład na Boga nigdy nie wychodzi gorzej, a może wyjść nieskończenie lepiej. Tabela za hasłem o zakładzie Pascala w Stanford Encyclopedia of Philosophy (część 2); interpretatorzy spierają się, czy nieszczęście oznacza tu stratę nieskończoną, czy skończoną."
+
+#. js-lingui-explicit-id
 #: src/layouts/Base.astro
 #: src/pages/[lang]/index.astro
 #: src/views/QuestionsView.astro
 #: src/views/QuestionView.astro
 msgid "Big questions"
 msgstr "Wielkie pytania"
+
+#. js-lingui-explicit-id
+#: src/components/ExperimentFigure.astro
+msgid "Branch line: the original is not destroyed, so there are two"
+msgstr "Linia boczna: oryginał nie zostaje zniszczony, więc są dwie osoby"
 
 #. js-lingui-explicit-id
 #: src/layouts/Base.astro
@@ -208,6 +288,11 @@ msgstr "Kopiuj link do wyniku"
 #: src/views/ResultsView.astro
 msgid "Copy the address from your browser bar"
 msgstr "Skopiuj adres z paska przeglądarki"
+
+#. js-lingui-explicit-id
+#: src/components/ExperimentFigure.astro
+msgid "Cross-section of the cave: prisoners chained facing the back wall, a low wall with objects carried past, a fire behind, and a way up to the sun."
+msgstr "Przekrój jaskini: więźniowie skuci twarzą do tylnej ściany, niski mur, nad którym przenosi się przedmioty, ogień z tyłu i droga w górę, ku słońcu."
 
 #. js-lingui-explicit-id
 #: src/views/ResultsView.astro
@@ -275,6 +360,11 @@ msgid "Each reading also has a confidence level. Views we had to infer, or that 
 msgstr "Każde odczytanie ma też poziom pewności. Poglądy wywnioskowane albo sporne wśród badaczy są na profilu oznaczone jako „skłania się”. Jeśli myśliciel nie podjął pytania, a jego idee nie dają uczciwej odpowiedzi, pomijamy je zamiast zgadywać."
 
 #. js-lingui-explicit-id
+#: src/components/ExperimentFigure.astro
+msgid "Earth: the scanner records every cell, then destroys the body"
+msgstr "Ziemia: skaner zapisuje każdą komórkę, potem niszczy ciało"
+
+#. js-lingui-explicit-id
 #: src/pages/[lang]/index.astro
 msgid "Every technical term defined simply, often with an everyday comparison."
 msgstr "Każde fachowe pojęcie prosto zdefiniowane, często z porównaniem z życia."
@@ -293,6 +383,11 @@ msgstr "Każdy myśliciel zajmuje pierwsze miejsce na własnych odpowiedziach: s
 #: src/pages/[lang]/index.astro
 msgid "Explore"
 msgstr "Poznaj więcej"
+
+#. js-lingui-explicit-id
+#: src/components/ExperimentFigure.astro
+msgid "Footbridge"
+msgstr "Kładka"
 
 #. js-lingui-explicit-id
 #: src/views/QuestionView.astro
@@ -320,9 +415,24 @@ msgid "Founders"
 msgstr "Założyciele"
 
 #. js-lingui-explicit-id
+#: src/components/ExperimentFigure.astro
+msgid "From outside, the room seems to understand Chinese."
+msgstr "Z zewnątrz wygląda, jakby pokój rozumiał chiński."
+
+#. js-lingui-explicit-id
 #: src/views/PhilosophersView.astro
 msgid "From the Buddha and Confucius to Rawls and Chalmers. Each profile gives the main ideas in plain words, a quote checked against its source, and the thinker's answers to the quiz questions."
 msgstr "Od Buddy i Konfucjusza po Rawlsa i Chalmersa. Każdy profil to najważniejsze idee prostymi słowami, cytat sprawdzony u źródła i odpowiedzi na pytania z testu."
+
+#. js-lingui-explicit-id
+#: src/components/ExperimentFigure.astro
+msgid "From the inside, nothing would feel different."
+msgstr "Od środka nic nie wydawałoby się inne."
+
+#. js-lingui-explicit-id
+#: src/components/ExperimentFigure.astro
+msgid "Gain all"
+msgstr "Zyskujesz wszystko"
 
 #. js-lingui-explicit-id
 #: src/layouts/Base.astro
@@ -330,6 +440,16 @@ msgstr "Od Buddy i Konfucjusza po Rawlsa i Chalmersa. Każdy profil to najważni
 #: src/views/GlossaryView.astro
 msgid "Glossary"
 msgstr "Słownik"
+
+#. js-lingui-explicit-id
+#: src/components/ExperimentFigure.astro
+msgid "God does not exist"
+msgstr "Bóg nie istnieje"
+
+#. js-lingui-explicit-id
+#: src/components/ExperimentFigure.astro
+msgid "God exists"
+msgstr "Bóg istnieje"
 
 #. js-lingui-explicit-id
 #: src/views/AboutView.astro
@@ -340,6 +460,11 @@ msgstr "Wielcy myśliciele rzadko mieszczą się w pytaniu wielokrotnego wyboru,
 #: src/views/QuizView.astro
 msgid "Held by"
 msgstr "Kto tak uważa"
+
+#. js-lingui-explicit-id
+#: src/components/ExperimentFigure.astro
+msgid "Hobbes: someone keeps every old plank"
+msgstr "Hobbes: ktoś zachowuje każdą starą deskę"
 
 #. js-lingui-explicit-id
 #: src/pages/[lang]/index.astro
@@ -402,6 +527,11 @@ msgstr "W teście"
 #: src/views/PhilosopherView.astro
 msgid "Influenced"
 msgstr "Wpływ na"
+
+#. js-lingui-explicit-id
+#: src/components/ExperimentFigure.astro
+msgid "Is the person on Mars you?"
+msgstr "Czy osoba na Marsie to Ty?"
 
 #. js-lingui-explicit-id
 #: src/views/QuestionsView.astro
@@ -474,6 +604,11 @@ msgid "Main works"
 msgstr "Główne dzieła"
 
 #. js-lingui-explicit-id
+#: src/components/ExperimentFigure.astro
+msgid "Mars: a perfect copy is built from new matter"
+msgstr "Mars: z nowej materii powstaje idealna kopia"
+
+#. js-lingui-explicit-id
 #: src/layouts/Base.astro
 msgid "Menu"
 msgstr "Menu"
@@ -482,6 +617,11 @@ msgstr "Menu"
 #: src/views/GlossaryView.astro
 msgid "Metaphysics, epistemology, a priori, qualia, the categorical imperative and more: every philosophy term defined simply, often with an everyday comparison and a common mistake to avoid."
 msgstr "Metafizyka, epistemologia, a priori, qualia, imperatyw kategoryczny i więcej: każde pojęcie filozoficzne zdefiniowane prosto, często z porównaniem z życia i częstym błędem, którego warto unikać."
+
+#. js-lingui-explicit-id
+#: src/components/ExperimentFigure.astro
+msgid "Misery"
+msgstr "Nieszczęście"
 
 #. js-lingui-explicit-id
 #: src/views/QuizView.astro
@@ -657,6 +797,11 @@ msgid "Pictures: Wikimedia Commons, public domain or free licences; author and l
 msgstr "Ilustracje: Wikimedia Commons, domena publiczna lub wolne licencje; autor i licencja pod każdą ilustracją na stronach profili."
 
 #. js-lingui-explicit-id
+#: src/components/ExperimentFigure.astro
+msgid "Plato, Republic, Book VII."
+msgstr "Platon, Państwo, księga VII."
+
+#. js-lingui-explicit-id
 #: src/views/PhilosopherView.astro
 msgid "Portrait of {name}"
 msgstr "Wizerunek: {name}"
@@ -667,6 +812,11 @@ msgstr "Wizerunek: {name}"
 #: src/views/QuizView.astro
 msgid "Previous"
 msgstr "Wstecz"
+
+#. js-lingui-explicit-id
+#: src/components/ExperimentFigure.astro
+msgid "Prisoners chained since childhood, facing the wall"
+msgstr "Więźniowie skuci od dzieciństwa, twarzą do ściany"
 
 #. js-lingui-explicit-id
 #: src/layouts/Base.astro
@@ -731,6 +881,16 @@ msgid "Related"
 msgstr "Powiązane"
 
 #. js-lingui-explicit-id
+#: src/components/ExperimentFigure.astro
+msgid "Rotten planks are replaced one by one until none of the originals is left (ship A)"
+msgstr "Spróchniałe deski są wymieniane po kolei, aż nie zostanie żadna oryginalna (statek A)"
+
+#. js-lingui-explicit-id
+#: src/components/ExperimentFigure.astro
+msgid "Same numbers, five against one; most people answer the two cases differently."
+msgstr "Te same liczby, pięciu na jednego; większość ludzi odpowiada w obu przypadkach inaczej."
+
+#. js-lingui-explicit-id
 #: src/views/PhilosopherView.astro
 msgid "School or tradition"
 msgstr "Szkoła lub tradycja"
@@ -752,9 +912,19 @@ msgid "Schools on this page"
 msgstr "Szkoły na tej stronie"
 
 #. js-lingui-explicit-id
+#: src/components/ExperimentFigure.astro
+msgid "Searle, inside, understands not a word"
+msgstr "Searle w środku nie rozumie ani słowa"
+
+#. js-lingui-explicit-id
 #: src/pages/[lang]/index.astro
 msgid "See your last result"
 msgstr "Zobacz swój ostatni wynik"
+
+#. js-lingui-explicit-id
+#: src/components/ExperimentFigure.astro
+msgid "Shadows on the back wall: all the prisoners have ever seen"
+msgstr "Cienie na tylnej ścianie: wszystko, co więźniowie kiedykolwiek widzieli"
 
 #. js-lingui-explicit-id
 #: src/views/SurveyView.astro
@@ -814,6 +984,11 @@ msgid "Start the quiz"
 msgstr "Rozpocznij test"
 
 #. js-lingui-explicit-id
+#: src/components/ExperimentFigure.astro
+msgid "Status quo"
+msgstr "Bez zmian"
+
+#. js-lingui-explicit-id
 #: src/views/SchoolsView.astro
 msgid "Stoicism, Epicureanism, Confucianism, Buddhism, empiricism, existentialism and 22 more schools of thought: who founded them, what they believed, in plain words."
 msgstr "Stoicyzm, epikureizm, konfucjanizm, buddyzm, empiryzm, egzystencjalizm i 22 inne szkoły: kto je założył i w co wierzyły, prostymi słowami."
@@ -837,6 +1012,11 @@ msgstr "Pytanie w ankiecie: „{survey}”, {n} odpowiedzi"
 #: src/views/SurveyView.astro
 msgid "survey results"
 msgstr "wyniki ankiety"
+
+#. js-lingui-explicit-id
+#: src/components/ExperimentFigure.astro
+msgid "Switch"
+msgstr "Zwrotnica"
 
 #. js-lingui-explicit-id
 #: src/views/ExperimentView.astro
@@ -882,6 +1062,11 @@ msgid "The compass"
 msgstr "Kompas"
 
 #. js-lingui-explicit-id
+#: src/components/ExperimentFigure.astro
+msgid "The fire that throws the shadows"
+msgstr "Ogień, który rzuca cienie"
+
+#. js-lingui-explicit-id
 #: src/views/QuestionView.astro
 msgid "The main answers"
 msgstr "Główne odpowiedzi"
@@ -907,6 +1092,11 @@ msgid "The setup"
 msgstr "Sytuacja"
 
 #. js-lingui-explicit-id
+#: src/components/ExperimentFigure.astro
+msgid "The steep way out, to daylight and the sun"
+msgstr "Stroma droga na zewnątrz, ku światłu dnia i słońcu"
+
+#. js-lingui-explicit-id
 #: src/views/ResultsView.astro
 msgid "The thinkers who agree with you most, top of the pile first. Based on your {n} answers out of {total}."
 msgstr "Myśliciele, z którymi zgadzasz się najbardziej, od góry stosu. Na podstawie {n} z {total} odpowiedzi."
@@ -915,6 +1105,11 @@ msgstr "Myśliciele, z którymi zgadzasz się najbardziej, od góry stosu. Na po
 #: src/pages/[lang]/index.astro
 msgid "The trolley, the experience machine, the Ship of Theseus and other famous puzzles."
 msgstr "Wagonik, maszyna doświadczeń, statek Tezeusza i inne słynne zagadki."
+
+#. js-lingui-explicit-id
+#: src/components/ExperimentFigure.astro
+msgid "The world it experiences exists only in the computer"
+msgstr "Świat, którego doświadcza, istnieje tylko w komputerze"
 
 #. js-lingui-explicit-id
 #: src/views/ResultsView.astro
@@ -946,6 +1141,11 @@ msgid "Toggle dark mode"
 msgstr "Przełącz tryb ciemny"
 
 #. js-lingui-explicit-id
+#: src/components/ExperimentFigure.astro
+msgid "Top: a person is scanned and destroyed on Earth and rebuilt on Mars. Bottom: the scan works but the original survives too."
+msgstr "U góry: osoba zostaje zeskanowana i zniszczona na Ziemi, a odtworzona na Marsie. Na dole: skan się udaje, ale oryginał też przeżywa."
+
+#. js-lingui-explicit-id
 #: src/views/ResultsView.astro
 msgid "Truth and value are found"
 msgstr "Prawdę i wartości odkrywamy"
@@ -954,6 +1154,16 @@ msgstr "Prawdę i wartości odkrywamy"
 #: src/views/ResultsView.astro
 msgid "Truth and value are made by us"
 msgstr "Prawdę i wartości tworzymy"
+
+#. js-lingui-explicit-id
+#: src/components/ExperimentFigure.astro
+msgid "Two identical bales, exactly the same distance away."
+msgstr "Dwie identyczne wiązki siana, dokładnie tak samo daleko."
+
+#. js-lingui-explicit-id
+#: src/components/ExperimentFigure.astro
+msgid "Two ships: which one is the ship of Theseus?"
+msgstr "Dwa statki: który z nich jest statkiem Tezeusza?"
 
 #. js-lingui-explicit-id
 #: src/views/LegalView.astro
@@ -1061,6 +1271,11 @@ msgstr "Największa zgodność poglądów w pytaniach z testu."
 #: src/views/PhilosopherView.astro
 msgid "Wikipedia"
 msgstr "Wikipedia"
+
+#. js-lingui-explicit-id
+#: src/components/ExperimentFigure.astro
+msgid "Wires carry exactly the signals a body would send"
+msgstr "Przewody przesyłają dokładnie te sygnały, które wysyłałoby ciało"
 
 #. js-lingui-explicit-id
 #: src/views/PhilosopherView.astro

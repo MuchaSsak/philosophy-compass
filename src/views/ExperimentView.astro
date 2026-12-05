@@ -1,5 +1,6 @@
 ---
 import Base from '../layouts/Base.astro';
+import ExperimentFigure from '../components/ExperimentFigure.astro';
 import { experimentsFor, experimentSlug, questionsFor, philosopherById } from '../data/l10n';
 import { questionSlug } from '../data/slugs';
 import { rich, plain, term } from '../lib/rich';
@@ -52,6 +53,7 @@ const ld = [{
     <div class="body rich">
       <h2 class="caps lbl">{t('The setup')}</h2>
       <p class="setup" set:html={rich(e.setup, lang)} />
+      <ExperimentFigure id={e.id} lang={lang} />
       <h2 class="caps lbl">{t('The question')}</h2>
       <p class="q" set:html={rich(e.question, lang)} />
       <h2 class="caps lbl">{t('How philosophers answer')}</h2>

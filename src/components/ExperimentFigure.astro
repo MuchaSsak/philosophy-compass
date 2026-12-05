@@ -1,0 +1,243 @@
+---
+/**
+ * A drawing (or, for Pascal, a table) that shows how a thought experiment is set up. Our own
+ * schematic SVGs: no licence questions, colours from the theme so dark mode works. Labels sit in an
+ * HTML key under the drawing (numbered badges), so they stay readable at 320 px.
+ * Only experiments where a picture helps get one (Pascal's wager is a table); others render nothing.
+ */
+import { useT, type Lang } from '../i18n';
+
+interface Props { id: string; lang: Lang }
+const { id, lang } = Astro.props;
+const t = useT(lang);
+
+const RISK = '#b4533f';
+const FIRE = '#d0782f';
+const SUN = '#e0a63a';
+const OLD = '#7a6040';
+const NEW = '#d8c39a';
+const f = (n: number) => +n.toFixed(1);
+
+/** Standing person with feet at (x, y), about 30 units tall at s = 1. */
+function person(x: number, y: number, o: { s?: number; fill?: string; dash?: boolean } = {}) {
+  const s = o.s ?? 1, c = o.fill ?? 'currentColor', h = (n: number) => f(n * s);
+  const paint = o.dash ? `fill="none" stroke="${c}" stroke-width="1.5" stroke-dasharray="2 2.2" stroke-opacity=".7"` : `fill="${c}"`;
+  return `<g ${paint}><circle cx="${x}" cy="${f(y - h(25))}" r="${h(5.5)}"/><path d="M${f(x - h(6.5))} ${y}V${f(y - h(10))}q0 -${h(8)} ${h(6.5)} -${h(8)}q${h(6.5)} 0 ${h(6.5)} ${h(8)}V${y}z"/></g>`;
+}
+
+/** Numbered badge matching an item in the key. */
+const badge = (n: number, x: number, y: number) =>
+  `<g class="b"><circle cx="${x}" cy="${y}" r="9.5" fill="currentColor"/><text x="${x}" y="${y}" dy=".35em" text-anchor="middle" fill="var(--paper)" font-family="var(--font-grot)" font-size="12" font-weight="700">${n}</text></g>`;
+
+/** Rails (two lines) with sleepers along a polyline. */
+function track(pts: [number, number][]) {
+  const d = 'M' + pts.map((p) => p.join(' ')).join('L');
+  return `<path d="${d}" fill="none" stroke="var(--line)" stroke-width="14" stroke-dasharray="3 7"/>`
+    + `<path d="${d}" fill="none" stroke="currentColor" stroke-width="7" stroke-linejoin="round"/>`
+    + `<path d="${d}" fill="none" stroke="var(--paper)" stroke-width="3.6" stroke-linejoin="round"/>`;
+}
+
+/** Tram with its wheels on the rail at height y. */
+const tram = (x: number, y: number) =>
+  `<g><path d="M${x - 16} ${y - 18}h10M${x - 14} ${y - 12}h8M${x - 16} ${y - 6}h10" stroke="var(--muted)" stroke-width="2" stroke-linecap="round"/>`
+  + `<rect x="${x}" y="${y - 27}" width="54" height="21" rx="3" fill="var(--blue)"/>`
+  + `<rect x="${x + 6}" y="${y - 23}" width="11" height="8" fill="var(--paper)"/><rect x="${x + 22}" y="${y - 23}" width="11" height="8" fill="var(--paper)"/><rect x="${x + 38}" y="${y - 23}" width="11" height="8" fill="var(--paper)"/>`
+  + `<circle cx="${x + 12}" cy="${y - 4}" r="4.5" fill="currentColor"/><circle cx="${x + 42}" cy="${y - 4}" r="4.5" fill="currentColor"/></g>`;
+
+const arrow = (x1: number, y1: number, x2: number, y2: number, c = 'currentColor', dash = '') => {
+  const a = Math.atan2(y2 - y1, x2 - x1), l = 8;
+  const p1 = [x2 - l * Math.cos(a - 0.45), y2 - l * Math.sin(a - 0.45)], p2 = [x2 - l * Math.cos(a + 0.45), y2 - l * Math.sin(a + 0.45)];
+  return `<g stroke="${c}" stroke-width="2" fill="none" stroke-linecap="round" stroke-linejoin="round"><path d="M${x1} ${y1}L${x2} ${y2}" ${dash ? `stroke-dasharray="${dash}"` : ''}/><path d="M${f(p1[0])} ${f(p1[1])}L${x2} ${y2}L${f(p2[0])} ${f(p2[1])}"/></g>`;
+};
+
+/* ---------- trolley ---------- */
+const five = (x: number, y: number) => [0, 1, 2, 3, 4].map((i) => person(x + i * 14, y, { fill: RISK })).join('');
+const trolleySwitch = track([[150, 110], [212, 158], [352, 158]]) + track([[8, 110], [352, 110]])
+  + tram(28, 110) + five(262, 107) + person(296, 155, { fill: RISK })
+  + `<rect x="106" y="136" width="16" height="5" rx="1" fill="var(--muted)"/><path d="M114 137L124 121" stroke="currentColor" stroke-width="3" stroke-linecap="round"/><circle cx="124" cy="121" r="3.5" fill="currentColor"/>`
+  + person(90, 141)
+  + `<text x="290" y="70" text-anchor="middle" font-family="var(--font-grot)" font-weight="700" font-size="16" fill="currentColor">5</text>`
+  + `<text x="316" y="152" text-anchor="middle" font-family="var(--font-grot)" font-weight="700" font-size="16" fill="currentColor">1</text>`;
+const trolleyBridge = track([[8, 160], [352, 160]]) + tram(28, 160)
+  + `<rect x="140" y="84" width="112" height="7" fill="var(--muted)"/><rect x="147" y="91" width="6" height="58" fill="var(--muted)"/><rect x="239" y="91" width="6" height="58" fill="var(--muted)"/>`
+  + person(170, 84) + person(212, 84, { s: 1.45, fill: RISK }) + arrow(178, 52, 194, 52)
+  + five(268, 157)
+  + `<text x="296" y="120" text-anchor="middle" font-family="var(--font-grot)" font-weight="700" font-size="16" fill="currentColor">5</text>`;
+
+/* ---------- cave ---------- */
+const flame = (x: number, y: number) =>
+  `<path d="M${x - 14} ${y}q-2 -16 8 -26q-1 10 6 12q2 -12 10 -18q-2 14 6 20q4 -6 2 -12q8 10 4 24z" fill="${FIRE}"/><path d="M${x - 6} ${y}q0 -10 6 -14q0 8 4 9q2 -6 4 -8q2 8 -1 13z" fill="${SUN}"/>`;
+const vase = (x: number, y: number, k = 1) =>
+  `<path d="M${x - 3 * k} ${y - 7 * k}h${6 * k}l-1 ${3 * k}q${5 * k} ${3 * k} ${3 * k} ${8 * k}q-1 ${3 * k} -${4 * k} ${3 * k}h-${6 * k}q-${3 * k} 0 -${4 * k} -${3 * k}q-${2 * k} -${5 * k} ${3 * k} -${8 * k}z"/>`;
+const caveFire = [330, 236] as const;
+/** Shadow on the back wall (x = 26) of a point lit by the fire. */
+const onWall = (ox: number, oy: number) => f(caveFire[1] + ((oy - caveFire[1]) / (ox - caveFire[0])) * (26 - caveFire[0]));
+const cave = `<rect x="0" y="30" width="480" height="240" fill="var(--line)"/>`
+  + `<path d="M20 250V70q0 -12 12 -12H380L415 30H465L440 70V250z" fill="var(--paper)"/>`
+  + `<circle cx="440" cy="14" r="10" fill="${SUN}"/>`
+  + `<g stroke="${FIRE}" stroke-opacity=".6" stroke-width="1.2" stroke-dasharray="4 4"><path d="M${caveFire[0]} ${caveFire[1]}L26 ${onWall(225, 203)}"/><path d="M${caveFire[0]} ${caveFire[1]}L26 ${onWall(262, 203)}"/></g>`
+  + `<g fill="var(--muted)" opacity=".75">${vase(36, onWall(225, 203), 2.2)}<rect x="26" y="${onWall(262, 203) - 11}" width="22" height="22" rx="3"/></g>`
+  + `<rect x="66" y="222" width="5" height="28" fill="var(--muted)"/><path d="M71 236H150" stroke="var(--muted)" stroke-width="2.5" stroke-dasharray="5 2"/>`
+  + person(90, 250) + person(115, 250) + person(140, 250)
+  + `<rect x="188" y="214" width="12" height="36" fill="var(--muted)"/>`
+  + person(225, 250, { s: 1.1 }) + `<g fill="currentColor">${vase(225, 203)}</g>`
+  + person(262, 250, { s: 1.1 }) + `<rect x="255" y="196" width="14" height="14" rx="2" fill="currentColor"/>`
+  + flame(330, 250)
+  + person(428, 62)
+  + badge(1, 64, 112) + badge(2, 115, 202) + badge(3, 194, 196) + badge(4, 360, 226) + badge(5, 412, 84);
+
+/* ---------- ship of Theseus ---------- */
+/** Ship with hull bottom at y; planks: 9 colours, row by row (3 rows of 3). */
+function ship(x: number, y: number, planks: string[]) {
+  const top = 96, bot = 68, rowH = 8;
+  let out = `<path d="M${x} ${y - 24}V${y - 84}" stroke="currentColor" stroke-width="2.5"/><path d="M${x + 3} ${y - 80}V${y - 30}H${x + 38}z" fill="var(--line)" stroke="currentColor" stroke-width="1.5" stroke-linejoin="round"/>`;
+  for (let r = 0; r < 3; r++) {
+    const y0 = y - 24 + r * rowH, y1 = y0 + rowH;
+    const w0 = top - ((top - bot) * r) / 3, w1 = top - ((top - bot) * (r + 1)) / 3;
+    for (let c = 0; c < 3; c++) {
+      const a0 = x - w0 / 2 + (w0 / 3) * c, b0 = a0 + w0 / 3, a1 = x - w1 / 2 + (w1 / 3) * c, b1 = a1 + w1 / 3;
+      out += `<path d="M${f(a0)} ${y0}H${f(b0)}L${f(b1)} ${y1}H${f(a1)}z" fill="${planks[r * 3 + c]}" stroke="var(--paper)" stroke-width="1.2"/>`;
+    }
+  }
+  return out;
+}
+const all = (c: string) => Array(9).fill(c);
+const half = [NEW, OLD, NEW, OLD, NEW, OLD, NEW, OLD, NEW];
+const pile = [0, 1, 2, 3].map((i) => `<rect x="${44 + (i % 2) * 6}" y="${186 - i * 7}" width="54" height="6" rx="1" fill="${OLD}" stroke="var(--paper)" stroke-width="1"/>`).join('');
+const theseus = ship(70, 104, all(OLD)) + arrow(128, 74, 178, 74) + ship(240, 104, half) + arrow(298, 74, 348, 74) + ship(410, 104, all(NEW))
+  + arrow(240, 112, 110, 168, 'var(--muted)', '4 4') + pile + arrow(112, 182, 330, 182) + ship(410, 212, all(OLD))
+  + `<text x="460" y="100" font-family="var(--font-grot)" font-weight="700" font-size="18" fill="currentColor">A</text><text x="460" y="208" font-family="var(--font-grot)" font-weight="700" font-size="18" fill="currentColor">B</text>`
+  + badge(1, 153, 56) + badge(2, 160, 136) + badge(3, 222, 166);
+
+/* ---------- Chinese room ---------- */
+const slip = (x: number, y: number, s: string) =>
+  `<rect x="${x}" y="${y}" width="58" height="24" rx="2" fill="var(--paper)" stroke="currentColor" stroke-width="1.5"/><text x="${x + 29}" y="${y + 12}" dy=".36em" text-anchor="middle" font-size="11" fill="currentColor">${s}</text>`;
+const room = `<rect x="150" y="30" width="180" height="150" fill="var(--line)" fill-opacity=".35" stroke="currentColor" stroke-width="2.5"/>`
+  + `<rect x="146" y="70" width="8" height="18" fill="var(--paper)"/><rect x="326" y="118" width="8" height="18" fill="var(--paper)"/>`
+  + person(48, 150) + slip(70, 67, '你好吗？') + arrow(130, 79, 166, 79)
+  + person(204, 180) + `<rect x="226" y="140" width="66" height="5" fill="var(--muted)"/><rect x="230" y="145" width="4" height="35" fill="var(--muted)"/><rect x="284" y="145" width="4" height="35" fill="var(--muted)"/>`
+  + `<path d="M236 140l23 -7v7zM282 140l-23 -7v7z" fill="var(--paper)" stroke="currentColor" stroke-width="1.6" stroke-linejoin="round"/><path d="M241 137l12 -3.6M241 134l12 -3.6M265 133.4l12 3.6M265 130.4l12 3.6" stroke="var(--muted)" stroke-width="1"/>`
+  + arrow(318, 127, 350, 127) + slip(354, 115, '我很好。') + person(440, 150)
+  + badge(1, 99, 50) + badge(2, 259, 112) + badge(3, 383, 98) + badge(4, 204, 128);
+
+/* ---------- Buridan's ass ---------- */
+const bale = (x: number) =>
+  `<rect x="${x}" y="106" width="70" height="44" rx="5" fill="${NEW}" stroke="${OLD}" stroke-width="2"/><path d="M${x + 6} 118h58M${x + 6} 128h58M${x + 6} 138h58" stroke="${OLD}" stroke-opacity=".45" stroke-width="1.2"/><path d="M${x + 20} 106v44M${x + 50} 106v44" stroke="${OLD}" stroke-width="2.5"/>`;
+const tick = (x: number) => `<path d="M${x - 2} 159l4 8M${x + 3} 159l4 8" stroke="currentColor" stroke-width="1.4"/>`;
+const donkey = `<g fill="var(--muted)"><ellipse cx="236" cy="104" rx="40" ry="18"/><rect x="206" y="112" width="6" height="38" rx="2"/><rect x="218" y="112" width="6" height="38" rx="2"/><rect x="248" y="112" width="6" height="38" rx="2"/><rect x="260" y="112" width="6" height="38" rx="2"/>`
+  + `<path d="M262 92L274 66L286 70L276 104z"/><ellipse cx="288" cy="72" rx="15" ry="8" transform="rotate(28 288 72)"/><ellipse cx="276" cy="52" rx="3.2" ry="11" transform="rotate(-12 276 52)"/><ellipse cx="283" cy="53" rx="3.2" ry="11" transform="rotate(8 283 53)"/></g>`
+  + `<path d="M197 98q-12 10 -10 28" fill="none" stroke="var(--muted)" stroke-width="3" stroke-linecap="round"/><circle cx="283" cy="68" r="1.8" fill="var(--paper)"/>`;
+const buridan = `<path d="M16 150H464" stroke="var(--line)" stroke-width="2"/>` + bale(30) + bale(380) + donkey
+  + `<path d="M100 163H236M236 163H380M100 157v12M236 157v12M380 157v12" stroke="currentColor" stroke-width="1.4"/>` + tick(166) + tick(306);
+
+/* ---------- teletransporter ---------- */
+const booth = (x: number, y: number, c: string) => `<rect x="${x}" y="${y - 60}" width="50" height="62" rx="8" fill="none" stroke="${c}" stroke-width="2.5"/>`;
+const beam = (y: number) => `<path d="M100 ${y}q22 -12 44 0t44 0t44 0t44 0t44 0t44 0" fill="none" stroke="var(--blue)" stroke-width="2" stroke-dasharray="5 4"/>` + arrow(364, y, 380, y, 'var(--blue)');
+const tele = booth(40, 92, 'var(--blue)') + person(65, 88, { dash: true }) + beam(60) + booth(390, 92, RISK) + person(415, 88)
+  + `<path d="M20 120H460" stroke="var(--line)" stroke-width="1.5" stroke-dasharray="6 5"/>`
+  + booth(40, 202, 'var(--blue)') + person(65, 198) + beam(170) + booth(390, 202, RISK) + person(415, 198)
+  + badge(1, 26, 34) + badge(2, 466, 34) + badge(3, 26, 144);
+
+/* ---------- brain in a vat ---------- */
+const lobes = [[0, 0, 15], [16, -6, 14], [30, 2, 13], [10, 10, 13], [26, 13, 11], [-8, 10, 10]];
+const vat = `<path d="M50 60V170q0 12 12 12H150q12 0 12 -12V60" fill="var(--blue)" fill-opacity=".14" stroke="currentColor" stroke-width="2.5"/><path d="M44 60H168" stroke="currentColor" stroke-width="3"/>`
+  + `<g fill="#d9a3a0" stroke="#a8625d" stroke-width="1.4">${lobes.map(([dx, dy, r]) => `<circle cx="${92 + dx}" cy="${118 + dy}" r="${r}"/>`).join('')}</g><path d="M106 140q2 18 -4 30" stroke="#a8625d" stroke-width="5" fill="none" stroke-linecap="round"/>`
+  + `<path d="M112 104q30 -60 90 -40t110 30M124 116q40 -30 100 -10t88 22" fill="none" stroke="currentColor" stroke-width="1.6"/>`
+  + `<rect x="312" y="62" width="120" height="78" rx="5" fill="var(--paper)" stroke="currentColor" stroke-width="2.5"/><rect x="320" y="70" width="104" height="62" fill="var(--blue)" fill-opacity=".25"/><path d="M360 154h24M372 140v14" stroke="currentColor" stroke-width="2.5"/>`
+  + `<circle cx="404" cy="86" r="7" fill="${SUN}"/><path d="M322 132l26 -26l20 18l14 -10l40 18z" fill="#5c8a5a"/><path d="M344 132v-16" stroke="${OLD}" stroke-width="3"/><circle cx="344" cy="110" r="9" fill="#5c8a5a"/>`
+  + badge(1, 70, 82) + badge(2, 230, 50) + badge(3, 444, 66);
+
+type Fig = { panels: { svg: string; vb: string; label: string; cap?: string }[]; key?: string[]; caption: string };
+const figs: Record<string, Fig> = {
+  'trolley-problem': {
+    panels: [
+      { svg: trolleySwitch, vb: '0 0 360 190', cap: t('Switch'), label: t('A runaway trolley heads for five workers; a bystander at a switch can send it onto a side track with one worker.') },
+      { svg: trolleyBridge, vb: '0 0 360 190', cap: t('Footbridge'), label: t('A runaway trolley heads for five workers; a bystander on a footbridge could push a heavy man off into its path.') },
+    ],
+    caption: t('Same numbers, five against one; most people answer the two cases differently.'),
+  },
+  'allegory-of-the-cave': {
+    panels: [{ svg: cave, vb: '0 0 480 270', label: t('Cross-section of the cave: prisoners chained facing the back wall, a low wall with objects carried past, a fire behind, and a way up to the sun.') }],
+    key: [t('Shadows on the back wall: all the prisoners have ever seen'), t('Prisoners chained since childhood, facing the wall'), t('A low wall; people carry objects past above it'), t('The fire that throws the shadows'), t('The steep way out, to daylight and the sun')],
+    caption: t('Plato, Republic, Book VII.'),
+  },
+  'ship-of-theseus': {
+    panels: [{ svg: theseus, vb: '0 0 480 230', label: t('A ship whose planks are replaced one by one becomes ship A; the old planks, kept and reassembled, become ship B.') }],
+    key: [t('Rotten planks are replaced one by one until none of the originals is left (ship A)'), t('Hobbes: someone keeps every old plank'), t('and puts them back together in the same order (ship B)')],
+    caption: t('Two ships: which one is the ship of Theseus?'),
+  },
+  'chinese-room': {
+    panels: [{ svg: room, vb: '0 0 480 200', label: t('A closed room: a question in Chinese goes in through a slot, a man inside follows an English rulebook, an answer in Chinese comes out.') }],
+    key: [t('A question in Chinese goes in'), t('A rulebook in English says which symbols to send back'), t('An answer good enough to fool native speakers comes out'), t('Searle, inside, understands not a word')],
+    caption: t('From outside, the room seems to understand Chinese.'),
+  },
+  'buridans-ass': {
+    panels: [{ svg: buridan, vb: '0 0 480 175', label: t('A donkey stands exactly halfway between two identical bales of hay.') }],
+    caption: t('Two identical bales, exactly the same distance away.'),
+  },
+  teletransporter: {
+    panels: [{ svg: tele, vb: '0 0 480 210', label: t('Top: a person is scanned and destroyed on Earth and rebuilt on Mars. Bottom: the scan works but the original survives too.') }],
+    key: [t('Earth: the scanner records every cell, then destroys the body'), t('Mars: a perfect copy is built from new matter'), t('Branch line: the original is not destroyed, so there are two')],
+    caption: t('Is the person on Mars you?'),
+  },
+  'brain-in-a-vat': {
+    panels: [{ svg: vat, vb: '0 0 480 200', label: t('A brain in a vat of nutrients, wired to a computer that feeds it the signals of an ordinary world.') }],
+    key: [t('A brain kept alive in a vat of nutrients'), t('Wires carry exactly the signals a body would send'), t('The world it experiences exists only in the computer')],
+    caption: t('From the inside, nothing would feel different.'),
+  },
+};
+const fig = figs[id];
+---
+{id === 'pascals-wager' && (
+  <figure class="xfig">
+    <div class="tw">
+      <table class="wager">
+        <thead><tr><td></td><th scope="col">{t('God exists')}</th><th scope="col">{t('God does not exist')}</th></tr></thead>
+        <tbody>
+          <tr><th scope="row">{t('Bet on God')}</th><td class="win">{t('Gain all')}</td><td>{t('Status quo')}</td></tr>
+          <tr><th scope="row">{t('Bet against God')}</th><td class="lose">{t('Misery')}</td><td>{t('Status quo')}</td></tr>
+        </tbody>
+      </table>
+    </div>
+    <figcaption>{t("Betting on God is never worse and may be infinitely better. Table after the Stanford Encyclopedia of Philosophy entry on Pascal's wager (section 2); readers disagree whether misery here means an infinite or a finite loss.")}</figcaption>
+  </figure>
+)}
+{fig && (
+  <figure class="xfig">
+    <div class:list={['panels', { two: fig.panels.length > 1 }]}>
+      {fig.panels.map((p) => (
+        <div>
+          <svg viewBox={p.vb} role="img" aria-label={p.label} xmlns="http://www.w3.org/2000/svg"><Fragment set:html={p.svg} /></svg>
+          {p.cap && <p class="cap caps">{p.cap}</p>}
+        </div>
+      ))}
+    </div>
+    {fig.key && <ol class="key">{fig.key.map((k, i) => <li><b class="n">{i + 1}</b><span>{k}</span></li>)}</ol>}
+    <figcaption>{fig.caption}</figcaption>
+  </figure>
+)}
+
+<style>
+  .xfig { margin: 24px 0 4px; padding: 18px 18px 16px; background: var(--paper); border-radius: 2px; box-shadow: 0 1px 1px rgb(40 30 15 / .12); color: var(--ink); }
+  .xfig svg { display: block; width: 100%; height: auto; overflow: visible; }
+  .xfig svg :global(.b) { transform-box: fill-box; transform-origin: center; }
+  .panels.two { display: grid; grid-template-columns: 1fr 1fr; gap: 22px; }
+  .cap { margin: 8px 0 0; font-size: 12.5px; color: var(--muted); text-align: center; }
+  .key { list-style: none; margin: 14px 0 0; padding: 0; display: grid; gap: 7px; font-family: var(--font-grot); font-size: 14.5px; line-height: 1.4; }
+  .key li { display: flex; gap: 10px; align-items: baseline; }
+  .n { flex: none; display: inline-grid; place-items: center; width: 20px; height: 20px; border-radius: 50%; background: var(--ink); color: var(--paper); font-size: 12px; font-weight: 700; transform: translateY(-1px); }
+  figcaption { margin-top: 12px; font-family: var(--font-grot); font-size: 14px; line-height: 1.45; color: var(--muted); }
+  .tw { overflow-x: auto; }
+  .wager { width: 100%; border-collapse: collapse; font-family: var(--font-grot); font-size: 15.5px; }
+  .wager th, .wager td { padding: 12px 14px; border: 1px solid var(--line); text-align: left; vertical-align: top; }
+  .wager thead th { font-size: 13px; text-transform: uppercase; letter-spacing: .05em; color: var(--muted); }
+  .wager tbody th { font-weight: 700; }
+  .wager .win { background: color-mix(in srgb, var(--blue) 16%, transparent); font-weight: 700; }
+  .wager .lose { background: color-mix(in srgb, #b4533f 16%, transparent); font-weight: 700; }
+  @media (max-width: 640px) {
+    .panels.two { grid-template-columns: 1fr; gap: 16px; }
+    .xfig { padding: 14px 10px 12px; }
+    .xfig svg :global(.b) { transform: scale(1.7); }
+    .wager th, .wager td { padding: 10px 8px; font-size: 14px; }
+  }
+</style>

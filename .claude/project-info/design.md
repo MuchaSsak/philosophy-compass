@@ -28,6 +28,7 @@ philosophers i agree and percentages").
 
 - Portraits: a plate inside the profile cover between the top band and the name (4:5, 5:4 on phones), credit line under the cover; 64x80 thumbnails on the list cards [owner asked for pictures, 2026-12-05; treatment not from a comp].
 - Profile quote: rule above, no side stripe (craft floor).
+- Thought-experiment figures (`src/components/ExperimentFigure.astro`): our own flat SVG drawings for 7 experiments (trolley, cave, ship of Theseus, Chinese room, Buridan, teletransporter, brain in a vat) plus a table for Pascal's wager (SEP section 2 wording). Theme colours, labels as numbered badges with an HTML key (badges scale up on phones) [owner: "if fit or useful", 2026-12-05].
 
 ## Checks for any UI change
 320 px and 1440 px, light and dark; reduced motion; no horizontal overflow
