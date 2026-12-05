@@ -25,6 +25,11 @@ msgstr "{name}: the thought experiment explained"
 
 #. js-lingui-explicit-id
 #: src/views/ResultsView.astro
+msgid "{pct}% {who} {label}"
+msgstr "{pct}% {who} {label}"
+
+#. js-lingui-explicit-id
+#: src/views/ResultsView.astro
 msgid "{pct}% of philosophers: {label}"
 msgstr "{pct}% of philosophers: {label}"
 
@@ -189,6 +194,11 @@ msgstr "Among our 47"
 #: src/views/ResultsView.astro
 msgid "Among philosophers, on the {n} questions the survey covers:"
 msgstr "Among philosophers, on the {n} questions the survey covers:"
+
+#. js-lingui-explicit-id
+#: src/views/ResultsView.astro
+msgid "Among the general public, on the {n} questions with a robust survey:"
+msgstr "Among the general public, on the {n} questions with a robust survey:"
 
 #. js-lingui-explicit-id
 #: src/components/ExperimentFigure.astro
@@ -468,6 +478,11 @@ msgstr "From the inside, nothing would feel different."
 #: src/components/ExperimentFigure.astro
 msgid "Gain all"
 msgstr "Gain all"
+
+#. js-lingui-explicit-id
+#: src/views/ResultsView.astro
+msgid "General public: Pew Research Center surveys with probability samples (35 countries, 2024; United States, 2022-2024), only where they ask nearly the same question. Sources:"
+msgstr "General public: Pew Research Center surveys with probability samples (35 countries, 2024; United States, 2022-2024), only where they ask nearly the same question. Sources:"
 
 #. js-lingui-explicit-id
 #: src/layouts/Base.astro

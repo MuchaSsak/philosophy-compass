@@ -13,9 +13,10 @@
     quizUrl: string;
     methodUrl: string;
     surveyUrl: string;
+    pubSources: { label: string; url: string }[];
     ui: Record<string, string>;
   }
-  let { lang, thinkers, questions, branches, quizUrl, methodUrl, surveyUrl, ui }: Props = $props();
+  let { lang, thinkers, questions, branches, quizUrl, methodUrl, surveyUrl, pubSources, ui }: Props = $props();
 
   const fill = (s: string, v: Record<string, string | number>) => s.replace(/\{(\w+)\}/g, (_, k) => String(v[k] ?? ''));
   const pctFmt = new Intl.NumberFormat(lang, { maximumFractionDigits: 1 });
@@ -118,6 +119,28 @@
     if (f.pct > 50) return 'majority';
     return f.pct >= Math.max(...Object.values(figs!).map((x) => x.pct)) ? 'plurality' : 'minority';
   }
+  type Pub = NonNullable<ResultQuestion['pub']>;
+  /** The public figure for an answer: its own group, or (for an answer the largest group rules out) that group. */
+  function pubFor(p: Pub | undefined, a: string): { pct: number; label: string; side?: Side } | undefined {
+    if (!p) return undefined;
+    const max = Math.max(...p.groups.map((g) => g.pct));
+    const g = p.groups.find((x) => x.ids.includes(a));
+    if (g) return { pct: g.pct, label: g.label, side: g.tag === false ? undefined : g.pct > 50 ? 'majority' : g.pct >= max ? 'plurality' : 'minority' };
+    const top = p.groups.find((x) => x.pct === max)!;
+    if (p.rest?.includes(a) && max > 50) return { pct: top.pct, label: top.label, side: 'minority' };
+    return undefined;
+  }
+  const pubSides = $derived.by(() => {
+    const n = { majority: 0, plurality: 0, minority: 0 };
+    if (!answers) return { ...n, total: 0 };
+    for (const q of questions) {
+      const a = answers[q.id];
+      const s = a && a !== 'skip' ? pubFor(q.pub, a)?.side : undefined;
+      if (s) n[s]++;
+    }
+    return { ...n, total: n.majority + n.plurality + n.minority };
+  });
+  const sideName = (s: Side) => (s === 'majority' ? ui.sideMajority : s === 'plurality' ? ui.sidePlurality : ui.sideMinority);
   const ppSides = $derived.by(() => {
     const n = { majority: 0, plurality: 0, minority: 0 };
     if (!answers) return { ...n, total: 0 };
@@ -299,6 +322,15 @@
         <span class="side minority">{ui.sideMinority}: <b>{ppSides.minority}</b></span>
       </p>
     {/if}
+    {#if pubSides.total}
+      <p class="sides">
+        <span class="lead">{fill(ui.pubLead, { n: String(pubSides.total) })}</span>
+        <span class="side majority">{ui.sideMajority}: <b>{pubSides.majority}</b></span>
+        {#if pubSides.plurality}<span class="side plurality">{ui.sidePlurality}: <b>{pubSides.plurality}</b></span>{/if}
+        <span class="side minority">{ui.sideMinority}: <b>{pubSides.minority}</b></span>
+      </p>
+      <p class="note src">{ui.pubNote} {#each pubSources as s, i (s.url)}<a class="link" href={s.url} rel="noopener" target="_blank">{s.label}</a>{i < pubSources.length - 1 ? '; ' : '.'} {/each}</p>
+    {/if}
     <div class="series">
       {#each branches as br (br.id)}
         {@const bq = questions.filter((q) => q.branch === br.id)}
@@ -313,7 +345,11 @@
                   <b>{optLabel(q, a)}</b>
                   {#if q.pp?.[a]}
                     {@const sd = sideOf(q.pp, a)}
-                    <span class="pp">{fill(ui.ppLine, { pct: pctFmt.format(q.pp[a].pct), label: q.pp[a].label })}{#if sd} <i class="side {sd}">{sd === 'majority' ? ui.sideMajority : sd === 'plurality' ? ui.sidePlurality : ui.sideMinority}</i>{/if}</span>
+                    <span class="pp">{fill(ui.ppLine, { pct: pctFmt.format(q.pp[a].pct), label: q.pp[a].label })}{#if sd} <i class="side {sd}">{sideName(sd)}</i>{/if}</span>
+                  {/if}
+                  {@const pf = pubFor(q.pub, a)}
+                  {#if pf && q.pub}
+                    <span class="pp pub">{fill(ui.pubLine, { pct: pctFmt.format(pf.pct), who: q.pub.who, label: pf.label })}{#if pf.side} <i class="side {pf.side}">{sideName(pf.side)}</i>{/if}</span>
                   {/if}
                 {:else}
                   <b class="skip">{ui.notSure}</b>
@@ -473,6 +509,8 @@
   .side.plurality { background: color-mix(in srgb, var(--blue) 18%, transparent); color: var(--ink); }
   .side.minority { border: 1px solid var(--line); color: var(--ink); }
   .sides .side b { font-weight: 700; }
+  .note.src { margin: -12px 0 22px; font-size: 13.5px; }
+  .box .pp.pub { margin-top: 2px; }
 
   .compass { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1.2fr); gap: 40px; align-items: center; }
   .compass svg { width: 100%; height: auto; max-width: 560px; justify-self: center; overflow: visible; }

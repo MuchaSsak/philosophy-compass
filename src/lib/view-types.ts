@@ -13,4 +13,6 @@ export interface ResultQuestion {
   options: { id: string; label: string; term?: string; axes?: { x?: number; y?: number } }[];
   /** PhilPapers 2020 figure per option id, when the survey asked a matching question. */
   pp?: Record<string, { pct: number; label: string }>;
+  /** General-public figure (src/data/public-surveys.ts), localized. */
+  pub?: { who: string; groups: { ids: string[]; pct: number; label: string; tag?: boolean }[]; rest?: string[] };
 }

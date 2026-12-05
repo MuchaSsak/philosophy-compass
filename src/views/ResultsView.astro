@@ -5,6 +5,7 @@ import { branches } from '../data/branches';
 import { questionsFor, profileFor, philosophers } from '../data/l10n';
 import { ERAS } from '../data/philosophers';
 import { philpapers } from '../data/philpapers';
+import { publicSurveys, PUBLIC_SOURCES } from '../data/public-surveys';
 import { questionSlug } from '../data/slugs';
 import { useT, type Lang } from '../i18n';
 import { url, alternates } from '../lib/routes';
@@ -37,6 +38,7 @@ const questions: ResultQuestion[] = questionsFor(lang).map((q) => {
     more: url(lang, 'questions', questionSlug(q.id)),
     options: q.options.map((o) => ({ id: o.id, label: o.label, term: o.term, axes: o.axes })),
     pp: pp ? Object.fromEntries(Object.entries(pp.options).map(([o, f]) => [o, { pct: f.pct, label: f.label[lang] }])) : undefined,
+    pub: publicSurveys[q.id] ? { who: publicSurveys[q.id].who[lang], rest: publicSurveys[q.id].rest, groups: publicSurveys[q.id].groups.map((g) => ({ ids: g.ids, pct: g.pct, label: g.label[lang], tag: g.tag })) } : undefined,
   };
 });
 
@@ -70,6 +72,9 @@ const ui = {
   sideMajority: t('majority view'),
   sidePlurality: t('most common, under half'),
   sideMinority: t('minority view'),
+  pubLine: t('{pct}% {who} {label}', keep('pct', 'who', 'label')),
+  pubLead: t('Among the general public, on the {n} questions with a robust survey:', keep('n')),
+  pubNote: t('General public: Pew Research Center surveys with probability samples (35 countries, 2024; United States, 2022-2024), only where they ask nearly the same question. Sources:'),
   compass: t('Your compass'),
   compassNote: t('A rough map of two big divides. Each answer moves your dot; each thinker sits where their recorded views put them.'),
   compassDesc: t('Your position: {x} on the nature axis, {y} on the found-or-made axis, from -100 to 100.', keep('x', 'y')),
@@ -107,6 +112,7 @@ const ui = {
     quizUrl={url(lang, 'quiz')}
     methodUrl={url(lang, 'about')}
     surveyUrl={url(lang, 'survey')}
+    pubSources={PUBLIC_SOURCES.map((s) => ({ label: s.label[lang], url: s.url }))}
     {ui}
   />
 </Base>

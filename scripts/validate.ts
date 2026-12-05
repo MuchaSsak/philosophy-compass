@@ -11,6 +11,7 @@ import { questions } from '../src/data/questions';
 import { philosophers } from '../src/data/philosophers';
 import { philpapers } from '../src/data/philpapers';
 import { HOLDERS } from '../src/data/holders';
+import { publicSurveys } from '../src/data/public-surveys';
 import { rankAll, idealAnswers } from '../src/lib/scoring';
 
 let failures = 0;
@@ -54,6 +55,19 @@ for (const [k, names] of Object.entries(HOLDERS)) {
     const p = byShort.get(n) ?? byShort.get(n.split(' ').pop()!);
     if (p && (p.stances[qid]?.[oid] ?? 0) < 0.5) fail(`holders ${k}: ${n} has ${p.stances[qid]?.[oid] ?? 0} there in their stances`);
   }
+}
+
+// Public survey figures: real question and option ids, each option in one group (or the rest) at most.
+for (const [qid, f] of Object.entries(publicSurveys)) {
+  const q = questions.find((x) => x.id === qid);
+  if (!q) { fail(`public-surveys: unknown question ${qid}`); continue; }
+  const used = new Set<string>();
+  for (const id of [...f.groups.flatMap((g) => g.ids), ...(f.rest ?? [])]) {
+    if (!q.options.some((o) => o.id === id)) fail(`public-surveys ${qid}: unknown option ${id}`);
+    if (used.has(id)) fail(`public-surveys ${qid}: ${id} used twice`);
+    used.add(id);
+  }
+  if (f.groups.reduce((s, g) => s + g.pct, 0) > 100) fail(`public-surveys ${qid}: groups add up to more than 100`);
 }
 
 for (const p of philosophers) {

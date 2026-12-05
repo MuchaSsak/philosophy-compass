@@ -49,6 +49,13 @@ No database. All content is static data compiled into the pages.
   most common, under half; otherwise minority view. Figures are "accept or lean", several answers
   allowed. Checked 2026-12-05 against research part A: no unmapped survey answer is larger than the top
   mapped one, so "most common" holds.
+- General public [repo: src/data/public-surveys.ts, Results.svelte `pubFor`]: only 5 questions (god,
+  afterlife, consciousness, moral-facts, liberty), Pew probability samples (35-country median 2024; US
+  Religious Landscape Study 2023-24; US views of government 2022). Groups are exclusive published
+  answers mapped to quiz options; same thresholds; `tag: false` = figure shown, no tag (loose mapping);
+  `rest` = options outside every group, tagged minority only when the largest group is above 50%.
+  Sources and the 27 questions left out (online opt-in panels, old/small samples, no matching wording):
+  research/2026-12-05-public-surveys.md. `npm run validate` checks ids and that groups sum to <= 100.
 
 ## Share code
 One base-36 character per question (option index), `_` = skipped, in the URL hash `#a=`; 32 characters

@@ -12,3 +12,4 @@
 ## [2026-12-05] experiments | Figures on 8 thought-experiment pages (own SVGs + Pascal table after SEP), EN + PL.
 ## [2026-12-05] voice | /voice page (prompt for the reader's own chatbot, voice interview, results link) and home page bar; not in the nav (owner's request).
 ## [2026-12-05] results | Majority / minority tags against PhilPapers 2020 on the results page; survey kicker and stacked pager labels removed.
+## [2026-12-05] results | General-public majority / minority on 5 questions from Pew probability samples (src/data/public-surveys.ts, research/2026-12-05-public-surveys.md).
