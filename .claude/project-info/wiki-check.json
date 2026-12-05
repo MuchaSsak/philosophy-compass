@@ -1,0 +1,18 @@
+{
+  "areas": [
+    { "prefix": "src/data/", "pages": ["data-model.md"] },
+    { "prefix": "scripts/", "pages": ["data-model.md", "technologies.md"] },
+    { "prefix": "src/lib/scoring.ts", "pages": ["data-model.md"] },
+    { "prefix": "src/lib/storage.ts", "pages": ["compliance-and-data.md", "data-model.md"] },
+    { "prefix": "src/lib/routes.ts", "pages": ["structure.md"] },
+    { "prefix": "src/pages/", "pages": ["structure.md"] },
+    { "prefix": "src/views/", "pages": ["structure.md", "requirements.md"] },
+    { "prefix": "src/components/", "pages": ["requirements.md", "design.md"] },
+    { "prefix": "src/styles/", "pages": ["design.md"] },
+    { "prefix": "src/layouts/", "pages": ["seo.md", "design.md"] },
+    { "prefix": "src/locales/", "pages": ["i18n.md"] },
+    { "prefix": "src/i18n/", "pages": ["i18n.md"] },
+    { "prefix": "vercel.json", "pages": ["technologies.md"] },
+    { "prefix": "astro.config.mjs", "pages": ["technologies.md", "seo.md"] }
+  ]
+}

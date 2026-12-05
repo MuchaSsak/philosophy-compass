@@ -1,0 +1,34 @@
+# Requirements
+
+## Users and roles
+One role: an anonymous visitor (no accounts). Who they are: root `PRODUCT.md`.
+
+## Features
+| id | feature | priority | acceptance criteria | status |
+| --- | --- | --- | --- | --- |
+| F1 | Quiz: 32 questions in 9 series | must | tap or key answers (letters / 1-8, N or 0 = not sure, arrows move); auto-advance; "What this asks" panel; per-answer info (definition, comparison, "Held by" names from `src/data/holders.ts`); progress resumes after reload; two-step start over | done |
+| F2 | Results | must | pile of thinkers (top 10 / all 47) with % and names readable (phones: name above a thin book, length = agreement); selected thinker's cover; question-by-question table; compass with numbered top five; series answers next to PhilPapers figures; copy share link (`#a=` code); history of last 10 with two-step delete | done |
+| F3 | Philosopher profiles (47) | must | tagline, summary, ideas, works, quote with translator, views by series with "leaning" tags, closest thinkers, influences, thought experiments, Wikipedia + SEP links | done |
+| F4 | Question explainers (32) | must | each answer with for / against / who holds it, PhilPapers figure, prev/next | done |
+| F5 | Schools (28), thought experiments (23), glossary (197), survey, method | must | one page each (experiments also 23 detail pages); terms link to the glossary with a hover/focus tooltip | done |
+| F6 | EN + PL | must | every page in both, localized slugs, hreflang, language menu with SVG flags | done |
+| F7 | Dark mode | must | follows the system; header toggle stored in `pc:theme` | done |
+| F8 | Privacy + terms | must | storage keys listed; buttons delete `pc:*` data | done |
+| F9 | Link to Denomination Compass | should | theism answer on the God question links to denoms | done |
+
+## Key flows
+1. Home → Start → 32 covers → results (`/en/results#a=<code>`), saved to history.
+2. Shared link → results rebuilt from the code alone (no storage needed).
+3. Reload mid-quiz → "Resumed where you left off".
+Edge cases: no answers, all "Not sure" or an invalid code → "No results yet" with Start
+[repo: src/components/Results.svelte]; storage blocked → the quiz works for the visit, nothing saved
+[repo: src/lib/storage.ts].
+
+## Non-functional
+- Static HTML; only the quiz and results hydrate (Svelte islands).
+- WCAG 2.2 AA; keyboard complete; reduced motion respected.
+- No horizontal overflow at 320 px; checks at 320 and 1440 px [user, 2026-12-05].
+- Light and dark themes.
+
+## Explicitly not building
+AI readings, accounts, comments, ads, analytics beyond Vercel's own.

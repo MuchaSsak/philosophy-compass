@@ -1,0 +1,9 @@
+# Log (append-only, newest last)
+
+## [2026-12-05] research | Question bank, stances for 47 thinkers (four eras + three re-score passes), explainers, glossary, schools, thought experiments, SEO and competitor research in research/.
+## [2026-12-05] design | Round 1 three looks; owner picked "B Paperback shelf"; round 2 with SVG flags and a flat results pile; "Go, build it". Direction contract in .impeccable/surfaces/.
+## [2026-12-05] build | Quiz, results, profiles, question explainers, schools, experiments, glossary, survey, method, legal pages in EN + PL (230 pages).
+## [2026-12-05] seo | Open Graph images (scripts/og.ts) and robots.txt.
+## [2026-12-05] quiz | Answer info lists "Held by" names (src/data/holders.ts), owner's request; validate cross-checks them against stances.
+## [2026-12-05] design | Impeccable finish review: "fix" with 8 items (phone pile, compass, quiz fold, kickers, side stripe, step cards, glyph icons, summary marker); all applied.
+## [2026-12-05] init | Created project-info: README, project-brief, brand, requirements, structure, technologies, data-model, i18n, seo, compliance-and-data, design, conventions, working-agreement, lessons, open-questions, log. Sources: owner's brief and answers, repo, research/.
