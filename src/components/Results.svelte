@@ -111,22 +111,74 @@
   // Compass: -1..1 on both axes → SVG 0..400 (y up), with room for the axis labels inside the frame.
   const X = (v: number) => 200 + v * 165;
   const Y = (v: number) => 200 - v * 165;
-  /** Name labels for the top five and "You", nudged down when they would overlap. */
+  /** The top five in SVG units, nudged apart (and off "You") where their numbered rings would cover each other. */
+  const topDots = $derived.by(() => {
+    const placed: { x: number; y: number }[] = [{ x: X(me.x), y: Y(me.y) }];
+    return ranking.slice(0, 5).map((r, i) => {
+      const d = dots.find((x) => x.t.id === r.id)!;
+      let x = X(d.x);
+      let y = Y(d.y);
+      for (let n = 0; n < 12; n++) {
+        const near = placed.find((o) => Math.hypot(o.x - x, o.y - y) < 19);
+        if (!near) break;
+        const dx = x - near.x || 1;
+        const dy = y - near.y;
+        const len = Math.hypot(dx, dy) || 1;
+        x += (dx / len) * 6;
+        y += (dy / len) * 6;
+      }
+      placed.push({ x, y });
+      return { t: d.t, rank: i + 1, x, y };
+    });
+  });
+  let fontsReady = $state(false);
+  $effect(() => { document.fonts?.ready.then(() => (fontsReady = true)); });
+  let ctx: CanvasRenderingContext2D | null = null;
+  /** Rendered text width in SVG units (the viewBox is drawn at roughly 1:1). */
+  function textW(s: string, size: number, weight = 700) {
+    ctx ??= typeof document === 'undefined' ? null : document.createElement('canvas').getContext('2d');
+    if (!ctx) return s.length * size * 0.56;
+    ctx.font = `${weight} ${size}px "Archivo Variable", "Archivo", sans-serif`;
+    return ctx.measureText(s).width;
+  }
+  type Box = { x: number; y: number; w: number; h: number };
+  /** The "You" label: the first free spot around your dot, with a leader line when it had to move away. The top five carry their pile rank instead, named in the legend. */
   const labels = $derived.by(() => {
+    void fontsReady;
     const items = [
       { id: 'me', name: ui.you, x: X(me.x), y: Y(me.y), me: true },
-      ...dots.filter((d) => topIds.has(d.t.id)).map((d) => ({ id: d.t.id, name: d.t.short, x: X(d.x), y: Y(d.y), me: false })),
     ];
-    const placed: { x: number; y: number; w: number; id: string; name: string; me: boolean; right: boolean }[] = [];
-    for (const it of items) {
-      const w = it.name.length * 7 + 6;
-      const right = it.x + 12 + w < 394;
-      let ly = it.y;
-      const lx = right ? it.x + 12 : it.x - 12 - w;
-      for (let n = 0; n < 8 && placed.some((p) => Math.abs(p.y - ly) < 15 && lx < p.x + p.w && lx + w > p.x); n++) ly += 15;
-      placed.push({ ...it, x: lx, y: ly, w, right });
-    }
-    return placed;
+    const marks = [...items, ...topDots].map((it) => ({ x: it.x, y: it.y, r: 11 }));
+    // The axis captions are obstacles too.
+    const boxes: Box[] = [
+      { x: 204, y: 6, w: textW(ui.axTop, 11.5, 400) + 6, h: 16 },
+      { x: 204, y: 378, w: textW(ui.axBottom, 11.5, 400) + 6, h: 16 },
+      { x: 4, y: 170, w: Math.max(textW(ui.axLeft1, 11.5, 400), textW(ui.axLeft2, 11.5, 400)) + 8, h: 30 },
+      { x: 396 - Math.max(textW(ui.axRight1, 11.5, 400), textW(ui.axRight2, 11.5, 400)) - 8, y: 170, w: 400, h: 30 },
+    ];
+    const hits = (b: Box) =>
+      marks.some((m) => m.x + m.r > b.x && m.x - m.r < b.x + b.w && m.y + m.r > b.y && m.y - m.r < b.y + b.h) ||
+      boxes.some((o) => o.x < b.x + b.w && b.x < o.x + o.w && o.y < b.y + b.h && b.y < o.y + o.h);
+    const inside = (b: Box) => b.x >= 4 && b.x + b.w <= 396 && b.y >= 4 && b.y + b.h <= 396;
+    return items.map((it) => {
+      const w = textW(it.name, it.me ? 13.5 : 12.5) + 4;
+      const h = 15;
+      const gap = 13;
+      const cands: Box[] = [
+        { x: it.x + gap, y: it.y - h / 2, w, h },
+        { x: it.x - gap - w, y: it.y - h / 2, w, h },
+        { x: it.x - w / 2, y: it.y - gap - h, w, h },
+        { x: it.x - w / 2, y: it.y + gap, w, h },
+      ];
+      for (const dy of [18, -18, 34, -34, 50, -50]) cands.push({ x: it.x + gap, y: it.y + dy - h / 2, w, h }, { x: it.x - gap - w, y: it.y + dy - h / 2, w, h });
+      const b = cands.find((c) => inside(c) && !hits(c)) ?? cands[0];
+      boxes.push(b);
+      const cx = Math.max(b.x, Math.min(it.x, b.x + b.w));
+      const cy = Math.max(b.y, Math.min(it.y, b.y + b.h));
+      const dist = Math.hypot(cx - it.x, cy - it.y);
+      const lead = dist > 17 ? { x1: it.x + ((cx - it.x) / dist) * 10, y1: it.y + ((cy - it.y) / dist) * 10, x2: cx, y2: cy } : null;
+      return { id: it.id, name: it.name, me: it.me, x: b.x + 2, y: b.y + h / 2, lead };
+    });
   });
 </script>
 
@@ -156,12 +208,12 @@
               <p class="tl">{t.tagline}</p>
               <p class="shared">{fill(ui.shared, { n: current.shared })}</p>
             </div>
-            <a class="band bot" href={t.url}>{ui.profile}<span aria-hidden="true"> →</span></a>
+            <a class="band bot" href={t.url}>{ui.profile}<svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6" /></svg></a>
           </article>
         {/if}
 
         <div>
-          <ol class="pile" aria-label={ui.pileLabel}>
+          <ol class="pile" aria-label={ui.pileLabel} style:--max={ranking[0]?.percent || 100}>
             {#each visible as r, i (r.id)}
               {@const t = byId[r.id]}
               <li>
@@ -196,7 +248,7 @@
                   <th scope="row"><a href={q.more}>{q.text}</a></th>
                   <td data-l={ui.you}>{optLabel(q, b.answer)}</td>
                   <td data-l={t.short}>{theirView(q, t)}</td>
-                  <td class="v {v}"><span aria-hidden="true">{v === 'agree' ? '●' : v === 'partly' ? '◐' : '○'}</span><span class="sr">{ui[v]}</span></td>
+                  <td class="v {v}"><svg width="16" height="16" viewBox="0 0 16 16" aria-hidden="true"><circle cx="8" cy="8" r="6" fill={v === 'agree' ? 'currentColor' : 'none'} stroke="currentColor" stroke-width="1.5" />{#if v === 'partly'}<path d="M8 2a6 6 0 0 1 0 12z" fill="currentColor" />{/if}</svg><span class="sr">{ui[v]}</span></td>
                 </tr>
               {/each}
             </tbody>
@@ -247,10 +299,15 @@
       <h2 id="compass-h" class="display h2">{ui.compass}</h2>
       <p class="note">{ui.compassNote}</p>
       <ul class="legend">
-        <li><i class="me" aria-hidden="true"></i>{ui.you}</li>
-        <li><i class="top" aria-hidden="true"></i>{ui.topFive}</li>
-        <li><i class="other" aria-hidden="true"></i>{ui.others}</li>
+        <li><svg class="sw" viewBox="0 0 20 20" aria-hidden="true"><circle cx="10" cy="10" r="7" class="me" /></svg>{ui.you}</li>
+        <li><svg class="sw" viewBox="0 0 20 20" aria-hidden="true"><circle cx="10" cy="10" r="4.5" class="other" /></svg>{ui.others}</li>
       </ul>
+      <h3 class="caps top5-h">{ui.topFive}</h3>
+      <ol class="legend top5">
+        {#each topDots as d (d.t.id)}
+          <li><svg class="sw" viewBox="0 0 20 20" aria-hidden="true"><g class="top"><circle cx="10" cy="10" r="8.5" /><text x="10" y="10" text-anchor="middle" dominant-baseline="central">{d.rank}</text></g></svg>{d.t.short}</li>
+        {/each}
+      </ol>
     </div>
     <svg viewBox="0 0 400 400" role="img" aria-labelledby="compass-h compass-desc">
       <desc id="compass-desc">{fill(ui.compassDesc, { x: Math.round(me.x * 100), y: Math.round(me.y * 100) })}</desc>
@@ -264,8 +321,11 @@
       {#each dots.filter((d) => !topIds.has(d.t.id)) as d (d.t.id)}
         <circle cx={X(d.x)} cy={Y(d.y)} r="4" class="other"><title>{d.t.name}</title></circle>
       {/each}
-      {#each dots.filter((d) => topIds.has(d.t.id)) as d (d.t.id)}
-        <circle cx={X(d.x)} cy={Y(d.y)} r="6" fill={d.t.color} class="top"><title>{d.t.name}</title></circle>
+      {#each labels as l (l.id)}
+        {#if l.lead}<line x1={l.lead.x1} y1={l.lead.y1} x2={l.lead.x2} y2={l.lead.y2} class="lead" />{/if}
+      {/each}
+      {#each topDots.slice().reverse() as d (d.t.id)}
+        <g class="top"><title>{d.t.name}</title><circle cx={d.x} cy={d.y} r="9" /><text x={d.x} y={d.y} text-anchor="middle" dominant-baseline="central">{d.rank}</text></g>
       {/each}
       <circle cx={X(me.x)} cy={Y(me.y)} r="8" class="me" />
       {#each labels as l (l.id)}
@@ -323,15 +383,16 @@
   .book .dates { margin: 0; font-family: var(--font-grot); font-size: 14px; color: var(--muted); }
   .book .tl { margin: 14px 0 0; font-size: 15.5px; line-height: 1.5; }
   .book .shared { margin: 12px 0 0; font-family: var(--font-grot); font-size: 13px; color: var(--muted); }
-  .book .bot { display: flex; align-items: center; justify-content: center; height: 58px; font-family: var(--font-grot); font-size: 14px; font-weight: 650; letter-spacing: .02em; text-decoration: none; }
+  .book .bot { display: flex; align-items: center; justify-content: center; gap: 8px; height: 58px; font-family: var(--font-grot); font-size: 14px; font-weight: 650; letter-spacing: .02em; text-decoration: none; }
   .book .bot:hover { filter: brightness(1.1); }
 
   .pile { list-style: none; margin: 0; padding: 0; display: grid; gap: 5px; }
   .pile li { display: flex; align-items: center; gap: 14px; }
-  .spine { display: flex; align-items: center; gap: 12px; height: 52px; padding: 0 16px; width: calc((100% - 5.5rem) * var(--p) / 100); min-width: max-content; background: var(--c); color: #f7f3eb; border: 0; border-radius: 2px; cursor: pointer; text-align: left; font: inherit; animation: slide .9s cubic-bezier(.16, 1, .3, 1) both; }
+  .spine { display: flex; align-items: center; gap: 12px; height: 52px; padding: 0 16px; width: calc((100% - 5.5rem) * var(--p) / var(--max, 100)); min-width: max-content; background: var(--c); color: #f7f3eb; border: 0; border-radius: 2px; cursor: pointer; text-align: left; font: inherit; animation: slide .9s cubic-bezier(.16, 1, .3, 1) both; }
   .spine:hover { filter: brightness(1.1); }
   .spine[aria-pressed='true'] { box-shadow: 0 0 0 2px var(--paper), 0 0 0 4px var(--ink); }
   @keyframes slide { from { width: 0; min-width: 0; } }
+  @keyframes grow { from { width: 0; } }
   .rk { font-family: var(--font-grot); font-size: 12px; font-weight: 700; opacity: .75; width: 1.3em; font-variant-numeric: tabular-nums; }
   .nm { font-family: var(--font-grot); font-weight: 700; font-stretch: 88%; font-size: 18.5px; white-space: nowrap; }
   .yr { margin-left: auto; padding-left: 10px; font-family: var(--font-grot); font-size: 13px; opacity: .85; white-space: nowrap; font-variant-numeric: tabular-nums; }
@@ -340,14 +401,18 @@
   .more { margin-top: 12px; background: none; border: 0; padding: 10px 0; font-family: var(--font-grot); font-size: 14.5px; font-weight: 600; color: var(--ink); cursor: pointer; text-decoration: underline; text-underline-offset: 4px; text-decoration-color: var(--line); }
 
   .cmp { margin-top: 30px; border-top: 1px solid var(--line); }
-  .cmp summary { cursor: pointer; padding: 16px 0; font-family: var(--font-grot); font-weight: 650; font-size: 15.5px; }
+  .cmp summary { cursor: pointer; padding: 16px 0; font-family: var(--font-grot); font-weight: 650; font-size: 15.5px; list-style: none; display: flex; align-items: center; gap: 12px; }
+  .cmp summary::-webkit-details-marker { display: none; }
+  .cmp summary::before { content: ''; flex: none; width: 7px; height: 7px; margin-left: 2px; border-right: 2px solid currentColor; border-bottom: 2px solid currentColor; transform: rotate(-45deg); transition: transform .2s; }
+  .cmp[open] summary::before { transform: rotate(45deg) translate(-2px, -2px); }
   .cmp table { width: 100%; border-collapse: collapse; font-size: 15px; line-height: 1.4; }
   .cmp th, .cmp td { text-align: left; vertical-align: top; padding: 10px 12px 10px 0; border-top: 1px solid var(--line); }
   .cmp thead th { font-family: var(--font-grot); font-size: 12.5px; font-weight: 700; text-transform: uppercase; letter-spacing: .05em; color: var(--muted); border-top: 0; }
   .cmp tbody th { font-weight: 500; width: 40%; }
   .cmp tbody th a { color: inherit; text-decoration: none; }
   .cmp tbody th a:hover { text-decoration: underline; text-underline-offset: 3px; }
-  .cmp .v { width: 2rem; font-size: 18px; text-align: center; }
+  .cmp .v { width: 2rem; text-align: center; }
+  .cmp .v svg { display: inline-block; vertical-align: -3px; }
   .v.agree { color: var(--ink); } .v.partly { color: var(--muted); } .v.differ { color: var(--muted); }
 
   .actions { display: flex; flex-wrap: wrap; align-items: center; gap: 12px 14px; margin-top: 34px; }
@@ -357,8 +422,8 @@
   .h2 { font-size: clamp(1.9rem, 1.3rem + 2.2vw, 3rem); margin: 0; }
   .note { margin: 10px 0 26px; color: var(--muted); font-size: 15.5px; line-height: 1.55; max-width: 70ch; }
   .note a { color: var(--ink); }
-  .series { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 14px; align-items: start; }
-  .box { background: var(--paper); border-radius: 2px; overflow: hidden; box-shadow: 0 1px 1px rgb(40 30 15 / .12); }
+  .series { columns: 3; column-gap: 14px; }
+  .box { background: var(--paper); border-radius: 2px; overflow: hidden; box-shadow: 0 1px 1px rgb(40 30 15 / .12); break-inside: avoid; margin-bottom: 14px; }
   .box h3 { margin: 0; padding: 9px 16px; font-size: 12.5px; letter-spacing: .07em; }
   .box ul { list-style: none; margin: 0; padding: 4px 16px 10px; }
   .box li { padding: 11px 0; border-top: 1px solid var(--line); }
@@ -375,14 +440,18 @@
   .axis { stroke: var(--line); stroke-dasharray: 3 4; }
   .ax { font-family: var(--font-grot); font-size: 11.5px; fill: var(--muted); }
   .lbl { font-family: var(--font-grot); font-size: 12.5px; font-weight: 700; fill: var(--ink); paint-order: stroke; stroke: var(--paper); stroke-width: 3px; }
+  .lead { stroke: var(--muted); stroke-width: 1; }
   .compass circle.other { fill: var(--muted); opacity: .35; }
-  .compass circle.top { stroke: var(--paper); stroke-width: 2; }
+  .compass .top circle { fill: var(--paper); stroke: var(--ink); stroke-width: 1.5; }
+  .compass .top text { font-family: var(--font-grot); font-size: 10.5px; font-weight: 700; fill: var(--ink); }
   .compass circle.me { fill: var(--ink); stroke: var(--paper); stroke-width: 3; }
   .me-l { font-size: 13.5px; }
   .legend { list-style: none; padding: 0; margin: 0; display: flex; flex-wrap: wrap; gap: 8px 20px; font-family: var(--font-grot); font-size: 14px; color: var(--muted); }
   .legend li { display: flex; align-items: center; gap: 8px; }
-  .legend i { width: 12px; height: 12px; border-radius: 50%; display: inline-block; }
-  .legend .me { background: var(--ink); } .legend .top { background: #3f6d9a; } .legend .other { background: var(--muted); opacity: .4; }
+  .legend .sw { width: 20px; height: 20px; flex: none; overflow: visible; }
+  .legend .sw .me { stroke-width: 0; }
+  .top5-h { margin: 20px 0 10px; font-size: 12.5px; color: var(--muted); }
+  .top5 { color: var(--ink); font-weight: 600; }
 
   .hist { padding-bottom: 72px; }
   .h3 { font-size: 15px; margin: 0 0 12px; }
@@ -394,7 +463,7 @@
   .del button { background: none; border: 0; padding: 8px 0; color: var(--muted); font: inherit; cursor: pointer; text-decoration: underline; text-underline-offset: 3px; }
   .del button:hover { color: var(--ink); }
 
-  @media (max-width: 1000px) { .series { grid-template-columns: repeat(2, minmax(0, 1fr)); } }
+  @media (max-width: 1000px) { .series { columns: 2; } }
   @media (max-width: 900px) {
     .in { padding-block: 36px 36px; }
     .stack { grid-template-columns: 1fr; gap: 28px; }
@@ -406,10 +475,22 @@
     .cmp tbody th { width: auto; }
   }
   @media (max-width: 640px) {
-    .series { grid-template-columns: 1fr; }
+    .series { columns: 1; }
+    /* Phones: the name reads above a thin book whose length is still the agreement. */
+    .pile { gap: 8px; }
+    .pile li { display: grid; grid-template-columns: minmax(0, 1fr) auto; align-items: end; gap: 0 10px; }
+    .spine { display: grid; grid-template-columns: auto minmax(0, 1fr); align-items: baseline; gap: 6px 8px; width: 100%; min-width: 0; height: auto; padding: 6px 8px; background: none; color: var(--ink); animation: none; }
+    .spine::after { content: ''; grid-column: 1 / -1; height: 12px; width: calc(100% * var(--p) / var(--max, 100)); background: var(--c); border-radius: 2px; animation: grow .9s cubic-bezier(.16, 1, .3, 1) both; }
+    .spine:hover { filter: none; }
+    .spine:hover .nm { text-decoration: underline; text-underline-offset: 3px; }
+    .spine[aria-pressed='true'] { background: var(--kraft-2); box-shadow: none; }
+    .rk { opacity: 1; color: var(--muted); }
+    .nm { white-space: normal; font-size: 17px; line-height: 1.2; }
+    .pc { font-size: 21px; min-width: 2.9rem; text-align: right; padding-bottom: 4px; }
     .cmp table, .cmp tbody, .cmp tr { display: block; }
     .cmp thead { display: none; }
-    .cmp tr { display: grid; grid-template-columns: 1fr 1fr 2rem; gap: 2px 12px; padding: 10px 0; border-top: 1px solid var(--line); }
+    .cmp tr { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1fr) 2rem; gap: 2px 12px; padding: 10px 0; border-top: 1px solid var(--line); }
+    .cmp td { overflow-wrap: break-word; hyphens: auto; }
     .cmp th, .cmp td { border: 0; padding: 0; }
     .cmp tbody th { grid-column: 1 / -1; color: var(--muted); font-size: 14px; }
     .cmp td[data-l]::before { content: attr(data-l); display: block; font-family: var(--font-grot); font-size: 11.5px; font-weight: 700; text-transform: uppercase; letter-spacing: .05em; color: var(--muted); }

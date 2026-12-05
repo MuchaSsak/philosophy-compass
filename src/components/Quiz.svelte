@@ -212,7 +212,7 @@
   .cover .mid p { margin: 18px 0 0; color: var(--muted); font-size: 17px; line-height: 1.55; max-width: 46ch; }
   .cover .bot { height: 14px; }
 
-  .asks { margin-top: 14px; background: var(--paper); border-left: 3px solid var(--ink); padding: 16px 20px; font-size: 16px; line-height: 1.6; }
+  .asks { margin-top: 14px; background: var(--paper); border: 1px solid var(--line); border-radius: 2px; padding: 16px 20px; font-size: 16px; line-height: 1.6; }
   .asks p { margin: 0 0 8px; }
   .asks a { font-family: var(--font-grot); font-size: 14.5px; font-weight: 600; }
 
@@ -257,5 +257,19 @@
     .spine { height: 26px; } .spine.done { height: 34px; } .spine.skipped { height: 30px; } .spine.here { height: 46px; }
     .opt { padding: 14px 50px 14px 14px; gap: 10px; }
     .opt b { font-size: 16.5px; }
+  }
+  /* Phones: all answers and "Not sure" inside the first screen (390 x 844). */
+  @media (max-width: 480px) {
+    .shelf { padding-top: 14px; }
+    .legend { margin-top: 6px; }
+    .quiz { gap: 12px; padding-top: 12px; }
+    .cover .top { padding: 10px 16px; font-size: 13px; }
+    .cover .mid { padding: 18px 16px 18px; }
+    .cover .mid p { margin-top: 10px; font-size: 15.5px; line-height: 1.5; }
+    .cover .bot { height: 8px; }
+    .opts { padding-top: 0; gap: 7px; }
+    .opt { padding: 10px 46px 10px 12px; }
+    .info { top: 4px; right: 3px; }
+    .skip { padding: 11px; }
   }
 </style>
