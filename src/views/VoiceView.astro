@@ -1,0 +1,161 @@
+---
+/**
+ * "Take the quiz by voice": a prompt the reader copies into their own chatbot, and how to use it.
+ * Linked from the home page bar only (not in the navigation, owner's request). The site calls no AI.
+ */
+import Base from '../layouts/Base.astro';
+import { questionsFor } from '../data/l10n';
+import { voicePrompt } from '../lib/voice-prompt';
+import { useT, type Lang } from '../i18n';
+import { url, alternates } from '../lib/routes';
+
+const lang = Astro.params.lang as Lang;
+const t = useT(lang);
+const questions = questionsFor(lang);
+const prompt = voicePrompt(lang, Astro.site!, questions);
+const name = t('Take the quiz by voice');
+const host = new URL(Astro.site!).host;
+const sample = questions.map((q, i) => (i % 9 === 4 ? '_' : ((i * 3) % q.options.length).toString(36))).join('');
+const q7 = questions[Math.min(6, questions.length - 1)];
+---
+<Base
+  title={t('Take the philosophy quiz by voice with your own chatbot')}
+  description={t('Copy one prompt into ChatGPT, Claude or another chatbot, switch on voice mode and talk the 32 questions through. At the end it gives you a link to your results.')}
+  alt={alternates('voice')}
+  crumbs={[{ name, path: url(lang, 'voice') }]}
+>
+  <header class="wrap page-head">
+    <h1 class="display">{name}</h1>
+    <p class="lede">{t('Rather talk than click? Copy a prompt into your own chatbot (ChatGPT, Claude, Gemini or another), switch on voice mode and talk it through. It asks the 32 questions, listens to how you think, picks the closest answers and, at the end, gives you a link to your results here.')}</p>
+  </header>
+
+  <section class="wrap" aria-labelledby="s1">
+    <ol class="steps">
+      <li>
+        <div class="tx">
+          <h2 id="s1"><span class="n">1</span>{t('Copy the prompt')}</h2>
+          <p>{t('It tells the chatbot how to interview you, lists the 32 questions with their answers, and explains how to build your results link.')}</p>
+          <p class="act">
+            <button type="button" class="btn btn-primary" data-copy="vp" data-done={t('Copied. Now paste it into your chatbot.')}>{t('Copy the prompt')}</button>
+            <span class="copied" role="status" aria-live="polite"></span>
+          </p>
+          <details class="pv">
+            <summary>{t('Show the prompt')}</summary>
+            <pre id="vp">{prompt}</pre>
+          </details>
+        </div>
+      </li>
+      <li>
+        <div class="tx">
+          <h2><span class="n">2</span>{t('Paste it as your first message')}</h2>
+          <p>{t('Open the chatbot app on your phone (or its website), start a new chat, paste the prompt and send it.')}</p>
+        </div>
+        <div class="phone" aria-hidden="true">
+          <div class="scr">
+            <div class="bub me">{prompt.slice(0, 150)}…</div>
+            <div class="bub ai">{t('Welcome! Question 1: {text}', { text: questions[0].text })}</div>
+            <div class="inp"><span>{t('Message')}</span><i class="mic"></i></div>
+          </div>
+        </div>
+      </li>
+      <li>
+        <div class="tx">
+          <h2><span class="n">3</span>{t('Switch on voice mode and talk')}</h2>
+          <p>{t('Tap the voice button, usually next to the message box. Answer in your own words; say "not sure" to skip a question, or "go back" to change one. When your answer could fit two options, it asks you to say more.')}</p>
+        </div>
+        <div class="phone" aria-hidden="true">
+          <div class="scr voice">
+            <div class="orb"></div>
+            <p class="say">{t('Question {n}: {text}', { n: 7, text: q7.text })}</p>
+            <div class="ctrl"><i class="mic"></i><i class="x"></i></div>
+          </div>
+        </div>
+      </li>
+      <li>
+        <div class="tx">
+          <h2><span class="n">4</span>{t('Open your link')}</h2>
+          <p>{t('After the last question it writes a link and lists your answers. Check them, then open the link: your results open here, with the closest philosophers, the compass and every answer.')}</p>
+        </div>
+        <div class="phone" aria-hidden="true">
+          <div class="scr">
+            <div class="bub ai">{t('Here is your link:')} <u>{host}{url(lang, 'results')}#a={sample}</u><br /><br />1. …<br />2. …</div>
+          </div>
+        </div>
+      </li>
+    </ol>
+  </section>
+
+  <section class="wrap notes" aria-labelledby="good">
+    <h2 id="good" class="sec-h">{t('Good to know')}</h2>
+    <ul>
+      <li>{t('This site receives nothing from the conversation. What you say goes to the chatbot company you choose, under its own terms and privacy policy.')}</li>
+      <li>{t('A chatbot can misread you. Check the answers it lists, and the question-by-question table on your results page. You can always take the quiz here by clicking.')}</li>
+      <li>{t('Voice mode, and how long you can use it, depends on the app and your plan.')}</li>
+    </ul>
+    <p class="alt"><a class="btn btn-ghost" href={url(lang, 'quiz')}>{t('Prefer to click? Take the quiz')}</a></p>
+  </section>
+</Base>
+
+<script>
+  for (const b of document.querySelectorAll<HTMLButtonElement>('[data-copy]')) {
+    b.addEventListener('click', async () => {
+      const text = document.getElementById(b.dataset.copy!)!.textContent ?? '';
+      try {
+        await navigator.clipboard.writeText(text);
+      } catch {
+        const ta = document.createElement('textarea');
+        ta.value = text;
+        document.body.append(ta);
+        ta.select();
+        document.execCommand('copy');
+        ta.remove();
+      }
+      const s = b.parentElement!.querySelector('.copied');
+      if (s) s.textContent = b.dataset.done ?? '';
+    });
+  }
+</script>
+
+<style>
+  .steps { list-style: none; margin: 0; padding: 0; }
+  .steps li { display: grid; grid-template-columns: minmax(0, 600px) 230px; justify-content: start; gap: 40px 90px; align-items: start; padding: 28px 0 34px; border-top: 1px solid var(--line); }
+  .steps li:first-child { grid-template-columns: minmax(0, 1fr); }
+  .tx { max-width: 62ch; }
+  .tx h2 { display: flex; align-items: flex-start; gap: 12px; margin: 0; font-size: 24px; font-weight: 600; line-height: 1.25; }
+  .n { flex: none; display: inline-grid; place-items: center; width: 30px; height: 30px; border-radius: 50%; background: var(--ink); color: var(--paper); font-family: var(--font-grot); font-size: 15px; font-weight: 700; margin-top: 1px; }
+  .tx p { margin: 12px 0 0; font-size: 17px; line-height: 1.6; }
+  .act { display: flex; flex-wrap: wrap; align-items: center; gap: 10px 16px; }
+  .copied { font-family: var(--font-grot); font-size: 14.5px; color: var(--muted); }
+  .pv { margin-top: 16px; }
+  .pv summary { cursor: pointer; font-family: var(--font-grot); font-size: 15px; font-weight: 600; }
+  .pv pre { margin: 12px 0 0; max-height: 420px; overflow: auto; padding: 16px; background: var(--paper); border: 1px solid var(--line); border-radius: 2px; font-size: 13px; line-height: 1.5; white-space: pre-wrap; word-break: break-word; }
+
+  /* A generic phone, not any one app. */
+  .phone { width: 230px; padding: 10px; border-radius: 30px; background: var(--ink); box-shadow: var(--shadow-cover); }
+  .scr { height: 330px; border-radius: 22px; background: var(--paper); padding: 26px 12px 12px; display: flex; flex-direction: column; gap: 10px; overflow: hidden; font-family: var(--font-grot); font-size: 12.5px; line-height: 1.4; }
+  .bub { padding: 9px 11px; border-radius: 14px; max-width: 88%; overflow-wrap: anywhere; }
+  .bub.me { align-self: flex-end; background: var(--blue); color: #f7f3eb; border-bottom-right-radius: 4px; max-height: 150px; overflow: hidden; }
+  .bub.ai { align-self: flex-start; background: var(--kraft); color: var(--ink); border-bottom-left-radius: 4px; }
+  .bub u { text-decoration-color: var(--blue); color: var(--blue); }
+  .inp { margin-top: auto; display: flex; align-items: center; justify-content: space-between; padding: 8px 8px 8px 14px; border: 1px solid var(--line); border-radius: 20px; color: var(--muted); }
+  .mic { display: inline-block; width: 26px; height: 26px; border-radius: 50%; background: var(--ink); position: relative; }
+  .mic::after { content: ""; position: absolute; left: 10px; top: 6px; width: 6px; height: 10px; border-radius: 3px; background: var(--paper); }
+  .voice { align-items: center; justify-content: center; text-align: center; gap: 22px; }
+  .orb { width: 120px; height: 120px; border-radius: 50%; background: radial-gradient(circle at 40% 35%, color-mix(in srgb, var(--blue) 55%, var(--paper)), var(--blue)); }
+  @media (prefers-reduced-motion: no-preference) { .orb { animation: breathe 3.2s ease-in-out infinite; } }
+  @keyframes breathe { 50% { transform: scale(1.07); } }
+  .say { margin: 0; font-size: 13.5px; line-height: 1.45; }
+  .ctrl { display: flex; gap: 18px; }
+  .x { display: inline-block; width: 26px; height: 26px; border-radius: 50%; border: 1.5px solid var(--muted); position: relative; }
+  .x::before, .x::after { content: ""; position: absolute; left: 11px; top: 5px; width: 1.5px; height: 13px; background: var(--muted); transform: rotate(45deg); }
+  .x::after { transform: rotate(-45deg); }
+
+  .notes { padding-top: 22px; padding-bottom: 70px; }
+  .notes ul { margin: 0; padding-left: 1.2em; display: grid; gap: 10px; max-width: 70ch; font-size: 16.5px; line-height: 1.6; }
+  .alt { margin: 26px 0 0; }
+
+  @media (max-width: 760px) {
+    .steps li { grid-template-columns: minmax(0, 1fr); gap: 22px; }
+    .phone { justify-self: center; }
+  }
+</style>

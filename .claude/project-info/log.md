@@ -10,3 +10,4 @@
 ## [2026-12-05] results | Key hint removed from the quiz; "Your results" links + home button when a result is saved; dark-mode band contrast fixed; "not in our 47" research remarks no longer shown (l10n.ts dropOur47).
 ## [2026-12-05] portraits | 46 free-licence portraits from Wikimedia Commons on profiles and the philosophers list (scripts/portraits.ts, owner's request); "about 8 minutes" copy removed; profile quote side stripe removed.
 ## [2026-12-05] experiments | Figures on 8 thought-experiment pages (own SVGs + Pascal table after SEP), EN + PL.
+## [2026-12-05] voice | /voice page (prompt for the reader's own chatbot, voice interview, results link) and home page bar; not in the nav (owner's request).

@@ -18,6 +18,7 @@ experiments `experimentSlug()` in `src/data/l10n.ts` (PL slug from the Polish na
 | PhilPapers survey | `/en/philpapers-survey` | `/pl/ankieta-philpapers` | `SurveyView` |
 | Method | `/en/how-it-works` | `/pl/jak-to-dziala` | `AboutView` |
 | Privacy, terms | `/en/privacy`, `/en/terms` | `/pl/prywatnosc`, `/pl/regulamin` | `LegalView` |
+| Quiz by voice (not in the nav; linked from the home page bar only) | `/en/voice` | `/pl/rozmowa-glosowa` | `VoiceView` |
 | 404 | any unknown path | | `src/pages/404.astro` |
 
 ## How routing works
@@ -26,6 +27,6 @@ language, and each view in `src/views/` reads `Astro.params.lang`. A new page = 
 view + a branch in the dispatcher + nav/footer links in `src/layouts/Base.astro`.
 
 ## Navigation
-Header: Quiz, Philosophers, Big questions, Schools, Thought experiments, Glossary; flag language menu;
-theme toggle. Footer: maker link, How it works, PhilPapers Survey, Privacy, Terms.
+Header: Quiz, Philosophers, Big questions, Schools, Thought experiments, Glossary, and "Your results"
+only once a result is saved; flag language menu; theme toggle. `/voice` is not in the nav. Footer: maker link, How it works, PhilPapers Survey, Privacy, Terms.
 Cross-links: rich text marks (`` `id` ``) become profile or glossary links [repo: src/lib/rich.ts].

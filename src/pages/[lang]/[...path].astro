@@ -21,10 +21,11 @@ import GlossaryView from '../../views/GlossaryView.astro';
 import SurveyView from '../../views/SurveyView.astro';
 import AboutView from '../../views/AboutView.astro';
 import LegalView from '../../views/LegalView.astro';
+import VoiceView from '../../views/VoiceView.astro';
 import experiments from '../../data/gen/experiments.json';
 import { experimentSlug } from '../../data/l10n';
 
-type View = 'quiz' | 'results' | 'philosophers' | 'philosopher' | 'questions' | 'question' | 'schools' | 'experiments' | 'experiment' | 'glossary' | 'survey' | 'about' | 'privacy' | 'terms';
+type View = 'quiz' | 'results' | 'philosophers' | 'philosopher' | 'questions' | 'question' | 'schools' | 'experiments' | 'experiment' | 'glossary' | 'survey' | 'about' | 'privacy' | 'terms' | 'voice';
 
 export function getStaticPaths() {
   const out: { params: { lang: string; path: string }; props: { view: View; id?: string } }[] = [];
@@ -45,6 +46,7 @@ export function getStaticPaths() {
     add(S('about'), 'about');
     add(S('privacy'), 'privacy');
     add(S('terms'), 'terms');
+    add(S('voice'), 'voice');
   }
   return out;
 }
@@ -65,3 +67,4 @@ const { view, id } = Astro.props;
 {view === 'about' && <AboutView />}
 {view === 'privacy' && <LegalView doc="privacy" />}
 {view === 'terms' && <LegalView doc="terms" />}
+{view === 'voice' && <VoiceView />}

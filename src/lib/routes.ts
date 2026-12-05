@@ -13,6 +13,8 @@ export const SECTIONS = {
   about: { en: 'how-it-works', pl: 'jak-to-dziala' },
   privacy: { en: 'privacy', pl: 'prywatnosc' },
   terms: { en: 'terms', pl: 'regulamin' },
+  /** Not in the navigation: linked from the home page bar only (owner, 2026-12-05). */
+  voice: { en: 'voice', pl: 'rozmowa-glosowa' },
 } as const satisfies Record<string, Record<Lang, string>>;
 
 export type Section = keyof typeof SECTIONS;

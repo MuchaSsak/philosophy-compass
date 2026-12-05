@@ -15,6 +15,7 @@ One role: an anonymous visitor (no accounts). Who they are: root `PRODUCT.md`.
 | F7 | Dark mode | must | follows the system; header toggle stored in `pc:theme` | done |
 | F8 | Privacy + terms | must | storage keys listed; buttons delete `pc:*` data | done |
 | F9 | Link to Denomination Compass | should | theism answer on the God question links to denoms | done |
+| F10 | Quiz by voice | should | home page bar (ink band above the footer) links to `/voice`, which is not in the nav; one copyable prompt (built from the question data, `src/lib/voice-prompt.ts`) makes the reader's own chatbot interview them by voice and write `/results#a=<code>`; generic phone mockups show the steps [user, 2026-12-05] | done |
 
 ## Key flows
 1. Home → Start → 32 covers → results (`/en/results#a=<code>`), saved to history.

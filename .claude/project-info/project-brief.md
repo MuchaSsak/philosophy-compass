@@ -23,7 +23,8 @@ approach and stack, different look [user].
   47 philosopher profiles; 32 question explainers; 28 schools; 23 thought experiments; 197-term
   glossary; survey page; method page; privacy and terms. English and Polish.
 - Out: AI features of any kind (owner: people should read and look things up themselves), accounts,
-  ads, tracking cookies, server code.
+  ads, tracking cookies, server code. Allowed since 2026-12-05 (owner's request): a copyable prompt the
+  reader pastes into their own chatbot (`/voice`); the site itself still calls no AI and receives nothing.
 
 ## Constraints
 - Same stack as Denomination Compass: Astro + Svelte + Tailwind, static, Vercel [user].

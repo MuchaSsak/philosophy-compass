@@ -85,6 +85,11 @@ msgid "A brain kept alive in a vat of nutrients"
 msgstr "Mózg utrzymywany przy życiu w kadzi z pożywką"
 
 #. js-lingui-explicit-id
+#: src/views/VoiceView.astro
+msgid "A chatbot can misread you. Check the answers it lists, and the question-by-question table on your results page. You can always take the quiz here by clicking."
+msgstr "Czatbot może Cię źle zrozumieć. Sprawdź odpowiedzi, które wypisze, i tabelę pytanie po pytaniu na stronie wyniku. Zawsze możesz też rozwiązać test tutaj, klikając."
+
+#. js-lingui-explicit-id
 #: src/components/ExperimentFigure.astro
 msgid "A closed room: a question in Chinese goes in through a slot, a man inside follows an English rulebook, an answer in Chinese comes out."
 msgstr "Zamknięty pokój: przez szczelinę wpada pytanie po chińsku, człowiek w środku postępuje według angielskich reguł, na zewnątrz wychodzi odpowiedź po chińsku."
@@ -146,6 +151,11 @@ msgid "accept or lean"
 msgstr "przyjmuje lub skłania się"
 
 #. js-lingui-explicit-id
+#: src/views/VoiceView.astro
+msgid "After the last question it writes a link and lists your answers. Check them, then open the link: your results open here, with the closest philosophers, the compass and every answer."
+msgstr "Po ostatnim pytaniu czatbot napisze link i wypisze Twoje odpowiedzi. Sprawdź je i otwórz link: wynik otworzy się tutaj, z najbliższymi filozofami, kompasem i wszystkimi odpowiedziami."
+
+#. js-lingui-explicit-id
 #: src/views/QuestionView.astro
 msgid "Against"
 msgstr "Przeciw"
@@ -194,6 +204,11 @@ msgstr "Odpowiedz na 32 krótkie pytania o rzeczywistość, poznanie, umysł, wo
 #: src/pages/[lang]/index.astro
 msgid "Answer 32 short questions on the biggest topics in philosophy. Then see which of 47 great thinkers agree with you most, and how professional philosophers answered the same questions."
 msgstr "Odpowiedz na 32 krótkie pytania o najważniejsze tematy filozofii. Potem zobacz, którzy z 47 wielkich myślicieli zgadzają się z Tobą najbardziej i jak na te same pytania odpowiedzieli zawodowi filozofowie."
+
+#. js-lingui-explicit-id
+#: src/pages/[lang]/index.astro
+msgid "Answer the 32 questions in a voice chat with your own chatbot, then open your results here."
+msgstr "Odpowiedz na 32 pytania w rozmowie głosowej ze swoim czatbotem, a potem otwórz tu swój wynik."
 
 #. js-lingui-explicit-id
 #: src/views/ResultsView.astro
@@ -280,14 +295,29 @@ msgid "Comparison"
 msgstr "Porównanie"
 
 #. js-lingui-explicit-id
+#: src/views/VoiceView.astro
+msgid "Copied. Now paste it into your chatbot."
+msgstr "Skopiowano. Teraz wklej go do swojego czatbota."
+
+#. js-lingui-explicit-id
 #: src/views/ResultsView.astro
 msgid "Copy link to these results"
 msgstr "Kopiuj link do wyniku"
 
 #. js-lingui-explicit-id
+#: src/views/VoiceView.astro
+msgid "Copy one prompt into ChatGPT, Claude or another chatbot, switch on voice mode and talk the 32 questions through. At the end it gives you a link to your results."
+msgstr "Skopiuj jeden prompt do ChatGPT, Claude'a lub innego czatbota, włącz tryb głosowy i przegadaj 32 pytania. Na końcu dostaniesz link do swojego wyniku."
+
+#. js-lingui-explicit-id
 #: src/views/ResultsView.astro
 msgid "Copy the address from your browser bar"
 msgstr "Skopiuj adres z paska przeglądarki"
+
+#. js-lingui-explicit-id
+#: src/views/VoiceView.astro
+msgid "Copy the prompt"
+msgstr "Skopiuj prompt"
 
 #. js-lingui-explicit-id
 #: src/components/ExperimentFigure.astro
@@ -452,6 +482,11 @@ msgid "God exists"
 msgstr "Bóg istnieje"
 
 #. js-lingui-explicit-id
+#: src/views/VoiceView.astro
+msgid "Good to know"
+msgstr "Warto wiedzieć"
+
+#. js-lingui-explicit-id
 #: src/views/AboutView.astro
 msgid "Great thinkers rarely fit a multiple-choice question, and a percentage cannot capture a philosophy. Treat your result as a starting point for reading, not a label. The 47 are a selection: famous, influential, and from several traditions, but far from everyone."
 msgstr "Wielcy myśliciele rzadko mieszczą się w pytaniu wielokrotnego wyboru, a procent nie odda całej filozofii. Traktuj wynik jako początek lektury, nie etykietę. 47 osób to wybór: słynnych, wpływowych, z kilku tradycji, ale daleko nie wszystkich."
@@ -460,6 +495,11 @@ msgstr "Wielcy myśliciele rzadko mieszczą się w pytaniu wielokrotnego wyboru,
 #: src/views/QuizView.astro
 msgid "Held by"
 msgstr "Kto tak uważa"
+
+#. js-lingui-explicit-id
+#: src/views/VoiceView.astro
+msgid "Here is your link:"
+msgstr "Oto Twój link:"
 
 #. js-lingui-explicit-id
 #: src/components/ExperimentFigure.astro
@@ -481,6 +521,11 @@ msgstr "Jak odpowiedziało 1785 zawodowych filozofów: 67% ateizm, 59% kompatybi
 #: src/views/AboutView.astro
 msgid "How it works"
 msgstr "Jak to działa"
+
+#. js-lingui-explicit-id
+#: src/pages/[lang]/index.astro
+msgid "How it works by voice"
+msgstr "Jak to działa głosowo"
 
 #. js-lingui-explicit-id
 #: src/views/ExperimentView.astro
@@ -537,6 +582,11 @@ msgstr "Czy osoba na Marsie to Ty?"
 #: src/views/QuestionsView.astro
 msgid "Is there a real world? Do we have free will? Does God exist? Each question explained simply: the main answers, the best case for and against, and who holds them."
 msgstr "Czy świat istnieje naprawdę? Czy mamy wolną wolę? Czy Bóg istnieje? Każde pytanie wyjaśnione prosto: główne odpowiedzi, najlepsze argumenty za i przeciw oraz kto je przyjmuje."
+
+#. js-lingui-explicit-id
+#: src/views/VoiceView.astro
+msgid "It tells the chatbot how to interview you, lists the 32 questions with their answers, and explains how to build your results link."
+msgstr "Mówi czatbotowi, jak przeprowadzić z Tobą rozmowę, zawiera 32 pytania z odpowiedziami i wyjaśnia, jak zbudować link do wyniku."
 
 #. js-lingui-explicit-id
 #: src/views/QuizView.astro
@@ -612,6 +662,11 @@ msgstr "Mars: z nowej materii powstaje idealna kopia"
 #: src/layouts/Base.astro
 msgid "Menu"
 msgstr "Menu"
+
+#. js-lingui-explicit-id
+#: src/views/VoiceView.astro
+msgid "Message"
+msgstr "Wiadomość"
 
 #. js-lingui-explicit-id
 #: src/views/GlossaryView.astro
@@ -703,6 +758,16 @@ msgid "of philosophers in the 2020 PhilPapers Survey: {label}"
 msgstr "filozofów w ankiecie PhilPapers 2020: {label}"
 
 #. js-lingui-explicit-id
+#: src/views/VoiceView.astro
+msgid "Open the chatbot app on your phone (or its website), start a new chat, paste the prompt and send it."
+msgstr "Otwórz aplikację czatbota w telefonie (albo jego stronę), zacznij nowy czat, wklej prompt i wyślij."
+
+#. js-lingui-explicit-id
+#: src/views/VoiceView.astro
+msgid "Open your link"
+msgstr "Otwórz swój link"
+
+#. js-lingui-explicit-id
 #: src/views/ResultsView.astro
 msgid "Other thinkers"
 msgstr "Pozostali myśliciele"
@@ -716,6 +781,11 @@ msgstr "Odpowiedzi w naszym teście nie zawsze dokładnie pokrywają się z anki
 #: src/views/ResultsView.astro
 msgid "Partly agree"
 msgstr "Częściowa zgoda"
+
+#. js-lingui-explicit-id
+#: src/views/VoiceView.astro
+msgid "Paste it as your first message"
+msgstr "Wklej go jako pierwszą wiadomość"
 
 #. js-lingui-explicit-id
 #: src/views/ResultsView.astro
@@ -807,6 +877,11 @@ msgid "Portrait of {name}"
 msgstr "Wizerunek: {name}"
 
 #. js-lingui-explicit-id
+#: src/views/VoiceView.astro
+msgid "Prefer to click? Take the quiz"
+msgstr "Wolisz klikać? Rozwiąż test"
+
+#. js-lingui-explicit-id
 #: src/views/ExperimentView.astro
 #: src/views/QuestionView.astro
 #: src/views/QuizView.astro
@@ -840,6 +915,11 @@ msgid "Question {n} of {total}"
 msgstr "Pytanie {n} z {total}"
 
 #. js-lingui-explicit-id
+#: src/views/VoiceView.astro
+msgid "Question {n}: {text}"
+msgstr "Pytanie {n}: {text}"
+
+#. js-lingui-explicit-id
 #: src/views/ResultsView.astro
 msgid "Question by question: you and {name}"
 msgstr "Pytanie po pytaniu: Ty i {name}"
@@ -859,6 +939,16 @@ msgstr "Pasujące odpowiedzi z testu"
 #: src/views/AboutView.astro
 msgid "Quotes are checked against the source text and name the translator."
 msgstr "Cytaty są sprawdzone z tekstem źródłowym i podają tłumacza."
+
+#. js-lingui-explicit-id
+#: src/pages/[lang]/index.astro
+msgid "Rather talk than click?"
+msgstr "Wolisz mówić niż klikać?"
+
+#. js-lingui-explicit-id
+#: src/views/VoiceView.astro
+msgid "Rather talk than click? Copy a prompt into your own chatbot (ChatGPT, Claude, Gemini or another), switch on voice mode and talk it through. It asks the 32 questions, listens to how you think, picks the closest answers and, at the end, gives you a link to your results here."
+msgstr "Wolisz mówić niż klikać? Skopiuj prompt do swojego czatbota (ChatGPT, Claude, Gemini lub inny), włącz tryb głosowy i porozmawiajcie. Czatbot zada 32 pytania, wysłucha, jak myślisz, dobierze najbliższe odpowiedzi, a na końcu poda link do Twojego wyniku na tej stronie."
 
 #. js-lingui-explicit-id
 #: src/views/PhilosopherView.astro
@@ -947,6 +1037,11 @@ msgid "Show fewer"
 msgstr "Pokaż mniej"
 
 #. js-lingui-explicit-id
+#: src/views/VoiceView.astro
+msgid "Show the prompt"
+msgstr "Pokaż prompt"
+
+#. js-lingui-explicit-id
 #: src/layouts/Base.astro
 msgid "Skip to content"
 msgstr "Przejdź do treści"
@@ -1019,6 +1114,16 @@ msgid "Switch"
 msgstr "Zwrotnica"
 
 #. js-lingui-explicit-id
+#: src/views/VoiceView.astro
+msgid "Switch on voice mode and talk"
+msgstr "Włącz tryb głosowy i rozmawiaj"
+
+#. js-lingui-explicit-id
+#: src/views/VoiceView.astro
+msgid "Take the philosophy quiz by voice with your own chatbot"
+msgstr "Test filozoficzny w rozmowie głosowej z Twoim czatbotem"
+
+#. js-lingui-explicit-id
 #: src/views/ExperimentView.astro
 #: src/views/PhilosopherView.astro
 #: src/views/QuestionView.astro
@@ -1029,6 +1134,16 @@ msgstr "Zrób test"
 #: src/views/ResultsView.astro
 msgid "Take the quiz again"
 msgstr "Zrób test jeszcze raz"
+
+#. js-lingui-explicit-id
+#: src/views/VoiceView.astro
+msgid "Take the quiz by voice"
+msgstr "Test w rozmowie głosowej"
+
+#. js-lingui-explicit-id
+#: src/views/VoiceView.astro
+msgid "Tap the voice button, usually next to the message box. Answer in your own words; say \"not sure\" to skip a question, or \"go back\" to change one. When your answer could fit two options, it asks you to say more."
+msgstr "Stuknij przycisk trybu głosowego, zwykle obok pola wiadomości. Odpowiadaj własnymi słowami; powiedz „nie wiem”, żeby pominąć pytanie, albo „wróć”, żeby zmienić odpowiedź. Gdy Twoja odpowiedź pasuje do dwóch możliwości, czatbot poprosi o doprecyzowanie."
 
 #. js-lingui-explicit-id
 #: src/layouts/Base.astro
@@ -1122,6 +1237,11 @@ msgid "Thinkers who agree with you most"
 msgstr "Myśliciele, z którymi zgadzasz się najbardziej"
 
 #. js-lingui-explicit-id
+#: src/views/VoiceView.astro
+msgid "This site receives nothing from the conversation. What you say goes to the chatbot company you choose, under its own terms and privacy policy."
+msgstr "Ta strona nie dostaje nic z rozmowy. To, co mówisz, trafia do firmy, której czatbota wybierzesz, na jej własnych zasadach i według jej polityki prywatności."
+
+#. js-lingui-explicit-id
 #: src/layouts/Base.astro
 #: src/pages/[lang]/index.astro
 #: src/views/ExperimentsView.astro
@@ -1171,9 +1291,19 @@ msgid "Version {v}, {date}"
 msgstr "Wersja {v}, {date}"
 
 #. js-lingui-explicit-id
+#: src/views/VoiceView.astro
+msgid "Voice mode, and how long you can use it, depends on the app and your plan."
+msgstr "Dostępność trybu głosowego i limit czasu rozmowy zależą od aplikacji i Twojego planu."
+
+#. js-lingui-explicit-id
 #: src/views/GlossaryView.astro
 msgid "Watch out"
 msgstr "Uwaga"
+
+#. js-lingui-explicit-id
+#: src/views/VoiceView.astro
+msgid "Welcome! Question 1: {text}"
+msgstr "Witaj! Pytanie 1: {text}"
 
 #. js-lingui-explicit-id
 #: src/views/QuizView.astro
