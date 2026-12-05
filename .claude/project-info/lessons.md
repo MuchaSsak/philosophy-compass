@@ -29,3 +29,4 @@
 - Playwright `setContent` on about:blank cannot load local fonts: write a temp HTML file and `goto` its file URL - 2026-12-05.
 - Smoke tests must pick answer keys within each question's option count (2-8 options) - 2026-12-05.
 - Global CSS class names can hide island elements (`.skip`): prefix globals (`.skip-link`) - 2026-12-05.
+- Descendant selectors in a component (`.cards a`) also style links inside nested popovers: give the outer link its own class, and screenshot every popover state (owner: "the frick with this button") - 2026-12-05.

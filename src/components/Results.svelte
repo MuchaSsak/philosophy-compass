@@ -355,7 +355,7 @@
       {#each campList as c (c.q)}
         {@const nm = c.o.term ?? c.o.label}
         <li style:--c={c.color} class:open={openCamp === c.q}>
-          <a href={c.o.href}>
+          <a class="cl" href={c.o.href}>
             <span class="tp">{c.label}</span>
             <b>{nm}</b>
           </a>
@@ -569,19 +569,20 @@
 
   .char { margin: 14px 0 28px; max-width: 46ch; font-size: clamp(1.25rem, 1.05rem + .8vw, 1.6rem); line-height: 1.45; }
   .cards { list-style: none; margin: 0; padding: 0; display: grid; grid-template-columns: repeat(auto-fill, minmax(190px, 1fr)); gap: 10px; }
-  .cards a { display: flex; flex-direction: column; justify-content: space-between; gap: 18px; height: 100%; min-height: 118px; padding: 14px 16px 16px; border-radius: 2px; background: var(--c); color: #f7f3eb; text-decoration: none; box-shadow: 0 1px 1px rgb(40 30 15 / .15), 0 14px 24px -18px rgb(40 30 15 / .6); transition: transform .15s, box-shadow .15s; }
-  .cards a:hover { transform: translateY(-2px); box-shadow: 0 1px 1px rgb(40 30 15 / .15), 0 18px 28px -18px rgb(40 30 15 / .7); }
+  .cards .cl { display: flex; flex-direction: column; justify-content: space-between; gap: 18px; height: 100%; min-height: 118px; padding: 14px 16px 16px; border-radius: 2px; background: var(--c); color: #f7f3eb; text-decoration: none; box-shadow: 0 1px 1px rgb(40 30 15 / .15), 0 14px 24px -18px rgb(40 30 15 / .6); transition: transform .15s, box-shadow .15s; }
+  .cards .cl:hover { transform: translateY(-2px); box-shadow: 0 1px 1px rgb(40 30 15 / .15), 0 18px 28px -18px rgb(40 30 15 / .7); }
   .cards .tp { font-family: var(--font-grot); font-size: 12px; font-weight: 700; letter-spacing: .07em; text-transform: uppercase; opacity: .85; }
   .cards b { font-size: 23px; font-weight: 600; line-height: 1.15; text-wrap: balance; }
   .cards li { position: relative; }
   .cards li.open, .cards li:hover { z-index: 5; }
-  .cards a { padding-right: 46px; }
+  .cards .cl { padding-right: 46px; }
   .inf { position: absolute; top: 8px; right: 8px; display: grid; place-items: center; width: 36px; height: 36px; border: 0; border-radius: 50%; background: rgb(255 255 255 / .14); color: #f7f3eb; cursor: pointer; }
   .inf:hover, .inf[aria-expanded='true'] { background: #f7f3eb; color: var(--c); }
   .pop { position: absolute; z-index: 6; top: calc(100% + 6px); left: 0; width: max(100%, 280px); padding: 14px 16px; border-radius: 2px; background: var(--ink); color: var(--paper); box-shadow: var(--shadow-pop); font-size: 15px; line-height: 1.5; }
   .pop p { margin: 0 0 8px; }
   .pop .lb { font-weight: 600; }
-  .pop a { color: inherit; font-family: var(--font-grot); font-size: 14px; font-weight: 650; text-underline-offset: 3px; }
+  .pop a { color: inherit; font-family: var(--font-grot); font-size: 14px; font-weight: 650; text-decoration: underline; text-underline-offset: 3px; }
+  .pop a:hover { text-decoration-thickness: 2px; }
   .hist { padding-bottom: 72px; }
   .h3 { font-size: 15px; margin: 0 0 12px; }
   .hist ul { list-style: none; padding: 0; margin: 0; display: grid; gap: 2px; max-width: 560px; }
@@ -618,7 +619,7 @@
     .th { width: 28px; height: 34px; }
     .tallies .who { min-width: 0; width: 100%; }
     .cards { grid-template-columns: minmax(0, 1fr); gap: 6px; }
-    .cards a { min-height: 0; flex-direction: row; align-items: center; justify-content: space-between; gap: 12px; padding: 12px 58px 12px 14px; }
+    .cards .cl { min-height: 0; flex-direction: row; align-items: center; justify-content: space-between; gap: 12px; padding: 12px 58px 12px 14px; }
     .inf { top: 50%; transform: translateY(-50%); }
     .cards .tp { font-size: 11px; letter-spacing: .05em; }
     .cards b { font-size: 19px; text-align: right; }
