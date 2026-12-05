@@ -1,0 +1,57 @@
+---
+import Base from '../layouts/Base.astro';
+import { questionsFor } from '../data/l10n';
+import { branches } from '../data/branches';
+import { questionSlug } from '../data/slugs';
+import { useT, type Lang } from '../i18n';
+import { url, alternates } from '../lib/routes';
+
+const lang = Astro.params.lang as Lang;
+const t = useT(lang);
+const questions = questionsFor(lang);
+const name = t('Big questions');
+---
+<Base
+  title={t('32 big questions of philosophy, explained')}
+  description={t('Is there a real world? Do we have free will? Does God exist? Each question explained simply: the main answers, the best case for and against, and who holds them.')}
+  alt={alternates('questions')}
+  crumbs={[{ name, path: url(lang, 'questions') }]}
+  section="questions"
+>
+  <header class="wrap page-head">
+    <span class="kicker">{t('32 questions in nine series')}</span>
+    <h1 class="display">{name}</h1>
+    <p class="lede">{t('The questions from the quiz, each with its main answers, the strongest argument for and against every one, and which great thinkers held it.')}</p>
+  </header>
+
+  <div class="wrap grid">
+    {branches.map((b) => (
+      <section class="series" style={`--c:${b.color}`} aria-labelledby={`b-${b.id}`}>
+        <h2 class="band caps" id={`b-${b.id}`}>{b.name[lang]} <span>{b.field[lang]}</span></h2>
+        <ol>
+          {questions.filter((q) => q.branch === b.id).map((q) => (
+            <li><a href={url(lang, 'questions', questionSlug(q.id))}>{q.text}</a></li>
+          ))}
+        </ol>
+      </section>
+    ))}
+  </div>
+
+  <div class="wrap">
+    <div class="cta-band"><p>{t('Where do you stand?')}</p><a class="btn" href={url(lang, 'quiz')}>{t('Start the quiz')}</a></div>
+  </div>
+</Base>
+
+<style>
+  .grid { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 14px; align-items: start; padding-bottom: 8px; }
+  .series { background: var(--paper); border-radius: 2px; overflow: hidden; box-shadow: 0 1px 1px rgb(40 30 15 / .12); }
+  .series h2 { margin: 0; padding: 9px 16px; font-size: 13px; letter-spacing: .07em; display: flex; justify-content: space-between; gap: 8px; }
+  .series h2 span { font-weight: 500; text-transform: none; letter-spacing: 0; opacity: .85; font-stretch: 100%; }
+  .series ol { margin: 0; padding: 4px 16px 8px; list-style: none; }
+  .series li { border-top: 1px solid var(--line); }
+  .series li:first-child { border-top: 0; }
+  .series a { display: block; padding: 11px 0; font-size: 16.5px; line-height: 1.4; color: var(--ink); text-decoration: none; }
+  .series a:hover { text-decoration: underline; text-underline-offset: 3px; }
+  @media (max-width: 1000px) { .grid { grid-template-columns: repeat(2, minmax(0, 1fr)); } }
+  @media (max-width: 640px) { .grid { grid-template-columns: 1fr; } }
+</style>

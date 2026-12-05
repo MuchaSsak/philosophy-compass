@@ -2,7 +2,7 @@
  {
   "id": "presocratics",
   "name": "Pre-Socratics",
-  "era": "6th–5th c. BCE",
+  "era": "6th-5th c. BCE",
   "region": "Greek cities of Ionia (west coast of today's Turkey), southern Italy and Sicily",
   "founders": "Thales of Miletus (Aristotle calls him the first to seek the natural causes of things)",
   "figures": "Anaximander, Anaximenes, Pythagoras, Heraclitus, Parmenides, Zeno of Elea, Empedocles, Anaxagoras, Democritus (none in our 47)",
@@ -101,7 +101,7 @@
  {
   "id": "cynicism",
   "name": "Cynicism",
-  "era": "4th c. BCE – 6th c. CE (IEP: Cynics still around in 361 CE; the \"school\" ends in the 6th c.)",
+  "era": "4th c. BCE - 6th c. CE (IEP: Cynics still around in 361 CE; the \"school\" ends in the 6th c.)",
   "region": "Athens and Corinth, later across the Roman Empire",
   "founders": "Antisthenes (named as the first Cynic by Diogenes Laertius, controversially) and `diogenes`",
   "figures": "`diogenes`, Crates of Thebes, Hipparchia",
@@ -131,7 +131,7 @@
  {
   "id": "stoicism",
   "name": "Stoicism",
-  "era": "c. 300 BCE – 3rd c. CE",
+  "era": "c. 300 BCE - 3rd c. CE",
   "region": "Athens (the painted porch, Stoa Poikile), then Rome",
   "founders": "Zeno of Citium, around 300 BCE",
   "figures": "Cleanthes, Chrysippus, Seneca, Epictetus, `marcus-aurelius`",
@@ -166,7 +166,7 @@
  {
   "id": "epicureanism",
   "name": "Epicureanism",
-  "era": "c. 307/306 BCE – c. 3rd c. CE (later revived in the Renaissance and early modern period)",
+  "era": "c. 307/306 BCE - c. 3rd c. CE (later revived in the Renaissance and early modern period)",
   "region": "Athens (\"the Garden\"), then Italy and the Roman world",
   "founders": "`epicurus`",
   "figures": "`epicurus`, Lucretius (On the Nature of Things, 1st c. BCE), Philodemus",
@@ -198,7 +198,7 @@
  {
   "id": "pyrrhonism",
   "name": "Pyrrhonism",
-  "era": "c. 4th–3rd c. BCE (Pyrrho, c. 365–270 BCE); revived 1st c. BCE; Sextus Empiricus 2nd–3rd c. CE",
+  "era": "c. 4th-3rd c. BCE (Pyrrho, c. 365-270 BCE); revived 1st c. BCE; Sextus Empiricus 2nd-3rd c. CE",
   "region": "Elis (Greece); later Alexandria and the Roman world",
   "founders": "`pyrrho` (wrote nothing); revived by Aenesidemus",
   "figures": "`pyrrho`, Timon of Phlius, Aenesidemus, Sextus Empiricus",
@@ -225,12 +225,12 @@
    "wellbeing.peace"
   ],
   "sources": "https://plato.stanford.edu/entries/skepticism-ancient/ ; https://plato.stanford.edu/entries/pyrrho/ ; https://plato.stanford.edu/entries/sextus-empiricus/",
-  "note": "Our `pyrrho` profile is Pyrrhonism as reported by Sextus. The Apelles story and the \"shadow\" image are from Sextus, Outlines of Pyrrhonism I.28–29; recalled, not checked this session."
+  "note": "Our `pyrrho` profile is Pyrrhonism as reported by Sextus. The Apelles story and the \"shadow\" image are from Sextus, Outlines of Pyrrhonism I.28-29; recalled, not checked this session."
  },
  {
   "id": "confucianism",
   "name": "Confucianism",
-  "era": "6th–5th c. BCE to today (Confucius trad. 551–479 BCE; Neo-Confucianism from the 11th c. CE)",
+  "era": "6th-5th c. BCE to today (Confucius trad. 551-479 BCE; Neo-Confucianism from the 11th c. CE)",
   "region": "China, then Korea, Japan, Vietnam",
   "founders": "`confucius`",
   "figures": "`confucius`, Mencius, Xunzi, Zhu Xi",
@@ -269,7 +269,7 @@
  {
   "id": "mohism",
   "name": "Mohism",
-  "era": "5th–3rd c. BCE (Mozi fl. c. 430 BCE; flourished in the Warring States era, 479–221 BCE)",
+  "era": "5th-3rd c. BCE (Mozi fl. c. 430 BCE; flourished in the Warring States era, 479-221 BCE)",
   "region": "China",
   "founders": "`mozi`",
   "figures": "`mozi`, later Mohist logicians (names mostly unknown)",
@@ -295,12 +295,12 @@
    "justice.welfare"
   ],
   "sources": "https://plato.stanford.edu/entries/mohism/",
-  "note": "Often compared to utilitarianism, though its idea of benefit (order, wealth, population) is not pleasure. Mohism largely vanished as a movement after the Qin–Han unification (late 3rd c. BCE); \"vanished\" is a common account, not verified in detail."
+  "note": "Often compared to utilitarianism, though its idea of benefit (order, wealth, population) is not pleasure. Mohism largely vanished as a movement after the Qin-Han unification (late 3rd c. BCE); \"vanished\" is a common account, not verified in detail."
  },
  {
   "id": "daoism",
   "name": "Daoism",
-  "era": "4th–3rd c. BCE onward (philosophical texts); religious Daoism from the 2nd c. CE",
+  "era": "4th-3rd c. BCE onward (philosophical texts); religious Daoism from the 2nd c. CE",
   "region": "China",
   "founders": "`laozi` (possibly legendary) and `zhuangzi` (late 4th c. BCE)",
   "figures": "`laozi`, `zhuangzi`, Wang Bi (commentator)",
@@ -335,7 +335,7 @@
   "era": "5th c. BCE onward (the Buddha fl. c. 450 BCE; died c. 405 BCE on many current estimates)",
   "region": "Northern India, then Sri Lanka, Southeast Asia, Tibet, China, Korea, Japan",
   "founders": "`buddha` (Siddhartha Gautama)",
-  "figures": "`buddha`, Nagarjuna (c. 150–250 CE), Vasubandhu, Buddhaghosa, Dharmakirti",
+  "figures": "`buddha`, Nagarjuna (c. 150-250 CE), Vasubandhu, Buddhaghosa, Dharmakirti",
   "figureIds": [
    "buddha"
   ],
@@ -367,12 +367,12 @@
    "animals.wrong"
   ],
   "sources": "https://plato.stanford.edu/entries/buddha/ ; https://iep.utm.edu/buddha/ ; https://plato.stanford.edu/entries/nagarjuna/",
-  "note": "The poisoned-arrow parable is the Cula-Malunkyaputta Sutta (Majjhima Nikaya 63), already cited by the question bank; not re-checked this session. Older dates for the Buddha were c. 560–480 BCE (SEP)."
+  "note": "The poisoned-arrow parable is the Cula-Malunkyaputta Sutta (Majjhima Nikaya 63), already cited by the question bank; not re-checked this session. Older dates for the Buddha were c. 560-480 BCE (SEP)."
  },
  {
   "id": "advaita-vedanta",
   "name": "Advaita Vedanta",
-  "era": "c. 6th–8th c. CE onward (Shankara flourished in the 8th c.; to today)",
+  "era": "c. 6th-8th c. CE onward (Shankara flourished in the 8th c.; to today)",
   "region": "India",
   "founders": "Gaudapada (earlier teacher, tradition) and `shankara`",
   "figures": "`shankara`, Mandana Mishra, Vivekananda (19th c., popularizer)",
@@ -403,12 +403,12 @@
    "self.soul"
   ],
   "sources": "https://plato.stanford.edu/entries/shankara/ ; https://iep.utm.edu/advaita-vedanta/",
-  "note": "SEP gives two datings for Shankara: older 788–820 CE, Nakamura's 700–750 CE. Gaudapada as founder-teacher is traditional; not checked this session. Mapping `god.nature` is approximate: Brahman is not \"nature\"."
+  "note": "SEP gives two datings for Shankara: older 788-820 CE, Nakamura's 700-750 CE. Gaudapada as founder-teacher is traditional; not checked this session. Mapping `god.nature` is approximate: Brahman is not \"nature\"."
  },
  {
   "id": "neoplatonism",
   "name": "Neoplatonism",
-  "era": "3rd–6th c. CE (Plotinus 204–270 CE; Athenian school closed after Justinian's 529 legislation)",
+  "era": "3rd-6th c. CE (Plotinus 204-270 CE; Athenian school closed after Justinian's 529 legislation)",
   "region": "Alexandria, Rome, Athens; later strong influence on Christian, Islamic and Jewish thought",
   "founders": "Plotinus",
   "figures": "Plotinus, Porphyry, Iamblichus, Proclus, Hypatia; influenced `augustine`, `avicenna`",
@@ -439,9 +439,9 @@
  {
   "id": "scholasticism",
   "name": "Scholasticism",
-  "era": "c. 11th/12th–15th c. CE (with a \"baroque scholasticism\" into the 17th c.)",
+  "era": "c. 11th/12th-15th c. CE (with a \"baroque scholasticism\" into the 17th c.)",
   "region": "Latin Europe: cathedral schools, then universities (Paris, Oxford)",
-  "founders": "no single founder; early figures include Anselm (1033–1109) and Peter Abelard",
+  "founders": "no single founder; early figures include Anselm (1033-1109) and Peter Abelard",
   "figures": "`aquinas`, Albert the Great, Bonaventure, Duns Scotus, William of Ockham",
   "figureIds": [
    "aquinas"
@@ -472,7 +472,7 @@
  {
   "id": "falsafa",
   "name": "Falsafa (Islamic philosophy)",
-  "era": "9th–12th c. CE and after (al-Kindi d. c. 866; Avicenna 980–1037; Averroes 1126–1198)",
+  "era": "9th-12th c. CE and after (al-Kindi d. c. 866; Avicenna 980-1037; Averroes 1126-1198)",
   "region": "Baghdad, Persia and Central Asia, al-Andalus (Muslim Spain)",
   "founders": "al-Kindi (\"the first faylasuf\", SEP), al-Farabi",
   "figures": "al-Kindi, al-Farabi, `avicenna`, Averroes (Ibn Rushd); `al-ghazali` as its great critic",
@@ -499,7 +499,7 @@
    "consciousness.soul"
   ],
   "sources": "https://plato.stanford.edu/entries/arabic-islamic-greek/ ; https://plato.stanford.edu/entries/ibn-sina-metaphysics/ ; https://plato.stanford.edu/entries/ibn-rushd/ ; https://iep.utm.edu/avicenna-ibn-sina/",
-  "note": "Avicenna's dates (980–1037) are recalled, not checked this session. Many falasifa were Muslim, but Christians and Jews took part in the same tradition."
+  "note": "Avicenna's dates (980-1037) are recalled, not checked this session. Many falasifa were Muslim, but Christians and Jews took part in the same tradition."
  },
  {
   "id": "kalam",
@@ -535,7 +535,7 @@
  {
   "id": "rationalism",
   "name": "Rationalism",
-  "era": "17th–18th c.",
+  "era": "17th-18th c.",
   "region": "Continental Europe (France, the Netherlands, Germany)",
   "founders": "`descartes`",
   "figures": "`descartes`, `spinoza`, `leibniz`, Malebranche",
@@ -572,7 +572,7 @@
  {
   "id": "empiricism",
   "name": "Empiricism",
-  "era": "17th–18th c. (classic British empiricism); continued by Mill and 20th-c. logical empiricists",
+  "era": "17th-18th c. (classic British empiricism); continued by Mill and 20th-c. logical empiricists",
   "region": "Britain and Ireland",
   "founders": "`locke` (with Francis Bacon and `hobbes` as forerunners)",
   "figures": "`locke`, `berkeley`, `hume`, `mill`",
@@ -610,7 +610,7 @@
  {
   "id": "german-idealism",
   "name": "German idealism",
-  "era": "1780s–1840s (IEP)",
+  "era": "1780s-1840s (IEP)",
   "region": "Germany (Königsberg, Jena, Berlin)",
   "founders": "`kant` (starting point; whether he is a German idealist or its precursor is debated)",
   "figures": "`kant`, Fichte, Schelling, `hegel`; `schopenhauer` as a dissident offshoot",
@@ -687,7 +687,7 @@
  {
   "id": "existentialism",
   "name": "Existentialism",
-  "era": "19th-c. roots (Kierkegaard, Nietzsche); peak 1940s–1950s",
+  "era": "19th-c. roots (Kierkegaard, Nietzsche); peak 1940s-1950s",
   "region": "Denmark and Germany (roots), then France",
   "founders": "no single founder; `kierkegaard` is often called the first existentialist",
   "figures": "`kierkegaard`, `nietzsche`, Heidegger, Jaspers, `sartre`, `beauvoir`, `camus` (denied being an existentialist)",
@@ -791,7 +791,7 @@
  {
   "id": "phenomenology",
   "name": "Phenomenology",
-  "era": "1900 (Husserl's Logical Investigations, 1900–01) to today",
+  "era": "1900 (Husserl's Logical Investigations, 1900-01) to today",
   "region": "Germany, then France",
   "founders": "Edmund Husserl",
   "figures": "Husserl, Heidegger, Edith Stein, Merleau-Ponty, `sartre`, `beauvoir`, Levinas",
@@ -854,7 +854,7 @@
  {
   "id": "objectivism",
   "name": "Objectivism",
-  "era": "1940s–1960s to today (Rand 1905–1982; The Fountainhead 1943, Atlas Shrugged 1957)",
+  "era": "1940s-1960s to today (Rand 1905-1982; The Fountainhead 1943, Atlas Shrugged 1957)",
   "region": "United States",
   "founders": "`rand`",
   "figures": "`rand`, Nathaniel Branden, Leonard Peikoff",
@@ -915,7 +915,7 @@
  {
   "id": "absurdism",
   "name": "Absurdism",
-  "era": "1940s–1950s (The Myth of Sisyphus, 1942)",
+  "era": "1940s-1950s (The Myth of Sisyphus, 1942)",
   "region": "France and French Algeria",
   "founders": "`camus`",
   "figures": "`camus`",

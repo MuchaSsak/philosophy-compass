@@ -1,25 +1,42 @@
 ---
 /**
  * One route for every localized section ("/en/quiz" and "/pl/test" render the same view), so section
- * slugs can differ per language. Views read the language from Astro.params.lang.
+ * and page slugs can differ per language. Views read the language from Astro.params.lang.
  */
 import { LANGS } from '../../i18n';
 import { SECTIONS } from '../../lib/routes';
+import { philosophers } from '../../data/philosophers';
+import { questions } from '../../data/questions';
+import { questionSlug } from '../../data/slugs';
 import QuizView from '../../views/QuizView.astro';
 import ResultsView from '../../views/ResultsView.astro';
+import PhilosophersView from '../../views/PhilosophersView.astro';
+import PhilosopherView from '../../views/PhilosopherView.astro';
+import QuestionsView from '../../views/QuestionsView.astro';
+import QuestionView from '../../views/QuestionView.astro';
 
-type View = 'quiz' | 'results';
+type View = 'quiz' | 'results' | 'philosophers' | 'philosopher' | 'questions' | 'question';
 
 export function getStaticPaths() {
   const out: { params: { lang: string; path: string }; props: { view: View; id?: string } }[] = [];
   for (const lang of LANGS) {
-    out.push({ params: { lang, path: SECTIONS.quiz[lang] }, props: { view: 'quiz' } });
-    out.push({ params: { lang, path: SECTIONS.results[lang] }, props: { view: 'results' } });
+    const add = (path: string, view: View, id?: string) => out.push({ params: { lang, path }, props: { view, id } });
+    const S = (k: keyof typeof SECTIONS) => SECTIONS[k][lang];
+    add(S('quiz'), 'quiz');
+    add(S('results'), 'results');
+    add(S('philosophers'), 'philosophers');
+    for (const p of philosophers) add(`${S('philosophers')}/${p.slug[lang]}`, 'philosopher', p.id);
+    add(S('questions'), 'questions');
+    for (const q of questions) add(`${S('questions')}/${questionSlug(q.id)[lang]}`, 'question', q.id);
   }
   return out;
 }
 
-const { view } = Astro.props;
+const { view, id } = Astro.props;
 ---
 {view === 'quiz' && <QuizView />}
 {view === 'results' && <ResultsView />}
+{view === 'philosophers' && <PhilosophersView />}
+{view === 'philosopher' && <PhilosopherView id={id!} />}
+{view === 'questions' && <QuestionsView />}
+{view === 'question' && <QuestionView id={id!} />}

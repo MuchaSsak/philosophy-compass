@@ -1,0 +1,58 @@
+---
+import Base from '../layouts/Base.astro';
+import { philosophers, profileFor } from '../data/l10n';
+import { ERAS, type Era } from '../data/philosophers';
+import { useT, type Lang } from '../i18n';
+import { url, alternates } from '../lib/routes';
+
+const lang = Astro.params.lang as Lang;
+const t = useT(lang);
+const eras = Object.keys(ERAS) as Era[];
+const name = t('Philosophers');
+---
+<Base
+  title={t('47 great philosophers in plain words')}
+  description={t('Short, sourced profiles of 47 great philosophers from Asia, Greece, the Islamic world, Europe and America: their key ideas, books, quotes and views on 32 big questions.')}
+  alt={alternates('philosophers')}
+  crumbs={[{ name, path: url(lang, 'philosophers') }]}
+  section="philosophers"
+>
+  <header class="wrap page-head">
+    <span class="kicker">{t('47 thinkers, five eras')}</span>
+    <h1 class="display">{name}</h1>
+    <p class="lede">{t('From the Buddha and Confucius to Rawls and Chalmers. Each profile gives the main ideas in plain words, a quote checked against its source, and the thinker\'s answers to the quiz questions.')}</p>
+  </header>
+
+  {eras.map((era) => {
+    const list = philosophers.filter((p) => p.era === era);
+    return (
+      <section class="wrap sec" aria-labelledby={`era-${era}`} style={`--c:${ERAS[era].color}`}>
+        <h2 class="sec-h" id={`era-${era}`}><span class="sw" aria-hidden="true"></span>{ERAS[era].name[lang]}</h2>
+        <ul class="books" role="list">
+          {list.map((p) => (
+            <li>
+              <a class="bookcard" href={url(lang, 'philosophers', p.slug)}>
+                <span class="b-top">{p.dates[lang]}</span>
+                <span class="b-mid">
+                  <span class="b-name">{p.name[lang]}</span>
+                  <p>{profileFor(lang, p).tagline}</p>
+                </span>
+              </a>
+            </li>
+          ))}
+        </ul>
+      </section>
+    );
+  })}
+
+  <div class="wrap">
+    <div class="cta-band"><p>{t('Which of them think like you?')}</p><a class="btn" href={url(lang, 'quiz')}>{t('Start the quiz')}</a></div>
+  </div>
+</Base>
+
+<style>
+  .books { list-style: none; margin: 0; padding: 0; }
+  .books li { display: flex; }
+  .books .bookcard { flex: 1; }
+  .sw { display: inline-block; width: 14px; height: 1em; background: var(--c); margin-right: 12px; vertical-align: -2px; border-radius: 1px; }
+</style>

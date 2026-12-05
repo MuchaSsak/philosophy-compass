@@ -1,0 +1,622 @@
+{
+  "socrates": {
+    "tagline": "Zadawał trudne pytania: życie bez badania siebie nie jest warte życia",
+    "summary": "Sokrates był Ateńczykiem, który nic nie napisał, a całe życie spędził na wypytywaniu ludzi na ulicy, czym naprawdę są odwaga, sprawiedliwość czy dobro. Zwykle wykazywał, że pewni siebie „eksperci” nie potrafią zdefiniować właśnie tego, co rzekomo znają, i mówił, że jego jedyna mądrość polega na tym, że wie, iż nie wie. W 399 r. p.n.e. Ateny ukarały go śmiercią za „bezbożność” i „psucie młodzieży”.",
+    "ideas": [
+      "Życie bez badania siebie nie jest warte życia: sprawdzaj swoje przekonania, zadając pytania, jak sportowiec, który codziennie kontroluje swoją technikę.",
+      "Mądrość zaczyna się od przyznania, czego się nie wie; najgorsza niewiedza to myśleć, że się wie, kiedy się nie wie.",
+      "Nikt nie czyni zła celowo: ludzie robią złe rzeczy, bo mylą się co do tego, co jest dla nich naprawdę dobre.",
+      "Lepiej doznać niesprawiedliwości, niż ją wyrządzić; nigdy nie odpłacaj krzywdą za krzywdę."
+    ],
+    "works": [
+      "nie zachowały się żadne pisma (niczego nie napisał)",
+      "znany z wczesnych dialogów Platona (Obrona Sokratesa, Kriton, Eutyfron, ok. 399 r. p.n.e. do lat 80. IV w. p.n.e.), Wspomnień o Sokratesie Ksenofonta (ok. lat 70. IV w. p.n.e.), komedii Arystofanesa Chmury (423 p.n.e.) oraz wzmianek u Arystotelesa"
+    ],
+    "place": "Ateny (Grecja)",
+    "schools": [
+      "tradycja sokratejska (nie założył szkoły; od niego wywodzą się tradycje platońska, cynicka, cyrenajska i stoicka)"
+    ],
+    "quote": {
+      "text": "bezmyślnym życiem żyć człowiekowi nie warto",
+      "source": "Platon, Obrona Sokratesa 38a",
+      "note": "Przekład: Władysław Witwicki"
+    }
+  },
+  "plato": {
+    "tagline": "Doskonałe Idee istnieją poza zmiennym światem, który widzimy",
+    "summary": "Platon był uczniem Sokratesa i pisał dialogi, w których rozmowę zwykle prowadzi Sokrates. Twierdził, że za zmiennymi rzeczami, które widzimy, stoją doskonałe, niezmienne „Idee” (sama Sprawiedliwość, samo Piękno), które może uchwycić tylko umysł. Założył w Atenach Akademię, jedną z pierwszych szkół wyższych, i dowodził, że rządzić powinni filozofowie.",
+    "ideas": [
+      "Większość ludzi przypomina więźniów, którzy patrzą na cienie na ścianie jaskini; prawdziwe zrozumienie wymaga odwrócenia się ku światłu Idei.",
+      "Dusza ma trzy części: rozum, popędliwość i pożądliwość; sprawiedliwość w człowieku to panowanie rozumu, jak woźnica, który kieruje dwoma końmi.",
+      "Uczenie się to przypominanie: dusza znała prawdę przed narodzinami, a dobre pytania pomagają jej ją sobie przypomnieć.",
+      "Najlepszym państwem rządzą filozofowie, którzy kochają prawdę, a nie ci, którzy kochają władzę lub pieniądze."
+    ],
+    "works": [
+      "Obrona Sokratesa (ok. 399-390 p.n.e.), Uczta (ok. 385-370 p.n.e.), Państwo (ok. 375 p.n.e.), Timajos i Prawa (ok. 360-347 p.n.e.)",
+      "wszystkie daty przybliżone"
+    ],
+    "place": "Ateny (Grecja); trzy podróże do Syrakuz na Sycylii (Włochy)",
+    "schools": [
+      "platonizm; założyciel Akademii (ok. 387 p.n.e.)"
+    ],
+    "quote": {
+      "text": "Jak długo (…) albo miłośnicy mądrości nie będą mieli w państwach władzy królewskiej, albo ci dzisiaj tak zwani królowie i władcy nie zaczną się w mądrości kochać uczciwie i należycie (…), tak długo nie ma sposobu, żeby zło ustało, kochany Glaukonie, nie ma ratunku dla państw",
+      "source": "Państwo V 473c-d (słowa postaci Sokratesa)",
+      "note": "Przekład: Władysław Witwicki"
+    }
+  },
+  "aristotle": {
+    "tagline": "Logika, nauka i etyka: szczęście to pełny rozkwit człowieka",
+    "summary": "Arystoteles przez dwadzieścia lat studiował u Platona, a potem zbudował własny system obejmujący niemal każdą dziedzinę: logikę, fizykę, biologię, etykę, politykę i poezję. W przeciwieństwie do Platona uważał, że formy rzeczy istnieją w samych rzeczach, a wiedza zaczyna się od uważnej obserwacji. Jego myśl, że dobre życie polega na dobrym rozwijaniu ludzkich zdolności („rozkwit”), wciąż jest w etyce kluczowa.",
+    "ideas": [
+      "Rzeczy w przyrodzie mają wbudowane cele: żołądź jest „po to”, by stać się dębem, oko jest „po to”, by widzieć.",
+      "Cnota to nawyk, który buduje się ćwiczeniem jak umiejętność, i zwykle jest to droga środka: odwaga leży między tchórzostwem a brawurą.",
+      "Szczęście to nie przelotne uczucie, ale całe dobrze przeżyte życie: „jedna jaskółka nie czyni wiosny”.",
+      "Człowiek jest „zwierzęciem politycznym”: w pełni rozkwitamy tylko wtedy, gdy żyjemy razem we wspólnocie."
+    ],
+    "works": [
+      "Etyka nikomachejska, Polityka, Metafizyka, Fizyka, O duszy (De anima), Poetyka",
+      "teksty wykładów z ok. 335-322 p.n.e. (daty przybliżone)"
+    ],
+    "place": "urodzony w Stagirze (Grecja); studiował w Akademii Platona w Atenach, uczył młodego Aleksandra w Macedonii, założył Likejon w Atenach (Grecja); zmarł w Chalkis (Grecja)",
+    "schools": [
+      "szkoła perypatetycka (założyciel Likejonu)"
+    ],
+    "quote": {
+      "text": "Wszyscy ludzie z natury pragną poznawać.",
+      "source": "Metafizyka I.1, 980a21",
+      "note": "Przekład: Marian Andrzej Wesoły"
+    }
+  },
+  "diogenes": {
+    "tagline": "Żył jak pies, by drwić z pustych konwencji społecznych",
+    "summary": "Diogenes został wygnany z rodzinnego miasta i żył w Atenach i Koryncie prawie bez niczego, sypiając w dużym dzbanie do przechowywania zapasów. Uważał, że pieniądze, pozycja i większość zwyczajów społecznych to fałsz, i pokazywał to gorszącym zachowaniem w miejscach publicznych, co przyniosło mu przydomek „Pies” (po grecku kyon, stąd słowo „cynik”). Chodziło mu o to, że prawdziwa wolność i szczęście biorą się z tego, że potrzebuje się bardzo niewiele i żyje zgodnie z naturą.",
+    "ideas": [
+      "Potrzebuj prawie niczego, a nikt nie będzie mógł tobą rządzić: wyrzucił swój kubek, gdy zobaczył dziecko pijące z dłoni.",
+      "Prawdziwym przewodnikiem jest natura, a nie obyczaj: wiele reguł to tylko nawyki, które w każdym mieście są inne.",
+      "Wolność wymaga treningu: ćwicz się w znoszeniu trudów jak sportowiec, żeby pech nie mógł tobą wstrząsnąć.",
+      "„Obywatel świata”: lojalność należy się ludzkości i naturze, a nie jednemu miastu."
+    ],
+    "works": [
+      "podobno pisał dialogi, tragedie i Państwo, ale nic z tego się nie zachowało, a ich autorstwo podważano już w starożytności (DL VI.80)",
+      "znany z anegdot u Diogenesa Laertiosa, Żywoty i poglądy słynnych filozofów VI.20-81 (III w. n.e.), z mów o Diogenesie Diona Chryzostoma i z Epikteta"
+    ],
+    "place": "urodzony w Synopie (Sinop, Turcja); żył w Atenach i Koryncie (Grecja)",
+    "schools": [
+      "cynizm"
+    ],
+    "quote": {
+      "text": "Zapytano go, skąd pochodzi, a on odpowiedział: „Obywatelem świata”.",
+      "source": "Diogenes Laertios, Żywoty VI.63",
+      "note": "Przekład polski z angielskiego przekładu: C. D. Yonge"
+    }
+  },
+  "epicurus": {
+    "tagline": "Proste przyjemności, dobrzy przyjaciele i życie bez lęku przed śmiercią",
+    "summary": "Epikur uczył, że celem życia jest przyjemność, ale przez przyjemność rozumiał przede wszystkim spokój: brak bólu w ciele i brak niepokoju w umyśle. Uważał, że wszystko składa się z maleńkich atomów, które poruszają się w pustej przestrzeni, więc bogowie nas nie karzą, a śmierć to po prostu koniec wszelkiego czucia. Jego szkoła, Ogród, przyjmowała kobiety i niewolników, a jej członkowie żyli skromnie wśród przyjaciół.",
+    "ideas": [
+      "Śmierć jest dla nas niczym: dopóki istniejemy, nie ma śmierci; gdy przychodzi śmierć, nas już nie ma.",
+      "Najlepsza przyjemność to spokój, a nie podniecenie: chleb, woda i dobrzy przyjaciele są lepsi niż uczty, po których się choruje.",
+      "Uporządkuj swoje pragnienia: naturalne i konieczne (jedzenie, schronienie), naturalne, ale niekonieczne (wykwintne jedzenie) oraz puste (sława, władza).",
+      "Wszystko to atomy i pusta przestrzeń; bogowie istnieją, ale nigdy się nie wtrącają, więc lęk przed ich karą nie ma sensu.",
+      "Przyjaźń jest jednym z największych dóbr szczęśliwego życia."
+    ],
+    "works": [
+      "List do Herodota, List do Menoikeusa i Główne myśli (zachowane u Diogenesa Laertiosa, Żywoty X)",
+      "fragmenty dzieła O naturze (papirusy z Herkulanum) i Sentencje watykańskie",
+      "jego naukę wykłada też poemat Lukrecjusza O naturze rzeczy (ok. 55 p.n.e.)"
+    ],
+    "place": "urodzony na Samos (Grecja); nauczał w Mitylenie i Lampsakos (Turcja), a potem w swoim Ogrodzie w Atenach (Grecja)",
+    "schools": [
+      "epikureizm (założyciel „Ogrodu”); Lukrecjusz służy tu jako świadectwo tej nauki"
+    ],
+    "quote": {
+      "text": "Śmierć jest dla nas niczym, bo to, co uległo rozpadowi, nie ma czucia, a to, co nie ma czucia, jest dla nas niczym.",
+      "source": "Główne myśli 2 (Diogenes Laertios X.139)",
+      "note": "Przekład polski z angielskiego przekładu: C. D. Yonge"
+    }
+  },
+  "pyrrho": {
+    "tagline": "Wstrzymaj się od sądów o wszystkim, a znajdziesz spokój ducha",
+    "summary": "Pirron był malarzem, który został filozofem. Podróżował z Aleksandrem Wielkim do Indii i wrócił z nauką, że nie da się rozstrzygnąć, jakie rzeczy są naprawdę. Jego późniejsi zwolennicy, pirroniści, zbierali argumenty za i przeciw w każdej sprawie, aż się równoważyły, a potem po prostu nie przyjmowali żadnego ze stanowisk. Odkryli, że to „wstrzymanie się od sądu” przynosi, niemal niespodziewanie, spokojny i niezmącony umysł.",
+    "ideas": [
+      "Każdemu argumentowi można przeciwstawić równie mocny argument przeciwny, więc wstrzymaj się od sądu.",
+      "Żyj według tego, jak rzeczy ci się jawią: jeśli miód wydaje ci się słodki, mów tak, ale nie twierdź, że jest słodki „sam w sobie”.",
+      "Spokój przychodzi niespodziewanie, jak do malarza, który się poddał i rzucił w obraz gąbką, a gąbka idealnie namalowała końską pianę.",
+      "W codziennym życiu kieruj się naturą, swoimi odczuciami, miejscowymi obyczajami i praktycznymi umiejętnościami, ale nie twierdź, że są prawdziwe."
+    ],
+    "works": [
+      "nic nie napisał (podobno poza poematem dla Aleksandra)",
+      "znany z fragmentów swojego ucznia Timona z Fliuntu (przytaczanych przez Arystoklesa u Euzebiusza), z Diogenesa Laertiosa, Żywoty IX.61-108, a przede wszystkim z Sekstusa Empiryka, Zarysy pirrońskie (ok. 200 n.e.)"
+    ],
+    "place": "Elida (Grecja); podróżował z armią Aleksandra Wielkiego przez Persję do Indii (Pakistan/Indie)",
+    "schools": [
+      "pirronizm (sceptycyzm pirroński); odnowiony przez Ajnezydema (I w. p.n.e.) i wyłożony przez Sekstusa Empiryka (ok. II-III w. n.e.)"
+    ],
+    "quote": {
+      "text": "mawiał, że nic nie jest ani zaszczytne, ani haniebne, ani sprawiedliwe, ani niesprawiedliwe… Nic bowiem nie jest bardziej tym niż tamtym.",
+      "source": "Diogenes Laertios, Żywoty IX.61 (relacja o jego powiedzeniach, nie jego własny tekst)",
+      "note": "Przekład polski z angielskiego przekładu: C. D. Yonge"
+    }
+  },
+  "marcus-aurelius": {
+    "tagline": "Cesarz stoik: panuj nad swoimi sądami, a całą resztę przyjmuj",
+    "summary": "Marek Aureliusz był cesarzem rzymskim, który przez lata prowadził wojny i zmagał się z zarazą, a mimo to w prywatnym notatniku, Rozmyślaniach, uczył sam siebie zachowywać spokój, sprawiedliwość i życzliwość. Był stoikiem, a stoicyzm uczy, że jedynym prawdziwym dobrem jest dobry charakter i że cierpimy głównie z powodu naszych sądów o zdarzeniach, a nie samych zdarzeń. Tutaj reprezentuje też innych wielkich stoików rzymskich: męża stanu Senekę i byłego niewolnika Epikteta.",
+    "ideas": [
+      "Niektóre rzeczy zależą od nas (nasze sądy i wybory), a inne nie (zdrowie, sława, inni ludzie); troszcz się tylko o te pierwsze.",
+      "To nie zdarzenia nas wzburzają, tylko nasze mniemania o nich. Zmień sąd, a „krzywda” zniknie.",
+      "Wszechświat to jedna rozumna całość kierowana boskim rozumem (logos); przyjmuj to, co się dzieje, jak aktor, który gra powierzoną mu rolę.",
+      "Wszyscy ludzie są współobywatelami jednego miasta-świata, więc nawet trudnych ludzi traktuj jak krewnych."
+    ],
+    "works": [
+      "Marek, Rozmyślania (prywatne notatki po grecku, ok. 170-180 n.e.)",
+      "Seneka, Listy moralne do Lucyliusza (ok. 63-65 n.e.)",
+      "Epiktet, Diatryby i Podręcznik (Encheiridion), spisane przez jego ucznia Arriana (ok. 108 n.e.)"
+    ],
+    "place": "urodzony w Rzymie (Włochy); dużą część Rozmyślań napisał podczas kampanii na granicy nad Dunajem, np. „W Karnuntum” (Austria)",
+    "schools": [
+      "stoicyzm (stoicyzm rzymski, razem z Seneką i Epiktetem)"
+    ],
+    "quote": {
+      "text": "Usuń wyobrażenie, a usunie się i poczucie krzywdy, usunie się i krzywda.",
+      "source": "Rozmyślania IV.7",
+      "note": "Przekład: Marian Reiter"
+    }
+  },
+  "buddha": {
+    "tagline": "Koniec cierpienia przez zrozumienie, że nic nie trwa",
+    "summary": "Książę z terenów dzisiejszego Nepalu, który porzucił życie w pałacu, by odkryć, dlaczego ludzie cierpią i jak położyć temu kres. Uczył, że cierpienie bierze się z pragnienia i przywiązania do rzeczy, które nigdy nie trwają, w tym do idei stałego „ja”, oraz że zrównoważona ścieżka etyki, medytacji i mądrości prowadzi do nirwany („zgaśnięcia”: końca pragnienia i cyklu odrodzeń). Odmawiał odpowiedzi na spekulatywne pytania, które nie pomagają na tej ścieżce.",
+    "ideas": [
+      "Cztery Szlachetne Prawdy: życie wiąże się z cierpieniem (dukkha), powoduje je pragnienie, cierpienie może się skończyć, a kończy je Ośmioraka Ścieżka; jak u lekarza: diagnoza, przyczyna, możliwość wyleczenia i leczenie.",
+      "Brak stałego „ja” (anatta): jesteś zmiennym zbiorem ciała, uczuć, postrzeżeń, impulsów i świadomości, bez ukrytego trwałego rdzenia; jak rzeka, w której nie ma wciąż tej samej wody.",
+      "Współzależne powstawanie: wszystko powstaje z warunków i przemija, gdy one przemijają; nic nie istnieje samo z siebie.",
+      "Środkowa Droga między dogadzaniem sobie a surowym umartwianiem; jak struna lutni nastrojona ani za mocno, ani za słabo.",
+      "Karma i odrodzenie: zamierzone czyny kształtują przyszłe doświadczenia i przyszłe życia, dopóki nie wygaśnie pragnienie."
+    ],
+    "works": [
+      "niczego nie napisał",
+      "jego nauki przekazywano ustnie, a od około I w. p.n.e. spisywano w Kanonie palijskim (Sutta Pitaka, w tym Dhammapada i Sutta Nipata); ich odpowiednikiem są chińskie agamy"
+    ],
+    "place": "urodzony w Lumbini (Nepal); nauczał na równinie Gangesu, w królestwach Magadha i Kosala (Indie)",
+    "schools": [
+      "wczesny buddyzm",
+      "therawada (zachowuje Kanon palijski); później mahajana",
+      "zen i szkoły tybetańskie: wszystkie wywodzą się od niego"
+    ],
+    "quote": {
+      "text": "Nienawiść bowiem nigdy nie ustaje dzięki nienawiści: nienawiść ustaje dzięki miłości, to stara zasada.",
+      "source": "Dhammapada 5",
+      "note": "Przekład polski z angielskiego przekładu: F. Max Müller"
+    }
+  },
+  "shankara": {
+    "tagline": "Twoja najgłębsza jaźń i ostateczna rzeczywistość to jedno",
+    "summary": "Indyjski mnich i komentator, który dowodził, że istnieje tylko jedna prawdziwa rzeczywistość, Brahman: czysty byt i czysta świadomość. Wiele odrębnych rzeczy, które widzimy, w tym nasze odrębne „ja”, przypomina linę wziętą w ciemności za węża: to pozór wywołany niewiedzą (maja). Wyzwolenie (moksza) przychodzi wtedy, gdy wiesz, a nie tylko wierzysz, że twoja prawdziwa Jaźń (Atman) jest Brahmanem.",
+    "ideas": [
+      "Niedwoistość (adwajta): rzeczywistość jest jedna; świat wielu rzeczy jest jej pozorną postacią, jak wiele fal jednego oceanu.",
+      "Twoja prawdziwa Jaźń (Atman) jest tym samym co Brahman: czystą świadomością, która obserwuje myśli i uczucia, ale nigdy się przez nie nie zmienia.",
+      "Błędnie „nakładamy” ciało i umysł na Jaźń, jak wtedy, gdy w linie widzimy węża; wiedza usuwa ten błąd.",
+      "Dwa poziomy prawdy: świat codzienny jest realny w praktycznym życiu, ale z najwyższego punktu widzenia realny jest tylko Brahman.",
+      "Wyzwolenie przychodzi przez wiedzę z upaniszad (pisma świętego), namysł i kontemplację, a nie przez same rytuały czy dobre uczynki."
+    ],
+    "works": [
+      "Komentarz do Brahmasutr (Brahmasutrabhaszja)",
+      "komentarze do głównych upaniszad i do Bhagawadgity",
+      "Upadeśasahasri („Tysiąc nauk”)"
+    ],
+    "place": "według tradycji urodzony w Kalady w Kerali; podróżował i nauczał w całych Indiach (Indie)",
+    "schools": [
+      "adwajta wedanta (niedwoistość)",
+      "wedanta hinduska"
+    ],
+    "quote": {
+      "text": "Każdy bowiem jest świadomy istnienia (swojej) Jaźni i nigdy nie myśli: „nie istnieję”.",
+      "source": "Brahmasutrabhaszja 1.1.1",
+      "note": "Przekład polski z angielskiego przekładu: George Thibaut"
+    }
+  },
+  "confucius": {
+    "tagline": "Stawać się dobrym człowiekiem przez naukę, rytuał i relacje z innymi",
+    "summary": "Nauczyciel, który chciał zostać doradcą władców, żyjący w czasach wojen i chaosu w Chinach. Uczył, że społeczeństwo zdrowieje, gdy ludzie stają się prawdziwie ludzcy (ren): gdy się uczą, przestrzegają dobrych obyczajów i rytuałów (li) i dobrze wypełniają swoje role jako dzieci, rodzice, przyjaciele, urzędnicy i władcy. Władcy, jak mówił, powinni prowadzić dobrym przykładem, a nie groźbami i karami.",
+    "ideas": [
+      "Humanitarność (ren): prawdziwa troska o innych, która rośnie najpierw w rodzinie, a potem rozchodzi się dalej, jak kręgi na wodzie po wrzuceniu kamienia.",
+      "Rytuał (li): maniery, ceremonie i obyczaje kształcą nasze uczucia, tak jak ćwiczenia kształcą muzyka.",
+      "Człowiekiem szlachetnym (junzi) staje się dzięki nauce i wysiłkowi, a nie dzięki wysokiemu urodzeniu.",
+      "Rządy przez cnotę: dobry władca jest jak wiatr, a lud jak trawa, która pochyla się tam, gdzie wieje wiatr.",
+      "Wzajemność: „Czego nie chcesz, by tobie czyniono, tego nie czyń innym”."
+    ],
+    "works": [
+      "nie zachowało się nic, co na pewno sam napisał",
+      "jego wypowiedzi zebrali zwolennicy jego uczniów w Dialogach konfucjańskich (Lunyu), kompilowanych mniej więcej w V-III w. p.n.e.",
+      "tradycja łączy go też z redakcją Pięciu Klasyków"
+    ],
+    "place": "urodzony w pobliżu Qufu w państwie Lu; tam nauczał i podróżował po sąsiednich państwach (Chiny)",
+    "schools": [
+      "konfucjanizm (ru, „uczeni”)"
+    ],
+    "quote": {
+      "text": "Czyż takim słowem nie jest WZAJEMNOŚĆ? Czego nie chcesz, by tobie czyniono, tego nie czyń innym.",
+      "source": "Dialogi konfucjańskie 15.23 (15.24 w nowszej numeracji)",
+      "note": "Przekład polski z angielskiego przekładu: James Legge"
+    }
+  },
+  "mozi": {
+    "tagline": "Troszcz się o wszystkich; oceniaj czyny po korzyściach, jakie przynoszą",
+    "summary": "Prawdopodobnie rzemieślnik, który w okresie Walczących Królestw założył w Chinach zdyscyplinowany ruch działaczy; pierwszy wielki krytyk zwolenników Konfucjusza. Dowodził, że obyczaje mogą być błędne i że potrzebujemy obiektywnej miary dobra i zła: słuszne jest to, co przynosi korzyść całemu światu (dobrobyt, rosnąca liczba ludności, ład społeczny). Głosił „troskę obejmującą wszystkich”, potępiał wojny zaborcze i marnotrawny zbytek oraz uczył, że Niebo (Tian) chce, by ludzie troszczyli się o siebie nawzajem.",
+    "ideas": [
+      "Troska obejmująca wszystkich (jian ai): dbaj o cudze rodziny i państwa tak jak o własne; jak sąsiedzi, dla których cała ulica jest wspólnym domem.",
+      "Oceniaj każdą politykę po korzyści, jaką przynosi wszystkim: to wczesna forma konsekwencjalizmu, który ocenia czyny po ich skutkach.",
+      "Obyczaje nie są słuszne same przez się: plemię, które zjada swoich pierworodnych synów, też nazywa to obyczajem.",
+      "Przeciw wojnom zaczepnym, zbytkowi, wystawnym pogrzebom i kosztownej muzyce dworskiej, które marnują to, czego potrzebują ubodzy.",
+      "Przeciw fatalizmowi: sukces i porażka zależą od wysiłku i dobrych rządów, a nie od losu."
+    ],
+    "works": [
+      "Mozi, zbiór esejów, dialogów i anegdot spisanych przez zwolenników Moziego od V do III w. p.n.e.",
+      "jego trzon, rozdziały „triad” (księgi 8-37), wykłada dziesięć doktryn, a późniejsze „Kanony mohistów” dodają logikę, etykę i naukę"
+    ],
+    "place": "państwo rodzinne nieznane (proponuje się Lu albo Song); miał służyć jako urzędnik w Song (Chiny)",
+    "schools": [
+      "mohizm"
+    ],
+    "quote": {
+      "text": "postrzegaj cudze państwa tak, jak postrzegasz własne państwo, cudze rodziny tak, jak postrzegasz własną rodzinę, a innych ludzi tak, jak postrzegasz samego siebie",
+      "source": "Mozi, księga 15, „Troska obejmująca wszystkich”",
+      "note": "Przekład polski z angielskiego przekładu: Chris Fraser"
+    }
+  },
+  "laozi": {
+    "tagline": "Podążaj za Drogą, działając bez wymuszania",
+    "summary": "Legendarny mędrzec, któremu przypisuje się Daodejing („Księgę Drogi i Cnoty”), krótki zbiór poetyckich sentencji. Księga uczy, że Dao (Droga), bezimienne źródło i wzór wszystkich rzeczy, działa cicho i bez wysiłku, a ludzie i władcy dobrze się mają, gdy je naśladują: żyją prosto, ustępują jak woda i działają bez wymuszania (wu wei). Wiele krążących w internecie „cytatów z Lao Tzu” nie pochodzi z tej księgi.",
+    "ideas": [
+      "Dao jest bezimiennym źródłem wszystkiego i nie da się go ująć w słowa; to jak próba opisania wody przez trzymanie jej w zaciśniętej pięści.",
+      "Wu wei („niedziałanie”): działaj bez wymuszania i bez popisywania się, jak woda, która zwycięża, bo ustępuje i opływa skały.",
+      "Przeciwieństwa zależą od siebie: nazwanie czegoś pięknym tworzy „brzydkie”, nazwanie czegoś wysokim tworzy „niskie”.",
+      "Prostota: mniej pragnień, mniej praw i mniej sprytu sprawiają, że ludzie są szczęśliwsi i uczciwsi.",
+      "Najlepszy władca jest ledwie zauważalny; surowe przepisy i kary tylko pogarszają sprawy."
+    ],
+    "works": [
+      "Daodejing (Laozi), 81 krótkich rozdziałów",
+      "najstarsze rękopisy z Guodian (ok. 300 p.n.e.) i Mawangdui (grobowiec zamknięty w 168 p.n.e.)"
+    ],
+    "place": "według tradycji pochodził z państwa Chu i był archiwistą na dworze Zhou (Chiny)",
+    "schools": [
+      "taoizm (taoizm filozoficzny; w taoizmie religijnym później czczony jako bóg)"
+    ],
+    "quote": {
+      "text": "Tao, którym można kroczyć, nie jest trwałym i niezmiennym Tao. Imię, które można nazwać, nie jest trwałym i niezmiennym imieniem.",
+      "source": "Daodejing, rozdz. 1",
+      "note": "Przekład polski z angielskiego przekładu: James Legge"
+    }
+  },
+  "zhuangzi": {
+    "tagline": "Beztroskie wędrowanie poza sztywnymi punktami widzenia",
+    "summary": "Dowcipny chiński myśliciel, którego księga pełna jest opowieści, żartów i mówiących zwierząt. Dowodził, że każdy sąd o słuszności i niesłuszności, użyteczności i bezużyteczności, pięknie i brzydocie zależy od punktu widzenia, więc mędrcy przestają kurczowo trzymać się jednego z nich i płyną z nieustannymi przemianami natury. Słynie z tego, że śniło mu się, że jest motylem, a potem zastanawiał się, czy nie jest motylem, któremu śni się, że jest Zhuangzi.",
+    "ideas": [
+      "Perspektywy: to, co z jednego punktu widzenia wygląda na słuszne, z innego wygląda na niesłuszne; ryba i człowiek nie zgadzają się, jaki dom jest przyjemny, i żadne z nich nie ma po prostu racji.",
+      "Sen o motylu: nie możemy mieć pewności, że nie śnimy, a „ja” to tylko jedna przemijająca postać w „przemianie rzeczy”.",
+      "Wprawna spontaniczność: jak kucharz, którego nóż nigdy się nie tępi, bo sunie wzdłuż naturalnych stawów wołu, mędrzec działa z niewymuszoną wprawą, a nie według reguł.",
+      "Śmierć jest częścią cyklu natury, jak cztery pory roku; jej przyjęcie daje spokój.",
+      "Wartość „bezużytecznego”: sękate drzewo, którego nie chce żaden cieśla, żyje najdłużej."
+    ],
+    "works": [
+      "Zhuangzi (33 rozdziały w redakcji Guo Xianga, zm. 312 n.e.)",
+      "„Rozdziały wewnętrzne” (1-7) zwykle uważa się za najbliższe samemu Zhuangzi, pozostałe pochodzą od jego zwolenników i pokrewnych szkół"
+    ],
+    "place": "Meng w państwie Song (środkowe Chiny, okolice dzisiejszych prowincji Henan/Anhui) (Chiny)",
+    "schools": [
+      "taoizm (taoizm filozoficzny)"
+    ],
+    "quote": {
+      "text": "Nie wiedziałem, czy to wcześniej Zhou śnił, że jest motylem, czy teraz motyl śni, że jest Zhou.",
+      "source": "Zhuangzi, rozdz. 2 („Uzgadnianie sporów”), zakończenie",
+      "note": "Przekład polski z angielskiego przekładu: James Legge (Zhou to własne imię Zhuangzi)"
+    }
+  },
+  "augustine": {
+    "tagline": "Niespokojne serca znajdują spoczynek tylko w Bogu",
+    "summary": "Błyskotliwy i ambitny nauczyciel wymowy i pisania, który gonił za sukcesem, przyjemnościami i różnymi filozofiami, zanim w wieku 32 lat nawrócił się na chrześcijaństwo. Opowiedział o tym w „Wyznaniach”, pierwszej wielkiej autobiografii. Jako biskup połączył filozofię Platona z chrześcijaństwem: Bóg jest źródłem wszelkiej prawdy i dobra, zło jest brakiem dobra, a nie rzeczą, a ludzie są zranieni przez „grzech pierworodny” i potrzebują Bożej łaski. Jego „Państwo Boże” zestawia państwo ziemskie, zbudowane na miłości własnej, z państwem niebieskim, zbudowanym na miłości Boga.",
+    "ideas": [
+      "Nasze serca są niespokojne, dopóki nie spoczną w Bogu: każde ludzkie pragnienie jest w gruncie rzeczy poszukiwaniem jedynego trwałego dobra.",
+      "Zło nie jest rzeczą, lecz brakiem dobra, jak dziura w swetrze albo ciemność, która jest brakiem światła.",
+      "„Jeśli się mylę, to istnieję”: nawet wątpienie dowodzi, że istniejesz; to odpowiedź dla sceptyków, udzielona 1200 lat przed Kartezjuszem.",
+      "Miłość właściwie uporządkowana: cnota to kochanie właściwych rzeczy we właściwej kolejności, na pierwszym miejscu Boga.",
+      "Wolna wola i łaska: odpowiadamy za swoje wybory, ale po upadku człowieka potrzebujemy Bożej pomocy, by wybierać dobro."
+    ],
+    "works": [
+      "Wyznania (ok. 397-401)",
+      "O wolnej woli (De libero arbitrio, 388-395)",
+      "O Trójcy Świętej (ok. 400-420)",
+      "Państwo Boże (De civitate Dei, 413-426)"
+    ],
+    "place": "urodzony w Tagaste w rzymskiej Afryce Północnej (Souk Ahras, Algieria); nauczał w Kartaginie, Rzymie i Mediolanie (Włochy); biskup Hippony (Hippo Regius; Annaba, Algieria)",
+    "schools": [
+      "platonizm chrześcijański (neoplatonizm)",
+      "łacińscy Ojcowie Kościoła"
+    ],
+    "quote": {
+      "text": "Stworzyłeś nas bowiem jako skierowanych ku Tobie. I niespokojne jest serce nasze, dopóki w Tobie nie spocznie.",
+      "source": "Wyznania 1.1",
+      "note": "Przekład: Zygmunt Kubiak"
+    }
+  },
+  "avicenna": {
+    "tagline": "Filozof i lekarz, który dowodził istnienia Boga jako Bytu Koniecznego",
+    "summary": "Perskie cudowne dziecko: już jako nastolatek opanował medycynę i filozofię Arystotelesa, a potem został najbardziej wpływowym filozofem świata islamu; jego „Kanon medycyny” przez 500 lat był w Europie podstawowym podręcznikiem. Dowodził, że wszystko, co istnieje, albo istnieje koniecznie samo przez się, albo zależy od czegoś innego, więc musi istnieć „Byt Konieczny”, Bóg, z którego wypływa cały świat. Jego słynny eksperyment myślowy z „latającym człowiekiem” ma wykazać, że dusza może poznać samą siebie bez ciała.",
+    "ideas": [
+      "Istota a istnienie: wiedza o tym, czym jakaś rzecz jest (jednorożec), nie mówi, czy ona istnieje; istnienie musi zostać jej nadane.",
+      "Byt Konieczny: łańcuch rzeczy zależnych od innych potrzebuje czegoś, co od niczego nie zależy, tak jak łańcuch pożyczonych pieniędzy potrzebuje kogoś, kto naprawdę je posiada.",
+      "„Latający człowiek”: ktoś stworzony w zawieszeniu w powietrzu, niezdolny niczego odczuć zmysłami, i tak wiedziałby „istnieję”, więc „ja” nie jest ciałem.",
+      "Świat wypływa wiecznie z Boga jak światło ze słońca (emanacja), przez drabinę niebiańskich intelektów.",
+      "Prawdziwe szczęście to doskonałość umysłu osiągnięta przez wiedzę, która przetrwa śmierć ciała."
+    ],
+    "works": [
+      "Księga uzdrowienia (al-Shifa', encyklopedia filozoficzna, ok. 1020-1027)",
+      "Kanon medycyny (al-Qanun fi al-Tibb, ukończony ok. 1025)",
+      "Wskazówki i przestrogi (al-Isharat wa-l-Tanbihat, dzieło późne)",
+      "Autobiografia (podyktowana uczniowi al-Juzjaniemu)"
+    ],
+    "place": "urodzony w Afszanie koło Buchary (Uzbekistan); pracował jako lekarz i wezyr w Gurgandżu, Reju, Hamadanie i Isfahanie (Iran); zmarł w Hamadanie (Iran)",
+    "schools": [
+      "falsafa (arabski arystotelizm z elementami neoplatońskimi)",
+      "awicennizm"
+    ],
+    "quote": {
+      "text": "przekonania przyjęte na mocy autorytetu w sprawie rzeczy, które poznaje się tylko przez ich przyczyny, nie mają pewności intelektualnej",
+      "source": "Księga uzdrowienia, O duszy (De anima) V.6",
+      "note": "Przekład polski z angielskiego przekładu: Dimitri Gutas"
+    }
+  },
+  "al-ghazali": {
+    "tagline": "Zwątpienie, granice filozofii i bezpośrednie światło od Boga",
+    "summary": "Najsłynniejszy teolog muzułmański, słynny profesor w Bagdadzie, który przeżył kryzys zwątpienia, porzucił karierę i został sufim (muzułmańskim mistykiem). W „Niespójności filozofów” dowodził, że filozofowie tacy jak Awicenna nie udowodnili tego, co twierdzili, i że to Bóg, a nie sam ogień, naprawdę sprawia, że bawełna się pali. Jego ogromne „Odrodzenie nauk religijnych” uczy, jak oczyścić serce i żyć dla Boga.",
+    "ideas": [
+      "Wątp we wszystko, czego nie możesz być pewien: nawet zmysły i rozum mogą być jak sny; ocalił go nie argument, lecz światło, które Bóg zesłał do jego serca.",
+      "Przyczyny to nawyki Boga: ogień nie spala bawełny własną mocą; to Bóg za każdym razem stwarza spalanie, zwykle w ten sam sposób, jak niezawodny zwyczaj.",
+      "Filozofia jest mile widziana w logice i matematyce, ale nie może dowieść twierdzeń o Bogu, które wykraczają poza zasięg rozumu, takich jak wieczność świata.",
+      "Prawdziwe poznanie Boga przychodzi przez „smakowanie” (dhawq): bezpośrednie doświadczenie, tak jak wiedzę o tym, czym jest upojenie, zdobywa się przez upicie się, a nie przez lekturę definicji.",
+      "Dobry charakter kształtuje się tak, jak układa się młodego konia: przez stały nawyk i dyscyplinę duszy."
+    ],
+    "works": [
+      "Zamierzenia filozofów (Maqasid al-Falasifa, ok. 1094)",
+      "Niespójność filozofów (Tahafut al-Falasifa, 1095)",
+      "Odrodzenie nauk religijnych (Ihya' 'Ulum al-Din, ok. 1097-1105)",
+      "Wybawienie od błędu (al-Munqidh min al-Dalal, ok. 1108, jego autobiografia)"
+    ],
+    "place": "urodzony w Tabaran-Tus koło Meszhedu (Iran); nauczał w kolegium Nizamijja w Bagdadzie (Irak); podróżował do Damaszku i Jerozolimy; zmarł w Tus (Iran)",
+    "schools": [
+      "teologia aszarycka (kalam)",
+      "szafiicka szkoła prawa",
+      "sufizm"
+    ],
+    "quote": {
+      "text": "Wybawienie zawdzięczałem nie ciągowi dowodów i argumentów, lecz światłu, którym Bóg przeniknął moje serce",
+      "source": "Wybawienie od błędu (al-Munqidh)",
+      "note": "Przekład polski z angielskiego przekładu: Claud Field"
+    }
+  },
+  "aquinas": {
+    "tagline": "Wiara i rozum współpracują, z pomocą Arystotelesa",
+    "summary": "Włoski zakonnik, w szkole przezywany „Niemym Wołem”, bo był milczący, który stał się największym budowniczym systemów w średniowiecznej Europie. Połączył na nowo odkrytą filozofię Arystotelesa (docierającą do Europy częściowo za pośrednictwem Awicenny i Awerroesa) z wiarą chrześcijańską i dowodził, że rozum i objawienie nie mogą być ze sobą naprawdę sprzeczne. Jego „Suma teologiczna” przedstawia pięć dróg wykazania, że Bóg istnieje, teorię prawa naturalnego i szczegółową etykę cnót.",
+    "ideas": [
+      "Wiara i rozum są partnerami: „łaska nie niszczy natury, lecz ją doskonali”, jak nauczyciel, który buduje na tym, co uczeń już wie.",
+      "Pięć dróg: ruch, przyczyny, zależność, stopnie dobra i porządek natury wskazują na pierwszą przyczynę, Boga.",
+      "Prawo naturalne: „dobro należy czynić i do niego dążyć, a zła unikać”, a nasze naturalne skłonności pokazują, co jest dla nas dobre.",
+      "Człowiek jest jednością duszy i ciała, jak kształt posągu i jego brąz; sam umysł działa jednak bez cielesnego narządu.",
+      "Podwójny skutek: czyn, który ma dobry i zły skutek, może być dopuszczalny, jeśli zły skutek nie jest zamierzony, jak w obronie własnej."
+    ],
+    "works": [
+      "Summa contra gentiles (ok. 1259-1265)",
+      "Suma teologiczna (1265-1274, niedokończona)",
+      "O bycie i istocie (De ente et essentia, ok. 1252-1256)",
+      "komentarze do Arystotelesa"
+    ],
+    "place": "urodzony w Roccasecca koło Aquino (Włochy); studiował w Neapolu i Kolonii (Niemcy); nauczał w Paryżu (Francja) oraz w Neapolu, Orvieto i Rzymie (Włochy); zmarł w Fossanova (Włochy)",
+    "schools": [
+      "scholastyka",
+      "tomizm",
+      "arystotelizm chrześcijański; zakon dominikanów"
+    ],
+    "quote": {
+      "text": "Skoro więc łaska nie niszczy natury, lecz ją doskonali, rozum naturalny powinien służyć wierze",
+      "source": "Suma teologiczna I, q. 1, a. 8, odpowiedź na zarzut 2",
+      "note": "Przekład polski z angielskiego przekładu: dominikanie z Prowincji Angielskiej (Fathers of the English Dominican Province)"
+    }
+  },
+  "machiavelli": {
+    "tagline": "Polityka taka, jaka jest naprawdę, a nie jaka być powinna",
+    "summary": "Machiavelli był florenckim dyplomatą, który po utracie stanowiska napisał „Księcia”, podręcznik o tym, jak władcy zdobywają i utrzymują władzę. Twierdził, że władcę ocenia się po wynikach i że bezpieczeństwo państwa może czasem wymagać podstępu lub siły. W obszerniejszych „Rozważaniach nad pierwszym dziesięcioksięgiem historii Rzymu Liwiusza” chwalił wolne republiki, w których obywatele dzielą władzę w ramach dobrych praw.",
+    "ideas": [
+      "Badaj, jak ludzie naprawdę się zachowują, a nie wymyślone idealne państwa; rady oparte na pobożnych życzeniach gubią tych, którzy się nimi kierują.",
+      "Władca musi czasem „nauczyć się nie być dobrym”: użyć siły lub podstępu, gdy od tego zależy przetrwanie państwa.",
+      "Fortuna rządzi mniej więcej połową tego, co się dzieje; resztę można kształtować zręcznością i śmiałością (virtù), tak jak buduje się wały, zanim rzeka wyleje.",
+      "Wolne republiki, w których możni i lud nawzajem się kontrolują w ramach dobrych praw, trwają dłużej niż rządy książąt."
+    ],
+    "works": [
+      "Książę (napisany 1513, wydany 1532)",
+      "Rozważania nad pierwszym dziesięcioksięgiem historii Rzymu Liwiusza (ok. 1517, wydane 1531)",
+      "Sztuka wojny (1521)",
+      "Historie florenckie (1525)"
+    ],
+    "place": "Florencja (Włochy)",
+    "schools": [
+      "realizm polityczny",
+      "humanizm renesansowy",
+      "republikanizm klasyczny"
+    ],
+    "quote": {
+      "text": "gdy ich połączenie trudnościom podlega, a jednego nie dostaje, bezpieczniej jest lęk niż miłość sprawiać.",
+      "source": "Książę, rozdz. XVII",
+      "note": "Przekład: Antoni Sozański"
+    }
+  },
+  "hobbes": {
+    "tagline": "Silne państwo ratuje nas przed naturalną wojną",
+    "summary": "Hobbes przeżył angielską wojnę domową i zapytał, dlaczego ktokolwiek miałby być posłuszny rządowi. Wyobraził sobie życie bez żadnego państwa, w którym każdy boi się każdego, i dowodził, że rozsądni ludzie zgodziliby się oddać władzę jednemu władcy, który utrzymuje pokój. Uważał też, że wszystko, co istnieje, nawet myślenie, jest materią w ruchu.",
+    "ideas": [
+      "Bez władzy, która stoi ponad wszystkimi, życie jest „wojną każdego przeciw każdemu”: nie ma rolnictwa, handlu ani sztuk, jest tylko strach.",
+      "Ratunkiem jest umowa społeczna: wszyscy zgadzają się słuchać jednego suwerena, który utrzymuje pokój, jak sędziego, którego akceptują wszyscy gracze.",
+      "Wszystko, co rzeczywiste, to ciało w ruchu; myśli i uczucia to ruchy w nas, jak sprężyny i kółka w zegarku.",
+      "Być wolnym znaczy po prostu, że nic nie przeszkadza ci robić tego, czego chcesz, więc wolność da się pogodzić z tym, że wszystko ma przyczynę."
+    ],
+    "works": [
+      "O obywatelu (De Cive, 1642)",
+      "Lewiatan (1651)",
+      "O ciele (De Corpore, 1655)",
+      "Behemot (napisany ok. 1668, wydany 1681)"
+    ],
+    "place": "urodzony w Westport w Malmesbury (Anglia); działał w Anglii, a na wygnaniu w latach 1640-1651 w Paryżu (Francja)",
+    "schools": [
+      "teoria umowy społecznej",
+      "materializm",
+      "mechanicyzm",
+      "nominalizm",
+      "empiryzm"
+    ],
+    "quote": {
+      "text": "I życie człowieka jest samotne, biedne, bez słońca, zwierzęce i krótkie.",
+      "source": "Lewiatan I.13",
+      "note": "Przekład: Czesław Znamierowski"
+    }
+  },
+  "descartes": {
+    "tagline": "Wątp we wszystko; „myślę, więc jestem” to przetrwa",
+    "summary": "Kartezjusz był francuskim filozofem i matematykiem, który próbował odbudować ludzką wiedzę od podstaw. Wątpił we wszystko, w co tylko mógł, i znalazł jedną rzecz, w którą nie mógł wątpić: że on sam myśli. Wychodząc od tego, dowodził istnienia Boga, świata fizycznego oraz umysłu, który jest czymś innego rodzaju niż ciało, działające jak maszyna.",
+    "ideas": [
+      "Metoda wątpienia: odłóż na bok każde przekonanie, które mogłoby okazać się fałszywe, tak jak wysypuje się kosz jabłek, żeby oddzielić zgniłe.",
+      "„Myślę, więc jestem”: nawet gdyby jakiś zwodziciel oszukiwał mnie we wszystkim, muszę istnieć, żeby dać się oszukać.",
+      "Umysł i ciało to dwie różne rzeczy: umysł myśli i nie zajmuje miejsca; ciało zajmuje miejsce i działa jak maszyna.",
+      "Wszystko, co pojmujemy jasno i wyraźnie, jest prawdziwe, bo doskonały Bóg by nas nie zwodził; na tym można zbudować naukę."
+    ],
+    "works": [
+      "Rozprawa o metodzie (1637)",
+      "Medytacje o pierwszej filozofii (1641)",
+      "Zasady filozofii (1644)",
+      "Namiętności duszy (1649)"
+    ],
+    "place": "urodzony w La Haye w Turenii (Francja); pracował głównie w Republice Zjednoczonych Prowincji (Holandia); zmarł w Sztokholmie (Szwecja)",
+    "schools": [
+      "racjonalizm",
+      "dualizm psychofizyczny",
+      "filozofia mechanistyczna",
+      "fundacjonalizm"
+    ],
+    "quote": {
+      "text": "myślę, więc jestem",
+      "source": "Rozprawa o metodzie, część IV",
+      "note": "Przekład: Tadeusz Boy-Żeleński"
+    }
+  },
+  "pascal": {
+    "tagline": "Serce ma swoje racje; postaw życie na Boga",
+    "summary": "Pascal był francuskim matematykiem i wynalazcą, który zbudował jedną z pierwszych maszyn liczących i współtworzył rachunek prawdopodobieństwa. Po silnym przeżyciu religijnym w 1654 r. postanowił bronić chrześcijaństwa i dowodził, że sam rozum nie może udowodnić istnienia Boga, więc rozstrzygnąć musi serce. Widział człowieka jako istotę zarazem wielką i nędzną: słabą jak trzcina, ale będącą „trzciną myślącą”.",
+    "ideas": [
+      "Zakład: jeśli Bóg istnieje, wiara daje wygraną we wszystkim; jeśli nie, tracisz niewiele, więc rozsądny gracz stawia na Boga.",
+      "„Serce ma swoje racje”: niektóre rzeczy poznajemy intuicją i miłością, a nie argumentem, tak jak wiemy, że nie śpimy.",
+      "Człowiek jest „trzciną myślącą”: może go zabić kropla wody, a jednak jest większy od wszechświata, bo o nim wie.",
+      "Uciekamy w rozrywki (gry, polowania, zabieganie), żeby nigdy nie musieć spokojnie usiąść i pomyśleć o śmierci."
+    ],
+    "works": [
+      "Nowe doświadczenia dotyczące próżni (1647)",
+      "Traktat o trójkącie arytmetycznym (napisany 1654, wydany 1665)",
+      "Prowincjałki (1656-57)",
+      "Myśli (niedokończone, wydane 1670)"
+    ],
+    "place": "urodzony w Clermont, dziś Clermont-Ferrand (Francja); działał w Paryżu i w Port-Royal (Francja)",
+    "schools": [
+      "apologetyka chrześcijańska",
+      "augustynizm (jansenizm)",
+      "rachunek prawdopodobieństwa",
+      "umiarkowany fideizm (określenie sporne)"
+    ],
+    "quote": {
+      "text": "Serce ma swoje racje, których rozum nie zna.",
+      "source": "Myśli 277 (numeracja Brunschvicga)",
+      "note": "Przekład: Tadeusz Boy-Żeleński"
+    }
+  },
+  "spinoza": {
+    "tagline": "Bóg to Natura, a wszystko wynika z konieczności",
+    "summary": "Spinoza był holenderskim Żydem, szlifierzem soczewek, którego w wieku 23 lat za jego poglądy wykluczono z synagogi. Dowodził, że Bóg nie jest osobą poza światem, lecz jedną nieskończoną rzeczywistością, „Bogiem, czyli Naturą”, z której wszystko wynika z konieczności, tak jak własności trójkąta wynikają z jego definicji. Wolność i szczęście biorą się według niego ze zrozumienia tych przyczyn i z życia według rozumu, zamiast dawać się popychać namiętnościom.",
+    "ideas": [
+      "Istnieje tylko jedna substancja, „Bóg, czyli Natura”; umysł i ciało to dwie strony tej samej rzeczy, jak jedno zdarzenie opowiedziane w dwóch językach.",
+      "Natura nie ma celów; przekonanie, że świat stworzono dla nas, to ludzka projekcja.",
+      "Czujemy się wolni tylko dlatego, że wiemy, czego chcemy, ale nie wiemy, co sprawiło, że tego chcemy.",
+      "Zrozumienie, dlaczego rzeczy się dzieją, osłabia nasze namiętności; to zrozumienie jest prawdziwą wolnością i najgłębszą radością."
+    ],
+    "works": [
+      "Zasady filozofii Kartezjusza (1663)",
+      "Traktat teologiczno-polityczny (1670)",
+      "Etyka (wydana 1677)",
+      "Traktat polityczny (niedokończony, wydany 1677)"
+    ],
+    "place": "urodzony w Amsterdamie; później mieszkał w Rijnsburgu, Voorburgu i Hadze (Holandia)",
+    "schools": [
+      "racjonalizm",
+      "monizm substancjalny",
+      "panteizm (określenie sporne)",
+      "naturalizm",
+      "determinizm"
+    ],
+    "quote": {
+      "text": "Bo też wszystko wzniosłe jest równie trudne, jak rzadkie.",
+      "source": "Etyka V, twierdzenie 42, przypisek (ostatnie słowa)",
+      "note": "Przekład: Ignacy Myślicki"
+    }
+  },
+  "locke": {
+    "tagline": "Umysł zaczyna jako czysta karta; władza wymaga naszej zgody",
+    "summary": "Locke był angielskim lekarzem i filozofem, którego idee ukształtowały nowoczesną demokrację. Twierdził, że umysł na początku jest jak czysta kartka papieru i że wszystkie nasze idee pochodzą z doświadczenia. W polityce utrzymywał, że ludzie mają naturalne prawo do życia, wolności i własności, a rząd jest prawomocny tylko za zgodą ludu; jeśli zawiedzie to zaufanie, lud może go zastąpić innym.",
+    "ideas": [
+      "Umysł na początku jest „białym papierem”: każda idea pochodzi z doświadczenia, czyli ze zmysłów albo z dostrzegania własnego myślenia.",
+      "Jesteś tą samą osobą tak daleko wstecz, jak sięga twoja świadomość i pamięć, cokolwiek dzieje się z twoim ciałem.",
+      "Gdy włożysz swoją pracę w rzeczy niczyje, stają się twoje, jak jabłka zebrane z dzikiej jabłoni.",
+      "Rząd istnieje po to, by chronić prawa ludzi, i rządzi tylko za ich zgodą; władcy, który złamie to zaufanie, można stawić opór."
+    ],
+    "works": [
+      "List o tolerancji (1689)",
+      "Dwa traktaty o rządzie (1689)",
+      "Rozważania dotyczące rozumu ludzkiego (1689, z datą 1690)",
+      "Myśli o wychowaniu (1693)"
+    ],
+    "place": "urodzony we Wrington w Somerset (Anglia); na wygnaniu we Francji i w Republice Zjednoczonych Prowincji (Holandia) w latach 1683-1689",
+    "schools": [
+      "empiryzm",
+      "liberalizm",
+      "teoria umowy społecznej",
+      "teoria praw naturalnych"
+    ],
+    "quote": {
+      "text": "Załóżmy zatem, że umysł jest, jak to się mówi, czystą kartą, nie zapisaną żadnymi znakami, że nie ma on idei",
+      "source": "Rozważania dotyczące rozumu ludzkiego II.1.2",
+      "note": "Przekład: Bolesław J. Gawęcki"
+    }
+  },
+  "leibniz": {
+    "tagline": "Wszystko ma swoją rację; nasz świat jest najlepszy",
+    "summary": "Leibniz był niemieckim erudytą, który wynalazł rachunek różniczkowy i całkowy w tym samym czasie co Newton, zbudował maszynę liczącą i pracował jako dyplomata i bibliotekarz. Uważał, że nic nie dzieje się bez racji, że rzeczywistość składa się z niezliczonych prostych, podobnych do dusz jednostek zwanych monadami i że Bóg, który mógł stworzyć dowolny świat, wybrał najlepszy z możliwych. Wolter wyśmiał to w „Kandydzie”, ale Leibniz pomyślał to jako staranną odpowiedź na pytanie, dlaczego dobry Bóg dopuszcza zło.",
+    "ideas": [
+      "Zasada racji dostatecznej: nic nie jest takie, jakie jest, bez racji, dlaczego jest takie, a nie inne.",
+      "Rzeczywistość składa się z „monad”: prostych, podobnych do dusz jednostek bez części, z których każda odzwierciedla cały wszechświat z własnego punktu widzenia.",
+      "Bóg wybrał najlepszy z możliwych światów; zło w nim przypomina dysonanse, dzięki którym utwór muzyczny jako całość jest lepszy.",
+      "Umysł nie jest maszyną: wejdź do „myślącej” maszyny jak do młyna, a znajdziesz tylko popychające się części, nigdy postrzeżenie."
+    ],
+    "works": [
+      "Rozprawa metafizyczna (1686)",
+      "Nowe rozważania dotyczące rozumu ludzkiego (napisane 1704, wydane 1765)",
+      "Teodycea (1710)",
+      "Monadologia (1714)"
+    ],
+    "place": "urodzony w Lipsku (Niemcy); pracował w Paryżu (Francja) w latach 1672-1676, a potem przez czterdzieści lat w Hanowerze (Niemcy)",
+    "schools": [
+      "racjonalizm",
+      "monadologia (odmiana idealizmu)",
+      "optymizm filozoficzny",
+      "zasada racji dostatecznej"
+    ],
+    "quote": {
+      "text": "Monady nie mają okien, przez które cokolwiek mogłoby do nich się dostać czy też z nich się wydostać.",
+      "source": "Monadologia § 7",
+      "note": "Przekład: Stanisław Cichowicz"
+    }
+  }
+}

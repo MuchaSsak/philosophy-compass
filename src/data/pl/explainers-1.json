@@ -1,0 +1,604 @@
+{
+  "external": {
+    "explain": "Kiedy widzisz drzewo, czy naprawdę jest tam drzewo, które istnieje bez względu na to, czy ktoś na nie patrzy? To pytanie dotyczy tego, czy poza Twoimi przeżyciami istnieje jakiś świat i czy możemy wiedzieć, jaki on jest. Nauka, etyka i codzienne życie zakładają wspólny, realny świat; filozofowie pytają, co daje nam prawo do takiego założenia.",
+    "options": {
+      "realism": {
+        "term": "realizm niesceptyczny (realizm zdroworozsądkowy i naukowy)",
+        "detail": "Świat istnieje niezależnie od nas, a percepcja i nauka dają nam o nim prawdziwą, choć niedoskonałą wiedzę.",
+        "for": "To najprostsze wyjaśnienie tego, dlaczego nasze przeżycia są uporządkowane, wspólne z innymi ludźmi i wciąż nas zaskakują.",
+        "against": "Sceptycy odpowiadają, że każde Twoje przeżycie mógłby wywołać sen albo zwodziciel, więc skąd to wiesz?",
+        "who": "Arystoteles, Thomas Reid, G. E. Moore („Oto jedna ręka”, 1939), większość naukowców; 79,5% filozofów w 2020 r."
+      },
+      "appearance": {
+        "term": "idealizm transcendentalny (Kant: zjawiska a rzeczy same w sobie)",
+        "detail": "Poza nami istnieje coś realnego, ale znamy to tylko w takiej postaci, jaką nadają mu nasze zmysły i umysł, nigdy samo w sobie.",
+        "analogy": "Jak kolorowe okulary, których nigdy nie można zdjąć: widzisz prawdziwe rzeczy, ale zawsze zabarwione.",
+        "for": "Przestrzeń, czas i przyczynowość wydają się sposobem, w jaki każdy umysł musi porządkować doświadczenie, więc nigdy nie możemy wyjść poza nie, żeby to sprawdzić.",
+        "against": "Jeśli o rzeczach samych w sobie nie możemy wiedzieć nic, jak możemy w ogóle twierdzić, że istnieją albo że to one wywołują nasze przeżycia?",
+        "who": "Kant; w innej formie Schopenhauer. Realizm pośredni Locke'a (postrzegamy idee, które przedstawiają rzeczy) jest pokrewny, ale odrębny: Locke uważał, że niektóre realne własności rzeczy (kształt, wielkość, ruch) jednak znamy."
+      },
+      "mind": {
+        "term": "idealizm (immaterializm)",
+        "detail": "Rzeczywistość składa się z umysłów i ich przeżyć; nie ma za nimi materii niezależnej od umysłu.",
+        "analogy": "Jak wspólny sen, który jakiś większy umysł podtrzymuje nawet wtedy, gdy nie patrzysz.",
+        "for": "Wszystko, z czym kiedykolwiek się stykamy, to przeżycia, więc zakładanie za nimi nieprzeżywanej materii dodaje coś, czego nigdy nie moglibyśmy zaobserwować.",
+        "against": "Bez odwoływania się do Boga trudno mu wyjaśnić, dlaczego świat jest tak stabilny i prawidłowy, gdy nikt go nie postrzega.",
+        "who": "George Berkeley, Wasubandhu (buddyzm jogaczary, „tylko umysł”); w innych formach Hegel i idealiści brytyjscy."
+      },
+      "doubt": {
+        "term": "sceptycyzm wobec świata zewnętrznego",
+        "detail": "Nie możemy wykluczyć, że nasze przeżycia pochodzą ze snu, symulacji albo od zwodziciela, więc nie możemy tego wiedzieć.",
+        "analogy": "Jak ktoś w doskonałych goglach VR, kto nigdy nie odróżni obrazu od rzeczywistości.",
+        "for": "Każdy dowód, na jaki możesz się powołać, sam jest przeżyciem, a doskonały sen lub symulacja dałyby Ci dokładnie te same przeżycia.",
+        "against": "Moore i inni odpowiadają, że tego, iż mamy ręce, jesteśmy pewniejsi niż którejkolwiek przesłanki w rozumowaniu sceptyka.",
+        "who": "Sekstus Empiryk i pirrończycy; Kartezjusz użył go jako metody, zanim na niego odpowiedział; Hume („jedynie beztroska i nieuwaga mogą przynieść nam jakieś lekarstwo”, *Traktat o naturze ludzkiej* 1.4.2); Barry Stroud. 5,4% w 2020 r."
+      }
+    },
+    "experiments": [
+      "Zły demon i argument ze snu: Kartezjusz, *Medytacje o pierwszej filozofii* (1641), Medytacja pierwsza. Kartezjusz przyjmuje, że jakiś złośliwy demon, niezwykle potężny i przebiegły, użył całej swojej energii, by go zwodzić, tak że niebo, ziemia, barwy i wszystkie rzeczy zewnętrzne są tylko złudzeniami snów.",
+      "Sen o motylu: *Zhuangzi*, rozdz. 2 (ok. IV w. p.n.e.). Zhuangzi śnił, że jest motylem; po przebudzeniu nie wiedział, czy jest Zhuangzim, który śnił, że jest motylem, czy motylem, który śni, że jest Zhuangzim.",
+      "Mózg w naczyniu: Hilary Putnam, *Reason, Truth and History* (1981), rozdz. 1. Naukowiec wyjmuje Ci mózg, utrzymuje go przy życiu w naczyniu z pożywką i podłącza jego zakończenia nerwowe do komputera, który dostarcza mu przeżyć zwyczajnego życia.",
+      "Alegoria jaskini: Platon, *Państwo* VII, 514a-520a (ok. 375 p.n.e.). Więźniowie, skuci od dzieciństwa, widzą tylko cienie rzucane na ścianę przez przedmioty noszone przed ogniem i biorą te cienie za rzeczywistość."
+    ]
+  },
+  "something": {
+    "explain": "Dlaczego cokolwiek w ogóle istnieje, a nie po prostu nic? Leibniz nazwał to „pierwszym pytaniem, jakie mamy prawo postawić” (*Zasady natury i łaski oparte na rozumie*, 1714, §7). Nauka wyjaśnia rzeczy za pomocą praw i wcześniejszych stanów, ale to pytanie dotyczy tego, dlaczego w ogóle istnieją jakiekolwiek rzeczy, prawa czy stany, więc doprowadza wyjaśnianie do samej granicy.",
+    "options": {
+      "god": {
+        "term": "odpowiedź teistyczna (kosmologiczny argument z przygodności)",
+        "detail": "Wszystko, co mogło nie istnieć, potrzebuje racji swojego istnienia; łańcuch kończy się na Bogu, bycie, który istnieje z własnej natury.",
+        "for": "Jeśli każda przygodna rzecz wymaga wyjaśnienia, łańcuch może zakończyć tylko coś, co nie mogło nie istnieć.",
+        "against": "Krytycy pytają, dlaczego Bóg nie potrzebuje wyjaśnienia i dlaczego byt konieczny ma być osobowym Bogiem, a nie samym wszechświatem (Hume, *Dialogi o religii naturalnej*, cz. IX).",
+        "who": "Awicenna (argument z przygodności), Tomasz z Akwinu (trzecia droga), Leibniz, Samuel Clarke, Richard Swinburne."
+      },
+      "necessary": {
+        "term": "necessytaryzm (rzeczywistość jako byt konieczny)",
+        "detail": "Sama rzeczywistość istnieje w sposób konieczny: nicość jest niemożliwa, więc nigdy nie było realnej alternatywy dla czegoś.",
+        "analogy": "Jak pytanie, dlaczego 2 + 2 daje 4: nie mogło być inaczej.",
+        "for": "„Nic” może w ogóle nie być prawdziwą możliwością; jeśli tak, istnienie nie potrzebuje żadnej zewnętrznej przyczyny.",
+        "against": "Trudno zrozumieć, dlaczego właśnie ten wszechświat, z jego gwiazdami i kwarkami, miałby być konieczny, a nie po prostu przypadkiem istnieć.",
+        "who": "Parmenides („jest i nie jest możliwe, by nie było”), Spinoza (Bóg, czyli Natura, istnieje koniecznie, *Etyka* I, tw. 11); w innym sensie Śankara w odniesieniu do Brahmana."
+      },
+      "brute": {
+        "term": "pogląd, że to nagi fakt (ang. brute fact)",
+        "detail": "Nie ma żadnej racji: istnienie wszechświata to nagi fakt, bez dalszego wyjaśnienia.",
+        "analogy": "Jak ostatnie dziecięce „dlaczego?”: w pewnym momencie uczciwa odpowiedź brzmi „bo tak po prostu jest”.",
+        "for": "Każdy łańcuch wyjaśnień musi się gdzieś zatrzymać; zatrzymanie się na wszechświecie nie jest gorsze niż zatrzymanie się na Bogu.",
+        "against": "Rezygnuje z zasady racji dostatecznej, na której polegamy wszędzie indziej w nauce i w codziennym życiu.",
+        "who": "Bertrand Russell („Powiedziałbym, że wszechświat po prostu jest, i to wszystko”, debata z Coplestonem w BBC, 1948), Hume, wielu naturalistów; „nagi fakt” był w 2020 r. najczęstszą odpowiedzią w pytaniu o precyzyjne dostrojenie wszechświata."
+      },
+      "unanswerable": {
+        "term": "agnostycyzm w sprawie pytań ostatecznych / pytanie jako pozbawione sensu (kwietyzm)",
+        "detail": "Ludzki rozum nie może tego rozstrzygnąć albo samo pytanie nadużywa słów; zdumienie istnieniem jest na miejscu, ale odpowiedzi nie ma.",
+        "for": "Pytania o wszechświat jako całość wykraczają poza wszelkie możliwe doświadczenie, a tam rozum popada w sprzeczności (antynomie Kanta).",
+        "against": "Wielu filozofów uważa, że pytanie ma jak najbardziej sens, nawet jeśli jest trudne, czego dowodzi długi spór o argumenty kosmologiczne.",
+        "who": "Kant (antynomie czystego rozumu), Budda (odkładał na bok pytania spekulatywne), Wittgenstein („Nie to jest mistyczne, jak jest świat, lecz to, że jest”, *Traktat logiczno-filozoficzny* 6.44), pozytywiści logiczni."
+      }
+    },
+    "experiments": [
+      "Dwadzieścia cząstek Hume'a: David Hume, *Dialogi o religii naturalnej* (1779), cz. IX. Gdyby wskazano szczególną przyczynę każdej z dwudziestu cząstek materii, byłoby nierozsądne pytać potem jeszcze o przyczynę całej dwudziestki.",
+      "Heidegger nazywa pytanie „Dlaczego w ogóle jest byt, a nie raczej nic?” podstawowym pytaniem metafizyki (*Wprowadzenie do metafizyki*, wykłady z 1935 r., wydane w 1953 r.)."
+    ]
+  },
+  "purpose": {
+    "explain": "Mówimy całkiem naturalnie, że serce jest PO TO, by pompować krew, i że żołądź „stara się” zostać dębem. Ale czy te cele naprawdę istnieją w przyrodzie, czy to tylko nasz sposób opisywania ślepych procesów fizycznych? Był to główny spór między Arystotelesem a uczonymi XVII wieku i wciąż kształtuje on to, jak myślimy o życiu, ewolucji i projekcie w przyrodzie.",
+    "options": {
+      "natural": {
+        "term": "teleologia arystotelesowska (immanentna)",
+        "detail": "Istoty żywe mają wpisane w siebie cele; naturą żołędzia jest stać się dębem, bez względu na to, czy zaplanował to jakiś umysł.",
+        "for": "Biologia nie potrafi obejść się bez słów o funkcjach: serca są do pompowania, a wyjaśnienia, które pomijają, do czego coś służy, wydają się niepełne.",
+        "against": "Od czasów Darwina funkcje da się wyjaśnić doborem naturalnym, więc cele nie muszą należeć do podstawowego wyposażenia przyrody.",
+        "who": "Arystoteles (*Fizyka* II), Tomasz z Akwinu (częściowo), Philippa Foot (*Natural Goodness*, 2001), Thomas Nagel (*Umysł i kosmos*, 2012, z sympatią)."
+      },
+      "designed": {
+        "term": "teleologia projektu (argument teleologiczny, czyli z projektu)",
+        "detail": "Rzeczy mają cele tylko dlatego, że jakiś umysł stworzył je do tych celów, tak jak zegarmistrz robi zegarek.",
+        "analogy": "Jak zegarek: jego części czemuś służą, bo ktoś go zaprojektował.",
+        "for": "Złożone struktury, takie jak oko, wyglądają dokładnie jak wytwory inteligentnego planowania.",
+        "against": "Hume i Darwin: procesy naturalne, przede wszystkim dobór naturalny, mogą wytworzyć pozór projektu bez projektanta.",
+        "who": "Platon (*Timajos*, boski rzemieślnik), Tomasz z Akwinu (piąta droga: rzeczy pozbawione umysłu działają dla celu tylko wtedy, gdy coś nimi kieruje, „jak łucznik kieruje strzałą”), William Paley (*Natural Theology*, 1802), Newton. Kant uważał, że organizmy musimy oceniać tak, „jakby” były zaprojektowane, choć nie wiemy, czy rzeczywiście są."
+      },
+      "none": {
+        "term": "mechanicyzm (antyteleologia)",
+        "detail": "Przyroda ma przyczyny, a nie cele; „cel” to opowieść, którą rzutujemy na ślepe procesy fizyczne.",
+        "analogy": "Jak dopatrywanie się twarzy w chmurach: wzór jest w naszych umysłach, nie na niebie.",
+        "for": "Fizyka wyjaśnia wszystko samymi wcześniejszymi przyczynami, a Darwin pokazał, jak przystosowanie powstaje bez żadnych zamiarów.",
+        "against": "Nawet mechaniści mówią, „do czego” służy serce; jeśli to tylko projekcja, biologia traci, jak się wydaje, rzeczywiste prawdy.",
+        "who": "Demokryt, Epikur i Lukrecjusz, Spinoza (przyczyny celowe to „ludzkie wymysły”, *Etyka* I, Dodatek), Kartezjusz i Hobbes w fizyce, ściśli naturaliści darwinowscy."
+      },
+      "evolved": {
+        "term": "funkcja ewolucyjna (funkcja jako skutek doboru, ang. selected-effect function)",
+        "detail": "Narządy mają funkcje, bo dobór naturalny zachował je ze względu na to, co robiły, więc zdanie „oczy są do widzenia” jest prawdziwe bez żadnego celu ani projektanta.",
+        "analogy": "Jak ścieżka wydeptana na trawniku: nikt jej nie zaplanował, a jednak istnieje, bo ludzie wciąż nią chodzili.",
+        "for": "Zachowuje codzienne biologiczne mówienie o funkcjach, a zarazem wyjaśnia je przyczynami, które nauka już uznaje.",
+        "against": "Krytycy odpowiadają, że funkcja wyjaśniona dawnym doborem to tylko historia, a nie prawdziwy cel.",
+        "who": "Większość dzisiejszych filozofów biologii, za Larrym Wrightem (1973) i Ruth Millikan (1984); Daniel Dennett."
+      }
+    },
+    "experiments": [
+      "Deszcz Arystotelesa: *Fizyka* II.8, 198b (IV w. p.n.e.). Oponent twierdzi, że deszcz pada z konieczności, a nie po to, by rosło zboże, więc może i zęby wyrastają z przodu ostre przypadkiem; Arystoteles odpowiada, że to, co dzieje się zawsze lub zazwyczaj, nie może być przypadkiem.",
+      "Zegarek Paleya: William Paley, *Natural Theology* (1802), rozdz. 1. Idąc przez wrzosowisko, znajdujesz kamień, a potem zegarek; w przeciwieństwie do kamienia dopasowane do siebie części zegarka każą Ci wnioskować, że ktoś go wykonał."
+    ]
+  },
+  "numbers": {
+    "explain": "Dwa plus dwa to cztery i było tak, zanim istniał jakikolwiek człowiek. Ale czym jest „dwa”? Nie da się tego zobaczyć, dotknąć ani kopnąć. To pytanie dotyczy tego, czy liczby są czymś realnym, a jeśli tak, to w jaki sposób istnieją. Ma to znaczenie, bo matematyka zdumiewająco dobrze opisuje świat fizyczny i chcielibyśmy wiedzieć dlaczego.",
+    "options": {
+      "platonism": {
+        "term": "platonizm matematyczny",
+        "detail": "Liczby to realne, abstrakcyjne obiekty poza przestrzenią i czasem; matematycy odkrywają prawdy o nich, a nie je wymyślają.",
+        "analogy": "Jak odkrywcy, którzy sporządzają mapę kontynentu istniejącego, zanim ktokolwiek go znalazł.",
+        "for": "Naszej najlepszej nauki nie da się sformułować bez liczb, a jest ona prawdziwa, więc liczby muszą istnieć (argument z niezbędności Quine'a i Putnama).",
+        "against": "Jeśli liczby są poza przestrzenią i czasem, jak nasze mózgi mogłyby się o nich czegokolwiek dowiedzieć? (Paul Benacerraf, „Mathematical Truth”, 1973).",
+        "who": "Platon, Frege, Kurt Gödel, Quine i Putnam (niechętnie), wielu czynnych matematyków; 38,4% w 2020 r."
+      },
+      "in-things": {
+        "term": "arystotelesowski (immanentny) realizm w matematyce",
+        "detail": "Liczby są realne, ale istnieją tylko w rzeczach, jako ilości i struktury świata fizycznego, a nie w osobnej dziedzinie.",
+        "analogy": "Jak okrągłość: realna w każdej piłce, ale nigdzie nie unosi się sama.",
+        "for": "Wyjaśnia, dlaczego matematyka stosuje się do świata: bada realne wzorce w rzeczach.",
+        "against": "Matematyka opisuje ogromne liczby i nieskończone zbiory, które daleko wykraczają poza wszelkie rzeczy fizyczne, jakie mogłyby mieć takie ilości.",
+        "who": "Arystoteles, Tomasz z Akwinu; dziś James Franklin."
+      },
+      "concepts": {
+        "term": "konceptualizm (w matematyce: intuicjonizm / konstruktywizm)",
+        "detail": "Liczby istnieją jako idee lub konstrukcje umysłu; matematykę budują umysły, a nie jest ona dziedziną istniejącą z góry.",
+        "for": "Wyjaśnia, skąd znamy prawdy matematyczne: znamy je, bo sami je konstruujemy.",
+        "against": "Prawdy matematyczne wydają się obiektywne i ponadczasowe, prawdziwe, zanim istniał jakikolwiek umysł, i pełne niespodzianek, których nikt w nie nie wbudował.",
+        "who": "L. E. J. Brouwer (intuicjonizm), Kant w niektórych interpretacjach (arytmetyka opiera się na formie czasu), średniowieczni konceptualiści w sporze o uniwersalia, tacy jak Ockham."
+      },
+      "fiction": {
+        "term": "nominalizm (w tym fikcjonalizm)",
+        "detail": "Nie ma abstrakcyjnych liczb; słowa oznaczające liczby to przydatne narzędzia albo wygodne fikcje, a nie nazwy realnych rzeczy.",
+        "analogy": "Jak Sherlock Holmes: zdanie „Holmes mieszkał przy Baker Street 221B” jest prawdziwe w opowieści, choć Holmes nigdy nie istniał.",
+        "for": "Pozwala uniknąć tajemniczej dziedziny abstrakcyjnych obiektów, których nigdy nie moglibyśmy zobaczyć ani dotknąć i z którymi nie możemy wejść w żadną interakcję przyczynową.",
+        "against": "Jeśli liczby są fikcjami, trudno wyjaśnić, dlaczego matematyka jest tak niezawodna i niezbędna w nauce.",
+        "who": "Hartry Field (*Science Without Numbers*, 1980), Nelson Goodman i W. V. Quine („Steps Toward a Constructive Nominalism”, 1947), Mary Leng; w 2020 r. nominalizm (szeroka kategoria) wybrało 41,9%."
+      }
+    },
+    "experiments": []
+  },
+  "source": {
+    "explain": "Niektóre rzeczy wiesz dzięki patrzeniu (pada deszcz), inne pozornie dzięki samemu myśleniu (7 + 5 = 12; trójkąt ma trzy boki). To pytanie dotyczy tego, co jest prawdziwym fundamentem ludzkiej wiedzy. Napędzało ono wielki spór wczesnej nowożytności między Lockiem i Hume'em z jednej strony a Kartezjuszem i Leibnizem z drugiej i wciąż wpływa na to, jak postrzegamy naukę, matematykę i moralność.",
+    "options": {
+      "experience": {
+        "term": "empiryzm",
+        "detail": "Wszystkie idee i cała wiedza pochodzą ze zmysłów; umysł noworodka jest jak czysta kartka.",
+        "analogy": "Jak pusty zeszyt, który doświadczenie zapełnia strona po stronie.",
+        "for": "Ktoś niewidomy od urodzenia nie potrafi utworzyć idei barwy: bez odpowiednich doświadczeń idee nigdy się nie pojawiają (Hume, *Badania dotyczące rozumu ludzkiego*, §2).",
+        "against": "Prawdy konieczne, takie jak 2 + 2 = 4, wydają się poznawalne bez obserwacji i wykraczają poza to, czego mogłaby dowieść dowolna liczba obserwacji.",
+        "who": "Arystoteles (częściowo), Locke, Berkeley, Hume, Mill, pozytywiści logiczni, Quine; 43,9% w 2020 r."
+      },
+      "reason": {
+        "term": "racjonalizm",
+        "detail": "Część wiedzy pochodzi z samego rozumu, niezależnie od doświadczenia: matematyka, logika, a może i prawdy o Bogu czy moralności.",
+        "for": "Prawdy matematyczne i logiczne są konieczne i powszechne, czego żadna skończona liczba obserwacji nigdy nie mogłaby wykazać.",
+        "against": "Empiryści odpowiadają, że takie prawdy jedynie rozwijają znaczenia naszych słów i nie mówią nam o świecie nic nowego.",
+        "who": "Platon, Kartezjusz, Spinoza, Leibniz; 33,5% w 2020 r."
+      },
+      "both": {
+        "term": "synteza Kanta (filozofia krytyczna)",
+        "detail": "Wiedza potrzebuje obu źródeł: zmysły dostarczają materiału, a umysł form (przestrzeń, czas, przyczynowość), które go porządkują.",
+        "analogy": "Jak aparat fotograficzny: bez wpadającego światła nie ma zdjęcia, ale obiektyw kształtuje każde zdjęcie.",
+        "for": "Wyjaśnia zarówno to, dlaczego wiedza wymaga doświadczenia, jak i to, dlaczego niektóre prawdy o doświadczeniu są konieczne: „Myśli bez treści są puste, naoczności bez pojęć są ślepe” (*Krytyka czystego rozumu*, 1781, A51/B75).",
+        "against": "Krytycy twierdzą, że stałe formy umysłu u Kanta są zbyt sztywne: geometria euklidesowa, którą uważał za konieczną, okazała się nie opisywać przestrzeni fizycznej dokładnie.",
+        "who": "Kant; na inne sposoby Arystoteles i wielu współczesnych filozofów. (W ankiecie PhilPapers nie było takiej opcji; takie odpowiedzi mieszczą się w kategorii „inne”, 35,95%, albo w połączeniu obu odpowiedzi.)"
+      },
+      "practice": {
+        "term": "pragmatyzm",
+        "detail": "Idee są narzędziami; wiemy coś wtedy, gdy działanie na tej podstawie niezawodnie się sprawdza i wytrzymuje dalsze testy.",
+        "analogy": "Jak mapa, którą ocenia się po tym, czy doprowadza Cię tam, dokąd musisz dotrzeć.",
+        "for": "Wyjaśnia, dlaczego wiedza rośnie i sama się poprawia: przekonania sprawdza się po ich skutkach, jak w nauce.",
+        "against": "Fałszywe przekonanie może długo dobrze działać, więc „działa” i „jest wiedzą” najwyraźniej nie zawsze idą w parze.",
+        "who": "C. S. Peirce, William James, John Dewey, Richard Rorty; „trzy kryteria” Moziego również oceniają doktryny częściowo po ich użyteczności."
+      },
+      "insight": {
+        "term": "poznanie mistyczne i objawione",
+        "detail": "Najgłębsze prawdy pochodzą ze źródła, które wykracza poza zmysły i zwykłe rozumowanie: z medytacji, mistycznego wglądu albo Bożego objawienia.",
+        "for": "Wiele tradycji opisuje wglądy lub otrzymuje nauki, które przemieniają życie i do których samo zwykłe myślenie by nie dotarło.",
+        "against": "Takich wglądów nie mogą sprawdzić inni, a różne tradycje opisują sprzeczne ze sobą objawienia.",
+        "who": "Śankara (Upaniszady), medytacyjny wgląd Buddy, Zhuangzi, al-Ghazali (Wybawiciel z błędu), Augustyn i Tomasz z Akwinu w odniesieniu do prawd wiary, Kierkegaard."
+      }
+    },
+    "experiments": [
+      "Niewolnik w Menonie: Platon, *Menon* 82b-85b (ok. 385 p.n.e.). Samymi pytaniami Sokrates doprowadza niewykształconego młodego niewolnika do tego, że widzi, jak podwoić pole kwadratu; według Sokratesa pokazuje to, że wiedza pochodzi z wnętrza (przypominanie).",
+      "Problem Molyneux: list Williama Molyneux do Locke'a (1688), wydrukowany w *Rozważaniach dotyczących rozumu ludzkiego* Locke'a, wyd. 2 (1694), II.ix.8. Niewidomy od urodzenia, który nauczył się dotykiem odróżniać sześcian od kuli, odzyskuje wzrok: czy samym wzrokiem, zanim czegokolwiek dotknie, rozpozna, co jest czym? Molyneux i Locke odpowiedzieli, że nie.",
+      "Brakujący odcień błękitu: Hume, *Traktat o naturze ludzkiej* 1.1.1 (1739). Hume przyznaje, że ktoś, kto widział wszystkie odcienie błękitu z wyjątkiem jednego, potrafi wyobrazić sobie brakujący odcień: to wyjątek od jego własnej reguły, że idee są kopiami doświadczeń."
+    ]
+  },
+  "certainty": {
+    "explain": "Czy jest coś, co możesz wiedzieć z absolutną pewnością, ponad wszelką możliwą wątpliwość? Kartezjusz uważał, że jedną z takich prawd jest „Myślę, więc jestem”. To pytanie dotyczy tego, czy wiedza wymaga takiej pewności, czy też możemy coś wiedzieć, a zarazem przyznawać, że możemy się mylić. Ma to znaczenie dla tego, jak bardzo powinniśmy ufać nauce, wiadomościom i własnym przekonaniom.",
+    "options": {
+      "certain": {
+        "term": "fundacjonalizm klasyczny (kartezjański); infallibilizm",
+        "detail": "Niektóre prawdy są poza wszelką wątpliwością, jak „istnieję” czy podstawowe prawa logiki, a cała pozostała wiedza musi być na nich zbudowana.",
+        "analogy": "Jak budynek: bez niewzruszonego fundamentu całość może runąć.",
+        "for": "Bez jakiegoś stałego punktu wyjścia każde przekonanie opiera się na innym i uzasadnianie nigdy się nie kończy (problem regresu).",
+        "against": "Bardzo niewiele przekonań jest aż tak pewnych, a prawie niczego, co wiemy o świecie, nie da się z nich wyprowadzić.",
+        "who": "Kartezjusz, Arystoteles (pierwsze zasady, *Analityki wtóre*), Locke w odniesieniu do wiedzy „intuicyjnej”, al-Ghazali (w swoich poszukiwaniach pewności)."
+      },
+      "fallible": {
+        "term": "fallibilizm",
+        "detail": "Wiele rzeczy wiemy, choć nie mamy co do nich pewności; wiedza wymaga dobrych racji, a nie niemożliwości błędu.",
+        "analogy": "Jak prognoza pogody: wiarygodna, choć bez gwarancji.",
+        "for": "Nauka pokazuje, że wiemy bardzo dużo, a jednak każde twierdzenie naukowe pozostaje otwarte na rewizję.",
+        "against": "„Wiem to, ale mogę się mylić” brzmi dziwnie; sceptycy mówią, że wiedza, która może być błędna, nie jest naprawdę wiedzą.",
+        "who": "C. S. Peirce (który nadał mu nazwę), Karl Popper, Quine, większość współczesnych epistemologów (w tym umiarkowani fundacjonaliści)."
+      },
+      "suspend": {
+        "term": "sceptycyzm pirroński",
+        "detail": "Każdemu argumentowi można przeciwstawić równie mocny kontrargument, więc mądrzy wstrzymują się od sądu i odnajdują spokój ducha.",
+        "analogy": "Jak idealnie wyważona waga, która nie przechyla się w żadną stronę.",
+        "for": "Każda próba uzasadnienia przekonania kończy się nieskończonym regresem, błędnym kołem albo arbitralnym założeniem (trylemat Agryppy).",
+        "against": "Krytycy twierdzą, że nie da się tak żyć: żeby w ogóle działać, trzeba w coś wierzyć (zarzut „bezczynności”), choć pirrończycy odpowiadają, że kierują się tym, co się jawi, i obyczajem.",
+        "who": "Pirron, Sekstus Empiryk, Montaigne („Que sais-je?”, „Cóż ja wiem?”)."
+      }
+    },
+    "experiments": [
+      "Cogito: Kartezjusz, *Rozprawa o metodzie* (1637), „Myślę, więc jestem”; *Medytacje o pierwszej filozofii* (1641), Medytacja druga: nawet jeśli jakiś zwodziciel zwodzi mnie we wszystkim, muszę istnieć, żeby być zwodzonym.",
+      "Tropy Agryppy: Sekstus Empiryk, *Zarysy pirrońskie* I.164-177 (ok. 200 n.e.). Każda próba uzasadnienia twierdzenia natrafia na niezgodę, nieskończony regres, względność, arbitralne założenie albo błędne koło."
+    ]
+  },
+  "truth": {
+    "explain": "Jeśli jedna osoba mówi „pada deszcz”, a druga „nie pada”, czy obie mogą mieć rację? To pytanie dotyczy tego, czy prawda zależy od tego, jak rzeczy się mają, od tego, co działa, czy od tego, kim jesteś. Ma to znaczenie, bo gdyby prawda była tylko względna, trudno byłoby nadać sens sporom, nauce, a nawet kłamstwu.",
+    "options": {
+      "objective": {
+        "term": "korespondencyjna teoria prawdy (wraz z absolutyzmem w sprawie prawdy)",
+        "detail": "Zdanie jest prawdziwe, gdy zgadza się z tym, jaki jest świat, bez względu na to, co ktokolwiek o tym sądzi.",
+        "analogy": "Jak mapa, która jest dokładna, gdy zgadza się z terenem.",
+        "for": "Oddaje codzienną intuicję, że zdanie „śnieg jest biały” jest prawdziwe, bo śnieg jest biały.",
+        "against": "Na czym dokładnie polega „zgodność” zdania z faktem i jak moglibyśmy ją sprawdzić, nie używając kolejnych zdań?",
+        "who": "Arystoteles („powiedzieć o tym, co jest, że jest ... to prawda”, *Metafizyka* Γ.7), Tomasz z Akwinu, Russell, wczesny Wittgenstein; 51,4% w 2020 r."
+      },
+      "works": {
+        "term": "pragmatyczna teoria prawdy (jedna z teorii „epistemicznych”)",
+        "detail": "Prawdziwe są te przekonania, które działają: sprawdzają się w doświadczeniu i co do których dociekania ostatecznie doprowadziłyby do zgody.",
+        "for": "Wiąże prawdę z czymś, co faktycznie możemy sprawdzić, a nie z tajemniczą zgodnością z nieosiągalną rzeczywistością.",
+        "against": "Fałszywe przekonanie może być użyteczne (pocieszające kłamstwo), a prawdziwe bezużyteczne, więc „działa” i „prawdziwe” nie zawsze idą w parze (zarzut Russella wobec Jamesa).",
+        "who": "C. S. Peirce („opinia, na którą ostatecznie muszą się zgodzić wszyscy badający”, 1878), William James, John Dewey; teoretycy koherencji (F. H. Bradley, Brand Blanshard) przyjmują inną teorię epistemiczną. W 2020 r. teorie epistemiczne wybrało 10,2%."
+      },
+      "relative": {
+        "term": "relatywizm w sprawie prawdy (także perspektywizm)",
+        "detail": "To, co prawdziwe, zależy od kultury, osoby lub perspektywy; nie ma jednej prawdy dla wszystkich.",
+        "analogy": "Jak „po lewej”: zależy, gdzie stoisz.",
+        "for": "Kultury i ludzie mają głęboko różne, na pozór rozsądne poglądy i nie ma neutralnego miejsca, z którego można by je oceniać.",
+        "against": "Teza „każda prawda jest względna” wydaje się sama siebie obalać: jeśli jest prawdziwa dla wszystkich, to jest fałszywa; jeśli nie, dlaczego mielibyśmy ją przyjąć? (Platon, *Teajtet* 171a-c).",
+        "who": "Protagoras („człowiek jest miarą wszechrzeczy”), Nietzsche (perspektywizm, w niektórych interpretacjach), niektórzy myśliciele postmodernistyczni."
+      }
+    },
+    "experiments": []
+  },
+  "science": {
+    "explain": "Nauka mówi nam o elektronach, czarnych dziurach i Wielkim Wybuchu, czyli o rzeczach, których nikt nie może zobaczyć bezpośrednio. To pytanie dotyczy tego, czy nasze najlepsze teorie opisują rzeczywistość taką, jaka naprawdę jest, czy są tylko bardzo skutecznymi narzędziami do przewidywania tego, co zaobserwujemy. Ma to znaczenie dla tego, jak bardzo ufać nauce i co może, a czego nie może nam powiedzieć.",
+    "options": {
+      "real": {
+        "term": "realizm naukowy",
+        "detail": "Nasze najlepsze teorie są w przybliżeniu prawdziwe, a niewidoczne rzeczy, które opisują, takie jak elektrony i geny, naprawdę istnieją.",
+        "for": "Gdyby teorie nie były w przybliżeniu prawdziwe, ich skuteczność w przewidywaniu byłaby cudem (argument „bez cudów” Putnama, 1975).",
+        "against": "Wiele dawnych teorii, które dobrze działały, jak teoria eteru czy cieplika, okazało się fałszywych, więc nasze też mogą się takie okazać („pesymistyczna indukcja” Larry'ego Laudana, 1981).",
+        "who": "Hilary Putnam, Richard Boyd, Stathis Psillos, większość czynnych naukowców; 72,4% w 2020 r."
+      },
+      "models": {
+        "term": "antyrealizm naukowy (instrumentalizm; empiryzm konstruktywny)",
+        "detail": "Teorie są narzędziami do przewidywania obserwacji; nie musimy wierzyć, że ich twierdzenia o rzeczach nieobserwowalnych są dosłownie prawdziwe.",
+        "analogy": "Jak mapa metra: świetna do poruszania się po mieście, choć nie jest wiernym obrazem miasta.",
+        "for": "Historia pokazuje, że teorie są regularnie zastępowane, a przetrwają ich obserwowalne przewidywania.",
+        "against": "Granica między obserwowalnym a nieobserwowalnym wydaje się arbitralna: czy mikrob widziany przez mikroskop jest „obserwowany”?",
+        "who": "Andreas Osiander (przedmowa do dzieła Kopernika, 1543), Ernst Mach, Pierre Duhem, Bas van Fraassen (*The Scientific Image*, 1980); 15,0% w 2020 r."
+      },
+      "partial": {
+        "term": "granice nauki (realizm strukturalny i pokrewne poglądy)",
+        "detail": "Nauka niezawodnie opisuje, jak rzeczy się zachowują i jak się do siebie mają, ale nie to, czym są same w sobie na najgłębszym poziomie.",
+        "for": "Teorie wciąż zmieniają obraz tego, czym są rzeczy, ale zachowują matematyczną strukturę, która się sprawdziła (John Worrall, 1989).",
+        "against": "Jeśli nauka uchwytuje całą strukturę i wszystkie przewidywania, krytycy pytają, co jeszcze mogłoby jej umykać.",
+        "who": "Kant (znamy zjawiska, nie rzeczy same w sobie), Henri Poincaré, Bertrand Russell (The Analysis of Matter, 1927), John Worrall."
+      }
+    },
+    "experiments": []
+  },
+  "consciousness": {
+    "explain": "Twój mózg to fizyczny narząd zbudowany z komórek, a jednak masz też myśli, uczucia i przeżycia, takie jak widzenie czerwieni czy smak czekolady. To pytanie dotyczy tego, jak jedno łączy się z drugim: czy umysł to po prostu praca mózgu, coś dodatkowego, czy może coś jeszcze bardziej podstawowego? Najtrudniejszą część, czyli pytanie, dlaczego procesom fizycznym w ogóle towarzyszą jakiekolwiek przeżycia, nazywa się „trudnym problemem świadomości”.",
+    "options": {
+      "brain": {
+        "term": "fizykalizm (materializm), w tym teoria identyczności i funkcjonalizm",
+        "detail": "Myśli i uczucia to procesy fizyczne w mózgu i ciele; nie trzeba dodawać niczego niefizycznego.",
+        "analogy": "Tak jak trawienie jest tym, co robi żołądek, umysł jest tym, co robi mózg.",
+        "for": "Każdej znanej nam zmianie psychicznej towarzyszy zmiana w mózgu, a fizyka wydaje się przyczynowo domknięta: nie ma w niej miejsca na niefizyczne oddziaływania.",
+        "against": "Nawet pełna wiedza o mózgu wydaje się pomijać to, jak to jest widzieć czerwień (Maria Jacksona, nietoperz Nagela).",
+        "who": "Demokryt, Hobbes, La Mettrie, J. J. C. Smart, David Lewis, Daniel Dennett, Patricia i Paul Churchlandowie; 51,9% w 2020 r."
+      },
+      "soul": {
+        "term": "dualizm (substancjalny albo dualizm własności)",
+        "detail": "Umysł, a przynajmniej świadome przeżycia, są niefizyczne: to osobna dusza albo niefizyczne własności mózgu.",
+        "for": "Możemy pomyśleć ciało fizycznie takie samo jak nasze, ale zupełnie pozbawione przeżyć („zombie”), więc przeżycia wydają się czymś dodatkowym.",
+        "against": "Jak coś niefizycznego mogłoby poruszać neuronami? (zarzut księżniczki Elżbiety Czeskiej wobec Kartezjusza, 1643).",
+        "who": "Platon, Awicenna, Kartezjusz, Karl Popper i John Eccles, Richard Swinburne (dusze); David Chalmers (dualizm własności, bez duszy); w 2020 r. dualizm wybrało 22,0%."
+      },
+      "everywhere": {
+        "term": "panpsychizm i monizm neutralny",
+        "detail": "Umysł należy do podstawowej natury rzeczy: materia ma wewnętrzną stronę albo umysł i materia to dwie strony jednej, głębszej rzeczywistości.",
+        "analogy": "Jak masa czy ładunek: podstawowa własność obecna wszędzie, którą mózgi łączą w bogate umysły.",
+        "for": "Pozwala uniknąć zagadki przeżyć, które nagle się włączają w materii pozbawionej jakiejkolwiek wewnętrznej strony.",
+        "against": "„Problem kombinacji”: jak niezliczone drobne przeżycia mogłyby złożyć się na jeden zjednoczony ludzki umysł?",
+        "who": "Spinoza (umysł i ciało jako dwa aspekty jednej substancji), William James i Bertrand Russell (monizm neutralny), Alfred North Whitehead, Galen Strawson, Philip Goff; w 2020 r. panpsychizm wybrało 7,6%."
+      },
+      "all": {
+        "term": "idealizm (umysł jako to, co podstawowe)",
+        "detail": "Umysł jest podstawowy, a materia to sposób, w jaki umysł się przejawia; świat fizyczny istnieje w doświadczeniu albo jako doświadczenie.",
+        "for": "Doświadczenie to jedyna rzecz, którą znamy bezpośrednio, a o materii zawsze tylko wnioskujemy z doświadczenia, więc zacznijmy od umysłu.",
+        "against": "Dlaczego świat umysłowy miałby podlegać precyzyjnym prawom fizyki, które działają bez względu na to, czy ktoś je zauważa?",
+        "who": "Berkeley, Leibniz (monady), Hegel (idealizm absolutny), Śankara (adwajtawedanta: czysta świadomość), buddyzm jogaczary, dziś Bernardo Kastrup."
+      },
+      "form": {
+        "term": "hylemorfizm",
+        "detail": "Dusza jest formą żywego ciała: tym, co czyni tę materię żywym, myślącym człowiekiem, tak jak kształt czyni brąz posągiem.",
+        "analogy": "Jak kształt posągu: nie druga rzecz ukryta w brązie, ale też nie po prostu więcej brązu.",
+        "for": "Wyjaśnia, dlaczego umysł i ciało są tak ściśle ze sobą związane, a przy tym nie sprowadza myślenia do samej materii.",
+        "against": "Krytycy pytają, jak forma mogłaby myśleć albo przetrwać śmierć, jak utrzymywał Tomasz z Akwinu, i nie stać się w końcu jednak osobną duszą.",
+        "who": "Arystoteles (O duszy), Tomasz z Akwinu, a także część dzisiejszych filozofów umysłu."
+      }
+    },
+    "experiments": [
+      "Pokój Marii: Frank Jackson, „Epiphenomenal Qualia”, *Philosophical Quarterly* 32 (1982). Maria, wybitna naukowczyni, jest zmuszona badać świat z czarno-białego pokoju za pośrednictwem czarno-białego monitora i poznaje wszystkie fizyczne fakty o widzeniu barw; pytanie brzmi, czy dowie się czegoś nowego, gdy wyjdzie i zobaczy czerwień. (SEP, hasło „Qualia: The Knowledge Argument”.)",
+      "Jak to jest być nietoperzem?: Thomas Nagel, *Philosophical Review* 83 (1974). Bez względu na to, ile dowiemy się z zewnątrz o sonarze nietoperzy, najwyraźniej nie możemy wiedzieć, jak to jest posługiwać się echolokacją z perspektywy samego nietoperza.",
+      "Zombie: Robert Kirk (1974) i David Chalmers, *Świadomy umysł* (1996). Wyobraź sobie istotę fizycznie identyczną z Tobą, atom po atomie, która zachowuje się dokładnie tak jak Ty, ale nie ma żadnych świadomych przeżyć; jeśli to możliwe, świadomość nie jest czysto fizyczna. (SEP, hasło „Zombies”.)",
+      "Młyn Leibniza: G. W. Leibniz, *Monadologia* §17 (1714). Wyobraź sobie myślącą maszynę powiększoną tak, że można do niej wejść jak do młyna: w środku byłyby tylko części popychające jedna drugą, a nigdzie percepcja.",
+      "Człowiek zawieszony w powietrzu: Awicenna, *Kitāb al-Nafs* (O duszy) w *Księdze uzdrowienia* (początek XI w.). Człowiek stworzony od razu jako dorosły, zawieszony w powietrzu, z zasłoniętymi oczami, z rozsuniętymi kończynami, niczego niedotykający, nadal stwierdzałby, że istnieje, nie stwierdzając istnienia żadnego ciała."
+    ]
+  },
+  "machines": {
+    "explain": "Systemy AI potrafią dziś pisać, rozmawiać i grać w gry. Ale czy maszyna, która zachowuje się inteligentnie, naprawdę myśli i czy mogłaby kiedykolwiek coś czuć, na przykład ból lub radość? To pytanie rozdziela trzy rzeczy, które nie muszą iść w parze: inteligentne zachowanie, prawdziwe rozumienie i świadome przeżycia. Odpowiedź ma znaczenie dla tego, jak powinniśmy traktować przyszłą AI, i dla tego, czym naszym zdaniem są umysły.",
+    "options": {
+      "yes": {
+        "term": "funkcjonalizm (silna AI)",
+        "detail": "Umysł to wzorzec przetwarzania informacji; uruchom właściwy wzorzec na dowolnym sprzęcie, a otrzymasz prawdziwe myśli i uczucia.",
+        "analogy": "Jak oprogramowanie, które może działać na różnym sprzęcie: liczy się program, a nie materiał.",
+        "for": "Gdyby Twoje neurony zastępowano jeden po drugim układami scalonymi, które wykonują dokładnie tę samą pracę, Twój umysł, jak się wydaje, nigdy by się nie wyłączył (argument Chalmersa o „blaknących qualiach”).",
+        "against": "Chiński pokój Searle'a: stosowanie reguł operowania symbolami, choćby bezbłędne, wydaje się nie dawać żadnego rozumienia.",
+        "who": "Alan Turing, Hilary Putnam (wczesny funkcjonalizm), Daniel Dennett, David Chalmers (świadomość maszyn jest możliwa); Hobbes jako prekursor („rozum to nic innego jak rachowanie”)."
+      },
+      "think": {
+        "term": "inteligencja bez świadomości (brak jednej standardowej nazwy; biologiczne teorie świadomości)",
+        "detail": "Maszyny mogą naprawdę rozumować i rozumieć, ale przeżycia, czyli odczuwane „jak to jest”, mogą wymagać żywej biologii.",
+        "analogy": "Jak doskonała symulacja pogody: oblicza burzę, ale w środku nic nie moknie.",
+        "for": "Inteligencja to przetwarzanie informacji, ale świadomość może zależeć od samopodtrzymujących się procesów żywego ciała, których komputery nie mają.",
+        "against": "Gdyby maszyna robiła wszystko to, co robi istota czująca, łącznie z zapewnianiem, że czuje, na jakiej podstawie moglibyśmy jej tego odmówić?",
+        "who": "Anil Seth (*Being You*, 2021), Christof Koch i Giulio Tononi (teoria zintegrowanej informacji: zwykłe komputery cyfrowe nie miałyby prawie żadnej świadomości, nawet gdyby symulowały mózg)."
+      },
+      "no": {
+        "term": "naturalizm biologiczny / antykomputacjonizm (albo dualizm)",
+        "detail": "Komputery operują symbolami bez rozumienia; prawdziwe umysły potrzebują żywego mózgu, ciała albo duszy, których maszynom brak.",
+        "for": "Stosowanie reguł operowania symbolami (składnia) nie wystarcza do znaczenia (semantyka), a programy są czystą składnią (Searle, 1980).",
+        "against": "Nasze neurony też po prostu podlegają regułom fizyki; jeśli one mogą wytworzyć rozumienie, dlaczego nie krzem, który wykonuje tę samą pracę?",
+        "who": "Kartezjusz (*Rozprawa o metodzie*, 1637, cz. V: maszyny nigdy nie mogłyby posługiwać się językiem tak jak my), John Searle, Hubert Dreyfus (*What Computers Can't Do*, 1972), Roger Penrose."
+      }
+    },
+    "experiments": [
+      "Test Turinga („gra w naśladowanie”): Alan Turing, „Computing Machinery and Intelligence”, *Mind* 59 (1950). Przesłuchujący wymienia pisemne wiadomości z ukrytym człowiekiem i ukrytą maszyną; Turing zaproponował, by pytanie „Czy maszyny mogą myśleć?” zastąpić pytaniem, czy maszyna poradzi sobie równie dobrze jak człowiek z tym, by nie dać się rozpoznać.",
+      "Chiński pokój: John Searle, „Minds, Brains, and Programs”, *Behavioral and Brain Sciences* 3 (1980). Rodzimy użytkownik angielskiego, który nie zna chińskiego, zostaje zamknięty w pokoju z napisaną po angielsku instrukcją operowania chińskimi znakami; stosując się do niej, wydaje odpowiedzi na pytania po chińsku, których rodzimi użytkownicy nie odróżnią od odpowiedzi prawdziwego użytkownika języka, a mimo to nie rozumie chińskiego. (SEP, hasło „The Chinese Room Argument”.)",
+      "Stopniowa wymiana neuronów („blaknące qualia”): David Chalmers, „Absent Qualia, Fading Qualia, Dancing Qualia” (1995) i *Świadomy umysł* (1996). Twoje neurony są zastępowane jeden po drugim przez krzemowe układy, które wykonują dokładnie tę samą pracę; czy Twoje przeżycia blakną, a jeśli tak, to kiedy?"
+    ]
+  },
+  "self": {
+    "explain": "Każdy z nas był kiedyś niemowlęciem bez żadnych wspomnień z dzisiejszego dnia, a ciało od tamtej pory urosło i zmieniło się niemal całkowicie. Co więc sprawia, że tamto niemowlę i Ty to ta sama osoba? To pytanie o tożsamość osobową w czasie. Ma ono znaczenie dla odpowiedzialności (czy można Cię obwiniać za czyny „Twoje” sprzed lat?), dla naszych nadziei na przyszłość i dla zagadek takich jak teleporter.",
+    "options": {
+      "psychology": {
+        "term": "teoria ciągłości psychologicznej",
+        "detail": "Pozostajesz tą samą osobą, dopóki trwa nieprzerwany łańcuch wspomnień, osobowości, przekonań i zamiarów.",
+        "analogy": "Jak lina: żadne pojedyncze włókno nie biegnie przez całą jej długość, a jednak zachodzące na siebie włókna tworzą jedną linę.",
+        "for": "Gdyby czyjeś wspomnienia i osobowość przeniesiono do innego ciała, większość ludzi ma poczucie, że ta osoba przeniosłaby się razem z nimi (książę i szewc Locke'a).",
+        "against": "Gdyby Twój umysł skopiowano do dwóch ciał, oba byłyby tak samo ciągłe z Tobą, a przecież nie możesz być dwiema osobami (problem duplikacji).",
+        "who": "John Locke, Sydney Shoemaker, Derek Parfit (jako to, co się liczy), David Lewis; 43,7% w 2020 r."
+      },
+      "body": {
+        "term": "teoria biologiczna (animalizm)",
+        "detail": "Jesteś ludzkim zwierzęciem i trwasz tak długo, jak ten żywy organizm, nawet bez wspomnień.",
+        "for": "Jako płody nie mamy jeszcze żadnej psychiki, a kiedyś możemy zapaść w śpiączkę: to wciąż my, wciąż to samo zwierzę.",
+        "against": "Gdyby mózg przeszczepiono do innego ciała, większość ludzi uważa, że osoba przeniosłaby się razem z mózgiem.",
+        "who": "Eric Olson (*The Human Animal*, 1997), Paul Snowdon, Peter van Inwagen; w podobnym kierunku argumentował Bernard Williams („The Self and the Future”, 1970); 19,1% w 2020 r."
+      },
+      "soul": {
+        "term": "teoria prosta / teoria dodatkowego faktu (w tym teorie duszy)",
+        "detail": "Tożsamość osobowa to prosty, dodatkowy fakt, na przykład posiadanie tej samej duszy, a nie coś złożonego z ciągłości cielesnej czy psychicznej.",
+        "for": "Wyjaśnia, dlaczego pytanie „czy to będę ja?” wydaje się zawsze mieć jednoznaczną odpowiedź, tak albo nie, nawet w dziwnych przypadkach.",
+        "against": "Gdyby tożsamość mogła się zmienić bez żadnej różnicy cielesnej czy psychicznej, nigdy nie moglibyśmy wiedzieć, czy jesteśmy tą samą osobą co wczoraj.",
+        "who": "Platon, Kartezjusz, Joseph Butler, Thomas Reid, Roderick Chisholm, Richard Swinburne; 14,9% w 2020 r."
+      },
+      "none": {
+        "term": "teoria braku jaźni / teoria wiązki (redukcjonizm)",
+        "detail": "Nie ma trwałej jaźni, jest tylko strumień powiązanych przeżyć; „ta sama osoba” to wygodny sposób mówienia.",
+        "analogy": "Jak płomień przenoszony ze świecy na świecę: ciągły, choć nic stałego nie zostaje przeniesione.",
+        "for": "Kiedy zaglądasz w siebie, nigdy nie chwytasz jaźni, tylko konkretne myśli, uczucia i percepcje (Hume, *Traktat o naturze ludzkiej* 1.4.6).",
+        "against": "Kto w takim razie ma te przeżycia, zauważa ten strumień i bierze odpowiedzialność za dawne czyny?",
+        "who": "Budda (anattā, „nie-ja”), Nāgasena, David Hume („wiązka albo zbiór różnych percepcji”), Derek Parfit (częściowo), Thomas Metzinger."
+      }
+    },
+    "experiments": [
+      "Statek Tezeusza: Plutarch, *Żywot Tezeusza* 23 (ok. 100 n.e.). Ateńczycy przechowywali statek Tezeusza, wymieniając butwiejące deski na nowe drewno, tak że filozofowie spierali się, czy to wciąż ten sam statek. Thomas Hobbes, *De Corpore* II.11.7 (1655), dodał pytanie: co, jeśli ktoś zachowałby stare deski i zbudował z nich statek?",
+      "Książę i szewc: John Locke, *Rozważania dotyczące rozumu ludzkiego*, II.xxvii.15 (wyd. 2, 1694). Dusza księcia, niosąca wspomnienia z jego książęcego życia, wchodzi w ciało szewca; Locke twierdzi, że każdy uznałby, iż jest to ta sama osoba co książę.",
+      "Rydwan Nāgaseny: *Milindapañha* (Pytania króla Milindy, ok. I w. p.n.e. - I w. n.e.). Tak jak „rydwan” nie jest nazwą żadnej pojedynczej części (osi, kół, dyszla), tak „Nāgasena” nie jest nazwą żadnej jaźni poza częściami osoby.",
+      "Rozszczepienie: Derek Parfit, „Personal Identity” (1971) i *Reasons and Persons* (1984), w nawiązaniu do Davida Wigginsa (1967). Każda połowa Twojego mózgu zostaje przeszczepiona do innego ciała, a obie powstałe osoby są psychologicznie ciągłe z Tobą."
+    ]
+  },
+  "teleporter": {
+    "explain": "Ta słynna zagadka sprawdza Twój pogląd na tożsamość osobową. Osoba, która wychodzi z maszyny na Marsie, ma ciało dokładnie takie jak Twoje, Twoje wspomnienia i Twoją osobowość, i wierzy, że jest Tobą. Pytanie brzmi, czy naprawdę jest Tobą, czy nową osobą, i czy ta różnica jest tak ważna, jak się wydaje.",
+    "options": {
+      "survive": {
+        "term": "przetrwanie (teoria ciągłości psychologicznej)",
+        "detail": "To, co czyni Cię Tobą, to wzorzec Twoich wspomnień i osobowości, a ten wzorzec dociera na Marsa nienaruszony.",
+        "analogy": "Jak przeniesienie piosenki na nowy telefon: ta sama piosenka, nowy sprzęt.",
+        "for": "Materia Twojego ciała i tak wymienia się z czasem; tylko wzorzec pozostaje ten sam.",
+        "against": "Gdyby maszyna nie zniszczyła oryginału, istniałyby dwie wersje „Ciebie”, a obie nie mogą być Tobą (przypadek odgałęzienia u Parfita, ang. Branch-Line Case).",
+        "who": "teoretycy ciągłości psychologicznej, tacy jak Sydney Shoemaker; wielu funkcjonalistów; 35,2% w 2020 r."
+      },
+      "die": {
+        "term": "śmierć (teoria biologiczna lub teoria dodatkowego faktu)",
+        "detail": "Maszyna Cię zabija; osoba na Marsie to zupełnie nowa kopia, która tylko wierzy, że jest Tobą.",
+        "analogy": "Jak doskonała fotokopia obrazu, którego oryginał spalono.",
+        "for": "Doskonała kopia mogłaby istnieć obok oryginału, więc bycie kopią nigdy nie jest tym samym co bycie oryginałem.",
+        "against": "Od środka nic nie byłoby inaczej, a zwykłe życie i tak wymienia Twoją materię, więc co właściwie zostaje utracone?",
+        "who": "animaliści (Eric Olson), zwolennicy teorii duszy i teorii prostej (Richard Swinburne); 40,1% w 2020 r., najczęstsza odpowiedź."
+      },
+      "no-matter": {
+        "term": "redukcjonizm, „tożsamość nie jest tym, co się liczy” (Parfit)",
+        "detail": "Może nie być żadnego głębokiego faktu, który rozstrzyga, czy to „naprawdę Ty”; liczy się to, że Twój umysł i życie toczą się dalej.",
+        "for": "Kiedy znasz już wszystkie fakty o ciałach, mózgach i wspomnieniach, w sprawie „tożsamości” nie ma już nic więcej do odkrycia.",
+        "against": "To, czy to ja poczuję jutrzejszy ból, wydaje się wymagać jednoznacznej odpowiedzi i mieć ogromne znaczenie.",
+        "who": "Derek Parfit; stanowisko zbliżone do buddyjskiej nauki o braku jaźni. Parfit doszedł do wniosku, że teleportacja jest „mniej więcej tak dobra jak zwykłe przetrwanie”."
+      }
+    },
+    "experiments": [
+      "Teleporter: Derek Parfit, *Reasons and Persons* (1984), cz. 3, rozdz. 10. Skaner na Ziemi niszczy Twój mózg i ciało, zapisując dokładny stan wszystkich Twoich komórek; informacja zostaje wysłana drogą radiową na Marsa, gdzie Replikator buduje z nowej materii mózg i ciało dokładnie takie jak Twoje.",
+      "Przypadek odgałęzienia (Branch-Line Case, ten sam rozdział): nowy Skaner zapisuje Twój stan, nie niszcząc Cię; dowiadujesz się, że uszkodził Ci serce i w ciągu kilku dni umrzesz, podczas gdy Twoja Replika żyje dalej na Marsie."
+    ]
+  },
+  "determinism": {
+    "explain": "Gdyby znać dokładny stan wszechświata w jednej chwili i wszystkie prawa przyrody, czy dałoby się w zasadzie przewidzieć wszystko, co nastąpi potem, łącznie z tym, co zjesz na obiad? Determinizm odpowiada: tak, każda chwila wyznacza następną. To pytanie o to, jak działa wszechświat, odrębne od pytania o wolną wolę, ale dla niego kluczowe.",
+    "options": {
+      "yes": {
+        "term": "determinizm przyczynowy",
+        "detail": "Każde zdarzenie jest wyznaczone przez wcześniejsze zdarzenia i prawa przyrody; przy danej przeszłości możliwa jest tylko jedna przyszłość.",
+        "analogy": "Jak przewracające się domino: kiedy przewróci się pierwsza kostka, każdy kolejny upadek jest przesądzony.",
+        "for": "Fizyka klasyczna jest deterministyczna, a nauka wciąż znajduje przyczyny rzeczy, które kiedyś uważano za losowe.",
+        "against": "Standardowa mechanika kwantowa mówi, że niektóre zdarzenia, takie jak rozpad promieniotwórczego atomu, są naprawdę losowe.",
+        "who": "Demokryt, stoicy, Spinoza, Hobbes, Pierre-Simon Laplace, Einstein („On nie gra w kości”, list do Maxa Borna, 1926)."
+      },
+      "no": {
+        "term": "indeterminizm",
+        "detail": "Niektóre zdarzenia nie są przesądzone z góry: zdarzenia losowe, a może i wolne wybory, mogły potoczyć się tak albo inaczej.",
+        "analogy": "Jak rzut kostką, którego nie przewidziałby nawet doskonały kalkulator.",
+        "for": "Nasza najlepsza fizyka, w standardowej interpretacji, zawiera zdarzenia, których żaden wcześniejszy stan w pełni nie wyznacza.",
+        "against": "Niektóre interpretacje mechaniki kwantowej (Bohma, wieloświatowa) są w pełni deterministyczne, a kwantowa przypadkowość może nie mieć znaczenia w skali mózgu.",
+        "who": "Epikur i Lukrecjusz („odchylenie” atomów), Arystoteles (bitwa morska), C. S. Peirce (tychizm), William James („The Dilemma of Determinism”, 1884), Karl Popper."
+      },
+      "god": {
+        "term": "determinizm teologiczny (w tym okazjonalizm)",
+        "detail": "Wszystko dzieje się dlatego, że Bóg tego chce i to sprawia; nic w świecie nie dzieje się niezależnie od Bożego postanowienia.",
+        "for": "Jeśli Bóg jest wszechmocny i wszystkim rządzi, nic nie może się wydarzyć poza Jego wolą.",
+        "against": "Jeśli Bóg jest przyczyną wszystkiego, wydaje się, że jest też przyczyną zła i grzechu, a wtedy trudno wyjaśnić ludzką odpowiedzialność.",
+        "who": "al-Ghazali i teologowie aszaryccy (okazjonalizm), Jan Kalwin, Nicolas Malebranche (okazjonalizm), Jonathan Edwards."
+      }
+    },
+    "experiments": [
+      "Demon Laplace'a: Pierre-Simon Laplace, *Essai philosophique sur les probabilités* (1814). Intelekt, który w danej chwili znałby wszystkie siły przyrody i położenie wszystkich rzeczy i potrafiłby te dane przeanalizować, widziałby przyszłość i przeszłość tak wyraźnie jak teraźniejszość.",
+      "Bitwa morska: Arystoteles, *Hermeneutyka*, rozdz. 9 (IV w. p.n.e.). Czy zdanie „jutro odbędzie się bitwa morska” jest już dziś prawdziwe albo fałszywe? Jeśli tak, przyszłość wydaje się już przesądzona.",
+      "Bawełna i ogień: al-Ghazali, *Tahāfut al-falāsifa* (Niespójność filozofów, ok. 1095), dyskusja 17. Gdy ogień dotyka bawełny, bawełna się pali, ale obserwujemy jedynie, że oba zdarzenia występują razem, a nie to, że ogień powoduje palenie; to Bóg może stwarzać palenie się."
+    ]
+  },
+  "freewill": {
+    "explain": "Kiedy dokonujesz wyboru, czy naprawdę można było wybrać inaczej, czy też wybór był skutkiem przyczyn spoza Twojej kontroli? To pytanie dotyczy tego, czy jesteśmy naprawdę wolni i odpowiedzialni. Ma to znaczenie dla pochwał i nagan, dla karania i dla tego, jak postrzegamy samych siebie.",
+    "options": {
+      "compatible": {
+        "term": "kompatybilizm (miękki determinizm)",
+        "detail": "Wolna wola to działanie zgodnie z własnymi racjami i pragnieniami, bez przymusu i nacisku, a to da się pogodzić z determinizmem.",
+        "for": "Wolność, na której nam zależy, to różnica między działaniem z własnej woli a działaniem pod przymusem, a ta różnica istnieje, nawet jeśli wszystko ma przyczyny.",
+        "against": "Jeśli Twoje wybory wywodzą się z przyczyn sprzed Twoich narodzin, w jakim sensie „zależą od Ciebie”? (argument z konsekwencji Petera van Inwagena, *An Essay on Free Will*, 1983).",
+        "who": "Chryzyp i stoicy, Hobbes, Hume, Mill, Harry Frankfurt, Daniel Dennett; 59,2% w 2020 r."
+      },
+      "libertarian": {
+        "term": "libertarianizm w sprawie wolnej woli (nie pogląd polityczny); przyczynowość podmiotowa (agent causation)",
+        "detail": "Prawdziwa wolność wymaga, by w chwili wyboru naprawdę otwarta była więcej niż jedna możliwość, nieprzesądzona przez przeszłość.",
+        "for": "Decydując, doświadczamy naprawdę otwartych możliwości, a odpowiedzialność wydaje się wymagać, żebyśmy mogli postąpić inaczej.",
+        "against": "Jeśli wybór nie jest zdeterminowany, wydaje się częściowo losowy, a losowość nie daje kontroli (zarzut z przypadku).",
+        "who": "Epikur (odchylenie atomów), Thomas Reid, Kant (wolność poza porządkiem natury), Sartre, Roderick Chisholm, Robert Kane; 18,8% w 2020 r."
+      },
+      "no": {
+        "term": "twardy determinizm / twardy inkompatybilizm (sceptycyzm wobec wolnej woli)",
+        "detail": "Wolna wola w sensie potrzebnym do tego, by zasługiwać na naganę lub pochwałę, nie istnieje, bez względu na to, czy świat jest zdeterminowany, czy losowy.",
+        "for": "Nikt nie wybiera swoich genów, wychowania ani stanu mózgu, od którego zaczyna, więc nikt nie jest ostatecznie odpowiedzialny („argument podstawowy” Galena Strawsona, 1994).",
+        "against": "Nie potrafimy przestać żyć tak, jakbyśmy byli wolni: wciąż się namyślamy, czujemy urazę i dumę (P. F. Strawson, „Freedom and Resentment”, 1962).",
+        "who": "Spinoza, baron d'Holbach, Schopenhauer (w odniesieniu do pojedynczych czynów), Derek Pereboom (*Living Without Free Will*, 2001), Galen Strawson, Robert Sapolsky; 11,2% w 2020 r."
+      }
+    },
+    "experiments": [
+      "Przypadki Frankfurta: Harry Frankfurt, „Alternate Possibilities and Moral Responsibility”, *Journal of Philosophy* 66 (1969). Black chce, żeby Jones coś zrobił, i jest gotów ingerować w mózg Jonesa, jeśli ten zacznie decydować inaczej; Jones sam postanawia to zrobić, więc Black nigdy nie interweniuje. Jones nie mógł postąpić inaczej, a jednak wydaje się odpowiedzialny.",
+      "Walec Chryzypa: relacja Cycerona, *O przeznaczeniu* 42-43 (44 p.n.e.). Popchnięty walec zaczyna się toczyć z powodu pchnięcia, ale toczy się dzięki własnemu kształtowi: zewnętrzne przyczyny zapoczątkowują nasze działania, a kształt nadaje im nasza własna natura.",
+      "Eksperyment Libeta: Benjamin Libet i współpracownicy, *Brain* 106 (1983). Aktywność mózgu („potencjał gotowości”) narastała kilkaset milisekund wcześniej niż chwila, w której badani, według własnej relacji, postanawiali zgiąć nadgarstek; co to mówi o wolnej woli, pozostaje sporne."
+    ]
+  },
+  "moral-facts": {
+    "explain": "Czy torturowanie kogoś dla zabawy jest złe w ten sam sposób, w jaki prawdą jest, że 2 + 2 = 4, bez względu na to, co ktokolwiek myśli? A może moralność przypomina raczej reguły danego społeczeństwa albo wyraz naszych uczuć? To centralne pytanie metaetyki: nie o to, co jest słuszne, ale czym jest sama słuszność. Ma to znaczenie dla tego, czy spory moralne da się rozstrzygnąć i czy możemy krytykować inne kultury.",
+    "options": {
+      "objective": {
+        "term": "realizm moralny (obiektywizm moralny)",
+        "detail": "Niektóre twierdzenia moralne są obiektywnie prawdziwe i obowiązują wszystkich, bez względu na to, w co wierzy jakakolwiek osoba czy kultura.",
+        "analogy": "Jak matematyka: odkrywana, a nie ustalana w głosowaniu.",
+        "for": "Niektóre rzeczy, jak torturowanie dzieci dla zabawy, wydają się złe z pewnością, której nie zmieniłby żaden sondaż.",
+        "against": "Obiektywne fakty moralne byłyby dziwnymi bytami: czym miałyby być i jak mielibyśmy je wykrywać? („argument z osobliwości” J. L. Mackiego, 1977).",
+        "who": "Platon, Arystoteles, Mozi, Tomasz z Akwinu, Kant (w wielu interpretacjach), Derek Parfit, Thomas Nagel, Russ Shafer-Landau; 62,1% w 2020 r."
+      },
+      "culture": {
+        "term": "relatywizm kulturowy (moralny)",
+        "detail": "O tym, co dobre, a co złe, decydują normy każdego społeczeństwa; nie ma neutralnej miary, którą można by oceniać różne kultury.",
+        "for": "Kodeksy moralne ogromnie różnią się między kulturami i epokami, a każdy z nich od środka wydaje się oczywiście słuszny.",
+        "against": "Gdyby to była prawda, reformatorzy moralni, tacy jak abolicjoniści, z definicji nie mieliby racji, bo sprzeciwiali się normom własnego społeczeństwa.",
+        "who": "Protagoras, Montaigne, antropolodzy William Graham Sumner i Ruth Benedict; w ostrożniejszej formie Gilbert Harman."
+      },
+      "feelings": {
+        "term": "sentymentalizm / ekspresywizm (nonkognitywizm); także subiektywizm",
+        "detail": "Sądy moralne wyrażają nasze uczucia i postawy, aprobatę i dezaprobatę, a nie opisują faktów moralnych.",
+        "analogy": "Jak okrzyk „Buu, okrucieństwo!” albo „Hurra, życzliwość!” zamiast stwierdzania faktu.",
+        "for": "Sądy moralne skłaniają nas do działania tak, jak zwykłe przekonania o faktach tego nie robią, co pasuje do tego, że są uczuciami lub postawami (Hume).",
+        "against": "Posługujemy się twierdzeniami moralnymi w rozumowaniach typu „jeśli ..., to ...”, co wydaje się wymagać twierdzeń, które mogą być prawdziwe lub fałszywe (problem Fregego-Geacha).",
+        "who": "Hume, A. J. Ayer, C. L. Stevenson, Simon Blackburn, Allan Gibbard; w 2020 r. nonkognitywizm wybrało 20,7%."
+      },
+      "invented": {
+        "term": "teoria błędu; egzystencjalistyczne tworzenie wartości",
+        "detail": "Nie ma żadnych faktów moralnych: wartości to ludzki wynalazek albo coś, co każdy z nas tworzy, dokonując wyborów.",
+        "for": "Ewolucja i kultura wyjaśniają, dlaczego mamy przekonania moralne, i to bez potrzeby zakładania, że są one prawdziwe.",
+        "against": "Wynika z niej, że „torturowanie dzieci dla zabawy jest złe” nie jest prawdą, a to większość ludzi przyjmuje trudniej niż którąkolwiek przesłankę.",
+        "who": "J. L. Mackie (Ethics: Inventing Right and Wrong, 1977), Nietzsche (przewartościowanie wartości), Sartre i Beauvoir (tworzymy wartości przez nasze wybory); w 2020 r. teorię błędu wybrało 5,3%."
+      }
+    },
+    "experiments": [
+      "Dariusz i obyczaje pogrzebowe: Herodot, *Dzieje* 3.38 (ok. 430 p.n.e.). Król Dariusz zapytał Greków, za jaką cenę zjedliby ciała swoich zmarłych ojców, a Indów zwanych Kallatiami, którzy jedli swoich zmarłych, co skłoniłoby ich do spalenia zwłok; jedni i drudzy byli przerażeni, a Herodot, cytując Pindara, konkluduje, że „obyczaj jest królem wszystkiego”.",
+      "Podpalenie kota: Gilbert Harman, *The Nature of Morality* (1977). Skręcasz za róg i widzisz młodych chuliganów, którzy oblewają kota benzyną i podpalają go; „widzisz”, że to złe, ale czy to zło jest potrzebne do wyjaśnienia Twojej reakcji?"
+    ]
+  },
+  "right-action": {
+    "explain": "Załóżmy, że możesz uratować pięć osób, łamiąc obietnicę albo kłamiąc. Co sprawia, że czyn jest słuszny? Wielkie teorie wskazują różne rzeczy: skutki, obowiązki i reguły, charakter, wolę Boga albo to, na co wszyscy moglibyśmy się zgodzić. Większość prawdziwych sporów moralnych łączy te względy, ale każda teoria mówi, który z nich jest najgłębszy.",
+    "options": {
+      "outcomes": {
+        "term": "konsekwencjalizm (w tym utylitaryzm)",
+        "detail": "Słuszny jest ten czyn, który przynosi w sumie najlepsze skutki, przy czym każdego, kogo dotyczy, liczy się jednakowo.",
+        "for": "Trudno zaprzeczyć, że przy pozostałych warunkach bez zmian więcej dobrostanu jest lepsze, a więcej cierpienia gorsze, bez względu na to, kogo dotyczy.",
+        "against": "Wydaje się dopuszczać straszne czyny, takie jak wrobienie niewinnego człowieka, ilekroć suma wychodzi korzystniej.",
+        "who": "Mozi (częściowo), Jeremy Bentham, John Stuart Mill, Henry Sidgwick, Peter Singer; 30,6% w 2020 r."
+      },
+      "duty": {
+        "term": "deontologia (etyka obowiązku)",
+        "detail": "Niektóre czyny są nakazane albo zakazane same w sobie, jak kłamstwo czy zabicie niewinnego, bez względu na to, jakie dobre skutki przynoszą.",
+        "for": "Ludzie mają prawa i godność, których nie wolno pominąć tylko po to, by uzyskać lepszy wynik (Kant: nigdy nie traktuj osoby wyłącznie jako środka).",
+        "against": "Sztywne reguły mogą wymagać katastrofy, jak w poglądzie Kanta, że nie wolno skłamać nawet mordercy, który pyta, gdzie ukrywa się Twój przyjaciel.",
+        "who": "Kant, W. D. Ross, Robert Nozick (prawa jako ograniczenia uboczne), Christine Korsgaard, Frances Kamm; 32,1% w 2020 r."
+      },
+      "character": {
+        "term": "etyka cnót",
+        "detail": "Słuszne jest to, co zrobiłby mądry, cnotliwy człowiek; nacisk pada na to, by stawać się uczciwym, odważnym, życzliwym i mądrym.",
+        "analogy": "Jak nauka dobrej gry na instrumencie: przez ćwiczenie i dobre wzory, a nie z podręcznika reguł.",
+        "for": "Dobre życie moralne wydaje się zależeć od mądrości praktycznej i charakteru, których żaden zbiór reguł nie uchwyci w pełni.",
+        "against": "W trudnym dylemacie rada „zrób to, co zrobiłby człowiek cnotliwy” niewiele pomaga, jeśli nie wiesz, co by to było.",
+        "who": "Arystoteles, Konfucjusz i Mencjusz (często tak odczytywani), stoicy, Tomasz z Akwinu, Elizabeth Anscombe, Philippa Foot, Rosalind Hursthouse; 37,0% w 2020 r., najczęstsza pojedyncza odpowiedź."
+      },
+      "god": {
+        "term": "teoria boskich nakazów",
+        "detail": "Czyn jest słuszny, bo Bóg go nakazuje, a zły, bo Bóg go zabrania.",
+        "for": "Jeśli Bóg istnieje, Jego nakazy wydają się najsilniejszym możliwym źródłem moralnego autorytetu i zobowiązania.",
+        "against": "Dylemat Eutyfrona: czy Bóg nakazuje pewne rzeczy, bo są słuszne (wtedy słuszność nie zależy od Boga), czy są one słuszne, bo Bóg je nakazuje (wtedy moralność wydaje się arbitralna)?",
+        "who": "William Ockham, al-Aszari i teologowie aszaryccy, Robert Adams (wersja zmodyfikowana); *Bojaźń i drżenie* Kierkegaarda często odczytuje się w ten sposób."
+      },
+      "agreement": {
+        "term": "kontraktualizm / kontraktarianizm (etyka umowy społecznej)",
+        "detail": "Słuszne są czyny dozwolone przez zasady, na które wszyscy mogliby rozsądnie się zgodzić albo których nikt nie mógłby rozsądnie odrzucić.",
+        "analogy": "Jak uczciwe zasady gry, które każdy gracz mógłby przyjąć, zanim zobaczy swoje karty.",
+        "for": "Wyjaśnia moralność jako wzajemny szacunek: umiejętność usprawiedliwienia się przed innymi na warunkach, które wszyscy mogą przyjąć.",
+        "against": "Trudno jej objąć tych, którzy nie mogą się na nic zgodzić, takich jak zwierzęta, niemowlęta i przyszłe pokolenia.",
+        "who": "Hobbes (kontraktarianizm), Rousseau, John Rawls, T. M. Scanlon (*What We Owe to Each Other*, 1998), David Gauthier."
+      }
+    },
+    "experiments": [
+      "Jim i Indianie: Bernard Williams, w: J. J. C. Smart i B. Williams, *Utilitarianism: For and Against* (1973). Kapitan zamierza rozstrzelać dwudziestu mieszkańców wioski, ale proponuje, że uwolni pozostałych, jeśli Jim, przybysz, sam zastrzeli jednego z nich.",
+      "Morderca u drzwi: Immanuel Kant, „On a Supposed Right to Lie from Philanthropy” (1797), odpowiedź na tekst Benjamina Constanta. Niedoszły morderca pyta, czy Twój przyjaciel, którego ściga, ukrywa się w Twoim domu; Kant utrzymuje, że nawet wtedy nie wolno skłamać.",
+      "Eutyfron: Platon, *Eutyfron* 10a (ok. 399-395 p.n.e.). Sokrates pyta: „Czy to, co pobożne, jest kochane przez bogów dlatego, że jest pobożne, czy też jest pobożne dlatego, że jest kochane przez bogów?”"
+    ]
+  }
+}

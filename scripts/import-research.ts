@@ -13,7 +13,9 @@ import { join } from 'node:path';
 const R = '.claude/project-info/research';
 const OUT = 'src/data/gen';
 // Owner's rule: no em dash anywhere in shipped text; research prose has a few, so they become " - ".
-const read = (f: string) => readFileSync(join(R, f), 'utf8').replace(/\r\n/g, '\n').replace(/\s*—\s*/g, ' - ');
+// En dashes go too (spaced ones as " - ", ranges as "-"), so the site uses one dash.
+const read = (f: string) =>
+  readFileSync(join(R, f), 'utf8').replace(/\r\n/g, '\n').replace(/\s*—\s*/g, ' - ').replace(/\s+–\s+/g, ' - ').replace(/–/g, '-');
 mkdirSync(OUT, { recursive: true });
 
 /** Splits markdown into blocks at a heading level ("## "). */
@@ -126,8 +128,8 @@ for (const f of stanceFiles) {
       works: list(str(p.works), ';'),
       quote: quote[0] ? { text: quote[0].replace(/^"|"$/g, ''), source: quote[1] ?? '', translation: quote[2] ?? '', url: quote[3] ?? '' } : null,
       quoteStatus: str(p.quote_status),
-      influencedBy: str(p.influenced_by).split(/,\s*/).filter(Boolean),
-      influenced: str(p.influenced).split(/,\s*/).filter(Boolean),
+      influencedBy: list(str(p.influenced_by), ','),
+      influenced: list(str(p.influenced), ','),
       note: str(p.note),
       group: f,
       stances: parseStances(st),

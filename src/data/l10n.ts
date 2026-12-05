@@ -62,7 +62,10 @@ export interface Profile {
 
 export function profileFor(lang: Lang, p: Philosopher): Profile {
   const en = p.en;
-  const enQuote = en.quote ? { text: en.quote.text, source: en.quote.source, note: en.quote.translation ? `Translation: ${en.quote.translation}` : '', url: en.quote.url || undefined } : null;
+  const tr = en.quote?.translation ?? '';
+  // "original English (1739)" is not a translation: say so plainly.
+  const note = !tr ? '' : /^original/i.test(tr) ? tr.charAt(0).toUpperCase() + tr.slice(1) : `Translation: ${tr}`;
+  const enQuote = en.quote ? { text: en.quote.text, source: en.quote.source, note, url: en.quote.url || undefined } : null;
   const t = lang === 'pl' ? PL.philosophers[p.id] : undefined;
   if (!t) return { ...en, quote: enQuote };
   return {

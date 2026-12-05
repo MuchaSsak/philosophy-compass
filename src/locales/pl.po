@@ -9,9 +9,19 @@ msgid "{name} series"
 msgstr "Seria: {name}"
 
 #. js-lingui-explicit-id
+#: src/views/PhilosopherView.astro
+msgid "{name}: key ideas, quotes and views"
+msgstr "{name}: najważniejsze idee, cytaty i poglądy"
+
+#. js-lingui-explicit-id
 #: src/views/ResultsView.astro
 msgid "{pct}% of philosophers: {label}"
 msgstr "{pct}% filozofów: {label}"
+
+#. js-lingui-explicit-id
+#: src/views/QuestionsView.astro
+msgid "32 big questions of philosophy, explained"
+msgstr "32 wielkie pytania filozofii, wyjaśnione"
 
 #. js-lingui-explicit-id
 #: src/pages/[lang]/index.astro
@@ -20,6 +30,7 @@ msgstr "32 pytania"
 
 #. js-lingui-explicit-id
 #: src/pages/[lang]/index.astro
+#: src/views/QuestionsView.astro
 msgid "32 questions in nine series"
 msgstr "32 pytania w dziewięciu seriach"
 
@@ -30,9 +41,19 @@ msgid "32 questions on reality, mind, free will, God and ethics. See which of 47
 msgstr "32 pytania o rzeczywistość, umysł, wolną wolę, Boga i etykę. Zobacz, którzy z 47 wielkich filozofów myślą jak Ty i co odpowiedzieli zawodowi filozofowie."
 
 #. js-lingui-explicit-id
+#: src/views/PhilosophersView.astro
+msgid "47 great philosophers in plain words"
+msgstr "47 wielkich filozofów prostymi słowami"
+
+#. js-lingui-explicit-id
 #: src/pages/[lang]/index.astro
 msgid "47 great thinkers, from the Buddha and Plato to Rawls and Chalmers, in plain words."
 msgstr "47 wielkich myślicieli, od Buddy i Platona po Rawlsa i Chalmersa, prostym językiem."
+
+#. js-lingui-explicit-id
+#: src/views/PhilosophersView.astro
+msgid "47 thinkers, five eras"
+msgstr "47 myślicieli, pięć epok"
 
 #. js-lingui-explicit-id
 #: src/views/ResultsView.astro
@@ -45,9 +66,15 @@ msgid "About 8 minutes · no sign-up · answers stay on your device"
 msgstr "Około 8 minut · bez rejestracji · odpowiedzi zostają na Twoim urządzeniu"
 
 #. js-lingui-explicit-id
+#: src/views/QuestionView.astro
 #: src/views/ResultsView.astro
 msgid "About the survey"
 msgstr "O ankiecie"
+
+#. js-lingui-explicit-id
+#: src/views/QuestionView.astro
+msgid "Against"
+msgstr "Przeciw"
 
 #. js-lingui-explicit-id
 #: src/views/ResultsView.astro
@@ -63,6 +90,16 @@ msgstr "Zgodność"
 #: src/views/ResultsView.astro
 msgid "all there is"
 msgstr "tylko przyroda"
+
+#. js-lingui-explicit-id
+#: src/views/QuestionView.astro
+msgid "All thought experiments"
+msgstr "Wszystkie eksperymenty myślowe"
+
+#. js-lingui-explicit-id
+#: src/views/QuestionView.astro
+msgid "Among our 47"
+msgstr "Spośród naszych 47"
 
 #. js-lingui-explicit-id
 #: src/pages/[lang]/index.astro
@@ -85,8 +122,15 @@ msgid "Answer the 32 questions to see which philosophers think like you. It take
 msgstr "Odpowiedz na 32 pytania i zobacz, którzy filozofowie myślą jak Ty. To zajmuje około 8 minut."
 
 #. js-lingui-explicit-id
+#: src/views/PhilosopherView.astro
+msgid "Answers to the big questions"
+msgstr "Odpowiedzi na wielkie pytania"
+
+#. js-lingui-explicit-id
 #: src/layouts/Base.astro
 #: src/pages/[lang]/index.astro
+#: src/views/QuestionsView.astro
+#: src/views/QuestionView.astro
 msgid "Big questions"
 msgstr "Wielkie pytania"
 
@@ -104,6 +148,11 @@ msgstr "Anuluj"
 #: src/views/QuizView.astro
 msgid "Clear all answers?"
 msgstr "Usunąć wszystkie odpowiedzi?"
+
+#. js-lingui-explicit-id
+#: src/views/PhilosopherView.astro
+msgid "Closest thinkers"
+msgstr "Najbliżsi myśliciele"
 
 #. js-lingui-explicit-id
 #: src/pages/[lang]/index.astro
@@ -141,6 +190,11 @@ msgid "Differ"
 msgstr "Różnica"
 
 #. js-lingui-explicit-id
+#: src/views/PhilosopherView.astro
+msgid "Do you think like {name}?"
+msgstr "Czy myślisz jak {name}?"
+
+#. js-lingui-explicit-id
 #: src/pages/[lang]/index.astro
 msgid "Each question explained: the main answers, the best case for and against, and who holds them."
 msgstr "Każde pytanie wyjaśnione: główne odpowiedzi, najmocniejsze argumenty za i przeciw oraz kto je przyjmuje."
@@ -159,6 +213,16 @@ msgstr "Każde pojęcie ma prostą definicję, a każdy myśliciel krótki profi
 #: src/pages/[lang]/index.astro
 msgid "Explore"
 msgstr "Poznaj więcej"
+
+#. js-lingui-explicit-id
+#: src/views/QuestionView.astro
+msgid "For"
+msgstr "Za"
+
+#. js-lingui-explicit-id
+#: src/views/PhilosophersView.astro
+msgid "From the Buddha and Confucius to Rawls and Chalmers. Each profile gives the main ideas in plain words, a quote checked against its source, and the thinker's answers to the quiz questions."
+msgstr "Od Buddy i Konfucjusza po Rawlsa i Chalmersa. Każdy profil to najważniejsze idee prostymi słowami, cytat sprawdzony u źródła i odpowiedzi na pytania z testu."
 
 #. js-lingui-explicit-id
 #: src/layouts/Base.astro
@@ -183,9 +247,29 @@ msgid "How the match is worked out"
 msgstr "Jak liczymy dopasowanie"
 
 #. js-lingui-explicit-id
+#: src/views/PhilosopherView.astro
+msgid "How we read their writings on the quiz questions. \"Leaning\" marks a view that is inferred or disputed. Questions they never addressed are left out."
+msgstr "Tak odczytujemy ich pisma w pytaniach z testu. „Skłania się” oznacza pogląd wywnioskowany albo sporny. Pytania, których nie podejmowali, pomijamy."
+
+#. js-lingui-explicit-id
+#: src/views/PhilosopherView.astro
+msgid "Influenced"
+msgstr "Wpływ na"
+
+#. js-lingui-explicit-id
+#: src/views/QuestionsView.astro
+msgid "Is there a real world? Do we have free will? Does God exist? Each question explained simply: the main answers, the best case for and against, and who holds them."
+msgstr "Czy świat istnieje naprawdę? Czy mamy wolną wolę? Czy Bóg istnieje? Każde pytanie wyjaśnione prosto: główne odpowiedzi, najlepsze argumenty za i przeciw oraz kto je przyjmuje."
+
+#. js-lingui-explicit-id
 #: src/views/QuizView.astro
 msgid "Keep them"
 msgstr "Zostaw"
+
+#. js-lingui-explicit-id
+#: src/views/PhilosopherView.astro
+msgid "Key ideas"
+msgstr "Najważniejsze idee"
 
 #. js-lingui-explicit-id
 #: src/views/QuizView.astro
@@ -196,6 +280,16 @@ msgstr "Klawisze: litera wybiera odpowiedź, N - nie wiem, ← wstecz"
 #: src/layouts/Base.astro
 msgid "Language"
 msgstr "Język"
+
+#. js-lingui-explicit-id
+#: src/views/PhilosopherView.astro
+msgid "leaning"
+msgstr "skłania się"
+
+#. js-lingui-explicit-id
+#: src/views/PhilosopherView.astro
+msgid "Learned from"
+msgstr "Inspiracje"
 
 #. js-lingui-explicit-id
 #: src/views/ResultsView.astro
@@ -213,6 +307,11 @@ msgid "Main"
 msgstr "Główne"
 
 #. js-lingui-explicit-id
+#: src/views/PhilosopherView.astro
+msgid "Main works"
+msgstr "Główne dzieła"
+
+#. js-lingui-explicit-id
 #: src/layouts/Base.astro
 msgid "Menu"
 msgstr "Menu"
@@ -223,9 +322,19 @@ msgid "More on this question: answers, arguments, who holds them"
 msgstr "Więcej o tym pytaniu: odpowiedzi, argumenty, kto co myśli"
 
 #. js-lingui-explicit-id
+#: src/views/QuestionView.astro
+msgid "More questions"
+msgstr "Więcej pytań"
+
+#. js-lingui-explicit-id
 #: src/views/ResultsView.astro
 msgid "Nature is"
 msgstr "Istnieje"
+
+#. js-lingui-explicit-id
+#: src/views/QuestionView.astro
+msgid "Next"
+msgstr "Dalej"
 
 #. js-lingui-explicit-id
 #: src/pages/[lang]/index.astro
@@ -238,6 +347,7 @@ msgid "No results yet"
 msgstr "Nie ma jeszcze wyniku"
 
 #. js-lingui-explicit-id
+#: src/views/QuestionView.astro
 #: src/views/QuizView.astro
 #: src/views/ResultsView.astro
 msgid "No. {n}"
@@ -248,6 +358,11 @@ msgstr "Nr {n}"
 #: src/views/ResultsView.astro
 msgid "Not sure"
 msgstr "Nie wiem"
+
+#. js-lingui-explicit-id
+#: src/views/QuestionView.astro
+msgid "of philosophers in the 2020 PhilPapers Survey: {label}"
+msgstr "filozofów w ankiecie PhilPapers 2020: {label}"
 
 #. js-lingui-explicit-id
 #: src/views/ResultsView.astro
@@ -267,6 +382,8 @@ msgstr "Procenty: odsetek filozofów, którzy przyjmują najbliższą odpowiedź
 #. js-lingui-explicit-id
 #: src/layouts/Base.astro
 #: src/pages/[lang]/index.astro
+#: src/views/PhilosophersView.astro
+#: src/views/PhilosopherView.astro
 msgid "Philosophers"
 msgstr "Filozofowie"
 
@@ -302,6 +419,7 @@ msgid "Picked up where you left off."
 msgstr "Wznowiono od miejsca, w którym przerwano."
 
 #. js-lingui-explicit-id
+#: src/views/QuestionView.astro
 #: src/views/QuizView.astro
 msgid "Previous"
 msgstr "Wstecz"
@@ -338,6 +456,11 @@ msgid "Quiz"
 msgstr "Test"
 
 #. js-lingui-explicit-id
+#: src/views/PhilosopherView.astro
+msgid "Read more"
+msgstr "Czytaj dalej"
+
+#. js-lingui-explicit-id
 #: src/pages/[lang]/index.astro
 msgid "Read on"
 msgstr "Czytasz dalej"
@@ -348,6 +471,11 @@ msgid "Read the profile"
 msgstr "Czytaj profil"
 
 #. js-lingui-explicit-id
+#: src/views/PhilosopherView.astro
+msgid "School or tradition"
+msgstr "Szkoła lub tradycja"
+
+#. js-lingui-explicit-id
 #: src/layouts/Base.astro
 msgid "Schools"
 msgstr "Szkoły"
@@ -356,6 +484,11 @@ msgstr "Szkoły"
 #: src/pages/[lang]/index.astro
 msgid "Schools of thought"
 msgstr "Szkoły filozoficzne"
+
+#. js-lingui-explicit-id
+#: src/views/PhilosophersView.astro
+msgid "Short, sourced profiles of 47 great philosophers from Asia, Greece, the Islamic world, Europe and America: their key ideas, books, quotes and views on 32 big questions."
+msgstr "Krótkie profile 47 wielkich filozofów z Azji, Grecji, świata islamu, Europy i Ameryki, ze źródłami: najważniejsze idee, dzieła, cytaty i poglądy w 32 wielkich pytaniach."
 
 #. js-lingui-explicit-id
 #: src/views/ResultsView.astro
@@ -373,12 +506,24 @@ msgid "Skip to content"
 msgstr "Przejdź do treści"
 
 #. js-lingui-explicit-id
+#: src/views/PhilosopherView.astro
+msgid "Source text"
+msgstr "Źródło (ang.)"
+
+#. js-lingui-explicit-id
+#: src/views/PhilosopherView.astro
+msgid "Stanford Encyclopedia of Philosophy"
+msgstr "Stanford Encyclopedia of Philosophy (ang.)"
+
+#. js-lingui-explicit-id
 #: src/views/QuizView.astro
 msgid "Start over"
 msgstr "Zacznij od nowa"
 
 #. js-lingui-explicit-id
 #: src/pages/[lang]/index.astro
+#: src/views/PhilosophersView.astro
+#: src/views/QuestionsView.astro
 #: src/views/ResultsView.astro
 msgid "Start the quiz"
 msgstr "Rozpocznij test"
@@ -387,6 +532,17 @@ msgstr "Rozpocznij test"
 #: src/pages/[lang]/index.astro
 msgid "Stoics, empiricists, existentialists and more: what each school believed."
 msgstr "Stoicy, empiryści, egzystencjaliści i inni: w co wierzyła każda szkoła."
+
+#. js-lingui-explicit-id
+#: src/views/QuestionView.astro
+msgid "Survey figures: share of {n} philosophers who accepted or leaned towards the closest answer to \"{survey}\". Respondents could choose more than one answer."
+msgstr "Dane z ankiety: odsetek spośród {n} filozofów, którzy przyjęli najbliższą odpowiedź na pytanie „{survey}” lub się ku niej skłaniali. Można było wybrać więcej niż jedną odpowiedź."
+
+#. js-lingui-explicit-id
+#: src/views/PhilosopherView.astro
+#: src/views/QuestionView.astro
+msgid "Take the quiz"
+msgstr "Zrób test"
 
 #. js-lingui-explicit-id
 #: src/views/ResultsView.astro
@@ -407,6 +563,16 @@ msgstr "Regulamin"
 #: src/views/ResultsView.astro
 msgid "than nature"
 msgstr "poza przyrodą"
+
+#. js-lingui-explicit-id
+#: src/views/QuestionView.astro
+msgid "The main answers"
+msgstr "Główne odpowiedzi"
+
+#. js-lingui-explicit-id
+#: src/views/QuestionsView.astro
+msgid "The questions from the quiz, each with its main answers, the strongest argument for and against every one, and which great thinkers held it."
+msgstr "Pytania z testu, a przy każdym główne odpowiedzi, najmocniejsze argumenty za i przeciw oraz wielcy myśliciele, którzy je przyjmowali."
 
 #. js-lingui-explicit-id
 #: src/views/ResultsView.astro
@@ -435,6 +601,11 @@ msgid "Thought experiments"
 msgstr "Eksperymenty myślowe"
 
 #. js-lingui-explicit-id
+#: src/views/QuestionView.astro
+msgid "Thought experiments and sources"
+msgstr "Eksperymenty myślowe i źródła"
+
+#. js-lingui-explicit-id
 #: src/layouts/Base.astro
 msgid "Toggle dark mode"
 msgstr "Przełącz tryb ciemny"
@@ -455,6 +626,16 @@ msgid "What is {term}?"
 msgstr "Co to jest: {term}?"
 
 #. js-lingui-explicit-id
+#: src/views/QuestionView.astro
+msgid "What is your answer?"
+msgstr "Jaka jest Twoja odpowiedź?"
+
+#. js-lingui-explicit-id
+#: src/views/QuestionView.astro
+msgid "What it asks"
+msgstr "O co chodzi"
+
+#. js-lingui-explicit-id
 #: src/pages/[lang]/index.astro
 msgid "What philosophers believe"
 msgstr "W co wierzą filozofowie"
@@ -465,6 +646,16 @@ msgid "What this asks"
 msgstr "O co tu chodzi"
 
 #. js-lingui-explicit-id
+#: src/views/QuestionsView.astro
+msgid "Where do you stand?"
+msgstr "Gdzie stoisz?"
+
+#. js-lingui-explicit-id
+#: src/views/PhilosophersView.astro
+msgid "Which of them think like you?"
+msgstr "Którzy z nich myślą jak Ty?"
+
+#. js-lingui-explicit-id
 #: src/views/ResultsView.astro
 msgid "Which philosophers think like you: your closest matches, your answers next to the PhilPapers Survey, and your place on the compass."
 msgstr "Którzy filozofowie myślą jak Ty: najbliżsi myśliciele, Twoje odpowiedzi na tle ankiety PhilPapers i Twoje miejsce na kompasie."
@@ -473,6 +664,26 @@ msgstr "Którzy filozofowie myślą jak Ty: najbliżsi myśliciele, Twoje odpowi
 #: src/pages/[lang]/index.astro
 msgid "Which philosophers think like you?"
 msgstr "Którzy filozofowie myślą jak Ty?"
+
+#. js-lingui-explicit-id
+#: src/views/QuestionView.astro
+msgid "Who"
+msgstr "Kto"
+
+#. js-lingui-explicit-id
+#: src/views/PhilosopherView.astro
+msgid "Who would score highest if {name} took the quiz."
+msgstr "Największa zgodność poglądów w pytaniach z testu."
+
+#. js-lingui-explicit-id
+#: src/views/PhilosopherView.astro
+msgid "Wikipedia"
+msgstr "Wikipedia"
+
+#. js-lingui-explicit-id
+#: src/views/PhilosopherView.astro
+msgid "Works and influence"
+msgstr "Dzieła i wpływy"
 
 #. js-lingui-explicit-id
 #: src/views/QuizView.astro

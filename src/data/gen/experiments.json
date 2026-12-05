@@ -6,7 +6,7 @@
   "authorIds": [
    "plato"
   ],
-  "work": "Republic, Book VII (514a–520a)",
+  "work": "Republic, Book VII (514a-520a)",
   "year": "c. 375 BCE (approximate; the Republic's date is not known exactly)",
   "setup": "Prisoners have been chained since childhood facing the back wall of a cave; behind them a fire throws shadows of objects carried past, and the shadows are all they have ever seen, so they take them for reality. One prisoner is freed, turned around and dragged up into daylight, painfully learning to see real things and finally the sun. If he goes back down to free the others, they laugh at him and would kill anyone who tried to lead them out.",
   "question": "Is the world we see only a shadow of a deeper reality, and what does real education (turning toward the truth) involve?",
@@ -31,7 +31,7 @@
   ],
   "people": [],
   "sources": "https://plato.stanford.edu/entries/plato-ethics-politics/ ; https://plato.stanford.edu/entries/plato/",
-  "note": "The Stephanus range 514a–520a is the standard citation; recalled, not re-checked this session. The political reading is a common interpretation, not a claim made by Plato in so many words."
+  "note": "The Stephanus range 514a-520a is the standard citation; recalled, not re-checked this session. The political reading is a common interpretation, not a claim made by Plato in so many words."
  },
  {
   "id": "ring-of-gyges",
@@ -40,7 +40,7 @@
   "authorIds": [
    "plato"
   ],
-  "work": "Republic, Book II (story at 359d–360b)",
+  "work": "Republic, Book II (story at 359d-360b)",
   "year": "c. 375 BCE (approximate)",
   "setup": "A shepherd, Gyges, finds a gold ring that makes him invisible when he turns it on his finger. He uses it to seduce the queen, kill the king and seize the throne. Glaucon argues that if a just and an unjust person each had such a ring, both would behave the same way: people are just only because they fear being caught.",
   "question": "Would you still be good if you could never be caught? Is justice worth having for its own sake, or only for its rewards?",
@@ -62,7 +62,7 @@
   ],
   "people": [],
   "sources": "https://plato.stanford.edu/entries/plato-myths/ ; https://plato.stanford.edu/entries/plato-ethics-politics/",
-  "note": "SEP (Plato's Myths) cites the Gyges story as Republic 359d–360b and treats it as a traditional myth Plato adapted. Herodotus tells a different Gyges story with no magic ring. The Kant line is an application of his view, not his comment on Gyges."
+  "note": "SEP (Plato's Myths) cites the Gyges story as Republic 359d-360b and treats it as a traditional myth Plato adapted. Herodotus tells a different Gyges story with no magic ring. The Kant line is an application of his view, not his comment on Gyges."
  },
  {
   "id": "ship-of-theseus",
@@ -166,7 +166,7 @@
    "avicenna"
   ],
   "work": "The Book of the Soul (Kitab al-Nafs, the De Anima part of The Book of Healing, al-Shifa), opening chapter; restated later in the work and in his Pointers and Reminders",
-  "year": "c. 1020s (approximate; Avicenna c. 980–1037)",
+  "year": "c. 1020s (approximate; Avicenna c. 980-1037)",
   "setup": "Imagine a person created all at once and fully mature, but with sight veiled, floating in empty air, limbs held apart so they touch nothing, and unable to perceive anything through the senses. He has no memory of having had a body. Avicenna argues that this person would still affirm that he himself exists, though not that he has a body or limbs.",
   "question": "Is the self, the soul, something distinct from the body? Is self-awareness more basic than any perception?",
   "responses": [
@@ -418,7 +418,7 @@
   "authorIds": [
    "nozick"
   ],
-  "work": "Anarchy, State, and Utopia, pp. 42–45",
+  "work": "Anarchy, State, and Utopia, pp. 42-45",
   "year": "1974",
   "setup": "Suppose neuroscientists could stimulate your brain so that you would think and feel you were writing a great novel, making a friend, or reading an interesting book, while you were really floating in a tank with electrodes attached. You could program a lifetime of the best experiences and would not know you were plugged in. Should you plug in for life?",
   "question": "Is a good life just a matter of how it feels from the inside (hedonism)?",
@@ -441,7 +441,7 @@
   ],
   "people": [],
   "sources": "https://plato.stanford.edu/entries/hedonism/ ; https://plato.stanford.edu/entries/well-being/",
-  "note": "SEP quotes Nozick 1974: 43–44. The status-quo-bias reply is usually credited to Felipe De Brigard (2010) with a \"reverse\" experience machine; recalled, not checked this session."
+  "note": "SEP quotes Nozick 1974: 43-44. The status-quo-bias reply is usually credited to Felipe De Brigard (2010) with a \"reverse\" experience machine; recalled, not checked this session."
  },
  {
   "id": "veil-of-ignorance",
@@ -476,14 +476,14 @@
   ],
   "people": [],
   "sources": "https://plato.stanford.edu/entries/original-position/ ; https://plato.stanford.edu/entries/rawls/ ; https://plato.stanford.edu/entries/nozick-political/",
-  "note": "SEP confirms Harsanyi's average-utility alternative and the maximin argument (TJ §§26–28)."
+  "note": "SEP confirms Harsanyi's average-utility alternative and the maximin argument (TJ §§26-28)."
  },
  {
   "id": "chinese-room",
   "name": "Searle's Chinese room",
   "author": "John Searle (not in our 47)",
   "authorIds": [],
-  "work": "\"Minds, Brains and Programs\", Behavioral and Brain Sciences 3: 417–57",
+  "work": "\"Minds, Brains and Programs\", Behavioral and Brain Sciences 3: 417-57",
   "year": "1980",
   "setup": "Searle, who knows no Chinese, sits in a room with a rulebook in English for matching Chinese symbols to other Chinese symbols. People outside pass in questions written in Chinese; by following the rules he passes back answers good enough to fool native speakers. Yet he understands not a word.",
   "question": "Could running a computer program, however good, ever be enough for real understanding, a genuine mind?",
@@ -514,7 +514,7 @@
   "name": "Jackson's Mary's room",
   "author": "Frank Jackson (not in our 47)",
   "authorIds": [],
-  "work": "\"Epiphenomenal Qualia\", Philosophical Quarterly 32: 127–136; follow-up \"What Mary Didn't Know\" (1986)",
+  "work": "\"Epiphenomenal Qualia\", Philosophical Quarterly 32: 127-136; follow-up \"What Mary Didn't Know\" (1986)",
   "year": "1982",
   "setup": "Mary is a brilliant scientist who has spent her whole life in a black-and-white room, learning about the world through a black-and-white screen. She learns every physical fact there is about colour and colour vision. Then she is released and sees a red tomato for the first time: does she learn something new?",
   "question": "Is all knowledge physical knowledge? If Mary learns something, is consciousness more than physical?",
@@ -545,7 +545,7 @@
   "name": "Nagel's bat",
   "author": "Thomas Nagel (not in our 47)",
   "authorIds": [],
-  "work": "\"What Is It Like to Be a Bat?\", Philosophical Review 83: 435–456",
+  "work": "\"What Is It Like to Be a Bat?\", Philosophical Review 83: 435-456",
   "year": "1974",
   "setup": "Bats find their way mostly by echolocation, a sense very unlike any of ours. Nagel argues that even complete knowledge of bat brains would not tell us what it is like for a bat to be a bat. Imagining hanging upside down and eating insects only tells us what it would be like for us to behave like a bat.",
   "question": "Can an objective, third-person science capture subjective, first-person experience?",
@@ -672,7 +672,7 @@
   "authorIds": [
    "singer"
   ],
-  "work": "\"Famine, Affluence, and Morality\", Philosophy & Public Affairs 1(3): 229–243",
+  "work": "\"Famine, Affluence, and Morality\", Philosophy & Public Affairs 1(3): 229-243",
   "year": "1972",
   "setup": "Walking past a shallow pond, you see a small child drowning. You could wade in and save her, but you would ruin your clothes and be late. Singer argues that if you must save this child, you must also give to save children dying of poverty far away, because distance and the number of other people who could help make no moral difference.",
   "question": "Do we owe distant strangers as much help as a child in front of us? Is giving to the poor charity, or duty?",

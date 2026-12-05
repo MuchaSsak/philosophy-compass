@@ -31,8 +31,7 @@
   "quoteStatus": "verified",
   "influencedBy": [
    "Archelaus (reported teacher)",
-   "Anaxagoras (read and rejected",
-   "Phaedo 97b-99c)",
+   "Anaxagoras (read and rejected, Phaedo 97b-99c)",
    "the sophists (as foils)",
    "the Delphic oracle"
   ],
@@ -519,9 +518,7 @@
   "influencedBy": [
    "plato",
    "socrates (via Plato)",
-   "the Presocratics (Empedocles",
-   "Democritus",
-   "whom he discusses critically)"
+   "the Presocratics (Empedocles, Democritus, whom he discusses critically)"
   ],
   "influenced": [
    "Theophrastus and the Peripatetics",
@@ -531,9 +528,7 @@
    "aquinas",
    "al-ghazali (as critic)",
    "hegel",
-   "modern virtue ethics (Anscombe",
-   "Foot",
-   "MacIntyre)"
+   "modern virtue ethics (Anscombe, Foot, MacIntyre)"
   ],
   "note": "What survives is mostly lecture notes; his polished dialogues are lost. The \"mean\" is not \"moderation in everything\" but the right response for the situation (NE II.6). A profile should be honest that he defended \"natural slavery\" (Politics I.4-7) and held women to be naturally ruled by men (Politics I.12-13). The famous line \"the whole is greater than the sum of its parts\" is a paraphrase, not his wording (Metaphysics VIII.6 1045a8-10 says the whole is \"something besides the parts\").",
   "group": "greek-roman",
@@ -803,10 +798,8 @@
   },
   "quoteStatus": "verified",
   "influencedBy": [
-   "Antisthenes (his teacher according to tradition",
-   "doubted by some modern scholars on chronology)",
-   "socrates (indirectly",
-   "through Antisthenes)"
+   "Antisthenes (his teacher according to tradition, doubted by some modern scholars on chronology)",
+   "socrates (indirectly, through Antisthenes)"
   ],
   "influenced": [
    "Crates of Thebes",
@@ -976,20 +969,15 @@
   "influencedBy": [
    "Democritus (atomism)",
    "Nausiphanes (his teacher)",
-   "pyrrho (admired",
-   "as Nausiphanes reported: DL IX.64)"
+   "pyrrho (admired, as Nausiphanes reported: DL IX.64)"
   ],
   "influenced": [
    "Lucretius",
    "Philodemus",
    "Pierre Gassendi",
-   "hobbes (materialism and contract theory",
-   "debated)",
-   "Thomas Jefferson (\"I too am an Epicurean\"",
-   "letter to William Short",
-   "1819)",
-   "marx (doctoral thesis on Democritus and Epicurus",
-   "1841)"
+   "hobbes (materialism and contract theory, debated)",
+   "Thomas Jefferson (\"I too am an Epicurean\", letter to William Short, 1819)",
+   "marx (doctoral thesis on Democritus and Epicurus, 1841)"
   ],
   "note": "\"Epicurean\" today means loving fine food, almost the opposite of his teaching. Most of his roughly 300 books are lost; Lucretius wrote two centuries later and is our main source for the \"swerve\" and free will. The \"Epicurean paradox\" about evil (\"Is God willing to prevent evil but not able?...\") is attributed to him only by the Christian writer Lactantius (On the Anger of God 13) and its wording is not his: avoid quoting it as his. DL X.119 on marriage is a corrupt text and scholars disagree whether the wise man should marry. Scholars split on whether his gods are real beings or ideals formed in human minds (Long & Sedley 1987).",
   "group": "greek-roman",
@@ -1241,12 +1229,10 @@
   },
   "quoteStatus": "verified",
   "influencedBy": [
-   "Anaxarchus (his teacher",
-   "a Democritean)",
+   "Anaxarchus (his teacher, a Democritean)",
    "Democritus (indirectly)",
    "Bryson",
-   "the Indian \"naked wise men\" (gymnosophists) he met on campaign (influence debated: Flintoff 1980 and Beckwith 2015 argue for Indian/Buddhist influence",
-   "others are sceptical)"
+   "the Indian \"naked wise men\" (gymnosophists) he met on campaign (influence debated: Flintoff 1980 and Beckwith 2015 argue for Indian/Buddhist influence, others are sceptical)"
   ],
   "influenced": [
    "Timon of Phlius",
@@ -1383,8 +1369,7 @@
   },
   "quoteStatus": "verified",
   "influencedBy": [
-   "Epictetus (via his teacher Junius Rusticus",
-   "Med. I.7)",
+   "Epictetus (via his teacher Junius Rusticus, Med. I.7)",
    "Zeno of Citium",
    "Chrysippus",
    "Heraclitus",
@@ -1394,8 +1379,7 @@
   "influenced": [
    "Neostoicism (Justus Lipsius)",
    "Montaigne",
-   "spinoza and kant (Stoic elements",
-   "debated)",
+   "spinoza and kant (Stoic elements, debated)",
    "modern cognitive behavioural therapy (Albert Ellis and Aaron Beck cite Epictetus)"
   ],
   "note": "The Meditations is a private notebook, not a treatise, and the title is not his (the manuscripts say \"To Himself\"). Marcus is more hesitant than school doctrine: he keeps weighing \"either providence or atoms\" (IV.3, IX.28, XII.14) and leaves the soul's fate open (VII.32). Seneca was enormously rich and served Nero, a tension his critics already noted; Epictetus was born a slave. Christians were persecuted under Marcus (e.g. Lyon, 177 CE); his personal role is debated. Many online \"Marcus Aurelius quotes\" are loose paraphrases: \"The universe is change; our life is what our thoughts make it\" is a free rendering of IV.3, which Long translates \"The universe is transformation: life is opinion.\"",
@@ -1665,9 +1649,7 @@
    "Upanishadic and shramana (wandering ascetic) thought; his meditation teachers Alara Kalama and Uddaka Ramaputta"
   ],
   "influenced": [
-   "all Buddhist schools (Nagarjuna",
-   "Vasubandhu",
-   "Zen)",
+   "all Buddhist schools (Nagarjuna, Vasubandhu, Zen)",
    "shankara (by opposition and via Gaudapada)",
    "schopenhauer",
    "parfit; possibly pyrrho (contested)"
@@ -1938,12 +1920,9 @@
    "Gaudapada (his teacher's teacher); argued against buddha's later schools and against Samkhya and Mimamsa"
   ],
   "influenced": [
-   "later Advaita (Suresvara",
-   "Padmapada",
-   "Vidyaranya)",
+   "later Advaita (Suresvara, Padmapada, Vidyaranya)",
    "Vivekananda and modern Hinduism",
-   "schopenhauer (via the Upanishads",
-   "not Shankara directly)"
+   "schopenhauer (via the Upanishads, not Shankara directly)"
   ],
   "note": "Life stories are mostly later hagiography; even his dates are uncertain. Only the Brahma Sutra, Upanishad and Gita commentaries and the Upadesasahasri are securely his; many popular works (e.g. Vivekachudamani, \"Bhaja Govindam\") are of disputed authorship, and the slogan \"Brahman is real, the world is false\" comes from a text of doubtful authorship: avoid it as a direct quote.",
   "group": "asia-medieval",
@@ -2160,8 +2139,7 @@
   },
   "quoteStatus": "verified",
   "influencedBy": [
-   "the Zhou dynasty traditions and Classics (Odes",
-   "Documents)",
+   "the Zhou dynasty traditions and Classics (Odes, Documents)",
    "the Duke of Zhou"
   ],
   "influenced": [
@@ -2169,8 +2147,7 @@
    "Xunzi",
    "mozi (by reaction)",
    "zhuangzi (by reaction)",
-   "Neo-Confucians (Zhu Xi",
-   "Wang Yangming)",
+   "Neo-Confucians (Zhu Xi, Wang Yangming)",
    "the whole of East Asian ethics and government; leibniz and Voltaire admired him"
   ],
   "note": "The Analects were compiled after his death and some books are probably later layers; treat \"Confucius said\" as \"the Analects reports\". Huge numbers of fake \"Confucius says\" lines circulate. His two great successors split on human nature: Mencius (people are naturally good) vs Xunzi (people are naturally bad and need ritual); Confucius himself only says natures are \"nearly alike\". Legge's chapter numbers differ slightly from modern editions.",
@@ -2382,8 +2359,7 @@
   "quoteStatus": "verified",
   "influencedBy": [
    "early Ru (Confucian) learning and the legends of the sage-kings",
-   "especially Yu; craft traditions (carpentry",
-   "engineering)"
+   "especially Yu; craft traditions (carpentry, engineering)"
   ],
   "influenced": [
    "Mencius and Xunzi (as opponents)",
@@ -3538,8 +3514,7 @@
   "influencedBy": [
    "al-Ash'ari and al-Juwayni (his teacher)",
    "avicenna and al-Farabi (whom he studied in order to refute)",
-   "Sufi masters (al-Muhasibi",
-   "al-Qushayri)",
+   "Sufi masters (al-Muhasibi, al-Qushayri)",
    "Miskawayh (ethics)"
   ],
   "influenced": [
@@ -3799,14 +3774,12 @@
    "Albert the Great (his teacher)"
   ],
   "influenced": [
-   "the Catholic Church (Doctor of the Church; Thomism made central by Leo XIII",
-   "1879)",
+   "the Catholic Church (Doctor of the Church; Thomism made central by Leo XIII, 1879)",
    "Dante",
    "Francisco Suarez and the School of Salamanca",
    "Hugo Grotius and natural-law theory",
    "locke (via Hooker)",
-   "modern virtue ethics (Anscombe",
-   "MacIntyre)",
+   "modern virtue ethics (Anscombe, MacIntyre)",
    "the doctrine of double effect in bioethics"
   ],
   "note": "He called his own work \"straw\" after a mystical experience in 1273 and stopped writing. Scholars disagree whether he was a compatibilist or a libertarian about free will (SEP \"Aquinas\"). Double effect is drawn from his treatment of self-defence (ST II-II q. 64 a. 7); applying it to the trolley case is a modern extension.",
@@ -9322,9 +9295,7 @@
    "descartes"
   ],
   "influenced": [
-   "second-wave feminism (Betty Friedan",
-   "Kate Millett",
-   "Judith Butler)",
+   "second-wave feminism (Betty Friedan, Kate Millett, Judith Butler)",
    "sartre",
    "feminist philosophy generally"
   ],
@@ -9675,8 +9646,7 @@
    "Victor Hugo; defined herself against kant"
   ],
   "influenced": [
-   "the Objectivist movement (Nathaniel Branden",
-   "Leonard Peikoff)",
+   "the Objectivist movement (Nathaniel Branden, Leonard Peikoff)",
    "the American libertarian movement",
    "figures such as Alan Greenspan"
   ],
@@ -9941,9 +9911,7 @@
    "Sidgwick"
   ],
   "influenced": [
-   "nozick (who wrote Anarchy",
-   "State",
-   "and Utopia partly in reply)",
+   "nozick (who wrote Anarchy, State, and Utopia partly in reply)",
    "T. M. Scanlon",
    "Martha Nussbaum",
    "Amartya Sen",
@@ -10308,8 +10276,7 @@
   ],
   "influenced": [
    "the animal-rights movement",
-   "effective altruism (Toby Ord",
-   "William MacAskill)",
+   "effective altruism (Toby Ord, William MacAskill)",
    "applied ethics generally"
   ],
   "note": "His views have shifted: he moved from Hare's \"universal prescriptivism\" (no objective moral facts) to \"ethical objectivism\", influenced by parfit, and from preference utilitarianism to hedonistic utilitarianism, both defended with Katarzyna de Lazari-Radek in The Point of View of the Universe (2014). His arguments in Practical Ethics that killing some severely disabled newborns can be permissible, with parental consent, led to protests by disability-rights groups, cancelled lectures in Germany and Austria around 1989-91, and protests at his 1999 Princeton appointment. Often described as one of the most influential living philosophers.",
