@@ -72,6 +72,9 @@
     p { display: none; }
     .go { margin-top: 6px; min-height: 32px; padding: 0; background: none; color: var(--ink); font-size: 14px; text-decoration: underline; text-underline-offset: 3px; }
     .go:hover { filter: none; text-decoration-thickness: 2px; }
+    /* Inline, so the arrow follows the last word when the label wraps. */
+    .go { display: block; }
+    .go svg { display: inline; margin-left: 4px; vertical-align: -3px; }
     .x { top: 6px; right: 6px; width: 32px; height: 32px; }
   }
 </style>
