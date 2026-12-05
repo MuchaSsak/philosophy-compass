@@ -3,7 +3,7 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Comp B · Paperback Library · Philosophy Compass</title>
+<title>Comp B, round 2 · Paperback Shelf · Philosophy Compass</title>
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@62..125,400..800&family=Literata:opsz,wght@7..72,300..700&display=swap" rel="stylesheet">
@@ -24,13 +24,20 @@
   header { border-bottom: 1px solid var(--line); }
   .bar { max-width: 1200px; margin: 0 auto; height: 62px; display: flex; align-items: center; gap: 30px; padding: 0 24px; font-family: var(--grot); }
   .mark { display: flex; align-items: center; gap: 10px; font-weight: 750; font-stretch: 85%; font-size: 17px; letter-spacing: .01em; text-transform: uppercase; text-decoration: none; color: inherit; }
-  .mark i { width: 18px; height: 26px; background: var(--blue); border-radius: 1px; box-shadow: 4px 0 0 -1px var(--ink); }
+  .mark svg { flex: none; }
   nav { display: flex; gap: 22px; font-size: 14px; color: var(--muted); }
   nav a { color: inherit; text-decoration: none; }
   nav a[aria-current] { color: var(--ink); font-weight: 600; }
   .tools { margin-left: auto; display: flex; gap: 4px; }
   .ib { width: 36px; height: 36px; border: 0; background: none; border-radius: 6px; color: var(--muted); cursor: pointer; display: grid; place-items: center; font-family: var(--grot); font-weight: 600; }
   .ib:hover { background: var(--kraft-2); color: var(--ink); }
+  .ib .sun { display: none; } html.dark .ib .sun { display: block; } html.dark .ib .moon { display: none; }
+  .flag { width: 22px; height: 15px; border-radius: 2px; overflow: hidden; box-shadow: 0 0 0 1px rgb(0 0 0 / .14); flex: none; display: block; }
+  .lang { position: relative; }
+  .lang summary { list-style: none; } .lang summary::-webkit-details-marker { display: none; }
+  .menu { position: absolute; right: 0; top: calc(100% + 6px); z-index: 5; width: 168px; background: var(--paper); border: 1px solid var(--line); border-radius: 3px; padding: 5px; box-shadow: 0 14px 30px -16px rgb(40 30 15 / .45); }
+  .menu a { display: flex; align-items: center; gap: 10px; padding: 9px 10px; border-radius: 2px; color: var(--muted); text-decoration: none; font-family: var(--grot); font-size: 14.5px; font-weight: 600; }
+  .menu a:hover, .menu a[aria-current] { background: var(--kraft); color: var(--ink); }
 
   /* shelf progress: one spine per question */
   .shelf { max-width: 1200px; margin: 0 auto; padding: 22px 24px 0; }
@@ -66,7 +73,7 @@
   .res h2 { font-family: var(--grot); font-weight: 800; font-stretch: 75%; text-transform: uppercase; font-size: clamp(2.2rem, 1.4rem + 3vw, 3.8rem); line-height: .95; margin: 0; letter-spacing: -.005em; }
   .res .sub { margin: 12px 0 34px; color: var(--muted); font-size: 16px; }
   .tag { font-family: var(--grot); font-size: 12px; font-weight: 600; text-transform: none; letter-spacing: 0; color: var(--muted); border: 1px solid var(--line); border-radius: 99px; padding: 2px 8px; vertical-align: 10px; font-stretch: 100%; }
-  .stack { display: grid; grid-template-columns: 300px minmax(0, 1fr); gap: 44px; align-items: end; }
+  .stack { display: grid; grid-template-columns: 300px minmax(0, 1fr); gap: 48px; align-items: center; }
   .book { background: var(--kraft); border-radius: 2px; overflow: hidden; box-shadow: 0 30px 50px -28px rgb(40 30 15 / .6); }
   .book .top { background: #3e5e44; color: #f7f3eb; padding: 12px 18px; font-family: var(--grot); font-weight: 700; font-stretch: 80%; text-transform: uppercase; letter-spacing: .06em; font-size: 13px; display: flex; justify-content: space-between; }
   .book .mid { background: var(--paper); margin: 0; padding: 34px 22px 30px; text-align: center; }
@@ -74,22 +81,28 @@
   .book .mid h3 { margin: 18px 0 4px; font-size: 30px; font-weight: 600; }
   .book .mid p { margin: 0; color: var(--muted); font-size: 15px; }
   .book .bot { background: #3e5e44; height: 64px; display: flex; align-items: center; justify-content: center; color: #f7f3eb; font-family: var(--grot); font-size: 13px; letter-spacing: .04em; }
-  .row-spines { display: flex; align-items: flex-end; gap: 6px; height: 330px; border-bottom: 4px solid var(--ink); }
-  .bk { flex: 1; min-width: 0; background: var(--c); color: #f7f3eb; border-radius: 2px 2px 0 0; height: 0; transition: height 1s cubic-bezier(.16,1,.3,1); display: flex; flex-direction: column; justify-content: space-between; align-items: center; padding: 10px 0; }
-  .bk span { writing-mode: vertical-rl; transform: rotate(180deg); font-family: var(--grot); font-weight: 700; font-stretch: 78%; text-transform: uppercase; letter-spacing: .05em; font-size: 14px; white-space: nowrap; }
-  .bk b { font-family: var(--grot); font-size: 13px; font-weight: 700; }
+  /* the pile: books lying flat, so the spine text reads across; length = agreement */
+  .pile { list-style: none; margin: 0; padding: 0; display: grid; gap: 5px; }
+  .pile li { display: flex; align-items: center; gap: 14px; }
+  .pile a { display: flex; align-items: center; justify-content: space-between; gap: 12px; height: 54px; padding: 0 16px; width: calc((100% - 5.5rem) * var(--p) / 100); min-width: max-content; background: var(--c); color: #f7f3eb; border-radius: 2px; text-decoration: none; transition: width 1s cubic-bezier(.16,1,.3,1); }
+  .pile.closed a { width: 0; }
+  .pile a:hover { filter: brightness(1.08); }
+  .pile .nm { font-family: var(--grot); font-weight: 700; font-stretch: 88%; font-size: 19px; letter-spacing: .005em; white-space: nowrap; }
+  .pile .yr { font-family: var(--grot); font-size: 13px; font-weight: 500; opacity: .82; white-space: nowrap; font-variant-numeric: tabular-nums; }
+  .pile .pc { flex: none; font-size: 26px; font-weight: 600; font-variant-numeric: tabular-nums; line-height: 1; }
+  .pile .pc small { font-size: .6em; font-weight: 500; color: var(--muted); margin-left: 1px; }
   .series { margin-top: 48px; display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 14px; }
-  .series div { border: 1px solid var(--line); border-top: 8px solid var(--c); padding: 14px 16px; background: var(--kraft); border-radius: 2px; }
-  .series small { font-family: var(--grot); font-size: 12px; text-transform: uppercase; letter-spacing: .07em; color: var(--muted); font-weight: 600; }
-  .series b { display: block; font-size: 20px; font-weight: 600; margin-top: 4px; }
-  .series span { font-size: 14px; color: var(--muted); }
+  .series div { background: var(--kraft); border-radius: 2px; overflow: hidden; box-shadow: 0 1px 1px rgb(40 30 15 / .12); }
+  .series small { display: block; background: var(--c); color: #f7f3eb; padding: 8px 16px; font-family: var(--grot); font-size: 12.5px; font-weight: 700; font-stretch: 80%; text-transform: uppercase; letter-spacing: .07em; }
+  .series b { display: block; font-size: 21px; font-weight: 600; padding: 12px 16px 2px; }
+  .series span { display: block; font-size: 14.5px; color: var(--muted); padding: 0 16px 14px; }
   footer { max-width: 1200px; margin: 0 auto; padding: 22px 24px 40px; font-family: var(--grot); font-size: 13.5px; color: var(--muted); display: flex; justify-content: space-between; }
   @media (max-width: 900px) {
     nav { display: none; }
     .quiz { grid-template-columns: 1fr; gap: 20px; padding-top: 20px; }
     .cover .mid { min-height: 0; padding: 28px 20px 30px; }
     .stack { grid-template-columns: 1fr; }
-    .row-spines { height: 240px; }
+    .pile a { height: 50px; } .pile .yr { display: none; } .pile .nm { font-size: 18px; }
     .series { grid-template-columns: 1fr; }
     .spines { gap: 2px; }
   }
@@ -99,9 +112,12 @@
 </head>
 <body>
 <header><div class="bar">
-  <a class="mark" href="#"><i></i>Philosophy Compass</a>
+  <a class="mark" href="#"><svg width="24" height="26" viewBox="0 0 24 26" aria-hidden="true"><rect y="3" width="6" height="23" fill="var(--blue)"/><rect x="7.5" width="6" height="26" fill="var(--ink)"/><rect x="15" y="6" width="6" height="20" fill="#8a4a3c" transform="rotate(14 21 26)"/></svg>Philosophy Compass</a>
   <nav aria-label="Main"><a href="#" aria-current="page">Quiz</a><a href="#">Philosophers</a><a href="#">Big questions</a><a href="#">Schools</a><a href="#">Thought experiments</a><a href="#">Glossary</a></nav>
-  <div class="tools"><button class="ib" aria-label="Language">EN</button><button class="ib" id="theme" aria-label="Toggle dark mode"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M21 12.8A9 9 0 1 1 11.2 3a7 7 0 0 0 9.8 9.8z"/></svg></button></div>
+  <div class="tools">
+    <details class="lang"><summary class="ib" aria-label="Language: English" title="English"><svg class="flag" viewBox="0 0 20 14" aria-hidden="true"><rect width="20" height="14" fill="#012169"/><path d="M0 0l20 14M20 0L0 14" stroke="#fff" stroke-width="2.8"/><path d="M0 0l20 14M20 0L0 14" stroke="#c8102e" stroke-width="1.2"/><path d="M10 0v14M0 7h20" stroke="#fff" stroke-width="4.6"/><path d="M10 0v14M0 7h20" stroke="#c8102e" stroke-width="2.6"/></svg></summary><div class="menu"><a href="#" aria-current="true"><svg class="flag" viewBox="0 0 20 14" aria-hidden="true"><rect width="20" height="14" fill="#012169"/><path d="M0 0l20 14M20 0L0 14" stroke="#fff" stroke-width="2.8"/><path d="M0 0l20 14M20 0L0 14" stroke="#c8102e" stroke-width="1.2"/><path d="M10 0v14M0 7h20" stroke="#fff" stroke-width="4.6"/><path d="M10 0v14M0 7h20" stroke="#c8102e" stroke-width="2.6"/></svg> English</a><a href="#" lang="pl" hreflang="pl"><svg class="flag" viewBox="0 0 20 14" aria-hidden="true"><rect width="20" height="7" fill="#fff"/><rect y="7" width="20" height="7" fill="#dc143c"/></svg> Polski</a></div></details>
+    <button class="ib" id="theme" aria-label="Toggle dark mode"><svg class="moon" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 12.8A9 9 0 1 1 11.2 3a7 7 0 0 0 9.8 9.8z"/></svg><svg class="sun" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><circle cx="12" cy="12" r="4"/><path d="M12 2v2M12 20v2M4.9 4.9l1.4 1.4M17.7 17.7l1.4 1.4M2 12h2M20 12h2M4.9 19.1l1.4-1.4M17.7 6.3l1.4-1.4"/></svg></button>
+  </div>
 </div></header>
 
 <div class="shelf"><div class="spines" id="spines" role="progressbar" aria-label="Progress" aria-valuemin="0" aria-valuemax="32"></div><div class="shelf-legend"><span id="series"></span><span id="count"></span></div></div>
@@ -112,11 +128,11 @@
 </section>
 
 <section class="res" data-shot-focus aria-labelledby="rh"><div class="res-in">
-  <h2 id="rh">Your shelf <span class="tag">sample result</span></h2>
-  <p class="sub">Seven thinkers whose books you would argue with least, tallest first.</p>
+  <h2 id="rh">Your stack <span class="tag">sample result</span></h2>
+  <p class="sub">The thinkers who agree with you most, top of the pile first.</p>
   <div class="stack">
     <article class="book"><div class="top"><span>Modern · empiricism</span><span>No. 28</span></div><div class="mid"><strong id="pct">81%</strong><h3>David Hume</h3><p>1711-1776 · Edinburgh</p><p style="margin-top:14px">Skeptic who said reason is the slave of the passions.</p></div><div class="bot">Open his page</div></article>
-    <div class="row-spines" id="shelf2"></div>
+    <ol class="pile closed" id="pile" aria-label="Thinkers who agree with you most"></ol>
   </div>
   <div class="series" id="pos"></div>
 </div></section>
@@ -125,6 +141,7 @@
 <script>
 const shot = new URLSearchParams(location.search).has('shot');
 if (shot) document.documentElement.classList.add('shot');
+if (new URLSearchParams(location.search).has('dark')) document.documentElement.classList.add('dark');
 document.getElementById('theme').onclick = () => document.documentElement.classList.toggle('dark');
 const branches = [['Reality', 4, '#4d6a86'], ['Knowledge', 4, '#3f7f7a'], ['Mind', 4, '#5d5a8a'], ['Freedom', 2, '#3f6d9a'], ['Ethics', 5, '#8a4a3c'], ['God', 3, '#7a6040'], ['Society', 5, '#46658a'], ['Meaning', 4, '#6f6a45'], ['Beauty', 1, '#8a5a6c']];
 const colorOf = []; branches.forEach(([n, c, col], k) => { for (let j = 0; j < c; j++) colorOf.push([k, col]); });
@@ -150,9 +167,10 @@ function render() {
 }
 document.getElementById('back').onclick = () => { i = (i + 2) % qs.length; render(); };
 render();
-const rank = [['Hume', 81, '#3f6d9a'], ['Mill', 77, '#8a4a3c'], ['Epicurus', 74, '#6f6a45'], ['Spinoza', 71, '#4d6a86'], ['Russell', 70, '#3f7f7a'], ['Aristotle', 64, '#7a6040'], ['Kant', 58, '#5d5a8a']];
-document.getElementById('shelf2').innerHTML = rank.map(([n, p, c]) => `<div class="bk" style="--c:${c}" data-h="${p}"><b>${p}</b><span>${n}</span></div>`).join('');
-setTimeout(() => document.querySelectorAll('.bk').forEach((b) => b.style.height = b.dataset.h + '%'), shot ? 0 : 250);
+const rank = [['David Hume', '1711-1776', 81, '#3f6d9a'], ['John Stuart Mill', '1806-1873', 77, '#8a4a3c'], ['Epicurus', '341-270 BC', 74, '#6f6a45'], ['Baruch Spinoza', '1632-1677', 71, '#4d6a86'], ['Bertrand Russell', '1872-1970', 70, '#3f7f7a'], ['Aristotle', '384-322 BC', 64, '#7a6040'], ['Immanuel Kant', '1724-1804', 58, '#5d5a8a']];
+const pile = document.getElementById('pile');
+pile.innerHTML = rank.map(([n, y, p, c]) => `<li><a href="#" style="--c:${c};--p:${p}"><span class="nm">${n}</span><span class="yr">${y}</span></a><span class="pc">${p}<small>%</small></span></li>`).join('');
+if (shot) pile.classList.remove('closed'); else setTimeout(() => pile.classList.remove('closed'), 250);
 const pos = [['Reality', 'Realist', '80% of philosophers agree'], ['Knowledge', 'Empiricist', '44% agree'], ['Mind', 'Physicalist', '52% agree'], ['Freedom', 'Compatibilist', '59% agree'], ['Ethics', 'Virtue ethics', '37% agree'], ['God', 'Agnostic', '13% agree']];
 document.getElementById('pos').innerHTML = pos.map(([b, p, s], k) => `<div style="--c:${branches[k][2]}"><small>${b}</small><b>${p}</b><span>${s}</span></div>`).join('');
 </script>
