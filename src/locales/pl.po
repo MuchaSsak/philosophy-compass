@@ -344,7 +344,7 @@ msgstr "Wielcy myśliciele rzadko mieszczą się w pytaniu wielokrotnego wyboru,
 #. js-lingui-explicit-id
 #: src/views/QuizView.astro
 msgid "Held by"
-msgstr "Zwolennicy"
+msgstr "Kto tak uważa"
 
 #. js-lingui-explicit-id
 #: src/pages/[lang]/index.astro
