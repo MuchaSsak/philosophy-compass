@@ -83,6 +83,25 @@ export function profileFor(lang: Lang, p: Philosopher): Profile {
 export { philosophers, philosopherById };
 
 /* ---------- glossary, schools, thought experiments ---------- */
+const OUR47 = /our 47|naszych 47/;
+/**
+ * Research notes say who is "not in our 47" (our selection of thinkers). True, but readers need not
+ * see it: drop those remarks, keep everything else in the brackets.
+ */
+export function dropOur47(s: string): string {
+  if (!OUR47.test(s)) return s;
+  return s
+    .replace(/\s*(?:Neither is in our 47|Żadnej z nich nie ma wśród naszych 47 filozofów)\.?/g, '')
+    .replace(/\(([^()]*)\)/g, (m, inner: string) => {
+      if (!OUR47.test(inner)) return m;
+      const kept = inner.split(/[;,]\s*/).filter((part) => !OUR47.test(part)).join('; ');
+      return kept ? `(${kept})` : '';
+    })
+    .replace(/\s+([;,.])/g, '$1')
+    .replace(/\s{2,}/g, ' ')
+    .trim()
+    .replace(/\.$/, '');
+}
 export interface Term { id: string; term: string; group: string; def: string; analogy?: string; trap?: string; also: string[]; people: string[]; source: string }
 export const termsFor = (lang: Lang): Term[] =>
   (glossaryRaw as Term[]).map((g) => (lang === 'pl' && PL.glossary[g.id] ? { ...g, ...PL.glossary[g.id] } : g));
@@ -92,7 +111,8 @@ export interface School {
   summary: string; ideas: string[]; analogy?: string; everyday?: string; glossary: string[]; quiz: string[]; sources: string;
 }
 export const schoolsFor = (lang: Lang): School[] =>
-  (schoolsRaw as School[]).map((s) => (lang === 'pl' && PL.schools[s.id] ? { ...s, ...PL.schools[s.id] } : s));
+  (schoolsRaw as School[]).map((s) => (lang === 'pl' && PL.schools[s.id] ? { ...s, ...PL.schools[s.id] } : s))
+    .map((s) => ({ ...s, founders: dropOur47(s.founders), figures: dropOur47(s.figures) }));
 
 export interface Experiment {
   id: string; name: string; author: string; authorIds: string[]; work: string; year: string; setup: string; question: string;
@@ -100,7 +120,8 @@ export interface Experiment {
 }
 export const experimentsFor = (lang: Lang): Experiment[] =>
   // `id` marks in author stay: rich() turns them into profile links, plain() into names.
-  (experimentsRaw as Experiment[]).map((e) => (lang === 'pl' && PL.experiments[e.id] ? { ...e, ...PL.experiments[e.id] } : e));
+  (experimentsRaw as Experiment[]).map((e) => (lang === 'pl' && PL.experiments[e.id] ? { ...e, ...PL.experiments[e.id] } : e))
+    .map((e) => ({ ...e, author: dropOur47(e.author) }));
 
 /** Page slug per language: English id, Polish from the Polish name (parenthetical dropped). */
 export function experimentSlug(id: string): Record<Lang, string> {

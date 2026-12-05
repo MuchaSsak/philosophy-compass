@@ -164,6 +164,8 @@ function flag(l: Lang) {
         const dark = t ? t === 'dark' : matchMedia('(prefers-color-scheme: dark)').matches;
         document.documentElement.classList.toggle('dark', dark);
         localStorage.setItem('pc:lang', lang);
+        // A finished result is saved: show the "Your results" links (no flash: runs before the body).
+        if (JSON.parse(localStorage.getItem('pc:history:v1') || '[]').length) document.documentElement.dataset.result = '1';
       } catch {}
     </script>
   </head>
@@ -179,6 +181,7 @@ function flag(l: Lang) {
           {nav.map((n) => (
             <a href={url(lang, n.section)} aria-current={section === n.section ? 'page' : undefined}>{n.label}</a>
           ))}
+          <a href={url(lang, 'results')} data-needs-result aria-current={section === 'results' ? 'page' : undefined}>{t('Your results')}</a>
         </nav>
         <div class="tools">
           <details class="pop" id="lang-menu">
@@ -202,6 +205,7 @@ function flag(l: Lang) {
               {nav.map((n) => (
                 <a href={url(lang, n.section)} aria-current={section === n.section ? 'page' : undefined}>{n.label}</a>
               ))}
+              <a href={url(lang, 'results')} data-needs-result aria-current={section === 'results' ? 'page' : undefined}>{t('Your results')}</a>
               <hr />
               <a href={url(lang, 'about')} class="small">{t('How it works')}</a>
               <a href={url(lang, 'privacy')} class="small">{t('Privacy policy')}</a>

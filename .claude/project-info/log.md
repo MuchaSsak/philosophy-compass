@@ -7,3 +7,4 @@
 ## [2026-12-05] quiz | Answer info lists "Held by" names (src/data/holders.ts), owner's request; validate cross-checks them against stances.
 ## [2026-12-05] design | Impeccable finish review: "fix" with 8 items (phone pile, compass, quiz fold, kickers, side stripe, step cards, glyph icons, summary marker); all applied.
 ## [2026-12-05] init | Created project-info: README, project-brief, brand, requirements, structure, technologies, data-model, i18n, seo, compliance-and-data, design, conventions, working-agreement, lessons, open-questions, log. Sources: owner's brief and answers, repo, research/.
+## [2026-12-05] results | Key hint removed from the quiz; "Your results" links + home button when a result is saved; dark-mode band contrast fixed; "not in our 47" research remarks no longer shown (l10n.ts dropOur47).

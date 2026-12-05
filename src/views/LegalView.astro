@@ -53,6 +53,7 @@ const inline = (s: string) => esc(s).replace(/\[([^\]]+)\]\(([^)]+)\)/g, (_, a, 
       try {
         const keys = k === 'all' ? Object.keys(localStorage).filter((x) => x.startsWith('pc:')) : [k];
         keys.forEach((x) => localStorage.removeItem(x));
+        if (k !== 'pc:progress:v1') delete document.documentElement.dataset.result;
       } catch {}
       const out = b.parentElement.querySelector('.done');
       if (out) out.textContent = msg;

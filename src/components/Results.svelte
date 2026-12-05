@@ -97,6 +97,7 @@
   function wipe() {
     clearHistory();
     clearProgress();
+    delete document.documentElement.dataset.result;
     history = [];
     confirmDelete = false;
   }

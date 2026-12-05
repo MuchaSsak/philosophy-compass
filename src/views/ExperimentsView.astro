@@ -31,7 +31,7 @@ const ld = [{
   <ul class="wrap books" role="list">
     {list.map((e) => (
       <li>
-        <a class="bookcard" href={url(lang, 'experiments', experimentSlug(e.id))} style="--c:var(--ink)">
+        <a class="bookcard" href={url(lang, 'experiments', experimentSlug(e.id))} style="--c:#33475b">
           <span class="b-top">{plain(e.author.split(/[(;]/)[0], lang)}</span>
           <span class="b-mid">
             <span class="b-name">{plain(e.name, lang)}</span>

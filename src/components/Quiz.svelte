@@ -191,7 +191,6 @@
         {/if}
       {/if}
     </p>
-    <p class="keys">{ui.keys}</p>
   </div>
 </section>
 
@@ -246,8 +245,6 @@
   .row button[aria-expanded='true'] { color: var(--ink); }
   .foot { display: flex; flex-wrap: wrap; gap: 0 14px; align-items: center; margin: 18px 0 0; font-family: var(--font-grot); font-size: 13.5px; color: var(--muted); min-height: 40px; }
   .foot button { padding: 8px 0; }
-  .keys { margin: 4px 0 0; font-family: var(--font-grot); font-size: 12.5px; color: var(--muted); }
-  @media (hover: none) { .keys { display: none; } }
 
   @media (max-width: 900px) {
     .quiz { grid-template-columns: 1fr; gap: 18px; padding-top: 18px; }

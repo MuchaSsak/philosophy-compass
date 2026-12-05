@@ -24,6 +24,8 @@ philosophers i agree and percentages").
 - Language menu: SVG flags, not "PL/EN" text and not emoji (emoji flags do not render on Windows) [user].
 - Fonts: Literata (questions, names, prose), Archivo condensed caps (bands, spines, display) [comps r1-r2].
 
+- Colour bands (`.band`) keep fixed bookcloth colours with light text in both themes; theme tokens would turn them light in dark mode [repo: src/styles/global.css].
+
 ## Checks for any UI change
 320 px and 1440 px, light and dark; reduced motion; no horizontal overflow
 [user, 2026-12-05: "maybe you can just have checks for 320px and 1440px"].

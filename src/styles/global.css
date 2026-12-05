@@ -55,6 +55,9 @@ html {
 
 body { min-height: 100dvh; }
 
+/* Links to saved results appear only when this device has one (set in Base.astro's head script). */
+:root:not([data-result]) [data-needs-result] { display: none !important; }
+
 /* Long Polish compounds must wrap on phones. */
 h1, h2, h3, h4 { overflow-wrap: break-word; hyphens: auto; min-width: 0; text-wrap: balance; }
 p { text-wrap: pretty; }
@@ -77,7 +80,7 @@ p { text-wrap: pretty; }
     background: var(--paper); border-radius: 2px; overflow: hidden; box-shadow: var(--shadow-cover);
   }
   .band {
-    background: var(--c, var(--blue)); color: #f7f3eb;
+    background: var(--c, #3f6d9a); color: #f7f3eb; /* fixed bookcloth: theme tokens would turn light in dark mode */
     transition: background-color .5s;
   }
   .btn {

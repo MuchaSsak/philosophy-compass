@@ -434,11 +434,6 @@ msgid "Key terms"
 msgstr "Key terms"
 
 #. js-lingui-explicit-id
-#: src/views/QuizView.astro
-msgid "Keys: a letter answers, N for not sure, ← goes back"
-msgstr "Keys: a letter answers, N for not sure, ← goes back"
-
-#. js-lingui-explicit-id
 #: src/layouts/Base.astro
 msgid "Language"
 msgstr "Language"
@@ -740,6 +735,11 @@ msgstr "Schools of thought"
 #: src/views/SchoolsView.astro
 msgid "Schools on this page"
 msgstr "Schools on this page"
+
+#. js-lingui-explicit-id
+#: src/pages/[lang]/index.astro
+msgid "See your last result"
+msgstr "See your last result"
 
 #. js-lingui-explicit-id
 #: src/views/SurveyView.astro
@@ -1088,6 +1088,7 @@ msgid "Your position: {x} on the nature axis, {y} on the found-or-made axis, fro
 msgstr "Your position: {x} on the nature axis, {y} on the found-or-made axis, from -100 to 100."
 
 #. js-lingui-explicit-id
+#: src/layouts/Base.astro
 #: src/views/ResultsView.astro
 msgid "Your results"
 msgstr "Your results"

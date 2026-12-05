@@ -6,7 +6,7 @@ Facts only; not a compliance claim.
 | Key | What | Cleared by |
 | --- | --- | --- |
 | `pc:progress:v1` | answers + current question while the quiz is unfinished | finishing, start over, privacy page button |
-| `pc:history:v1` | last 10 finished results `{ code, finishedAt }`, deduplicated | results page delete, privacy page button |
+| `pc:history:v1` | last 10 finished results `{ code, finishedAt }`, deduplicated; the head script in `Base.astro` only checks it is non-empty to show the "Your results" links | results page delete, privacy page button |
 | `pc:theme` | light / dark choice from the toggle | privacy page button |
 | `pc:lang` | last chosen language | privacy page button |
 

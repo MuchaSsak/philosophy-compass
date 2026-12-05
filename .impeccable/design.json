@@ -1,0 +1,675 @@
+{
+  "schemaVersion": 2,
+  "generatedAt": "2026-12-05T15:13:37.475Z",
+  "title": "Design System: Philosophy Compass",
+  "extensions": {
+    "colorMeta": {
+      "blue": {
+        "role": "primary",
+        "displayName": "Series Blue",
+        "canonical": "#3f6d9a",
+        "oklch": "oklch(52.2% 0.088 249.4)",
+        "tonalRamp": [
+          "#000c1c",
+          "#02233f",
+          "#133d62",
+          "#2b5883",
+          "#4875a2",
+          "#6993be",
+          "#a3c1e1",
+          "#e6f0fa"
+        ]
+      },
+      "series-reality": {
+        "role": "secondary",
+        "displayName": "Reality Slate",
+        "canonical": "#4b6275",
+        "oklch": "oklch(48.5% 0.041 243.7)",
+        "tonalRamp": [
+          "#040c13",
+          "#14232f",
+          "#293d4d",
+          "#42586b",
+          "#5d7588",
+          "#7c92a5",
+          "#b0c0ce",
+          "#eaeff3"
+        ]
+      },
+      "series-knowledge": {
+        "role": "secondary",
+        "displayName": "Knowledge Teal",
+        "canonical": "#376f6a",
+        "oklch": "oklch(50.2% 0.060 187.8)",
+        "tonalRamp": [
+          "#000f0d",
+          "#012825",
+          "#0e4440",
+          "#28605b",
+          "#467d78",
+          "#689a95",
+          "#a3c6c2",
+          "#e6f1f0"
+        ]
+      },
+      "series-mind": {
+        "role": "secondary",
+        "displayName": "Mind Violet",
+        "canonical": "#5d5a8a",
+        "oklch": "oklch(49.1% 0.076 286.1)",
+        "tonalRamp": [
+          "#0a081b",
+          "#201d3b",
+          "#38345d",
+          "#524f7d",
+          "#6e6b9c",
+          "#8b89b8",
+          "#babadc",
+          "#ededf8"
+        ]
+      },
+      "series-freedom": {
+        "role": "secondary",
+        "displayName": "Freedom Blue",
+        "canonical": "#3f6d9a",
+        "oklch": "oklch(52.2% 0.088 249.4)",
+        "tonalRamp": [
+          "#000c1c",
+          "#02233f",
+          "#133d62",
+          "#2b5883",
+          "#4875a2",
+          "#6993be",
+          "#a3c1e1",
+          "#e6f0fa"
+        ]
+      },
+      "series-ethics": {
+        "role": "secondary",
+        "displayName": "Ethics Brick",
+        "canonical": "#8a4a3c",
+        "oklch": "oklch(48.3% 0.090 33.4)",
+        "tonalRamp": [
+          "#1b0301",
+          "#3c120a",
+          "#5e281c",
+          "#7f4133",
+          "#9f5d4f",
+          "#bc7d6e",
+          "#e0b1a6",
+          "#faebe7"
+        ]
+      },
+      "series-god": {
+        "role": "secondary",
+        "displayName": "God Umber",
+        "canonical": "#7a6040",
+        "oklch": "oklch(50.7% 0.057 71.7)",
+        "tonalRamp": [
+          "#130901",
+          "#2e1e08",
+          "#4b361a",
+          "#695031",
+          "#876c4c",
+          "#a48a6c",
+          "#cdbaa5",
+          "#f3ede7"
+        ]
+      },
+      "series-society": {
+        "role": "secondary",
+        "displayName": "Society Green",
+        "canonical": "#3e5e44",
+        "oklch": "oklch(44.9% 0.057 149.5)",
+        "tonalRamp": [
+          "#030e05",
+          "#122716",
+          "#26422c",
+          "#3f5e44",
+          "#5a7b60",
+          "#7a987f",
+          "#aec5b1",
+          "#eaf1eb"
+        ]
+      },
+      "series-meaning": {
+        "role": "secondary",
+        "displayName": "Meaning Olive",
+        "canonical": "#6f6a45",
+        "oklch": "oklch(51.9% 0.054 101.5)",
+        "tonalRamp": [
+          "#0e0b01",
+          "#262209",
+          "#403b1b",
+          "#5b5632",
+          "#78734e",
+          "#95916e",
+          "#c2bfa6",
+          "#f0efe7"
+        ]
+      },
+      "series-beauty": {
+        "role": "secondary",
+        "displayName": "Beauty Mauve",
+        "canonical": "#8a5a6c",
+        "oklch": "oklch(52.5% 0.068 355.5)",
+        "tonalRamp": [
+          "#16050c",
+          "#341623",
+          "#532c3c",
+          "#734557",
+          "#916173",
+          "#ae8091",
+          "#d6b3bf",
+          "#f6ebef"
+        ]
+      },
+      "kraft": {
+        "role": "neutral",
+        "displayName": "Kraft",
+        "canonical": "#e7ddcd",
+        "oklch": "oklch(90.1% 0.024 79.7)",
+        "tonalRamp": [
+          "#0e0b06",
+          "#262118",
+          "#41392e",
+          "#5c5447",
+          "#797062",
+          "#968e81",
+          "#c3bdb3",
+          "#f0eeeb"
+        ]
+      },
+      "kraft-2": {
+        "role": "neutral",
+        "displayName": "Deep Kraft",
+        "canonical": "#dbcfbb",
+        "oklch": "oklch(85.9% 0.030 80.6)",
+        "tonalRamp": [
+          "#0f0a05",
+          "#272115",
+          "#42392a",
+          "#5e5443",
+          "#7b705e",
+          "#988e7d",
+          "#c4bdb0",
+          "#f0eeea"
+        ]
+      },
+      "paper": {
+        "role": "neutral",
+        "displayName": "Cover Paper",
+        "canonical": "#f7f3eb",
+        "oklch": "oklch(96.5% 0.011 84.6)",
+        "tonalRamp": [
+          "#0c0b08",
+          "#24211d",
+          "#3d3a34",
+          "#58554e",
+          "#75716a",
+          "#928f88",
+          "#c0bdb8",
+          "#efeeed"
+        ]
+      },
+      "ink": {
+        "role": "neutral",
+        "displayName": "Blue-Black Ink",
+        "canonical": "#1a2531",
+        "oklch": "oklch(26.0% 0.027 251.1)",
+        "tonalRamp": [
+          "#070c11",
+          "#1a222b",
+          "#313c47",
+          "#4a5764",
+          "#667381",
+          "#84919e",
+          "#b6bfc9",
+          "#eceff2"
+        ]
+      },
+      "muted": {
+        "role": "neutral",
+        "displayName": "Muted Ink",
+        "canonical": "#505a66",
+        "oklch": "oklch(46.3% 0.023 253.1)",
+        "tonalRamp": [
+          "#080b10",
+          "#1c222a",
+          "#333b46",
+          "#4c5662",
+          "#68737f",
+          "#86909c",
+          "#b7bec7",
+          "#eceff1"
+        ]
+      },
+      "line": {
+        "role": "neutral",
+        "displayName": "Kraft Line",
+        "canonical": "#cfc2ad",
+        "oklch": "oklch(81.9% 0.032 79.9)",
+        "tonalRamp": [
+          "#0f0a04",
+          "#282014",
+          "#433929",
+          "#5f5441",
+          "#7c705d",
+          "#998e7b",
+          "#c5bdaf",
+          "#f1eeea"
+        ]
+      },
+      "on-band": {
+        "role": "neutral",
+        "displayName": "Band White",
+        "canonical": "#f7f3eb",
+        "oklch": "oklch(96.5% 0.011 84.6)",
+        "tonalRamp": [
+          "#0c0b08",
+          "#24211d",
+          "#3d3a34",
+          "#58554e",
+          "#75716a",
+          "#928f88",
+          "#c0bdb8",
+          "#efeeed"
+        ]
+      },
+      "kraft-night": {
+        "role": "neutral",
+        "displayName": "Night Kraft",
+        "canonical": "#161b21",
+        "oklch": "oklch(22.0% 0.014 253.1)",
+        "tonalRamp": [
+          "#090b0e",
+          "#1e2227",
+          "#363b41",
+          "#50565d",
+          "#6c727a",
+          "#8a9097",
+          "#babec3",
+          "#edeef0"
+        ]
+      },
+      "kraft-2-night": {
+        "role": "neutral",
+        "displayName": "Night Deep Kraft",
+        "canonical": "#1e252d",
+        "oklch": "oklch(26.1% 0.018 251.9)",
+        "tonalRamp": [
+          "#080b0f",
+          "#1d2228",
+          "#343b43",
+          "#4e565f",
+          "#6a727c",
+          "#889099",
+          "#b8bec5",
+          "#edeff1"
+        ]
+      },
+      "paper-night": {
+        "role": "neutral",
+        "displayName": "Slate Paper",
+        "canonical": "#222a33",
+        "oklch": "oklch(28.1% 0.020 251.6)",
+        "tonalRamp": [
+          "#080b0f",
+          "#1c2229",
+          "#343b44",
+          "#4d5660",
+          "#69737d",
+          "#87909a",
+          "#b8bec6",
+          "#edeff1"
+        ]
+      },
+      "ink-night": {
+        "role": "neutral",
+        "displayName": "Bone Ink",
+        "canonical": "#ece6dc",
+        "oklch": "oklch(92.7% 0.015 80.7)",
+        "tonalRamp": [
+          "#0d0b08",
+          "#24211c",
+          "#3e3a33",
+          "#5a554c",
+          "#767168",
+          "#938e86",
+          "#c1bdb7",
+          "#efeeec"
+        ]
+      },
+      "muted-night": {
+        "role": "neutral",
+        "displayName": "Night Muted",
+        "canonical": "#a4adb7",
+        "oklch": "oklch(74.4% 0.018 250.9)",
+        "tonalRamp": [
+          "#080b0f",
+          "#1d2228",
+          "#343b43",
+          "#4e565f",
+          "#6a737c",
+          "#889099",
+          "#b9bec5",
+          "#edeff1"
+        ]
+      },
+      "line-night": {
+        "role": "neutral",
+        "displayName": "Night Line",
+        "canonical": "#33404c",
+        "oklch": "oklch(36.5% 0.027 246.5)",
+        "tonalRamp": [
+          "#070c11",
+          "#1a232b",
+          "#303c47",
+          "#4a5764",
+          "#657381",
+          "#84919e",
+          "#b5bfc8",
+          "#eceff2"
+        ]
+      },
+      "blue-night": {
+        "role": "primary",
+        "displayName": "Moonlit Blue",
+        "canonical": "#8db2d8",
+        "oklch": "oklch(75.0% 0.068 249.4)",
+        "tonalRamp": [
+          "#020c19",
+          "#0c2339",
+          "#1f3d59",
+          "#375879",
+          "#527598",
+          "#7293b4",
+          "#a9c1d9",
+          "#e8eff7"
+        ]
+      }
+    },
+    "typographyMeta": {
+      "display": {
+        "displayName": "Display",
+        "purpose": "Page titles and results headings. Archivo 800 condensed, uppercase."
+      },
+      "headline": {
+        "displayName": "Headline",
+        "purpose": "Section heads on reference pages. Archivo 800 condensed, uppercase."
+      },
+      "cover-title": {
+        "displayName": "Cover title",
+        "purpose": "The question on a cover and names on covers. The home question runs larger with optical size 72."
+      },
+      "title": {
+        "displayName": "Title",
+        "purpose": "Book card names, answer titles, glossary terms, explore links."
+      },
+      "body": {
+        "displayName": "Body",
+        "purpose": "Reading text, max 68ch. Ledes 18px/1.6, notes 15.5px."
+      },
+      "label": {
+        "displayName": "Label",
+        "purpose": "Nav, meta lines, legends, text buttons, breadcrumbs, footer. 600-650 when active or actionable."
+      },
+      "button": {
+        "displayName": "Button",
+        "purpose": "Filled and ghost buttons."
+      },
+      "caps": {
+        "displayName": "Caps",
+        "purpose": "Band text (12-14px), field labels, table headers. Always uppercase."
+      },
+      "spine-name": {
+        "displayName": "Spine name",
+        "purpose": "Names printed on pile books and closest-thinker books."
+      }
+    },
+    "shadows": [
+      {
+        "name": "rest",
+        "value": "0 1px 1px rgb(40 30 15 / .12)",
+        "purpose": "Book cards, series boxes, answer panels, school cards at rest."
+      },
+      {
+        "name": "cover",
+        "value": "0 1px 1px rgb(40 30 15 / .12), 0 22px 40px -24px rgb(40 30 15 / .5)",
+        "purpose": "Covers, and cards on hover (--shadow-cover)."
+      },
+      {
+        "name": "cover-night",
+        "value": "0 1px 1px rgb(0 0 0 / .4), 0 22px 40px -24px rgb(0 0 0 / .8)",
+        "purpose": "Cover shadow in dark mode."
+      },
+      {
+        "name": "pop",
+        "value": "0 14px 30px -16px rgb(40 30 15 / .45)",
+        "purpose": "Menus and glossary tooltips (--shadow-pop)."
+      },
+      {
+        "name": "pop-night",
+        "value": "0 14px 30px -16px rgb(0 0 0 / .7)",
+        "purpose": "Pop shadow in dark mode."
+      },
+      {
+        "name": "pulled-ring",
+        "value": "0 0 0 2px var(--kraft), 0 0 0 3px var(--ink)",
+        "purpose": "The current spine; the selected pile book uses 0 0 0 2px var(--paper), 0 0 0 4px var(--ink)."
+      }
+    ],
+    "motion": [
+      {
+        "name": "spine-pull",
+        "value": "height .35s cubic-bezier(.16, 1, .3, 1), opacity .35s",
+        "purpose": "A spine grows and darkens as it is answered; the current one pulls out."
+      },
+      {
+        "name": "band-fade",
+        "value": "background-color .5s",
+        "purpose": "Cover band cross-fades when the series changes."
+      },
+      {
+        "name": "pile-slide",
+        "value": ".9s cubic-bezier(.16, 1, .3, 1), once",
+        "purpose": "Pile books slide out from zero width on load; the thin phone books grow the same way."
+      },
+      {
+        "name": "answer-pause",
+        "value": "260ms",
+        "purpose": "The pressed answer shows before the next cover."
+      },
+      {
+        "name": "slip-nudge",
+        "value": "transform .15s; translateX(3px) on hover",
+        "purpose": "Answer slips lean toward the reader on hover."
+      },
+      {
+        "name": "card-lift",
+        "value": "transform .15s, box-shadow .15s; translateY(-2px) on hover",
+        "purpose": "Book cards rise into the cover shadow."
+      },
+      {
+        "name": "press",
+        "value": "transform .15s ease; translateY(1px) on :active",
+        "purpose": "Buttons press down."
+      },
+      {
+        "name": "reduced-motion",
+        "value": "animation and transition durations .001ms",
+        "purpose": "prefers-reduced-motion: reduce stops all movement."
+      }
+    ],
+    "breakpoints": [
+      {
+        "name": "narrow",
+        "value": "400px"
+      },
+      {
+        "name": "quiz-phone",
+        "value": "480px"
+      },
+      {
+        "name": "phone",
+        "value": "640px"
+      },
+      {
+        "name": "stack-reference",
+        "value": "860px"
+      },
+      {
+        "name": "stack",
+        "value": "900px"
+      },
+      {
+        "name": "two-columns",
+        "value": "1000px"
+      },
+      {
+        "name": "nav-menu",
+        "value": "1080px"
+      }
+    ]
+  },
+  "components": [
+    {
+      "name": "Primary Button",
+      "kind": "button",
+      "refersTo": "button-primary",
+      "description": "The one filled action per screen: Start the quiz, Copy link to these results.",
+      "html": "<button class=\"ds-btn-primary\">Start the quiz</button>",
+      "css": ".ds-btn-primary { display: inline-flex; align-items: center; justify-content: center; gap: .5rem; min-height: 3rem; padding: 0 1.35rem; border-radius: 2px; font-family: var(--font-grot, \"Archivo Variable\", Archivo, ui-sans-serif, system-ui, sans-serif); font-weight: 650; font-size: .98rem; letter-spacing: .005em; cursor: pointer; text-decoration: none; border: 0; background: var(--ink, #1a2531); color: var(--paper, #f7f3eb); transition: transform .15s ease, opacity .2s; } .ds-btn-primary:hover { opacity: .9; } .ds-btn-primary:active { transform: translateY(1px); } .ds-btn-primary:focus-visible { outline: 2px solid var(--blue, #3f6d9a); outline-offset: 3px; }"
+    },
+    {
+      "name": "Ghost Button",
+      "kind": "button",
+      "refersTo": "button-ghost",
+      "description": "Secondary action beside the primary: Take the quiz again.",
+      "html": "<button class=\"ds-btn-ghost\">Take the quiz again</button>",
+      "css": ".ds-btn-ghost { display: inline-flex; align-items: center; justify-content: center; gap: .5rem; min-height: 3rem; padding: 0 1.35rem; border-radius: 2px; font-family: var(--font-grot, \"Archivo Variable\", Archivo, ui-sans-serif, system-ui, sans-serif); font-weight: 650; font-size: .98rem; letter-spacing: .005em; cursor: pointer; text-decoration: none; background: transparent; border: 1px solid var(--line, #cfc2ad); color: var(--ink, #1a2531); transition: transform .15s ease, border-color .2s; } .ds-btn-ghost:hover { border-color: var(--ink, #1a2531); } .ds-btn-ghost:active { transform: translateY(1px); } .ds-btn-ghost:focus-visible { outline: 2px solid var(--blue, #3f6d9a); outline-offset: 3px; }"
+    },
+    {
+      "name": "Question Cover",
+      "kind": "card",
+      "refersTo": "cover",
+      "description": "A paperback cover: series band with number, the question in Literata, a cloth strip at the foot.",
+      "html": "<article class=\"ds-cover\" style=\"--c:#4b6275\"><div class=\"ds-cover-band\"><span>Reality</span><span>No. 2</span></div><div class=\"ds-cover-mid\"><h1>Why is there something rather than nothing?</h1><p>Why does anything exist at all, instead of nothing?</p></div><div class=\"ds-cover-foot\" aria-hidden=\"true\"></div></article>",
+      "css": ".ds-cover { max-width: 560px; background: var(--paper, #f7f3eb); color: var(--ink, #1a2531); border-radius: 2px; overflow: hidden; box-shadow: var(--shadow-cover, 0 1px 1px rgb(40 30 15 / .12), 0 22px 40px -24px rgb(40 30 15 / .5)); } .ds-cover-band { display: flex; justify-content: space-between; gap: 12px; padding: 14px 22px; background: var(--c); color: #f7f3eb; font-family: var(--font-grot, \"Archivo Variable\", Archivo, ui-sans-serif, system-ui, sans-serif); font-weight: 700; font-stretch: 80%; text-transform: uppercase; letter-spacing: .06em; font-size: 14px; transition: background-color .5s; } .ds-cover-mid { padding: 40px 30px 44px; } .ds-cover-mid h1 { margin: 0; font-family: var(--font-serif, \"Literata Variable\", Literata, ui-serif, Georgia, serif); font-weight: 500; font-size: clamp(1.85rem, 1.2rem + 2.4vw, 3.2rem); line-height: 1.1; letter-spacing: -.015em; text-wrap: balance; } .ds-cover-mid p { margin: 18px 0 0; font-family: var(--font-serif, \"Literata Variable\", Literata, ui-serif, Georgia, serif); color: var(--muted, #505a66); font-size: 17px; line-height: 1.55; max-width: 46ch; } .ds-cover-foot { height: 14px; background: var(--c); transition: background-color .5s; }"
+    },
+    {
+      "name": "Answer Slips",
+      "kind": "input",
+      "refersTo": "answer-slip",
+      "description": "The quiz inputs: paper slips with series-coloured letter keys, an SVG info button, and the dashed Not sure slip. Selected inverts to ink.",
+      "html": "<ul class=\"ds-opts\" style=\"--c:#4b6275\"><li><button class=\"ds-opt\" aria-pressed=\"false\"><span class=\"ds-k\" aria-hidden=\"true\">A</span><span class=\"ds-tx\"><b>Because God, who cannot fail to exist, brought it into being</b><small>Creation</small></span></button><button class=\"ds-info\" aria-label=\"What is creation?\"><svg width=\"18\" height=\"18\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\" stroke-linecap=\"round\" aria-hidden=\"true\"><circle cx=\"12\" cy=\"12\" r=\"9.5\"/><path d=\"M12 11v6M12 7.5v.01\"/></svg></button></li><li><button class=\"ds-opt\" aria-pressed=\"true\"><span class=\"ds-k\" aria-hidden=\"true\">B</span><span class=\"ds-tx\"><b>Reality itself has always existed and could not have failed to</b><small>A necessary world</small></span></button><button class=\"ds-info\" aria-label=\"What is a necessary world?\"><svg width=\"18\" height=\"18\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\" stroke-linecap=\"round\" aria-hidden=\"true\"><circle cx=\"12\" cy=\"12\" r=\"9.5\"/><path d=\"M12 11v6M12 7.5v.01\"/></svg></button></li><li><button class=\"ds-opt\" aria-pressed=\"false\"><span class=\"ds-k\" aria-hidden=\"true\">C</span><span class=\"ds-tx\"><b>There is no reason: the universe is simply there</b><small>Brute fact</small></span></button></li><li><button class=\"ds-skip\" aria-pressed=\"false\">Not sure</button></li></ul>",
+      "css": ".ds-opts { list-style: none; margin: 0; padding: 0; display: flex; flex-direction: column; gap: 10px; max-width: 520px; } .ds-opts li { position: relative; } .ds-opt { width: 100%; text-align: left; display: flex; gap: 14px; background: var(--paper, #f7f3eb); border: 1px solid var(--line, #cfc2ad); border-radius: 2px; padding: 15px 52px 15px 18px; cursor: pointer; color: var(--ink, #1a2531); font-family: var(--font-serif, \"Literata Variable\", Literata, ui-serif, Georgia, serif); transition: border-color .15s, transform .15s, background-color .15s; } .ds-opt:hover { border-color: var(--ink, #1a2531); transform: translateX(3px); } .ds-opt:focus-visible, .ds-info:focus-visible, .ds-skip:focus-visible { outline: 2px solid var(--blue, #3f6d9a); outline-offset: 3px; } .ds-k { font-family: var(--font-grot, \"Archivo Variable\", Archivo, ui-sans-serif, system-ui, sans-serif); font-weight: 700; font-size: 13px; color: var(--c); width: 16px; flex: none; padding-top: 3px; } .ds-tx b { display: block; font-weight: 600; font-size: 17px; line-height: 1.32; } .ds-tx small { display: block; margin-top: 4px; font-family: var(--font-grot, \"Archivo Variable\", Archivo, ui-sans-serif, system-ui, sans-serif); font-size: 13.5px; color: var(--muted, #505a66); } .ds-opt[aria-pressed=\"true\"] { background: var(--ink, #1a2531); color: var(--paper, #f7f3eb); border-color: var(--ink, #1a2531); } .ds-opt[aria-pressed=\"true\"] small, .ds-opt[aria-pressed=\"true\"] .ds-k { color: color-mix(in oklab, var(--paper, #f7f3eb) 78%, transparent); } .ds-info { position: absolute; right: 6px; top: 8px; width: 40px; height: 40px; display: grid; place-items: center; border: 0; background: none; color: var(--muted, #505a66); border-radius: 2px; cursor: pointer; } .ds-info:hover { color: var(--ink, #1a2531); background: var(--kraft-2, #dbcfbb); } .ds-opt[aria-pressed=\"true\"] + .ds-info { color: var(--paper, #f7f3eb); background: none; } .ds-skip { width: 100%; background: none; border: 1px dashed var(--muted, #505a66); border-radius: 2px; padding: 13px; font-family: var(--font-grot, \"Archivo Variable\", Archivo, ui-sans-serif, system-ui, sans-serif); font-weight: 600; font-size: 15px; cursor: pointer; color: var(--ink, #1a2531); } .ds-skip:hover { border-style: solid; } .ds-skip[aria-pressed=\"true\"] { background: var(--ink, #1a2531); color: var(--paper, #f7f3eb); border: 1px solid var(--ink, #1a2531); }"
+    },
+    {
+      "name": "Spine Shelf",
+      "kind": "custom",
+      "refersTo": "shelf-spine",
+      "description": "Quiz progress as 32 series-coloured spines on an ink shelf board; the current spine is pulled out with a ring.",
+      "html": "<div class=\"ds-shelf\"><div class=\"ds-spines\" role=\"progressbar\" aria-label=\"Progress\" aria-valuemin=\"0\" aria-valuemax=\"32\" aria-valuenow=\"5\" aria-valuetext=\"Question 6 of 32\"><i class=\"ds-spine done\" style=\"--c:#4b6275\"></i><i class=\"ds-spine done\" style=\"--c:#4b6275\"></i><i class=\"ds-spine skipped\" style=\"--c:#4b6275\"></i><i class=\"ds-spine done\" style=\"--c:#4b6275\"></i><i class=\"ds-spine done\" style=\"--c:#376f6a\"></i><i class=\"ds-spine here\" style=\"--c:#376f6a\"></i><i class=\"ds-spine\" style=\"--c:#376f6a\"></i><i class=\"ds-spine\" style=\"--c:#376f6a\"></i><i class=\"ds-spine\" style=\"--c:#5d5a8a\"></i><i class=\"ds-spine\" style=\"--c:#5d5a8a\"></i><i class=\"ds-spine\" style=\"--c:#5d5a8a\"></i><i class=\"ds-spine\" style=\"--c:#5d5a8a\"></i><i class=\"ds-spine\" style=\"--c:#3f6d9a\"></i><i class=\"ds-spine\" style=\"--c:#3f6d9a\"></i><i class=\"ds-spine\" style=\"--c:#8a4a3c\"></i><i class=\"ds-spine\" style=\"--c:#8a4a3c\"></i><i class=\"ds-spine\" style=\"--c:#8a4a3c\"></i><i class=\"ds-spine\" style=\"--c:#8a4a3c\"></i><i class=\"ds-spine\" style=\"--c:#8a4a3c\"></i><i class=\"ds-spine\" style=\"--c:#7a6040\"></i><i class=\"ds-spine\" style=\"--c:#7a6040\"></i><i class=\"ds-spine\" style=\"--c:#7a6040\"></i><i class=\"ds-spine\" style=\"--c:#3e5e44\"></i><i class=\"ds-spine\" style=\"--c:#3e5e44\"></i><i class=\"ds-spine\" style=\"--c:#3e5e44\"></i><i class=\"ds-spine\" style=\"--c:#3e5e44\"></i><i class=\"ds-spine\" style=\"--c:#3e5e44\"></i><i class=\"ds-spine\" style=\"--c:#6f6a45\"></i><i class=\"ds-spine\" style=\"--c:#6f6a45\"></i><i class=\"ds-spine\" style=\"--c:#6f6a45\"></i><i class=\"ds-spine\" style=\"--c:#6f6a45\"></i><i class=\"ds-spine\" style=\"--c:#8a5a6c\"></i></div><div class=\"ds-legend\"><span>Knowledge series</span><span>Question 6 of 32</span></div></div>",
+      "css": ".ds-shelf { max-width: 1152px; } .ds-spines { display: flex; align-items: flex-end; gap: 3px; height: 54px; border-bottom: 3px solid var(--ink, #1a2531); } .ds-spine { flex: 1; height: 32px; background: var(--c); opacity: .26; border-radius: 1px 1px 0 0; transition: height .35s cubic-bezier(.16, 1, .3, 1), opacity .35s; } .ds-spine.done { opacity: .9; height: 42px; } .ds-spine.skipped { opacity: .5; height: 36px; } .ds-spine.here { opacity: 1; height: 54px; box-shadow: 0 0 0 2px var(--kraft, #e7ddcd), 0 0 0 3px var(--ink, #1a2531); } .ds-legend { display: flex; justify-content: space-between; margin-top: 8px; font-family: var(--font-grot, \"Archivo Variable\", Archivo, ui-sans-serif, system-ui, sans-serif); font-size: 13px; color: var(--muted, #505a66); font-variant-numeric: tabular-nums; } @media (max-width: 900px) { .ds-spines { gap: 2px; height: 46px; } .ds-spine { height: 26px; } .ds-spine.done { height: 34px; } .ds-spine.skipped { height: 30px; } .ds-spine.here { height: 46px; } }"
+    },
+    {
+      "name": "Results Pile",
+      "kind": "custom",
+      "refersTo": "pile-book",
+      "description": "Thinkers as books lying flat: length is agreement relative to the top match. On phones the name reads above a thin book.",
+      "html": "<ol class=\"ds-pile\" style=\"--max:60\"><li><button class=\"ds-book\" style=\"--c:#376f6a;--p:60\" aria-pressed=\"true\"><span class=\"ds-rk\" aria-hidden=\"true\">1</span><span class=\"ds-nm\">John Locke</span><span class=\"ds-yr\">1632-1704</span></button><span class=\"ds-pc\">60<small>%</small></span></li><li><button class=\"ds-book\" style=\"--c:#376f6a;--p:58\" aria-pressed=\"false\"><span class=\"ds-rk\" aria-hidden=\"true\">2</span><span class=\"ds-nm\">Jean-Jacques Rousseau</span><span class=\"ds-yr\">1712-1778</span></button><span class=\"ds-pc\">58<small>%</small></span></li><li><button class=\"ds-book\" style=\"--c:#7a6040;--p:56\" aria-pressed=\"false\"><span class=\"ds-rk\" aria-hidden=\"true\">3</span><span class=\"ds-nm\">Mozi</span><span class=\"ds-yr\">c. 470-391 BCE</span></button><span class=\"ds-pc\">56<small>%</small></span></li><li><button class=\"ds-book\" style=\"--c:#3f6d9a;--p:55\" aria-pressed=\"false\"><span class=\"ds-rk\" aria-hidden=\"true\">4</span><span class=\"ds-nm\">John Rawls</span><span class=\"ds-yr\">1921-2002</span></button><span class=\"ds-pc\">55<small>%</small></span></li></ol>",
+      "css": ".ds-pile { list-style: none; margin: 0; padding: 0; display: grid; gap: 5px; max-width: 640px; } .ds-pile li { display: flex; align-items: center; gap: 14px; } .ds-book { display: flex; align-items: center; gap: 12px; height: 52px; padding: 0 16px; width: calc((100% - 5.5rem) * var(--p) / var(--max, 100)); min-width: max-content; background: var(--c); color: #f7f3eb; border: 0; border-radius: 2px; cursor: pointer; text-align: left; font: inherit; animation: ds-slide .9s cubic-bezier(.16, 1, .3, 1) both; } .ds-book:hover { filter: brightness(1.1); } .ds-book:focus-visible { outline: 2px solid var(--blue, #3f6d9a); outline-offset: 3px; } .ds-book[aria-pressed=\"true\"] { box-shadow: 0 0 0 2px var(--paper, #f7f3eb), 0 0 0 4px var(--ink, #1a2531); } @keyframes ds-slide { from { width: 0; min-width: 0; } } @keyframes ds-grow { from { width: 0; } } .ds-rk { font-family: var(--font-grot, \"Archivo Variable\", Archivo, ui-sans-serif, system-ui, sans-serif); font-size: 12px; font-weight: 700; opacity: .75; width: 1.3em; font-variant-numeric: tabular-nums; } .ds-nm { font-family: var(--font-grot, \"Archivo Variable\", Archivo, ui-sans-serif, system-ui, sans-serif); font-weight: 700; font-stretch: 88%; font-size: 18.5px; white-space: nowrap; } .ds-yr { margin-left: auto; padding-left: 10px; font-family: var(--font-grot, \"Archivo Variable\", Archivo, ui-sans-serif, system-ui, sans-serif); font-size: 13px; opacity: .85; white-space: nowrap; font-variant-numeric: tabular-nums; } .ds-pc { flex: none; font-family: var(--font-serif, \"Literata Variable\", Literata, ui-serif, Georgia, serif); font-size: 25px; font-weight: 600; font-variant-numeric: tabular-nums; line-height: 1; min-width: 3.4rem; color: var(--ink, #1a2531); } .ds-pc small { font-size: .6em; font-weight: 500; color: var(--muted, #505a66); margin-left: 1px; } @media (max-width: 640px) { .ds-pile { gap: 8px; } .ds-pile li { display: grid; grid-template-columns: minmax(0, 1fr) auto; align-items: end; gap: 0 10px; } .ds-book { display: grid; grid-template-columns: auto minmax(0, 1fr); align-items: baseline; gap: 6px 8px; width: 100%; min-width: 0; height: auto; padding: 6px 8px; background: none; color: var(--ink, #1a2531); animation: none; } .ds-book::after { content: \"\"; grid-column: 1 / -1; height: 12px; width: calc(100% * var(--p) / var(--max, 100)); background: var(--c); border-radius: 2px; animation: ds-grow .9s cubic-bezier(.16, 1, .3, 1) both; } .ds-book:hover { filter: none; } .ds-book:hover .ds-nm { text-decoration: underline; text-underline-offset: 3px; } .ds-book[aria-pressed=\"true\"] { background: var(--kraft-2, #dbcfbb); box-shadow: none; } .ds-rk { opacity: 1; color: var(--muted, #505a66); } .ds-nm { white-space: normal; font-size: 17px; line-height: 1.2; } .ds-yr { display: none; } .ds-pc { font-size: 21px; min-width: 2.9rem; text-align: right; padding-bottom: 4px; } } @media (prefers-reduced-motion: reduce) { .ds-book, .ds-book::after { animation: none; } }"
+    },
+    {
+      "name": "Chips",
+      "kind": "chip",
+      "refersTo": "chip",
+      "description": "Links to thinkers, terms and questions on Deep Kraft; thinker chips lead with an era-coloured dot. The leaning tag is the one outline pill.",
+      "html": "<ul class=\"ds-chips\"><li><a href=\"#\" style=\"--c:#376f6a\"><i></i>Leibniz</a></li><li><a href=\"#\" style=\"--c:#5d5a8a\"><i></i>Hegel</a></li><li><a href=\"#\">Kant's murderer at the door</a></li><li><span class=\"ds-tag\">leaning</span></li></ul>",
+      "css": ".ds-chips { display: flex; flex-wrap: wrap; align-items: center; gap: 6px; padding: 0; margin: 0; list-style: none; } .ds-chips a { display: inline-flex; align-items: center; gap: 6px; padding: 4px 10px; border-radius: 2px; background: var(--kraft-2, #dbcfbb); color: var(--ink, #1a2531); text-decoration: none; font-family: var(--font-grot, \"Archivo Variable\", Archivo, ui-sans-serif, system-ui, sans-serif); font-size: 13.5px; font-weight: 600; } .ds-chips a:hover { background: var(--ink, #1a2531); color: var(--paper, #f7f3eb); } .ds-chips a:focus-visible { outline: 2px solid var(--blue, #3f6d9a); outline-offset: 3px; } .ds-chips i { width: 8px; height: 8px; border-radius: 50%; background: var(--c); flex: none; } .ds-tag { display: inline-flex; align-items: center; font-family: var(--font-grot, \"Archivo Variable\", Archivo, ui-sans-serif, system-ui, sans-serif); font-size: .78rem; font-weight: 600; color: var(--muted, #505a66); border: 1px solid var(--line, #cfc2ad); border-radius: 99px; padding: .1rem .55rem; white-space: nowrap; }"
+    },
+    {
+      "name": "Header Navigation",
+      "kind": "nav",
+      "refersTo": "nav-link",
+      "description": "The 62px kraft bar: three-book SVG mark and condensed wordmark, muted links with an ink underline on the current page, flag and theme icon buttons.",
+      "html": "<header class=\"ds-bar\"><a href=\"#\" class=\"ds-mark\" aria-label=\"Philosophy Compass\"><svg width=\"24\" height=\"26\" viewBox=\"0 0 24 26\" aria-hidden=\"true\"><rect y=\"3\" width=\"6\" height=\"23\" fill=\"#3f6d9a\"/><rect x=\"7.5\" width=\"6\" height=\"26\" fill=\"var(--ink, #1a2531)\"/><rect x=\"15\" y=\"6\" width=\"6\" height=\"20\" fill=\"#8a4a3c\" transform=\"rotate(14 21 26)\"/></svg><span>Philosophy Compass</span></a><nav class=\"ds-nav\" aria-label=\"Main\"><a href=\"#\" aria-current=\"page\">Quiz</a><a href=\"#\">Philosophers</a><a href=\"#\">Big questions</a><a href=\"#\">Glossary</a></nav><div class=\"ds-tools\"><button class=\"ds-ib\" aria-label=\"Language: English\"><svg class=\"ds-flag\" viewBox=\"0 0 20 14\" width=\"22\" height=\"15\" aria-hidden=\"true\"><rect width=\"20\" height=\"14\" fill=\"#012169\"/><path d=\"M0 0l20 14M20 0L0 14\" stroke=\"#fff\" stroke-width=\"2.8\"/><path d=\"M0 0l20 14M20 0L0 14\" stroke=\"#c8102e\" stroke-width=\"1.2\"/><path d=\"M10 0v14M0 7h20\" stroke=\"#fff\" stroke-width=\"4.6\"/><path d=\"M10 0v14M0 7h20\" stroke=\"#c8102e\" stroke-width=\"2.6\"/></svg></button><button class=\"ds-ib\" aria-label=\"Toggle dark mode\"><svg width=\"18\" height=\"18\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><path d=\"M21 12.8A9 9 0 1 1 11.2 3a7 7 0 0 0 9.8 9.8z\"/></svg></button></div></header>",
+      "css": ".ds-bar { height: 62px; display: flex; align-items: center; gap: 28px; padding: 0 24px; font-family: var(--font-grot, \"Archivo Variable\", Archivo, ui-sans-serif, system-ui, sans-serif); background: var(--kraft, #e7ddcd); color: var(--ink, #1a2531); border-bottom: 1px solid var(--line, #cfc2ad); } .ds-mark { display: flex; align-items: center; gap: 10px; color: inherit; text-decoration: none; flex: none; } .ds-mark span { font-weight: 750; font-stretch: 85%; font-size: 17px; letter-spacing: .01em; text-transform: uppercase; white-space: nowrap; } .ds-nav { display: flex; gap: 22px; font-size: 14.5px; color: var(--muted, #505a66); } .ds-nav a { color: inherit; text-decoration: none; padding: 6px 0; white-space: nowrap; border-bottom: 2px solid transparent; } .ds-nav a:hover { color: var(--ink, #1a2531); } .ds-nav a[aria-current] { color: var(--ink, #1a2531); font-weight: 650; border-bottom-color: var(--ink, #1a2531); } .ds-tools { margin-left: auto; display: flex; gap: 2px; align-items: center; } .ds-ib { width: 40px; height: 40px; border: 0; background: none; border-radius: 2px; color: var(--muted, #505a66); cursor: pointer; display: grid; place-items: center; } .ds-ib:hover { background: var(--kraft-2, #dbcfbb); color: var(--ink, #1a2531); } .ds-mark:focus-visible, .ds-nav a:focus-visible, .ds-ib:focus-visible { outline: 2px solid var(--blue, #3f6d9a); outline-offset: 3px; } .ds-flag { width: 22px; height: 15px; border-radius: 2px; overflow: hidden; box-shadow: 0 0 0 1px rgb(0 0 0 / .14); display: block; }"
+    },
+    {
+      "name": "Book Card",
+      "kind": "card",
+      "refersTo": "book-card",
+      "description": "A paperback on the reference shelves: era or series band, Literata name, one muted line; rises 2px on hover.",
+      "html": "<a class=\"ds-bookcard\" href=\"#\" style=\"--c:#376f6a\"><span class=\"ds-b-top\">1724-1804</span><span class=\"ds-b-mid\"><span class=\"ds-b-name\">Immanuel Kant</span><span class=\"ds-b-text\">Mind shapes experience; duty comes from reason itself</span></span></a>",
+      "css": ".ds-bookcard { display: flex; flex-direction: column; max-width: 280px; background: var(--paper, #f7f3eb); border-radius: 2px; overflow: hidden; box-shadow: 0 1px 1px rgb(40 30 15 / .12); color: var(--ink, #1a2531); text-decoration: none; transition: transform .15s, box-shadow .15s; } .ds-bookcard:hover { transform: translateY(-2px); box-shadow: var(--shadow-cover, 0 1px 1px rgb(40 30 15 / .12), 0 22px 40px -24px rgb(40 30 15 / .5)); } .ds-bookcard:focus-visible { outline: 2px solid var(--blue, #3f6d9a); outline-offset: 3px; } .ds-b-top { background: var(--c); color: #f7f3eb; padding: 7px 14px; font-family: var(--font-grot, \"Archivo Variable\", Archivo, ui-sans-serif, system-ui, sans-serif); font-size: 12px; font-weight: 700; font-stretch: 85%; letter-spacing: .05em; text-transform: uppercase; } .ds-b-mid { padding: 14px 14px 16px; } .ds-b-name { display: block; font-family: var(--font-serif, \"Literata Variable\", Literata, ui-serif, Georgia, serif); font-size: 20px; font-weight: 600; line-height: 1.2; } .ds-b-text { display: block; margin-top: 6px; font-family: var(--font-serif, \"Literata Variable\", Literata, ui-serif, Georgia, serif); font-size: 14.5px; line-height: 1.45; color: var(--muted, #505a66); }"
+    }
+  ],
+  "narrative": {
+    "northStar": "The Paperback Shelf",
+    "overview": "Philosophy as a shelf of colour-banded paperbacks. Each of the nine branches is a series with its own bookcloth colour, each question is a cover, and the result is the pile of books you would take home. Kraft-brown ground, warm paper covers, blue-black ink: a blue tint over a subtle brown.\n\nThe system is flat and quiet, and type carries the hierarchy. Literata speaks (questions, names, reading); Archivo condensed caps label (bands, spines, page titles). Colour appears only as bookcloth, and quantity is drawn as book length.\n\nDark mode is a slate night shelf: ground and paper go dark, the cloth stays the same. It follows the system setting, with a toggle in the header. Rejected: the neutral quiz card with one accent and a thin progress bar, and personality-test confetti.",
+    "keyCharacteristics": [
+      "Kraft ground, paper covers, blue-black ink.",
+      "Nine series colours, used only as bookcloth.",
+      "2px corners everywhere; one soft shadow, under covers.",
+      "Literata for what is read, Archivo condensed caps for what is printed on cloth.",
+      "Progress is a shelf of 32 spines; the result is a pile whose book length is the agreement.",
+      "Light and dark, English and Polish, checked at 320 and 1440 px."
+    ],
+    "rules": [
+      {
+        "name": "The Bookcloth Rule",
+        "body": "Series colour appears only as cloth: cover bands, spines, flat books, swatches, chip dots and the answer letter key. Never as a large field, a gradient or body text.",
+        "section": "colors"
+      },
+      {
+        "name": "The Band White Rule",
+        "body": "Text on a band is always Band White, so a band's fill is always a series colour or Series Blue, never a night token. Things outside the nine series (thought experiments) take an ink band with paper text instead.",
+        "section": "colors"
+      },
+      {
+        "name": "The Ink Selection Rule",
+        "body": "Chosen means inverted: a selected answer, Not sure, a hovered chip or letter tile turns ink with paper text. No accent colour marks selection.",
+        "section": "colors"
+      },
+      {
+        "name": "The Two Hands Rule",
+        "body": "Literata speaks, Archivo labels. Questions, answers, names and prose are serif; bands, spines, buttons, nav and UI figures are Archivo.",
+        "section": "typography"
+      },
+      {
+        "name": "The Cloth Caps Rule",
+        "body": "Uppercase is only ever Archivo condensed (width 75-88%). Never set Literata in caps.",
+        "section": "typography"
+      },
+      {
+        "name": "The One Lift Rule",
+        "body": "Only covers float. Cards rest on a hairline and earn the Cover shadow on hover with a 2px rise; besides them only menus and tooltips cast a shadow.",
+        "section": "elevation"
+      }
+    ],
+    "dos": [
+      "Do stand paper on kraft: the page is the shelf; anything you hold (cover, slip, card, sheet, menu) is paper.",
+      "Do give everything in a branch its series colour, and every thinker their era colour from the same nine.",
+      "Do keep Band White text on series bands in both themes.",
+      "Do draw quantity as book length, with the figure beside it in tabular numerals.",
+      "Do carry the series name in the cover's band; the band is part of the cover, not a label on the page.",
+      "Do use 2px corners on every rectangle.",
+      "Do draw every icon and flag as authored inline SVG.",
+      "Do set the thinker's name above a thin book on phones; the book length is the agreement.",
+      "Do number the top five on the compass with rings and name them in the legend.",
+      "Do check every screen at 320 and 1440 px, light and dark, English and Polish."
+    ],
+    "donts": [
+      "Don't use the em dash character anywhere; use \"-\".",
+      "Don't use glyph or emoji icons (arrows, ticks, stars, emoji flags).",
+      "Don't put a small caps kicker or eyebrow label above a heading or title on the open page.",
+      "Don't use side-stripe borders: no coloured border down one side of a card, quote or callout. Colour goes in a band across the top.",
+      "Don't fill a band with a night token; in dark the cloth keeps its colour.",
+      "Don't add a second accent, a gradient or a large field of series colour.",
+      "Don't add shadows outside the Rest, Cover, Pop and pulled-ring set, or round a rectangle past 2px.",
+      "Don't build the neutral quiz card with one accent and a thin progress bar, or celebrate with confetti."
+    ]
+  }
+}
