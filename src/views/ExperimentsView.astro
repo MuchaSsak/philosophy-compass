@@ -1,0 +1,56 @@
+---
+import Base from '../layouts/Base.astro';
+import { experimentsFor, experimentSlug } from '../data/l10n';
+import { rich, plain } from '../lib/rich';
+import { useT, type Lang } from '../i18n';
+import { url, alternates } from '../lib/routes';
+
+const lang = Astro.params.lang as Lang;
+const t = useT(lang);
+const list = experimentsFor(lang);
+const name = t('Thought experiments');
+const ld = [{
+  '@type': 'ItemList',
+  name,
+  itemListElement: list.map((e, i) => ({ '@type': 'ListItem', position: i + 1, name: plain(e.name, lang), url: new URL(url(lang, 'experiments', experimentSlug(e.id)), Astro.site).href })),
+}];
+---
+<Base
+  title={t('23 famous thought experiments in philosophy')}
+  description={t('The cave, the trolley problem, the experience machine, the Chinese room, Mary the colour scientist and more: the setup, the question and the main answers.')}
+  alt={alternates('experiments')}
+  crumbs={[{ name, path: url(lang, 'experiments') }]}
+  section="experiments"
+  ld={ld}
+>
+  <header class="wrap page-head">
+    <span class="kicker">{t('23 puzzles')}</span>
+    <h1 class="display">{name}</h1>
+    <p class="lede">{t('Imagined cases that test an idea. Each one: who came up with it, the setup, the question it raises, and how philosophers answer.')}</p>
+  </header>
+
+  <ul class="wrap books" role="list">
+    {list.map((e) => (
+      <li>
+        <a class="bookcard" href={url(lang, 'experiments', experimentSlug(e.id))} style="--c:var(--ink)">
+          <span class="b-top">{plain(e.author.split(/[(;]/)[0], lang)}</span>
+          <span class="b-mid">
+            <span class="b-name">{plain(e.name, lang)}</span>
+            <p>{plain(e.question, lang)}</p>
+          </span>
+        </a>
+      </li>
+    ))}
+  </ul>
+
+  <div class="wrap">
+    <div class="cta-band"><p>{t('What would you do?')}</p><a class="btn" href={url(lang, 'quiz')}>{t('Start the quiz')}</a></div>
+  </div>
+</Base>
+
+<style>
+  .books { list-style: none; margin: 0 auto; padding-top: 8px; padding-bottom: 8px; grid-template-columns: repeat(auto-fill, minmax(300px, 1fr)); }
+  .books li { display: flex; }
+  .books .bookcard { flex: 1; }
+  .bookcard .b-top { background: var(--ink); color: var(--paper); }
+</style>

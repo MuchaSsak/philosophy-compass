@@ -1,0 +1,105 @@
+---
+import Base from '../layouts/Base.astro';
+import { experimentsFor, experimentSlug, questionsFor, philosopherById } from '../data/l10n';
+import { questionSlug } from '../data/slugs';
+import { rich, plain, term } from '../lib/rich';
+import { useT, type Lang } from '../i18n';
+import { url, alternates } from '../lib/routes';
+
+interface Props { id: string }
+const lang = Astro.params.lang as Lang;
+const t = useT(lang);
+const list = experimentsFor(lang);
+const i = list.findIndex((x) => x.id === Astro.props.id);
+const e = list[i];
+const prev = list[i - 1];
+const next = list[i + 1];
+const questions = questionsFor(lang);
+const qs = e.quizIds.map((id) => questions.find((q) => q.id === id)).filter(Boolean);
+const terms = e.glossary.map((id) => term(id, lang)).filter(Boolean);
+const people = [...new Set([...e.authorIds, ...e.people])].map((id) => philosopherById[id]).filter(Boolean);
+const slug = experimentSlug(e.id);
+const here = url(lang, 'experiments', slug);
+const title = plain(e.name, lang);
+
+const ld = [{
+  '@type': 'Article',
+  headline: title,
+  description: plain(e.question, lang),
+  inLanguage: lang,
+  author: { '@id': 'https://muszarski.com/#person' },
+  publisher: { '@id': 'https://muszarski.com/#person' },
+  mainEntityOfPage: new URL(here, Astro.site).href,
+}];
+---
+<Base
+  title={t('{name}: the thought experiment explained', { name: title })}
+  description={`${plain(e.setup, lang)}`}
+  alt={alternates('experiments', slug)}
+  crumbs={[{ name: t('Thought experiments'), path: url(lang, 'experiments') }, { name: title, path: here }]}
+  section="experiments"
+  ld={ld}
+>
+  <article class="wrap exp">
+    <header class="cover">
+      <div class="band caps top" style="--c:var(--ink)"><span set:html={rich(e.author, lang)} /><span>{plain(e.year, lang).split(/[;(]/)[0]}</span></div>
+      <div class="mid">
+        <h1 set:html={rich(e.name, lang)} />
+        <p class="src rich"><span set:html={rich(e.work, lang)} /> · <span set:html={rich(e.year, lang)} /></p>
+      </div>
+    </header>
+
+    <div class="body rich">
+      <h2 class="caps lbl">{t('The setup')}</h2>
+      <p class="setup" set:html={rich(e.setup, lang)} />
+      <h2 class="caps lbl">{t('The question')}</h2>
+      <p class="q" set:html={rich(e.question, lang)} />
+      <h2 class="caps lbl">{t('How philosophers answer')}</h2>
+      <ul class="resp">{e.responses.map((r) => <li set:html={rich(r, lang)} />)}</ul>
+
+      {qs.length > 0 && (
+        <div class="rel">
+          <h2 class="caps lbl">{t('In the quiz')}</h2>
+          <ul class="chips">{qs.map((q) => <li><a href={url(lang, 'questions', questionSlug(q!.id))}>{q!.text}</a></li>)}</ul>
+        </div>
+      )}
+      {(terms.length > 0 || people.length > 0) && (
+        <div class="rel">
+          <h2 class="caps lbl">{t('Related')}</h2>
+          <ul class="chips">
+            {people.map((p) => <li><a href={url(lang, 'philosophers', p.slug)} style={`--c:${p.color}`}><i></i>{p.short[lang]}</a></li>)}
+            {terms.map((g) => <li><a class="gl" href={g!.href} data-def={g!.def}>{g!.term}</a></li>)}
+          </ul>
+        </div>
+      )}
+    </div>
+
+    <nav class="pn" aria-label={t('More thought experiments')}>
+      {prev ? <a href={url(lang, 'experiments', experimentSlug(prev.id))}><span class="caps">{t('Previous')}</span>{plain(prev.name, lang)}</a> : <span></span>}
+      {next && <a class="nx" href={url(lang, 'experiments', experimentSlug(next.id))}><span class="caps">{t('Next')}</span>{plain(next.name, lang)}</a>}
+    </nav>
+
+    <div class="cta-band"><p>{t('What would you do?')}</p><a class="btn" href={url(lang, 'quiz')}>{t('Take the quiz')}</a></div>
+  </article>
+</Base>
+
+<style>
+  .exp { padding-top: 26px; max-width: 900px; }
+  .cover .top { display: flex; justify-content: space-between; gap: 12px; padding: 12px 22px; font-size: 13px; }
+  .cover .top :global(a) { color: inherit; }
+  .cover .mid { padding: 30px 28px 32px; }
+  .cover h1 { margin: 0; font-size: clamp(2rem, 1.4rem + 2vw, 3rem); font-weight: 600; line-height: 1.1; letter-spacing: -.012em; }
+  .src { margin: 12px 0 0; font-family: var(--font-grot); font-size: 14px; color: var(--muted); }
+  .body { padding-top: 10px; font-size: 17.5px; line-height: 1.66; }
+  .lbl { font-size: 13px; color: var(--muted); margin: 30px 0 8px; }
+  .body p { margin: 0; }
+  .q { font-weight: 600; font-size: 19px; }
+  .resp { margin: 0; padding-left: 1.2em; display: grid; gap: 8px; }
+  .chips a { font-weight: 550; }
+  .pn { display: grid; grid-template-columns: 1fr 1fr; gap: 14px; padding-top: 40px; }
+  .pn a { display: block; padding: 16px 18px; border: 1px solid var(--line); border-radius: 2px; color: var(--ink); text-decoration: none; font-size: 16px; line-height: 1.4; }
+  .pn a:hover { border-color: var(--ink); }
+  .pn .caps { display: block; font-size: 12px; color: var(--muted); margin-bottom: 4px; }
+  .pn .nx { text-align: right; }
+  @media (max-width: 640px) { .pn { grid-template-columns: 1fr; } .pn .nx { text-align: left; } .cover .mid { padding: 24px 18px; } }
+</style>

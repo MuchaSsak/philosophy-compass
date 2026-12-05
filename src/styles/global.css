@@ -136,3 +136,13 @@ p { text-wrap: pretty; }
   .cta-band p { margin: 0; font-size: 20px; font-weight: 500; }
   .cta-band .btn { background: var(--paper); color: var(--ink); }
 }
+
+/* Glossary tooltips: hover or keyboard focus shows the one-line definition; the link goes to the entry. */
+.gl { position: relative; text-decoration-style: dotted !important; }
+.gl[data-def]:hover::after, .gl[data-def]:focus-visible::after {
+  content: attr(data-def); position: absolute; left: 0; top: calc(100% + 8px); z-index: 30;
+  width: max-content; max-width: min(320px, 78vw); padding: 10px 12px; border-radius: 2px;
+  background: var(--ink); color: var(--paper); box-shadow: var(--shadow-pop);
+  font: 400 14px/1.45 var(--font-serif); letter-spacing: 0; text-transform: none; white-space: normal; text-align: left;
+}
+@media (hover: none) { .gl[data-def]:hover::after { content: none; } }

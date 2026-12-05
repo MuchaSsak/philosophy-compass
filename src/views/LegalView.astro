@@ -1,0 +1,75 @@
+---
+import Base from '../layouts/Base.astro';
+import { privacy, terms, LEGAL_DATE, LEGAL_VERSION } from '../data/legal';
+import { useT, type Lang } from '../i18n';
+import { url, alternates } from '../lib/routes';
+
+interface Props { doc: 'privacy' | 'terms' }
+const lang = Astro.params.lang as Lang;
+const t = useT(lang);
+const kind = Astro.props.doc;
+const d = (kind === 'privacy' ? privacy : terms)[lang];
+const esc = (s: string) => s.replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/>/g, '&gt;');
+/** [text](url) → link; everything else escaped. */
+const inline = (s: string) => esc(s).replace(/\[([^\]]+)\]\(([^)]+)\)/g, (_, a, h) => `<a class="link" href="${h}">${a}</a>`);
+---
+<Base
+  title={d.title}
+  description={d.intro}
+  alt={alternates(kind)}
+  crumbs={[{ name: d.title, path: url(lang, kind) }]}
+>
+  <article class="wrap legal">
+    <h1 class="display">{d.title}</h1>
+    <p class="ver">{t('Version {v}, {date}', { v: LEGAL_VERSION, date: LEGAL_DATE[lang] })}</p>
+    <p class="intro">{d.intro}</p>
+    {d.sections.map((s) => (
+      <section>
+        <h2>{s.h}</h2>
+        {s.body.map((b) =>
+          Array.isArray(b) ? (
+            <ul>{b.map((li) => <li set:html={inline(li)} />)}</ul>
+          ) : b === '[[controls]]' ? (
+            <div class="controls">
+              <button class="btn btn-ghost" type="button" data-clear="pc:progress:v1">{t('Delete quiz progress')}</button>
+              <button class="btn btn-ghost" type="button" data-clear="pc:history:v1">{t('Delete saved results')}</button>
+              <button class="btn btn-ghost" type="button" data-clear="all">{t('Delete everything')}</button>
+              <p class="done" role="status" aria-live="polite"></p>
+            </div>
+          ) : (
+            <p set:html={inline(b)} />
+          ),
+        )}
+      </section>
+    ))}
+    <p class="other"><a class="link" href={url(lang, kind === 'privacy' ? 'terms' : 'privacy')}>{kind === 'privacy' ? t('Terms of use') : t('Privacy policy')}</a></p>
+  </article>
+</Base>
+
+<script is:inline define:vars={{ msg: t('Deleted from this device.') }}>
+  document.querySelectorAll('[data-clear]').forEach((b) => {
+    b.addEventListener('click', () => {
+      const k = b.getAttribute('data-clear');
+      try {
+        const keys = k === 'all' ? Object.keys(localStorage).filter((x) => x.startsWith('pc:')) : [k];
+        keys.forEach((x) => localStorage.removeItem(x));
+      } catch {}
+      const out = b.parentElement.querySelector('.done');
+      if (out) out.textContent = msg;
+    });
+  });
+</script>
+
+<style>
+  .legal { max-width: 820px; padding-block: 34px 72px; }
+  .legal h1 { font-size: clamp(2.2rem, 1.5rem + 2.6vw, 3.6rem); margin: 0; }
+  .ver { margin: 10px 0 0; font-family: var(--font-grot); font-size: 14px; color: var(--muted); }
+  .intro { font-size: 18.5px; line-height: 1.6; margin: 22px 0 8px; }
+  .legal h2 { font-family: var(--font-grot); font-size: 19px; font-weight: 700; margin: 34px 0 10px; }
+  .legal p, .legal li { font-size: 16.5px; line-height: 1.65; }
+  .legal p { margin: 10px 0 0; }
+  .legal ul { padding-left: 1.2em; display: grid; gap: 6px; margin: 10px 0 0; }
+  .controls { display: flex; flex-wrap: wrap; gap: 10px; align-items: center; margin-top: 10px; }
+  .done { flex-basis: 100%; font-family: var(--font-grot); font-size: 14.5px; color: var(--muted); margin: 0; min-height: 1.4em; }
+  .other { margin-top: 40px !important; font-family: var(--font-grot); }
+</style>

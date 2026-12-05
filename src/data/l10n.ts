@@ -10,6 +10,7 @@ import { philosophers, philosopherById, type Philosopher } from './philosophers'
 import glossaryRaw from './gen/glossary.json';
 import schoolsRaw from './gen/schools.json';
 import experimentsRaw from './gen/experiments.json';
+import { slugify } from './slugs';
 
 type Json = Record<string, any>;
 const plFiles = import.meta.glob('./pl/*.json', { eager: true, import: 'default' }) as Record<string, Json>;
@@ -102,3 +103,9 @@ export const experimentsFor = (lang: Lang): Experiment[] =>
     const base = { ...e, author: e.author.replace(/`([^`]+)`/g, (_, id) => philosopherById[id]?.name.en ?? id) };
     return lang === 'pl' && PL.experiments[e.id] ? { ...base, ...PL.experiments[e.id] } : base;
   });
+
+/** Page slug per language: English id, Polish from the Polish name (parenthetical dropped). */
+export function experimentSlug(id: string): Record<Lang, string> {
+  const pl = PL.experiments[id]?.name as string | undefined;
+  return { en: id, pl: pl ? slugify(pl.replace(/\(.*?\)/g, '')) : id };
+}

@@ -14,8 +14,17 @@ import PhilosophersView from '../../views/PhilosophersView.astro';
 import PhilosopherView from '../../views/PhilosopherView.astro';
 import QuestionsView from '../../views/QuestionsView.astro';
 import QuestionView from '../../views/QuestionView.astro';
+import SchoolsView from '../../views/SchoolsView.astro';
+import ExperimentsView from '../../views/ExperimentsView.astro';
+import ExperimentView from '../../views/ExperimentView.astro';
+import GlossaryView from '../../views/GlossaryView.astro';
+import SurveyView from '../../views/SurveyView.astro';
+import AboutView from '../../views/AboutView.astro';
+import LegalView from '../../views/LegalView.astro';
+import experiments from '../../data/gen/experiments.json';
+import { experimentSlug } from '../../data/l10n';
 
-type View = 'quiz' | 'results' | 'philosophers' | 'philosopher' | 'questions' | 'question';
+type View = 'quiz' | 'results' | 'philosophers' | 'philosopher' | 'questions' | 'question' | 'schools' | 'experiments' | 'experiment' | 'glossary' | 'survey' | 'about' | 'privacy' | 'terms';
 
 export function getStaticPaths() {
   const out: { params: { lang: string; path: string }; props: { view: View; id?: string } }[] = [];
@@ -28,6 +37,14 @@ export function getStaticPaths() {
     for (const p of philosophers) add(`${S('philosophers')}/${p.slug[lang]}`, 'philosopher', p.id);
     add(S('questions'), 'questions');
     for (const q of questions) add(`${S('questions')}/${questionSlug(q.id)[lang]}`, 'question', q.id);
+    add(S('schools'), 'schools');
+    add(S('experiments'), 'experiments');
+    for (const e of experiments) add(`${S('experiments')}/${experimentSlug(e.id)[lang]}`, 'experiment', e.id);
+    add(S('glossary'), 'glossary');
+    add(S('survey'), 'survey');
+    add(S('about'), 'about');
+    add(S('privacy'), 'privacy');
+    add(S('terms'), 'terms');
   }
   return out;
 }
@@ -40,3 +57,11 @@ const { view, id } = Astro.props;
 {view === 'philosopher' && <PhilosopherView id={id!} />}
 {view === 'questions' && <QuestionsView />}
 {view === 'question' && <QuestionView id={id!} />}
+{view === 'schools' && <SchoolsView />}
+{view === 'experiments' && <ExperimentsView />}
+{view === 'experiment' && <ExperimentView id={id!} />}
+{view === 'glossary' && <GlossaryView />}
+{view === 'survey' && <SurveyView />}
+{view === 'about' && <AboutView />}
+{view === 'privacy' && <LegalView doc="privacy" />}
+{view === 'terms' && <LegalView doc="terms" />}

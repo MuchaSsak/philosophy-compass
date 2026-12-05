@@ -1,0 +1,85 @@
+---
+import Base from '../layouts/Base.astro';
+import { CONTACT } from '../data/legal';
+import { useT, type Lang } from '../i18n';
+import { url, alternates } from '../lib/routes';
+
+const lang = Astro.params.lang as Lang;
+const t = useT(lang);
+const name = t('How it works');
+
+const sections = [
+  {
+    h: t('The quiz'),
+    p: [
+      t('32 questions in nine series: reality, knowledge, mind, freedom, right and wrong, God, society, meaning and beauty. Each answer is a position philosophers actually defend, with its usual name under it.'),
+      t('"Not sure" is a real answer: that question is simply left out of your result.'),
+    ],
+  },
+  {
+    h: t('How we placed the 47 thinkers'),
+    p: [
+      t('For every thinker and every question we read their own works and standard reference works (above all the Stanford Encyclopedia of Philosophy) and recorded which answer they gave: 1 for a clear, central view, 0.75 for a view with qualifications, 0.5 when they are split between two answers, 0.25 for some sympathy.'),
+      t('Each reading also has a confidence level. Views we had to infer, or that scholars dispute, are marked "leaning" on the profile. If a thinker never addressed a question and their ideas give no fair answer, we leave it out rather than guess.'),
+      t('Quotes are checked against the source text and name the translator.'),
+    ],
+  },
+  {
+    h: t('How the match is worked out'),
+    p: [
+      t('For each question that both you and a thinker have an answer to, you get full agreement if your answer is their main view, and partial agreement if they lean towards it or are split. Readings we are less sure of count for less.'),
+      t('The average is then pulled slightly towards 50% when you share only a few questions, so a thinker who agrees with you on 6 questions out of 6 does not beat one who agrees on 28 out of 30 by luck.'),
+      t('Every thinker ranks first on their own answers: we test this each time the data changes.'),
+    ],
+  },
+  {
+    h: t('The compass'),
+    p: [
+      t('A rough map of two old divides. Across: is nature all there is, or is there more (God, a soul, a realm of ideas)? Up and down: are truth and value found, there to be discovered, or made by us? Each answer moves your dot a little; each thinker sits where their recorded views put them.'),
+    ],
+  },
+  {
+    h: t('What philosophers believe today'),
+    p: [
+      t('Next to your answers you see how professional philosophers answered the closest question in the 2020 PhilPapers Survey. The figures count everyone who accepted or leaned towards an answer.'),
+    ],
+  },
+  {
+    h: t('Limits'),
+    p: [
+      t('Great thinkers rarely fit a multiple-choice question, and a percentage cannot capture a philosophy. Treat your result as a starting point for reading, not a label. The 47 are a selection: famous, influential, and from several traditions, but far from everyone.'),
+    ],
+  },
+];
+---
+<Base
+  title={name}
+  description={t('How the philosophy quiz works: where the thinkers\' views come from, how the match is calculated, what the compass shows, and the limits of it all.')}
+  alt={alternates('about')}
+  crumbs={[{ name, path: url(lang, 'about') }]}
+>
+  <article class="wrap about">
+    <header class="page-head">
+      <span class="kicker">{t('Method')}</span>
+      <h1 class="display">{name}</h1>
+      <p class="lede">{t('No AI, no ads, no account. Every view below comes from the thinkers\' own writings, with sources.')}</p>
+    </header>
+    {sections.map((s) => (
+      <section>
+        <h2>{s.h}</h2>
+        {s.p.map((p) => <p>{p}</p>)}
+      </section>
+    ))}
+    <section>
+      <h2>{t('Who made it')}</h2>
+      <p>{t('Philosophy Compass is made by')} <a class="link" href="https://muszarski.com" rel="author">Mateusz Muszarski</a>. {t('Found a mistake? Corrections are welcome:')} <a class="link" href={`mailto:${CONTACT}`}>{CONTACT}</a>.</p>
+    </section>
+    <div class="cta-band"><p>{t('Ready?')}</p><a class="btn" href={url(lang, 'quiz')}>{t('Start the quiz')}</a></div>
+  </article>
+</Base>
+
+<style>
+  .about { max-width: 820px; }
+  .about h2 { font-family: var(--font-grot); font-weight: 800; font-stretch: 78%; text-transform: uppercase; font-size: 24px; margin: 36px 0 10px; }
+  .about p { font-size: 17.5px; line-height: 1.66; margin: 10px 0 0; }
+</style>

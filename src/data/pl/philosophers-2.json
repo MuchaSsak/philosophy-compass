@@ -1,0 +1,639 @@
+{
+  "berkeley": {
+    "tagline": "Istnieć to być postrzeganym",
+    "summary": "Berkeley był irlandzkim filozofem i biskupem anglikańskim. Twierdził, że materia, rozumiana jako coś, co istnieje niezależnie od wszelkich umysłów, nie istnieje. To, co nazywamy rzeczami fizycznymi, to zbiory idei postrzeganych przez umysły. Rzeczy te istnieją dalej, gdy nie patrzy na nie żaden człowiek, bo Bóg zawsze je postrzega. Berkeley uważał, że ten pogląd pokonuje naraz sceptyków i ateistów.",
+    "ideas": [
+      "„Istnieć to być postrzeganym”: jabłko to tylko jego barwa, smak, zapach i to, jak czujemy je w dotyku, a wszystko to istnieje tylko jako postrzegane.",
+      "Za tym, co postrzegamy, nie kryje się żadna niewidoczna „materia”; to właśnie wiara w nią otwiera drogę sceptycyzmowi.",
+      "Uporządkowane idee przyrody pochodzą od Boga, który przemawia przez nie do nas jak przez język.",
+      "Siły i prawa w fizyce to użyteczne narzędzia do przewidywania tego, co będziemy postrzegać, a nie ukryte przyczyny."
+    ],
+    "works": [
+      "Próba stworzenia nowej teorii widzenia (1709)",
+      "Traktat o zasadach poznania ludzkiego (1710)",
+      "Passive Obedience (1712)",
+      "Trzy dialogi między Hylasem i Filonousem (1713)",
+      "De Motu (1721)",
+      "Alkifron (1732)"
+    ],
+    "place": "urodzony koło Kilkenny (Irlandia); wykładał w Trinity College w Dublinie; w latach 1729-1731 mieszkał na Rhode Island (USA); od 1734 biskup Cloyne (Irlandia)",
+    "schools": [
+      "idealizm (immaterializm)",
+      "empiryzm",
+      "instrumentalizm w filozofii nauki"
+    ],
+    "quote": {
+      "text": "Ich esse to percipi - i nie jest możliwe, aby miały jakiekolwiek istnienie poza umysłami, czyli rzeczami myślącymi, które je postrzegają.",
+      "source": "Traktat o zasadach poznania ludzkiego, § 3",
+      "note": "Przekład: Jan Leszczyński"
+    }
+  },
+  "hume": {
+    "tagline": "Doświadczenie jest naszym przewodnikiem, a rozum służy uczuciom",
+    "summary": "Hume był szkockim filozofem i historykiem epoki oświecenia. Twierdził, że wszystkie nasze idee pochodzą z doświadczenia i że nigdy nie widzimy, jak jedna rzecz wywołuje drugą. Nasze przekonanie, że przyszłość będzie podobna do przeszłości, opiera się według niego na nawyku, a nie na dowodzie. W etyce uważał, że moralność ma źródło w ludzkich uczuciach. Był też bardzo sceptyczny wobec argumentów za istnieniem Boga i za cudami.",
+    "ideas": [
+      "Każda idea jest kopią wcześniejszego doświadczenia, tak jak zdjęcie wymaga czegoś, co zostało sfotografowane.",
+      "Nigdy nie widzimy samej przyczynowości, tylko to, że jedno regularnie następuje po drugim; oczekiwanie, że jutro wzejdzie słońce, to nawyk, a nie dowód.",
+      "Rozum mówi nam tylko, jak zdobyć to, czego chcemy; to uczucia decydują, czego w ogóle chcemy.",
+      "Gdy zajrzysz w siebie, znajdziesz tylko przemijające myśli i uczucia, nigdy osobnego „ja”: jesteśmy „wiązką” percepcji."
+    ],
+    "works": [
+      "Traktat o naturze ludzkiej (1739-1740)",
+      "Badania dotyczące rozumu ludzkiego (1748)",
+      "Badania dotyczące zasad moralności (1751)",
+      "Dialogi o religii naturalnej (wyd. 1779)"
+    ],
+    "place": "urodzony w Edynburgu, Szkocja (Wielka Brytania); mieszkał też we Francji (La Flèche, Paryż) i w Londynie",
+    "schools": [
+      "empiryzm",
+      "sceptycyzm",
+      "naturalizm",
+      "sentymentalizm moralny",
+      "szkockie oświecenie"
+    ],
+    "quote": {
+      "text": "Rozum jest i winien być tylko niewolnikiem uczuć i nie może mieć nigdy roszczenia do innej funkcji, niż do tego, żeby uczuciom służyć posłusznie.",
+      "source": "Traktat o naturze ludzkiej 2.3.3",
+      "note": "Przekład: Czesław Znamierowski"
+    }
+  },
+  "rousseau": {
+    "tagline": "Ludzie rodzą się dobrzy; to społeczeństwo ich psuje",
+    "summary": "Rousseau był pisarzem i kompozytorem z Genewy, którego idee zasiliły rewolucję francuską i romantyzm. Twierdził, że ludzie są z natury dobrzy i współczujący, ale psują ich nierówność, próżność i rywalizacja w społeczeństwie. Jego Umowa społeczna opisuje republikę, w której obywatele podlegają tylko prawom, które wspólnie ustanawiają, a kieruje nimi „wola powszechna” nastawiona na dobro wspólne.",
+    "ideas": [
+      "Ludzie są na początku dobrzy i troskliwi; własność prywatna i porównywanie się z innymi czynią nas próżnymi, zazdrosnymi i nierównymi.",
+      "„Człowiek urodził się wolny, a wszędzie jest w okowach”: większość rządów chroni bogatych i możnych.",
+      "Prawomocne państwo opiera się na umowie społecznej: obywatele wspólnie ustanawiają prawa, kierując się „wolą powszechną” nastawioną na dobro wspólne.",
+      "Wychowanie powinno iść za naturą dziecka: uczyć przez działanie i ciekawość, a nie przez wkuwanie książek."
+    ],
+    "works": [
+      "Rozprawa o naukach i sztukach (1750)",
+      "Rozprawa o pochodzeniu i podstawach nierówności między ludźmi (1755)",
+      "Emil, czyli o wychowaniu (1762)",
+      "Umowa społeczna (1762)",
+      "Wyznania (wyd. 1782-1789)"
+    ],
+    "place": "urodzony w Genewie (Szwajcaria); mieszkał głównie we Francji (Paryż, Montmorency), zmarł w Ermenonville (Francja)",
+    "schools": [
+      "teoria umowy społecznej",
+      "republikanizm",
+      "religia naturalna (deizm)",
+      "prekursor romantyzmu"
+    ],
+    "quote": {
+      "text": "Człowiek urodził się wolny, a wszędzie jest w okowach.",
+      "source": "Umowa społeczna, ks. I, rozdz. 1",
+      "note": "Przekład: Maciej Starzewski"
+    }
+  },
+  "wollstonecraft": {
+    "tagline": "Kobiety są istotami rozumnymi i zasługują na równe wykształcenie",
+    "summary": "Wollstonecraft była angielską pisarką. Twierdziła, że kobiety są tak samo zdolne do rozumu i cnoty jak mężczyźni, a wydają się słabsze tylko dlatego, że odmawia się im wykształcenia i utrzymuje je w zależności. W Wołaniu o prawa kobiety (1792) domagała się równej edukacji i tego, by szanować kobiety jako samodzielne, myślące obywatelki, a nie ozdoby. Broniła też rewolucji francuskiej w sporze z Edmundem Burke’em i atakowała przywileje oparte na majątku i urodzeniu.",
+    "ideas": [
+      "Kobiety nie rodzą się ze słabszym umysłem; wydają się takie, bo uczy się je tylko podobać, jak roślinę hodowaną w ciemności.",
+      "Cnota jest taka sama dla mężczyzn i kobiet, więc jedni i drudzy potrzebują takiego samego kształcenia rozumu.",
+      "Zależność od cudzych pieniędzy lub łaski psuje charakter, tak samo u kobiet, jak u mężczyzn; najpierw trzeba niezależności.",
+      "Szacunek dla bogactwa i dziedziczonej pozycji zamiast dla zasług i cnoty to źródło większości społecznych przywar."
+    ],
+    "works": [
+      "Thoughts on the Education of Daughters (1787)",
+      "Wołanie o prawa człowieka (1790)",
+      "Wołanie o prawa kobiety (1792)",
+      "Letters Written in Sweden, Norway, and Denmark (1796)"
+    ],
+    "place": "urodzona w Spitalfields w Londynie (Anglia); w czasie rewolucji mieszkała w Paryżu (Francja) i podróżowała po Skandynawii",
+    "schools": [
+      "feminizm liberalny",
+      "racjonalizm oświeceniowy",
+      "republikanizm",
+      "racjonalistyczne chrześcijaństwo dysenterów"
+    ],
+    "quote": {
+      "text": "Nie życzę kobietom, by miały władzę nad mężczyznami, tylko nad samymi sobą.",
+      "source": "Wołanie o prawa kobiety, rozdz. 4",
+      "note": "Przekład: Hanna Morusiewicz i in."
+    }
+  },
+  "kant": {
+    "tagline": "Umysł kształtuje doświadczenie; obowiązek wynika z samego rozumu",
+    "summary": "Kant był niemieckim profesorem, który próbował ustalić, co możemy wiedzieć i jak powinniśmy postępować. Twierdził, że to nasz umysł nadaje doświadczeniu podstawowy kształt (przestrzeń, czas, przyczynę i skutek), dlatego znamy świat tylko takim, jakim nam się jawi, a nigdy takim, jaki jest sam w sobie. W etyce uważał, że słuszny czyn kieruje się regułą, o której mógłbyś chcieć, by przestrzegał jej każdy. Ludzi trzeba zawsze traktować jako cele same w sobie, a nigdy wyłącznie jako narzędzia.",
+    "ideas": [
+      "Umysł kształtuje całe doświadczenie, jak okulary, których nie da się zdjąć: znamy rzeczy takimi, jakimi się jawią, a nie takimi, jakie są same w sobie.",
+      "Imperatyw kategoryczny: postępuj tylko według takiej reguły, o której mógłbyś chcieć, by stała się prawem dla wszystkich.",
+      "Traktuj każdego człowieka jako cel sam w sobie, nigdy wyłącznie jako narzędzie do osiągania własnych zamierzeń.",
+      "Nie możemy dowieść istnienia Boga, wolności ani nieśmiertelności duszy, ale moralność daje nam powód, by w nie wierzyć."
+    ],
+    "works": [
+      "Krytyka czystego rozumu (1781, wyd. 2 1787)",
+      "Uzasadnienie metafizyki moralności (1785)",
+      "Krytyka praktycznego rozumu (1788)",
+      "Krytyka władzy sądzenia (1790)",
+      "Do wiecznego pokoju (1795)",
+      "Metafizyka moralności (1797)"
+    ],
+    "place": "Królewiec, Prusy (dziś Kaliningrad, Rosja); prawie nigdy nie opuszczał tego regionu",
+    "schools": [
+      "idealizm transcendentalny",
+      "filozofia krytyczna",
+      "deontologia",
+      "oświecenie"
+    ],
+    "quote": {
+      "text": "Dwie rzeczy napełniają umysł coraz to nowym i wzmagającym się podziwem i czcią, im częściej i trwalej nad nimi się zastanawiamy: niebo gwiaździste nade mną i prawo moralne we mnie.",
+      "source": "Krytyka praktycznego rozumu, Zakończenie",
+      "note": "Przekład: Jerzy Gałecki"
+    }
+  },
+  "hegel": {
+    "tagline": "Historia jako rozum, który powoli poznaje samego siebie",
+    "summary": "Hegel uważał, że rzeczywistość jest jedną rozwijającą się całością, która z czasem staje się coraz bardziej rozumna i wolna. Twierdził, że idee rozwijają się, gdy natrafiają na własne sprzeczności i zostają przetworzone w coś bogatszego. Historia była dla niego opowieścią o tym, jak ludzkość powoli uświadamia sobie, że każdy człowiek jest wolny.",
+    "ideas": [
+      "Prawdą jest całość: żadna pojedyncza idea ani fakt nie ma sensu sam w sobie, tylko w szerszym obrazie, jak słowo w zdaniu.",
+      "Dialektyka: idee i społeczeństwa idą naprzód, gdy stykają się z własnymi sprzecznościami i je przezwyciężają, zachowując to, co było dobre, jak pąk, który staje się kwiatem.",
+      "Historia to postęp wolności: od świata, w którym wolny był tylko władca, przez wolność niektórych, aż do uznania, że wolni są wszyscy.",
+      "Stajemy się sobą dzięki uznaniu: wiesz, kim jesteś, dopiero gdy inni cię uznają, a ty uznajesz ich."
+    ],
+    "works": [
+      "Fenomenologia ducha (1807)",
+      "Nauka logiki (1812-1816)",
+      "Encyklopedia nauk filozoficznych (1817)",
+      "Zasady filozofii prawa (1820)"
+    ],
+    "place": "urodzony w Stuttgarcie; wykładał w Jenie, Heidelbergu i Berlinie (Niemcy)",
+    "schools": [
+      "idealizm niemiecki",
+      "idealizm absolutny"
+    ],
+    "quote": {
+      "text": "Sowa Minerwy wylatuje dopiero z zapadającym zmierzchem.",
+      "source": "Zasady filozofii prawa, Przedmowa",
+      "note": "Przekład: Adam Landman"
+    }
+  },
+  "schopenhauer": {
+    "tagline": "Pesymista, który za wszystkim widział ślepą, niespokojną wolę",
+    "summary": "Schopenhauer twierdził, że świat, który widzimy, jest tylko obrazem tworzonym przez nasz umysł, a pod nim kryje się ślepe, nieskończone dążenie, które nazwał „wolą”. Ponieważ tej woli nie da się nigdy zaspokoić, życie waha się między bólem a nudą. Ulgę przynoszą sztuka, współczucie dla innych, a w końcu wyciszenie własnych pragnień.",
+    "ideas": [
+      "Świat jest moim przedstawieniem: wszystko, co postrzegasz, istnieje jako przedmiot dla podmiotu, jak scena, która pojawia się tylko na ekranie.",
+      "Za zjawiskami kryje się wola: jeden ślepy popęd, który przejawia się jako ciążenie w kamieniach, wzrost w roślinach, a w nas jako głód i pożądanie.",
+      "Życie waha się jak wahadło między bólem (gdy pragniemy tego, czego nam brak) a nudą (gdy już to mamy).",
+      "Ulgę przynoszą sztuka i współczucie: przy wielkiej muzyce albo gdy czujemy cudzy ból jak własny, samolubna wola milknie."
+    ],
+    "works": [
+      "Czworaki korzeń zasady racji dostatecznej (1813)",
+      "Świat jako wola i przedstawienie (1818/1819, wyd. rozszerzone 1844)",
+      "O podstawie moralności (1840, wyd. 1841)",
+      "Parerga i paralipomena (1851)"
+    ],
+    "place": "urodzony w Gdańsku (niem. Danzig, dziś w Polsce); mieszkał i pisał głównie w Berlinie i we Frankfurcie nad Menem (Niemcy)",
+    "schools": [
+      "idealizm postkantowski",
+      "pesymizm"
+    ],
+    "quote": {
+      "text": "Tak więc jego życie waha się jak wahadło tam i z powrotem między bólem a nudą.",
+      "source": "Świat jako wola i przedstawienie, t. 1, ks. 4, § 57",
+      "note": "Przekład polski z angielskiego przekładu: R. B. Haldane i J. Kemp"
+    }
+  },
+  "kierkegaard": {
+    "tagline": "Wiara, wybór i stawanie się prawdziwą jednostką",
+    "summary": "Kierkegaard, duński myśliciel chrześcijański, twierdził, że najważniejszych prawd nie da się wyczytać z podręcznika; trzeba je przeżyć. Napisał wiele książek pod wymyślonymi pseudonimami, aby pokazać od środka różne sposoby życia (przyjemność, obowiązek, wiarę). Według niego stać się prawdziwym sobą znaczy z pasją wybrać, jak stanąć przed Bogiem.",
+    "ideas": [
+      "Prawdę, która ma znaczenie, trzeba przeżyć: wiedza o miłości czy wierze to nie to samo co kochać czy wierzyć.",
+      "Stadia życia: pogoń za przyjemnością (estetyczne), oddanie obowiązkowi (etyczne) i wiara (religijne); każdy pseudonim mówi z perspektywy jednego z nich.",
+      "Wiary nie da się udowodnić: oznacza ryzykowanie sobą bez pewności, „skok”, a nie wniosek.",
+      "Lęk to zawrót głowy wolności: odczuwamy go właśnie dlatego, że naprawdę możemy wybierać."
+    ],
+    "works": [
+      "Albo-albo (1843, pod pseudonimem)",
+      "Bojaźń i drżenie (1843, pod pseudonimem)",
+      "Nienaukowe zamykające post scriptum (1846, pod pseudonimem)",
+      "Czyny miłości (1847, pod własnym nazwiskiem)",
+      "Choroba na śmierć (1849, jako Anti-Climacus)"
+    ],
+    "place": "Kopenhaga (Dania)",
+    "schools": [
+      "egzystencjalizm chrześcijański (prekursor egzystencjalizmu)",
+      "teologia luterańska"
+    ],
+    "quote": {
+      "text": "znaleźć prawdę, która jest prawdą dla mnie, znaleźć ideę, dla której gotów jestem żyć i umrzeć",
+      "source": "zapis w dzienniku, Gilleleje, 1 sierpnia 1835 (Papirer I A 75)",
+      "note": "Przekład polski z angielskiego przekładu: Lee M. Hollander"
+    }
+  },
+  "mill": {
+    "tagline": "Wolność, szczęście dla wszystkich i równe prawa dla kobiet",
+    "summary": "Mill był brytyjskim filozofem i politykiem. Uważał, że słuszne jest to, co przynosi najwięcej szczęścia, przy czym każdy człowiek liczy się tak samo. Twierdził, że społeczeństwo powinno pozwolić ludziom żyć tak, jak chcą, dopóki nie krzywdzą innych. Był też jednym z pierwszych posłów do parlamentu, którzy domagali się prawa wyborczego dla kobiet.",
+    "ideas": [
+      "Zasada szkody: jedynym dobrym powodem, by powstrzymać kogoś wbrew jego woli, jest zapobieżenie szkodzie wyrządzanej innym, a nie ochrona go przed nim samym.",
+      "Utylitaryzm: czyny są słuszne o tyle, o ile sprzyjają szczęściu, ale niektóre przyjemności (myślenie, sztuka, przyjaźń) są wyższe od innych.",
+      "Wolność słowa służy prawdzie: nawet błędną opinię trzeba wysłuchać, bo uciszając ją, udajemy, że nie możemy się mylić.",
+      "Równość płci: rzekoma „natura” kobiet jest w dużej mierze wytworem wychowania, a kobiety zasługują na takie same prawa i szanse jak mężczyźni."
+    ],
+    "works": [
+      "System logiki dedukcyjnej i indukcyjnej (1843)",
+      "O wolności (1859)",
+      "Utylitaryzm (1861, wyd. książkowe 1863)",
+      "Poddaństwo kobiet (1869)"
+    ],
+    "place": "urodzony w Londynie (Wielka Brytania); pracował w Londynie, zmarł w Awinionie (Francja)",
+    "schools": [
+      "utylitaryzm",
+      "empiryzm",
+      "liberalizm",
+      "feminizm liberalny"
+    ],
+    "quote": {
+      "text": "Lepiej być niezadowolonym człowiekiem niż zadowoloną świnią; lepiej być niezadowolonym Sokratesem niż zadowolonym głupcem.",
+      "source": "Utylitaryzm, rozdz. 2",
+      "note": "Przekład: Maria Ossowska"
+    }
+  },
+  "marx": {
+    "tagline": "Krytyk kapitalizmu, który widział w historii walkę klas",
+    "summary": "Marks twierdził, że sposób, w jaki społeczeństwo wytwarza dobra, kształtuje jego prawo, politykę i idee. Uważał, że kapitalizm każe robotnikom wytwarzać bogactwo, które należy do innych, i odcina ich od własnej pracy, a kiedyś ustąpi miejsca społeczeństwu bezklasowemu. Chciał nie tylko wyjaśniać świat, ale go zmienić.",
+    "ideas": [
+      "Materializm historyczny: gospodarka jest podstawą, a prawo, religia i idee wznoszą się na niej jak dom na fundamentach.",
+      "Walka klas: historia posuwa się naprzód przez konflikt między tymi, którzy posiadają środki produkcji, a tymi, którzy muszą dla nich pracować.",
+      "Alienacja: w kapitalizmie robotnicy czują się obco wobec tego, co wytwarzają, wobec własnej pracy i wobec siebie nawzajem.",
+      "Wyzysk: zysk bierze się stąd, że robotnicy wytwarzają więcej wartości, niż dostają w płacy."
+    ],
+    "works": [
+      "Rękopisy ekonomiczno-filozoficzne (1844, wyd. 1932)",
+      "Ideologia niemiecka (1845-1846, z Engelsem)",
+      "Manifest komunistyczny (1848, z Engelsem)",
+      "Kapitał, t. 1 (1867)"
+    ],
+    "place": "urodzony w Trewirze (Niemcy); pracował w Paryżu (Francja), Brukseli (Belgia), a od 1849 w Londynie (Wielka Brytania)",
+    "schools": [
+      "materializm historyczny",
+      "socjalizm",
+      "komunizm",
+      "młodoheglizm"
+    ],
+    "quote": {
+      "text": "Filozofowie rozmaicie tylko interpretowali świat; idzie jednak o to, aby go zmienić.",
+      "source": "Tezy o Feuerbachu, teza XI (1845)",
+      "note": "Przekład: Salomon Filmus"
+    }
+  },
+  "nietzsche": {
+    "tagline": "„Bóg umarł”: twórz wartości, mów życiu „tak”",
+    "summary": "Nietzsche twierdził, że wiara w Boga upada we współczesnej Europie i że grozi to tym, iż ludziom nie zostanie nic, dla czego warto żyć. Pytał, skąd naprawdę biorą się nasze idee moralne, i sugerował, że duża część tradycyjnej moralności wyrosła z resentymentu. Jego odpowiedzią było tworzenie nowych wartości i mówienie życiu „tak”, razem z cierpieniem.",
+    "ideas": [
+      "„Bóg umarł”: współczesna kultura już naprawdę nie wierzy i musi się zmierzyć z utratą wartości, które opierały się na tej wierze.",
+      "Genealogia moralności: pytaj, skąd wzięły się wartości; „dobro i zło” mogły zacząć się jako zemsta słabych na silnych.",
+      "Perspektywizm: zawsze patrzymy z jakiegoś punktu widzenia; nie ma spojrzenia znikąd.",
+      "Wieczny powrót i amor fati: czy chciałbyś przeżywać dokładnie to samo życie raz po raz, w nieskończoność? Naucz się kochać swój los."
+    ],
+    "works": [
+      "Wiedza radosna (1882, wyd. rozszerzone 1887)",
+      "Tako rzecze Zaratustra (1883-1885)",
+      "Poza dobrem i złem (1886)",
+      "Z genealogii moralności (1887)",
+      "Zmierzch bożyszcz (1888)"
+    ],
+    "place": "urodzony w Röcken (Niemcy); profesor w Bazylei (Szwajcaria), potem pisał, podróżując po Szwajcarii i Włoszech",
+    "schools": [
+      "perspektywizm",
+      "krytyka moralności",
+      "prekursor egzystencjalizmu"
+    ],
+    "quote": {
+      "text": "Co mnie nie zabija, to mnie wzmacnia.",
+      "source": "Zmierzch bożyszcz (1888), „Zdania i groty”, § 8",
+      "note": "Przekład: Stanisław Wyrzykowski"
+    }
+  },
+  "james": {
+    "tagline": "Pragmatyzm: idee są prawdziwe, gdy sprawdzają się w doświadczeniu",
+    "summary": "William James był amerykańskim psychologiem i filozofem, który pomógł stworzyć nowoczesną psychologię i nurt zwany pragmatyzmem. Oceniał idee według tego, jaką różnicę robią w prawdziwym życiu: idea jest prawdziwa, jeśli sprawdza się w doświadczeniu. Bronił też naszego prawa do wiary w takie rzeczy jak Bóg czy wolna wola, gdy dowody nie mogą rozstrzygnąć sprawy.",
+    "ideas": [
+      "Pragmatyzm: aby zrozumieć ideę, zapytaj, jaką praktyczną różnicę by zrobiło, gdyby była prawdziwa, tak jak klucz sprawdzamy, próbując otworzyć nim zamek.",
+      "Strumień świadomości: umysł to nie stos osobnych kawałków, ale jeden ciągły, płynący strumień.",
+      "Wola wiary: gdy wybór jest żywy, wymuszony i doniosły, a dowody nie mogą go rozstrzygnąć, wolno nam przyjąć coś na wiarę.",
+      "Melioryzm: świat nie jest ani na pewno ocalony, ani skazany na zgubę; nasze własne wysiłki mogą go ulepszyć."
+    ],
+    "works": [
+      "The Principles of Psychology (1890)",
+      "The Will to Believe and Other Essays (1897)",
+      "Doświadczenia religijne (1902)",
+      "Pragmatyzm (1907)"
+    ],
+    "place": "urodzony w Nowym Jorku; wykładał na Harvardzie w Cambridge w stanie Massachusetts (Stany Zjednoczone)",
+    "schools": [
+      "pragmatyzm",
+      "empiryzm radykalny",
+      "funkcjonalizm w psychologii"
+    ],
+    "quote": {
+      "text": "Nie bój się życia. Uwierz, że życie jest warte przeżycia, a twoja wiara pomoże stworzyć ten fakt.",
+      "source": "„Is Life Worth Living?” (1895), słowa końcowe, w zbiorze The Will to Believe and Other Essays (1897)",
+      "note": "Przekład własny"
+    }
+  },
+  "russell": {
+    "tagline": "Logik, który uczynił filozofię jasną, sceptyczną i ludzką",
+    "summary": "Russell współtworzył nowoczesną logikę i filozofię „analityczną”, czyli styl, który rozkłada wielkie pytania na małe i precyzyjne. Próbował wykazać, że matematyka jest w istocie logiką. Pisał też przystępne, dowcipne książki dla zwykłych czytelników o nauce, religii, szczęściu, seksie i polityce. Był również działaczem: trafił do więzienia za sprzeciw wobec pierwszej wojny światowej, a później przewodził protestom przeciw broni jądrowej.",
+    "ideas": [
+      "Trudne pytania stają się jaśniejsze, gdy przeanalizujesz zawarte w nich słowa, jak przy rozbieraniu maszyny, żeby zobaczyć, która część się zacięła.",
+      "Matematykę można zbudować z czystej logiki (logicyzm), choć jego własny paradoks pokazał, że to trudniejsze, niż się wydaje.",
+      "Umysł i materia są zbudowane z jednego „neutralnego” tworzywa, ani psychicznego, ani fizycznego (monizm neutralny).",
+      "Wierz w coś tylko tak mocno, jak pozwalają na to dowody; w sprawie Boga dowodów brakuje (jego „niebiański czajniczek”)."
+    ],
+    "works": [
+      "Problemy filozofii (1912)",
+      "Principia Mathematica (z A. N. Whiteheadem, 1910-1913)",
+      "Dlaczego nie jestem chrześcijaninem (1927)",
+      "Dzieje filozofii Zachodu (1945)"
+    ],
+    "place": "urodzony w Trellech w hrabstwie Monmouthshire (Walia, Wielka Brytania); pracował głównie w Cambridge i Londynie (Wielka Brytania), a także w USA i Chinach",
+    "schools": [
+      "filozofia analityczna",
+      "logicyzm",
+      "atomizm logiczny",
+      "monizm neutralny",
+      "empiryzm"
+    ],
+    "quote": {
+      "text": "Dobre życie to życie inspirowane miłością i kierowane wiedzą.",
+      "source": "What I Believe (1925), rozdz. II „The Good Life”",
+      "note": "Przekład własny"
+    }
+  },
+  "sartre": {
+    "tagline": "Najpierw istnienie: jesteśmy skazani na wolność",
+    "summary": "Sartre był najbardziej znanym egzystencjalistą. Twierdził, że ludzie nie rodzą się ze stałą naturą ani celem, więc każdy z nas sam określa, kim jest, przez to, co wybiera i robi. Ponieważ nie ma Boga, który dałby nam reguły, ponosimy pełną odpowiedzialność za swoje wybory. Udawanie, że jest inaczej („nie miałem wyboru”), to samooszukiwanie się, które nazwał „złą wiarą”. Później próbował połączyć tę filozofię wolności z marksizmem.",
+    "ideas": [
+      "„Egzystencja poprzedza esencję”: najpierw istniejesz, a potem sam siebie tworzysz, jak autor, który kształtuje postać w trakcie pisania, a nie trzyma się gotowego scenariusza.",
+      "Jesteśmy „skazani na wolność”: nie wybraliśmy bycia wolnymi, ale nie możemy uniknąć wybierania i odpowiadamy za to.",
+      "„Zła wiara” to okłamywanie samego siebie, że nie miało się wyboru, jak kelner, który zachowuje się tak, jakby był tylko kelnerem.",
+      "Spojrzenie innych zamienia nas w przedmioty, przez co relacje są napięte („Piekło to inni”, z jego sztuki Przy drzwiach zamkniętych)."
+    ],
+    "works": [
+      "Mdłości (powieść, 1938)",
+      "Byt i nicość (1943)",
+      "Egzystencjalizm jest humanizmem (wykład 1945, wyd. 1946)",
+      "Krytyka dialektycznego rozumu (1960)"
+    ],
+    "place": "urodzony w Paryżu i tam działał (Francja)",
+    "schools": [
+      "egzystencjalizm",
+      "fenomenologia",
+      "marksizm (późniejsze prace)"
+    ],
+    "quote": {
+      "text": "To chciałbym wyrazić mówiąc, że człowiek jest skazany na wolność.",
+      "source": "Egzystencjalizm jest humanizmem (1946), fragment o „opuszczeniu”",
+      "note": "Przekład: Jan Krajewski"
+    }
+  },
+  "beauvoir": {
+    "tagline": "Egzystencjalistka, która pokazała, że kobietą się staje, a nie rodzi",
+    "summary": "Beauvoir była francuską filozofką i powieściopisarką, która zbudowała etykę na gruncie egzystencjalizmu: jesteśmy wolni, ale nasza wolność ma sens tylko wtedy, gdy chcemy też wolności innych. W Drugiej płci twierdziła, że to, co społeczeństwo nazywa „kobiecym”, nie jest naturalne, lecz wyuczone, a kobieta była traktowana jako „Inna”, określana wyłącznie w odniesieniu do mężczyzn. Książka stała się jednym z tekstów założycielskich współczesnego feminizmu.",
+    "ideas": [
+      "„Nie rodzimy się kobietami - stajemy się nimi”: role płciowe są wyuczone, jak scenariusz wręczany dziewczynkom od dzieciństwa.",
+      "Społeczeństwa uznają mężczyzn za normę, a kobiety za „Inną”, tak jak gościa określają zasady panujące w domu gospodarza.",
+      "Wolność jest usytuowana: każdy jest wolny, ale bieda, ucisk czy wychowanie mogą zawęzić to, co ta wolność może faktycznie zdziałać.",
+      "Nie można naprawdę chcieć własnej wolności, nie chcąc zarazem wolności innych."
+    ],
+    "works": [
+      "Pyrrhus et Cinéas (1944)",
+      "Pour une morale de l'ambiguïté (1947)",
+      "Druga płeć (1949)",
+      "Mandaryni (powieść, 1954)",
+      "La Vieillesse (1970)"
+    ],
+    "place": "urodzona w Paryżu i tam działała (Francja)",
+    "schools": [
+      "egzystencjalizm",
+      "fenomenologia",
+      "feminizm"
+    ],
+    "quote": {
+      "text": "Nie rodzimy się kobietami - stajemy się nimi.",
+      "source": "Druga płeć (1949), początek t. II, rozdz. „Dzieciństwo”",
+      "note": "Przekład: Gabriela Mycielska i Maria Leśniewska"
+    }
+  },
+  "camus": {
+    "tagline": "Życie nie ma z góry danego sensu: żyj w pełni, w buncie",
+    "summary": "Camus był francusko-algierskim powieściopisarzem i eseistą. Pytał, jak żyć w świecie, który nie odpowiada na nasze najgłębsze pytania; to zderzenie nazwał „absurdem”. Jego odpowiedzią nie było ani samobójstwo, ani skok w religijną nadzieję, lecz życie z otwartymi oczami: bunt przeciw absurdowi i cieszenie się życiem mimo wszystko, jak Syzyf pchający swój głaz. W późniejszych pracach twierdził, że bunt przeciw niesprawiedliwości rodzi solidarność, ale musi szanować granice: żadna sprawa nie usprawiedliwia zabijania niewinnych.",
+    "ideas": [
+      "„Absurd” to zderzenie naszej potrzeby sensu ze wszechświatem, który milczy, jak wykrzykiwanie pytania w pusty kanion.",
+      "Nie uciekaj od absurdu w samobójstwo ani w fałszywą nadzieję („samobójstwo filozoficzne”); zamiast tego żyj świadomie i w pełni.",
+      "Syzyf, który bez końca wtacza swój głaz pod górę, może być szczęśliwy: sama walka może wypełnić życie.",
+      "„Buntuję się, więc jesteśmy”: bunt przeciw niesprawiedliwości łączy nas z innymi, ale musi mieć granice (żadnego zabijania w imię sprawy)."
+    ],
+    "works": [
+      "Obcy (powieść, 1942)",
+      "Mit Syzyfa (1942)",
+      "Dżuma (powieść, 1947)",
+      "Człowiek zbuntowany (1951)",
+      "„Réflexions sur la guillotine” (1957)"
+    ],
+    "place": "urodzony w Mondovi w Algierii Francuskiej (dziś Dréan, Algieria); działał w Algierze i Paryżu (Francja)",
+    "schools": [
+      "absurdyzm (często zaliczany do egzystencjalizmu, choć sam odrzucał tę etykietę)"
+    ],
+    "quote": {
+      "text": "Aby wypełnić ludzkie serce, wystarczy walka prowadząca ku szczytom. Trzeba wyobrażać sobie Syzyfa szczęśliwym.",
+      "source": "Mit Syzyfa (1942), ostatni akapit",
+      "note": "Przekład: Joanna Guze"
+    }
+  },
+  "rand": {
+    "tagline": "Rozum, interes własny i wolny rynek jako ideały moralne",
+    "summary": "Rand była rosyjsko-amerykańską powieściopisarką, która idee ze swoich powieści Źródło i Atlas zbuntowany rozwinęła w filozofię nazwaną obiektywizmem. Uważała, że rzeczywistość jest taka, jaka jest, niezależnie od czyichkolwiek życzeń, że rozum jest naszym jedynym przewodnikiem, że każdy powinien żyć dla własnego szczęścia, zamiast poświęcać się dla innych, i że nieregulowany kapitalizm jest jedynym moralnym ustrojem społecznym. Jej książki są bardzo popularne wśród zwykłych czytelników, ale większość filozofów akademickich nie zajmuje się jej dorobkiem ani nie ceni go wysoko.",
+    "ideas": [
+      "„Istnienie istnieje”: rzeczywistość jest taka, jaka jest, bez względu na to, czego ktoś chce lub w co wierzy, a rozum to nasz jedyny sposób, by ją poznać.",
+      "Racjonalny egoizm jest cnotą: twoje własne życie i szczęście są twoim najwyższym celem, więc poświęcanie się dla innych (altruizm) nie jest obowiązkiem.",
+      "Nikomu nie wolno jako pierwszemu użyć siły wobec innych; siła jest dopuszczalna tylko w samoobronie lub jako odwet.",
+      "Tylko kapitalizm laissez-faire szanuje prawa jednostki; państwo powinno jedynie utrzymywać policję, sądy i obronę."
+    ],
+    "works": [
+      "Źródło (powieść, 1943)",
+      "Atlas zbuntowany (powieść, 1957)",
+      "Cnota egoizmu (eseje, 1964)",
+      "Introduction to Objectivist Epistemology (1966-1967)"
+    ],
+    "place": "urodzona w Petersburgu (Rosja); w 1926 wyemigrowała, pracowała w Hollywood i Nowym Jorku (USA)",
+    "schools": [
+      "obiektywizm (jej własny system)",
+      "egoizm etyczny",
+      "kapitalizm laissez-faire"
+    ],
+    "quote": {
+      "text": "Życie jest nagrodą za cnotę - a szczęście jest celem i nagrodą życia",
+      "source": "Atlas zbuntowany (1957), cz. III, rozdz. 7 (przemowa Galta), s. 939 w jubileuszowym wydaniu Penguin z 1992 r. (na 35-lecie)",
+      "note": "Przekład własny"
+    }
+  },
+  "rawls": {
+    "tagline": "Sprawiedliwość jako bezstronność, wybrana za zasłoną niewiedzy",
+    "summary": "Rawls był amerykańskim filozofem, który Teorią sprawiedliwości tchnął nowe życie w filozofię polityczną. Pytał, jakie zasady życia społecznego wybralibyśmy, gdybyśmy nie wiedzieli, kim w tym społeczeństwie będziemy: bogaci czy biedni, utalentowani czy nie, jakiej religii czy rasy. Twierdził, że wybralibyśmy równe podstawowe wolności dla wszystkich i rzetelną równość szans, a nierówności dopuścilibyśmy tylko wtedy, gdy przynoszą korzyść także najmniej uprzywilejowanym.",
+    "ideas": [
+      "„Zasłona niewiedzy”: wybieraj zasady społeczeństwa, nie wiedząc, jakie miejsce w nim zajmiesz, jak przy krojeniu ciasta, gdy ktoś inny wybiera kawałek pierwszy.",
+      "Każdy ma te same podstawowe wolności (słowa, sumienia, głosowania) i nie wolno ich wymieniać na większe bogactwo.",
+      "„Zasada dyferencji”: nierówności są sprawiedliwe tylko wtedy, gdy najmniej uprzywilejowanym żyje się dzięki nim lepiej, niż żyłoby się bez nich.",
+      "W społeczeństwie wielu religii i światopoglądów prawa trzeba uzasadniać racjami, które mogliby przyjąć wszyscy rozsądni obywatele („rozum publiczny”)."
+    ],
+    "works": [
+      "Teoria sprawiedliwości (1971; wyd. poprawione 1999)",
+      "Liberalizm polityczny (1993)",
+      "Prawo ludów (1999)",
+      "Justice as Fairness: A Restatement (2001)"
+    ],
+    "place": "urodzony w Baltimore w stanie Maryland (USA); wykładał głównie na Harvardzie (USA)",
+    "schools": [
+      "liberalizm",
+      "teoria umowy społecznej (kontraktualizm)",
+      "konstruktywizm kantowski"
+    ],
+    "quote": {
+      "text": "Zasady sprawiedliwości są wybierane za zasłoną niewiedzy.",
+      "source": "Teoria sprawiedliwości (1971), § 3, s. 12 wydania oryginalnego",
+      "note": "Przekład własny"
+    }
+  },
+  "nozick": {
+    "tagline": "Prawa jednostki, państwo minimalne i maszyna doświadczeń",
+    "summary": "Nozick był amerykańskim filozofem, znanym przede wszystkim z książki Anarchia, państwo, utopia, w której bronił „państwa minimalnego”, chroniącego ludzi tylko przed przemocą, kradzieżą i oszustwem. Twierdził, że jeśli ludzie nabywają rzeczy uczciwie i swobodnie się nimi wymieniają, wynik jest sprawiedliwy, nawet jeśli jest nierówny, więc opodatkowanie zarobków w celu ich redystrybucji jest złe. Wymyślił też słynny eksperyment myślowy z „maszyną doświadczeń”, a później pisał o wiedzy, tożsamości osobowej i sensie życia.",
+    "ideas": [
+      "Ludzie mają prawa, które działają jak „ograniczenia uboczne” (side constraints): są rzeczy, których nikt nie może ci zrobić, nawet po to, by ogólnie osiągnąć lepszy wynik.",
+      "Posiadanie jest sprawiedliwe, jeśli wynika z uczciwego nabycia i dobrowolnej wymiany („teoria uprawnień”), jak w uczciwej grze, której końcowy wynik jest nierówny.",
+      "Maszyna doświadczeń: czy podłączyłbyś się do maszyny, która daje dowolne doświadczenia, jakich zapragniesz? Jeśli nie, to liczy się coś więcej niż to, jak życie się odczuwa.",
+      "Wiesz coś, jeśli twoje przekonanie „śledzi” prawdę: nie wierzyłbyś w to, gdyby było fałszywe."
+    ],
+    "works": [
+      "Anarchia, państwo, utopia (1974)",
+      "Philosophical Explanations (1981)",
+      "The Examined Life (1989)",
+      "Invariances (2001)"
+    ],
+    "place": "urodzony na Brooklynie w Nowym Jorku (USA); wykładał na Harvardzie (USA)",
+    "schools": [
+      "libertarianizm (polityczny)",
+      "filozofia analityczna"
+    ],
+    "quote": {
+      "text": "Jednostki mają prawa i są rzeczy, których ani żadna osoba, ani żadna grupa nie może nikomu zrobić (bez naruszania jego praw).",
+      "source": "Anarchia, państwo, utopia (1974), Przedmowa, s. ix wydania oryginalnego",
+      "note": "Przekład: Paweł Maciejko i Michał Szczubiałka"
+    }
+  },
+  "singer": {
+    "tagline": "Wyzwolenie zwierząt i czynienie tyle dobra, ile się da",
+    "summary": "Singer to australijski filozof, który stosuje do wyborów z prawdziwego życia utylitaryzm, czyli przekonanie, że powinniśmy robić to, co w sumie czyni świat najlepszym. Jego książka Wyzwolenie zwierząt dowodziła, że cierpienie zwierząt liczy się tak samo jak podobne cierpienie ludzi, i przyczyniła się do powstania współczesnego ruchu na rzecz praw zwierząt. Singer twierdzi też, że mieszkańcy bogatych krajów powinni dawać znacznie więcej, by pomagać najuboższym na świecie; ta idea stoi za ruchem „efektywnego altruizmu”.",
+    "ideas": [
+      "Skoro zniszczyłbyś buty, by ratować tonące dziecko, odległość nie powinna cię powstrzymać przed dawaniem pieniędzy na ratowanie dzieci daleko stąd.",
+      "Takie samo cierpienie liczy się tak samo, bez względu na gatunek; faworyzowanie ludzi tylko dlatego, że są ludźmi, to „szowinizm gatunkowy”, podobny do rasizmu czy seksizmu.",
+      "Przemysłowa hodowla zwierząt powoduje ogromne, niepotrzebne cierpienie, więc powinniśmy przestać kupować jej produkty.",
+      "Dawaj tam, gdzie twoje pieniądze zrobią najwięcej dobra, mierzonego na podstawie dowodów („efektywny altruizm”)."
+    ],
+    "works": [
+      "„Famine, Affluence, and Morality” (1972)",
+      "Wyzwolenie zwierząt (1975; Animal Liberation Now, 2023)",
+      "Etyka praktyczna (1979; wyd. 3 2011)",
+      "The Point of View of the Universe (z K. de Lazari-Radek, 2014)"
+    ],
+    "place": "urodzony w Melbourne (Australia); wykładał w Oksfordzie (Wielka Brytania), na Uniwersytecie Monash (Australia) i w Princeton (USA)",
+    "schools": [
+      "utylitaryzm (hedonistyczny; wcześniej utylitaryzm preferencji)",
+      "efektywny altruizm",
+      "wyzwolenie zwierząt"
+    ],
+    "quote": {
+      "text": "jeśli przechodzę obok płytkiego stawu i widzę, że tonie w nim dziecko, powinienem wejść do wody i wyciągnąć dziecko.",
+      "source": "„Famine, Affluence, and Morality”, Philosophy & Public Affairs 1:3 (1972), s. 229-243",
+      "note": "Przekład własny"
+    }
+  },
+  "parfit": {
+    "tagline": "Tożsamość osobowa nie jest tym, co się liczy",
+    "summary": "Parfit był brytyjskim filozofem. Zasłynął tym, że za pomocą zagadek o teleporterach i rozdzielonych mózgach pokazał, że gdy zależy nam na przetrwaniu, nie chodzi nam o jakieś głębokie „ja”, lecz o ciągłość naszych wspomnień, charakteru i planów. Uważał, że dzięki temu mniej boi się śmierci i bardziej troszczy się o innych. Zmienił też sposób, w jaki filozofowie myślą o naszych obowiązkach wobec przyszłych pokoleń. Twierdził, że istnieją obiektywne prawdy moralne, do których wszystkie główne teorie etyczne zbliżają się z różnych stron.",
+    "ideas": [
+      "Nie ma żadnego głębokiego, dodatkowego faktu, który rozstrzygałby, czy ktoś w przyszłości będzie tobą; liczy się ciągłość psychiczna, która ma swoje stopnie.",
+      "W przypadkach teleportacji czy rozdzielenia mózgu pytanie „czy to naprawdę ja?” może być puste, jak pytanie, czy reaktywowany klub to ten sam klub.",
+      "Nasze wybory decydują o tym, kto będzie żył w przyszłości („problem nieidentyczności”), przez co obowiązki wobec przyszłych pokoleń stają się zagadkowe.",
+      "Etyka kantowska, kontraktualizm i konsekwencjalizm „wspinają się na tę samą górę z różnych stron” ku jednej prawdzie moralnej."
+    ],
+    "works": [
+      "„Personal Identity” (1971)",
+      "Reasons and Persons (1984)",
+      "„Equality or Priority?” (1991)",
+      "On What Matters (3 tomy, 2011-2017)"
+    ],
+    "place": "urodzony w Chengdu (Chiny) w rodzinie brytyjskich lekarzy misjonarzy; pracował w All Souls College w Oksfordzie (Wielka Brytania), jako profesor wizytujący także na Uniwersytecie Nowojorskim, Harvardzie i Uniwersytecie Rutgersa (USA)",
+    "schools": [
+      "filozofia analityczna",
+      "redukcjonizm w kwestii tożsamości osobowej",
+      "konsekwencjalizm (później jego „potrójna teoria”)",
+      "nienaturalistyczny realizm moralny"
+    ],
+    "quote": {
+      "text": "Kiedy zmieniłem pogląd, ściany mojego szklanego tunelu zniknęły. Teraz żyję na otwartym powietrzu.",
+      "source": "Reasons and Persons (1984), § 95, s. 281 wydania oryginalnego",
+      "note": "Przekład własny"
+    }
+  },
+  "dennett": {
+    "tagline": "Umysł, wolna wola i Darwin wyjaśnione bez magii",
+    "summary": "Dennett był amerykańskim filozofem, który twierdził, że umysł, świadomość i wolną wolę można wyjaśnić naukowo, bez duszy czy magicznego składnika. Uważał, że mózg wytwarza świadomość dzięki wielu równoległym procesom, a nasze poczucie, że w środku jest jeden „obserwator”, to rodzaj użytecznej iluzji, jak ikony na pulpicie komputera. Twierdził też, że Darwinowska teoria ewolucji wyjaśnia, jak projekt może powstać bez projektanta, i stał się jednym z najbardziej znanych publicznych krytyków religii.",
+    "ideas": [
+      "Nie ma „teatru kartezjańskiego”, w którym wszystko się schodzi; świadomość to wiele rywalizujących procesów, jak wiele szkiców tekstu poprawianych naraz.",
+      "Nasze wewnętrzne przeżycia to „iluzja użytkownika”, jak pulpit komputera: użyteczna i realna jako interfejs, ale nie pokazuje, jak maszyna naprawdę działa.",
+      "Ewolucja przez dobór naturalny to bezmyślny proces, który wytwarza prawdziwy projekt, jak algorytm, który buduje, niczego nie rozumiejąc.",
+      "Wolna wola, której warto pragnąć, pasuje do świata przyczyn: wolność to właśnie zdolność myślenia, planowania i reagowania na racje."
+    ],
+    "works": [
+      "The Intentional Stance (1987)",
+      "Świadomość (1991)",
+      "Niebezpieczna idea Darwina (1995)",
+      "Freedom Evolves (2003)",
+      "Od bakterii do Bacha (2017)"
+    ],
+    "place": "urodzony w Bostonie w stanie Massachusetts (USA), część dzieciństwa spędził w Bejrucie (Liban); wykładał na Uniwersytecie Tuftsa (USA)",
+    "schools": [
+      "naturalizm",
+      "funkcjonalizm i „iluzjonizm” w kwestii świadomości",
+      "kompatybilizm",
+      "nowy ateizm"
+    ],
+    "quote": {
+      "text": "Naprawdę mam na myśli: dzięki dobru! Na tym świecie jest mnóstwo dobra, a z każdym dniem przybywa go więcej",
+      "source": "„Thank Goodness!”, esej na Edge.org (2006), napisany po jego nagłej operacji serca",
+      "note": "Przekład własny"
+    }
+  },
+  "chalmers": {
+    "tagline": "Nazwał „trudny problem” świadomości",
+    "summary": "Chalmers to australijski filozof, który ukuł wyrażenie „trudny problem świadomości”: nawet jeśli nauka wyjaśni wszystko, co robi mózg, to dlaczego cokolwiek z tego jest odczuwane od środka? Twierdzi, że same fakty fizyczne nie wystarczą, by wyjaśnić doświadczenie, więc świadomość może być podstawową cechą świata, być może obecną wszędzie w prostych formach. Uważa też, że komputery mogłyby w zasadzie mieć świadomość, a wirtualne światy mogą być w pełni realne.",
+    "ideas": [
+      "„Łatwe problemy” wyjaśniają, co robi mózg; „trudny problem” pyta, dlaczego cokolwiek z tego jest odczuwane, jak różnica między kamerą, która nagrywa, a kimś, kto widzi.",
+      "Możemy wyobrazić sobie bliźniaka „zombie”, fizycznie identycznego z tobą, ale bez żadnych wewnętrznych przeżyć, więc świadomość wydaje się czymś więcej niż fizycznością.",
+      "Każdy system o takiej samej szczegółowej organizacji funkcjonalnej jak twój mózg, także krzemowy, miałby takie same przeżycia.",
+      "Twój notes czy telefon może być częścią twojego umysłu („umysł rozszerzony”, wspólnie z Andym Clarkiem), a rzeczywistość wirtualna jest prawdziwą rzeczywistością."
+    ],
+    "works": [
+      "„Facing Up to the Problem of Consciousness” (1995)",
+      "Świadomy umysł (1996)",
+      "„Umysł rozszerzony” (z Andym Clarkiem, 1998)",
+      "Reality+: Virtual Worlds and the Problems of Philosophy (2022)"
+    ],
+    "place": "urodzony w Sydney (Australia), wychował się w Adelajdzie; pracuje na Uniwersytecie Nowojorskim (USA)",
+    "schools": [
+      "filozofia umysłu",
+      "naturalistyczny dualizm (dualizm właściwości)",
+      "sympatia dla panpsychizmu",
+      "filozofia analityczna"
+    ],
+    "quote": {
+      "text": "Naprawdę trudnym problemem świadomości jest problem doświadczenia.",
+      "source": "„Facing Up to the Problem of Consciousness”, Journal of Consciousness Studies 2:3 (1995), cz. 2",
+      "note": "Przekład własny"
+    }
+  }
+}

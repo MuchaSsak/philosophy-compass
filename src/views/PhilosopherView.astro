@@ -1,6 +1,6 @@
 ---
 import Base from '../layouts/Base.astro';
-import { philosophers, philosopherById, profileFor, questionsFor } from '../data/l10n';
+import { philosophers, philosopherById, profileFor, questionsFor, experimentsFor, experimentSlug } from '../data/l10n';
 import { ERAS } from '../data/philosophers';
 import { branches } from '../data/branches';
 import { questionSlug } from '../data/slugs';
@@ -36,6 +36,7 @@ const views = branches
 const by = [...new Set(p.influencedBy.map(personIn).filter((x) => x && x.id !== p.id))];
 const to = [...new Set(p.influenced.map(personIn).filter((x) => x && x.id !== p.id))];
 
+const devised = experimentsFor(lang).filter((e) => e.authorIds.includes(p.id));
 const wiki = `https://${lang}.wikipedia.org/wiki/${encodeURIComponent(p.wiki[lang])}`;
 const sep = p.sep ? `https://plato.stanford.edu/entries/${p.sep}/` : undefined;
 const name = p.name[lang];
@@ -113,6 +114,12 @@ const ld = [{
           <>
             <h2 class="sec-h gap">{t('Influenced')}</h2>
             <ul class="chips">{to.map((x) => <li><a href={url(lang, 'philosophers', x!.slug)} style={`--c:${x!.color}`}><i></i>{x!.short[lang]}</a></li>)}</ul>
+          </>
+        )}
+        {devised.length > 0 && (
+          <>
+            <h2 class="sec-h gap">{t('Thought experiments')}</h2>
+            <ul class="chips">{devised.map((e) => <li><a href={url(lang, 'experiments', experimentSlug(e.id))}>{plain(e.name, lang)}</a></li>)}</ul>
           </>
         )}
         <h2 class="sec-h gap">{t('Read more')}</h2>

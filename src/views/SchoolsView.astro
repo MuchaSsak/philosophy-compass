@@ -1,0 +1,106 @@
+---
+import Base from '../layouts/Base.astro';
+import { schoolsFor, questionsFor } from '../data/l10n';
+import { questionSlug } from '../data/slugs';
+import { rich, plain, term } from '../lib/rich';
+import { useT, type Lang } from '../i18n';
+import { url, alternates } from '../lib/routes';
+
+const lang = Astro.params.lang as Lang;
+const t = useT(lang);
+const schools = schoolsFor(lang);
+const questions = questionsFor(lang);
+const name = t('Schools of thought');
+
+/** "wellbeing.peace" → link to that answer on the question page. */
+function answer(ref: string) {
+  const [qid, oid] = ref.split('.');
+  const q = questions.find((x) => x.id === qid);
+  const o = q?.options.find((x) => x.id === oid);
+  return q && o ? { href: url(lang, 'questions', questionSlug(qid), oid), label: o.term ?? o.label } : null;
+}
+const ld = [{
+  '@type': 'ItemList',
+  name,
+  itemListElement: schools.map((s, i) => ({ '@type': 'ListItem', position: i + 1, name: plain(s.name, lang), url: new URL(url(lang, 'schools', undefined, s.id), Astro.site).href })),
+}];
+---
+<Base
+  title={t('28 schools of philosophy, simply explained')}
+  description={t('Stoicism, Epicureanism, Confucianism, Buddhism, empiricism, existentialism and 22 more schools of thought: who founded them, what they believed, in plain words.')}
+  alt={alternates('schools')}
+  crumbs={[{ name, path: url(lang, 'schools') }]}
+  section="schools"
+  ld={ld}
+>
+  <header class="wrap page-head">
+    <span class="kicker">{t('28 schools, East and West')}</span>
+    <h1 class="display">{name}</h1>
+    <p class="lede">{t('The big movements in philosophy, in the order they began: where and when, who led them, and what they believed.')}</p>
+    <nav class="toc" aria-label={t('Schools on this page')}>
+      <ul class="chips">{schools.map((s) => <li><a href={`#${s.id}`}>{plain(s.name, lang)}</a></li>)}</ul>
+    </nav>
+  </header>
+
+  <div class="wrap list">
+    {schools.map((s) => {
+      const answers = s.quiz.map(answer).filter(Boolean);
+      const terms = s.glossary.map((id) => term(id, lang)).filter(Boolean);
+      return (
+        <section class="school" id={s.id} aria-labelledby={`h-${s.id}`}>
+          <div class="side">
+            <h2 id={`h-${s.id}`} set:html={rich(s.name, lang)} />
+            <dl class="dl">
+              <dt>{t('When')}</dt><dd set:html={rich(s.era, lang)} />
+              <dt>{t('Where')}</dt><dd set:html={rich(s.region, lang)} />
+              <dt>{t('Founders')}</dt><dd class="rich" set:html={rich(s.founders, lang)} />
+              <dt>{t('Key figures')}</dt><dd class="rich" set:html={rich(s.figures, lang)} />
+            </dl>
+          </div>
+          <div class="body rich">
+            <p class="sum" set:html={rich(s.summary, lang)} />
+            <ul class="ideas">{s.ideas.map((i) => <li set:html={rich(i, lang)} />)}</ul>
+            {s.analogy && <p class="an"><span class="caps">{t('Comparison')}</span> <span set:html={rich(s.analogy, lang)} /></p>}
+            {s.everyday && <p class="ev"><span class="caps">{t('Not to be confused with')}</span> <span set:html={rich(s.everyday, lang)} /></p>}
+            {terms.length > 0 && (
+              <div class="ans">
+                <span class="caps">{t('Key terms')}</span>
+                <ul class="chips">{terms.map((g) => <li><a class="gl" href={g!.href} data-def={g!.def}>{g!.term}</a></li>)}</ul>
+              </div>
+            )}
+            {answers.length > 0 && (
+              <div class="ans">
+                <span class="caps">{t('Quiz answers it fits')}</span>
+                <ul class="chips">{answers.map((a) => <li><a href={a!.href}>{a!.label}</a></li>)}</ul>
+              </div>
+            )}
+          </div>
+        </section>
+      );
+    })}
+  </div>
+
+  <div class="wrap">
+    <div class="cta-band"><p>{t('Which school is closest to you?')}</p><a class="btn" href={url(lang, 'quiz')}>{t('Start the quiz')}</a></div>
+  </div>
+</Base>
+
+<style>
+  .toc { margin-top: 24px; }
+  .toc .chips a { font-weight: 550; }
+  .list { display: grid; gap: 14px; padding-top: 8px; }
+  .school { display: grid; grid-template-columns: minmax(0, 340px) minmax(0, 1fr); gap: 36px; background: var(--paper); border-radius: 2px; box-shadow: 0 1px 1px rgb(40 30 15 / .12); padding: 26px 28px; scroll-margin-top: 16px; }
+  .school h2 { margin: 0 0 16px; font-size: 27px; font-weight: 600; line-height: 1.15; }
+  .school .dl { grid-template-columns: 1fr; gap: 2px; font-size: 15px; line-height: 1.5; }
+  .school .dl dd { margin-bottom: 10px; }
+  .body { font-size: 16.5px; line-height: 1.62; max-width: 72ch; }
+  .sum { margin: 0; font-size: 18px; }
+  .ideas { margin: 14px 0 0; padding-left: 1.2em; display: grid; gap: 6px; }
+  .an, .ev { margin: 14px 0 0; }
+  .caps { font-size: 12.5px; color: var(--muted); margin-right: 6px; }
+  .an span:last-child { font-style: italic; }
+  .ans { margin-top: 16px; display: flex; flex-wrap: wrap; align-items: center; gap: 8px; }
+  @media (max-width: 860px) {
+    .school { grid-template-columns: 1fr; gap: 10px; padding: 20px 16px; }
+  }
+</style>

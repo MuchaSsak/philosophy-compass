@@ -23,3 +23,14 @@ const EN: Record<string, string> = {
 };
 
 export const questionSlug = (qid: string): Record<Lang, string> => ({ en: EN[qid] ?? qid, pl: PL[qid] ?? qid });
+
+/** ASCII URL slug from a title ("Statek Tezeusza" → "statek-tezeusza"). */
+export function slugify(s: string) {
+  return s
+    .replace(/[łŁ]/g, 'l')
+    .normalize('NFD')
+    .replace(/[̀-ͯ]/g, '')
+    .toLowerCase()
+    .replace(/[^a-z0-9]+/g, '-')
+    .replace(/^-|-$/g, '');
+}
