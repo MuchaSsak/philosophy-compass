@@ -28,6 +28,7 @@ No database. All content is static data compiled into the pages.
 | Thought experiment | 23 | `gen/experiments.json` |
 | "Held by" names per answer (individuals only; one question = one answer per name) | 119 answers | `src/data/holders.ts` |
 | PhilPapers 2020 figure (survey question, answer, share of 1,785) | per question | `src/data/philpapers.ts` |
+| Portrait (Commons file, author, licence, source page; files in `public/portraits/`) | 46 (Pyrrho: none survives) | `src/data/portraits.json` via `npm run portraits`, read through `src/data/portraits.ts` |
 
 ## Rich text marks
 `` `id` `` = link to a philosopher (short name) or a glossary term (class `gl`, `data-def` tooltip);
@@ -46,3 +47,14 @@ No database. All content is static data compiled into the pages.
 ## Share code
 One base-36 character per question (option index), `_` = skipped, in the URL hash `#a=`; 32 characters
 [repo: src/lib/storage.ts `encodeAnswers` / `decodeAnswers`].
+
+## Portraits [repo: scripts/portraits.ts]
+- Source: the lead image of the English Wikipedia article, or a hand pick (`PICKS`: Laozi, Avicenna),
+  looked up on Wikimedia Commons. Only public domain, CC0, CC BY and CC BY-SA files are kept; "fair use"
+  files are not on Commons and are skipped; "No restrictions" marks are not accepted [user, 2026-12-05:
+  "always free licenses"].
+- Saved on our domain (`public/portraits/<id>.webp` 480 px, `<id>-s.webp` 144 px): no hotlinking, so no
+  third-party requests. The profile prints author, licence (linked) and the Commons page under the
+  picture; the list page says where credits are. Long Commons author notes are shortened in `ARTIST`.
+- Check a contact sheet after any change (wrong person, signature, book cover). Face crops: `FOCUS` in
+  `src/data/portraits.ts`.

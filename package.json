@@ -13,7 +13,8 @@
     "i18n:extract": "lingui extract --clean",
     "validate": "tsx scripts/validate.ts",
     "import": "tsx scripts/import-research.ts",
-    "og": "tsx scripts/og.ts"
+    "og": "tsx scripts/og.ts",
+    "portraits": "tsx scripts/portraits.ts"
   },
   "dependencies": {
     "@astrojs/sitemap": "^3.7.7",

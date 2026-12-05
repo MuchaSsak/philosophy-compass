@@ -52,3 +52,4 @@ your task needs. Paths are plain text on purpose (no @imports).
 | research → JSON | `npm run import` |
 | UI strings → `.po` | `npm run i18n:extract` |
 | Open Graph images | `npm run og` |
+| Philosopher portraits (Wikimedia Commons, free licences) | `npm run portraits` |

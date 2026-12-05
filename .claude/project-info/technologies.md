@@ -36,6 +36,7 @@ Same stack as Denomination Compass [user]. Versions from `package.json` (2026-12
 | research → `src/data/gen/*.json` | `npm run import` |
 | extract UI strings into `.po` | `npm run i18n:extract` |
 | Open Graph images | `npm run og` (then re-embed provenance, see `scripts/og.ts`) |
+| Portraits | `npm run portraits` (`-- --force` re-downloads; see `scripts/portraits.ts`) |
 
 ## Environment variables
 | NAME | purpose | where set | required? |

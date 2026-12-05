@@ -26,6 +26,9 @@ philosophers i agree and percentages").
 
 - Colour bands (`.band`) keep fixed bookcloth colours with light text in both themes; theme tokens would turn them light in dark mode [repo: src/styles/global.css].
 
+- Portraits: a plate inside the profile cover between the top band and the name (4:5, 5:4 on phones), credit line under the cover; 64x80 thumbnails on the list cards [owner asked for pictures, 2026-12-05; treatment not from a comp].
+- Profile quote: rule above, no side stripe (craft floor).
+
 ## Checks for any UI change
 320 px and 1440 px, light and dark; reduced motion; no horizontal overflow
 [user, 2026-12-05: "maybe you can just have checks for 320px and 1440px"].

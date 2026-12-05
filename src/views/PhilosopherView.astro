@@ -6,6 +6,7 @@ import { branches } from '../data/branches';
 import { questionSlug } from '../data/slugs';
 import { rankAll, idealAnswers, strongest } from '../lib/scoring';
 import { rich, plain, personIn } from '../lib/rich';
+import { portraitOf, licenseName } from '../data/portraits';
 import { useT, type Lang } from '../i18n';
 import { url, alternates } from '../lib/routes';
 
@@ -41,6 +42,7 @@ const wiki = `https://${lang}.wikipedia.org/wiki/${encodeURIComponent(p.wiki[lan
 const sep = p.sep ? `https://plato.stanford.edu/entries/${p.sep}/` : undefined;
 const name = p.name[lang];
 const yearIso = (y: number | null) => (y && y > 0 ? String(y) : undefined);
+const img = portraitOf(p.id);
 
 const ld = [{
   '@type': 'Person',
@@ -51,6 +53,7 @@ const ld = [{
   birthDate: yearIso(p.born),
   deathDate: yearIso(p.died),
   sameAs: [wiki, ...(sep ? [sep] : [])],
+  image: img ? new URL(img.src, Astro.site).href : undefined,
 }];
 ---
 <Base
@@ -63,14 +66,27 @@ const ld = [{
 >
   <article class="wrap prof" style={`--c:${era.color}`}>
     <div class="head">
+      <div class="side">
       <div class="cover pcover">
         <div class="band caps top"><span>{era.name[lang]}</span><span>{p.dates[lang]}</span></div>
+        {img && (
+          <img class="plate" src={img.src} width={img.width} height={img.height} alt={t('Portrait of {name}', { name })}
+            style={`object-position:${img.focus}`} decoding="async" fetchpriority="high" />
+        )}
         <div class="mid">
           <h1>{name}</h1>
           <p class="tl">{prof.tagline}</p>
           <p class="place">{prof.place}</p>
         </div>
         <div class="band bot" aria-hidden="true"></div>
+      </div>
+      {img && (
+        <p class="credit">
+          {t('Picture')}: {img.artist},{' '}
+          {img.licenseUrl ? <a href={img.licenseUrl} rel="noopener license" target="_blank">{licenseName(img, lang)}</a> : licenseName(img, lang)},{' '}
+          <a href={img.source} rel="noopener" target="_blank">Wikimedia Commons</a>
+        </p>
+      )}
       </div>
       <div class="intro">
         <p class="prose-pc rich" set:html={rich(prof.summary, lang)} />
@@ -169,14 +185,19 @@ const ld = [{
   .prof { padding-top: 26px; }
   .head { display: grid; grid-template-columns: 340px minmax(0, 1fr); gap: 44px; align-items: start; padding-bottom: 18px; }
   .pcover .top { display: flex; justify-content: space-between; gap: 10px; padding: 12px 18px; font-size: 13px; }
+  .side { display: grid; gap: 10px; }
+  .plate { display: block; width: calc(100% - 48px); height: auto; aspect-ratio: 4 / 5; object-fit: cover; margin: 24px 24px 0; background: var(--line); }
+  .credit { margin: 0; font-family: var(--font-grot); font-size: 12.5px; line-height: 1.45; color: var(--muted); }
+  .credit a { color: inherit; }
   .pcover .mid { padding: 30px 24px 28px; }
+  .plate + .mid { padding-top: 22px; }
   .pcover h1 { margin: 0; font-size: clamp(2rem, 1.5rem + 1.6vw, 2.7rem); font-weight: 600; line-height: 1.08; letter-spacing: -.01em; }
   .pcover .tl { margin: 14px 0 0; font-size: 17px; line-height: 1.5; }
   .pcover .place { margin: 12px 0 0; font-family: var(--font-grot); font-size: 13.5px; color: var(--muted); }
   .pcover .bot { height: 14px; }
   .intro { display: grid; gap: 26px; }
   .intro .prose-pc { margin: 0; }
-  .quote { margin: 0; padding: 4px 0 4px 22px; border-left: 3px solid var(--c); }
+  .quote { margin: 0; padding-top: 16px; border-top: 2px solid var(--c); }
   .quote blockquote { margin: 0; font-size: 21px; line-height: 1.45; font-style: italic; }
   .quote blockquote p { margin: 0; }
   .quote figcaption { margin-top: 10px; display: flex; flex-wrap: wrap; gap: 4px 14px; font-family: var(--font-grot); font-size: 13.5px; color: var(--muted); }
@@ -204,6 +225,7 @@ const ld = [{
   @media (max-width: 1000px) { .views { grid-template-columns: repeat(2, minmax(0, 1fr)); } }
   @media (max-width: 860px) {
     .head, .cols { grid-template-columns: 1fr; gap: 26px; }
+    .plate { aspect-ratio: 5 / 4; max-height: 300px; }
     .views { grid-template-columns: 1fr; }
   }
 </style>

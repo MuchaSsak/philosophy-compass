@@ -6,7 +6,7 @@ Approach copied from Denomination Compass [user]; keyword research in
 ## What every page has [repo: src/layouts/Base.astro]
 - Unique `title` and `description` (per language), canonical without trailing slash, hreflang en / pl /
   x-default, Open Graph + Twitter tags, `og:image` = `/og-<lang>.png` (1200x630, `scripts/og.ts`).
-- Breadcrumb JSON-LD from `crumbs`, plus a page-type JSON-LD: Person (profiles), Article (question
+- Breadcrumb JSON-LD from `crumbs`, plus a page-type JSON-LD: Person (profiles, with `image` = the portrait), Article (question
   explainers), ItemList (schools), DefinedTermSet (glossary), Dataset (survey).
 - Localized Polish slugs (`/pl/filozofowie/kartezjusz`).
 

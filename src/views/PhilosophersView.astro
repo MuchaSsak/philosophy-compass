@@ -2,6 +2,7 @@
 import Base from '../layouts/Base.astro';
 import { philosophers, profileFor } from '../data/l10n';
 import { ERAS, type Era } from '../data/philosophers';
+import { portraitOf } from '../data/portraits';
 import { useT, type Lang } from '../i18n';
 import { url, alternates } from '../lib/routes';
 
@@ -28,23 +29,33 @@ const name = t('Philosophers');
       <section class="wrap sec" aria-labelledby={`era-${era}`} style={`--c:${ERAS[era].color}`}>
         <h2 class="sec-h" id={`era-${era}`}><span class="sw" aria-hidden="true"></span>{ERAS[era].name[lang]}</h2>
         <ul class="books" role="list">
-          {list.map((p) => (
-            <li>
-              <a class="bookcard" href={url(lang, 'philosophers', p.slug)}>
-                <span class="b-top">{p.dates[lang]}</span>
-                <span class="b-mid">
-                  <span class="b-name">{p.name[lang]}</span>
-                  <p>{profileFor(lang, p).tagline}</p>
-                </span>
-              </a>
-            </li>
-          ))}
+          {list.map((p) => {
+            const img = portraitOf(p.id);
+            return (
+              <li>
+                <a class="bookcard" href={url(lang, 'philosophers', p.slug)}>
+                  <span class="b-top">{p.dates[lang]}</span>
+                  <span class="b-mid">
+                    <span class="b-txt">
+                      <span class="b-name">{p.name[lang]}</span>
+                      <p>{profileFor(lang, p).tagline}</p>
+                    </span>
+                    {img && (
+                      <img class="thumb" src={img.small.src} width={img.small.width} height={img.small.height} alt=""
+                        style={`object-position:${img.focus}`} loading="lazy" decoding="async" />
+                    )}
+                  </span>
+                </a>
+              </li>
+            );
+          })}
         </ul>
       </section>
     );
   })}
 
   <div class="wrap">
+    <p class="credits">{t('Pictures: Wikimedia Commons, public domain or free licences; author and licence under each picture on the profile pages.')}</p>
     <div class="cta-band"><p>{t('Which of them think like you?')}</p><a class="btn" href={url(lang, 'quiz')}>{t('Start the quiz')}</a></div>
   </div>
 </Base>
@@ -53,5 +64,9 @@ const name = t('Philosophers');
   .books { list-style: none; margin: 0; padding: 0; }
   .books li { display: flex; }
   .books .bookcard { flex: 1; }
+  .books .b-mid { display: flex; gap: 14px; align-items: flex-start; }
+  .b-txt { flex: 1; min-width: 0; }
+  .thumb { flex: none; width: 64px; height: 80px; object-fit: cover; border-radius: 1px; background: var(--line); }
+  .credits { margin: 8px 0 22px; font-family: var(--font-grot); font-size: 13px; color: var(--muted); }
   .sw { display: inline-block; width: 14px; height: 1em; background: var(--c); margin-right: 12px; vertical-align: -2px; border-radius: 1px; }
 </style>

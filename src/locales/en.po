@@ -647,6 +647,21 @@ msgid "Picked up where you left off."
 msgstr "Picked up where you left off."
 
 #. js-lingui-explicit-id
+#: src/views/PhilosopherView.astro
+msgid "Picture"
+msgstr "Picture"
+
+#. js-lingui-explicit-id
+#: src/views/PhilosophersView.astro
+msgid "Pictures: Wikimedia Commons, public domain or free licences; author and licence under each picture on the profile pages."
+msgstr "Pictures: Wikimedia Commons, public domain or free licences; author and licence under each picture on the profile pages."
+
+#. js-lingui-explicit-id
+#: src/views/PhilosopherView.astro
+msgid "Portrait of {name}"
+msgstr "Portrait of {name}"
+
+#. js-lingui-explicit-id
 #: src/views/ExperimentView.astro
 #: src/views/QuestionView.astro
 #: src/views/QuizView.astro
