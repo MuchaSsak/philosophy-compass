@@ -1,0 +1,1176 @@
+{
+ "external": {
+  "explain": "When you see a tree, is there really a tree there, existing whether or not anyone looks? This question asks whether a world exists beyond your own experiences, and whether we can know what it is like. Science, ethics and everyday life all assume a shared, real world; philosophers ask what entitles us to that assumption.",
+  "options": {
+   "realism": {
+    "term": "non-skeptical realism (common-sense and scientific realism)",
+    "detail": "A world exists independently of us, and perception and science give us real, if imperfect, knowledge of it.",
+    "for": "It is the simplest explanation of why our experiences are orderly, shared with other people, and keep surprising us.",
+    "against": "Skeptics reply that every experience you have could be produced by a dream or a deceiver, so how do you know?",
+    "who": "Aristotle, Thomas Reid, G. E. Moore (\"Here is one hand\", 1939), most scientists; 79.5% of philosophers in 2020."
+   },
+   "appearance": {
+    "term": "transcendental idealism (Kant: appearances vs things in themselves)",
+    "detail": "Something real lies beyond us, but we know it only as our senses and mind shape it, never in itself.",
+    "analogy": "Like wearing tinted glasses you can never take off: you see real things, but always tinted.",
+    "for": "Space, time and cause seem to be how any mind must organise experience, so we can never step outside them to check.",
+    "against": "If we can know nothing about things in themselves, how can we even say they exist, or that they cause our experiences?",
+    "who": "Kant; in a different form Schopenhauer. Locke's indirect realism (we perceive ideas that represent things) is related but distinct: Locke thought we do know some real properties (shape, size, motion)."
+   },
+   "mind": {
+    "term": "idealism (immaterialism)",
+    "detail": "Reality is made of minds and their experiences; there is no mind-independent matter behind them.",
+    "analogy": "Like a shared dream that a greater mind keeps running even when you are not looking.",
+    "for": "All we ever meet are experiences, so positing unexperienced matter behind them adds something we could never observe.",
+    "against": "It struggles to explain why the world is so stable and law-like when no one perceives it, without calling on God.",
+    "who": "George Berkeley, Vasubandhu (Yogācāra \"mind-only\" Buddhism); Hegel and the British idealists in other forms."
+   },
+   "doubt": {
+    "term": "external-world skepticism",
+    "detail": "We cannot rule out that our experiences come from a dream, a simulation or a deceiver, so we cannot know.",
+    "analogy": "Like someone in a perfect VR headset who could never tell it from reality.",
+    "for": "Any evidence you could cite is itself an experience, and a perfect dream or simulation would give you exactly the same experiences.",
+    "against": "Moore and others reply that we are more certain we have hands than of any premise in the skeptic's argument.",
+    "who": "Sextus Empiricus and the Pyrrhonists; Descartes used it as a method before answering it; Hume (\"carelessness and in-attention alone can afford us any remedy\", *Treatise* 1.4.2); Barry Stroud. 5.4% in 2020."
+   }
+  },
+  "experiments": [
+   "Evil demon and dream argument: René Descartes, *Meditations on First Philosophy* (1641), First Meditation. Descartes supposes that a malicious demon of utmost power and cunning has used all his energies to deceive him, so that sky, earth, colours and all external things are delusions of dreams.",
+   "Butterfly dream: *Zhuangzi*, ch. 2 (c. 4th century BCE). Zhuangzi dreamt he was a butterfly; on waking he did not know whether he was Zhuangzi who had dreamt of being a butterfly, or a butterfly dreaming it was Zhuangzi.",
+   "Brain in a vat: Hilary Putnam, *Reason, Truth and History* (1981), ch. 1. A scientist removes your brain, keeps it alive in a vat of nutrients and connects its nerve endings to a computer that feeds it the experiences of an ordinary life.",
+   "Allegory of the cave: Plato, *Republic* VII, 514a-520a (c. 375 BCE). Prisoners chained since childhood see only shadows cast on a wall by objects carried before a fire, and take the shadows for reality."
+  ]
+ },
+ "something": {
+  "explain": "Why does anything exist at all, instead of nothing whatsoever? Leibniz called it \"the first question we have the right to ask\" (*Principles of Nature and Grace*, 1714, §7). Science explains things using laws and earlier states, but this question asks why there are any things, laws or states in the first place, so it pushes explanation to its limit.",
+  "options": {
+   "god": {
+    "term": "theistic answer (cosmological argument from contingency)",
+    "detail": "Everything that might not have existed needs a reason; the chain ends in God, a being that exists by its own nature.",
+    "for": "If every contingent thing needs an explanation, only something that could not have failed to exist can end the chain.",
+    "against": "Critics ask why God needs no explanation, and why the necessary being must be a personal God rather than the universe itself (Hume, *Dialogues*, Part IX).",
+    "who": "Avicenna (argument from contingency), Aquinas (Third Way), Leibniz, Samuel Clarke, Richard Swinburne."
+   },
+   "necessary": {
+    "term": "necessitarianism (reality as necessary being)",
+    "detail": "Reality itself exists necessarily: nothingness is impossible, so there was never any real alternative to something.",
+    "analogy": "Like asking why 2 + 2 makes 4: it could not have been otherwise.",
+    "for": "\"Nothing\" may not be a genuine possibility at all; if so, existence needs no outside cause.",
+    "against": "It is hard to see why this particular universe, with its stars and quarks, should be necessary rather than just happen to exist.",
+    "who": "Parmenides (\"it is, and it is not possible for it not to be\"), Spinoza (God or Nature exists necessarily, *Ethics* I, prop. 11); Shankara for Brahman, in a different sense."
+   },
+   "brute": {
+    "term": "brute-fact view",
+    "detail": "There is no reason: the existence of the universe is a bare fact with no further explanation.",
+    "analogy": "Like a child's last \"why?\": at some point the honest answer is \"it just is\".",
+    "for": "Every chain of explanation must stop somewhere; stopping at the universe is no worse than stopping at God.",
+    "against": "It gives up the Principle of Sufficient Reason, which we rely on everywhere else in science and daily life.",
+    "who": "Bertrand Russell (\"I should say that the universe is just there, and that's all\", BBC debate with Copleston, 1948), Hume, many naturalists; \"brute fact\" was the top answer on fine-tuning in 2020."
+   },
+   "unanswerable": {
+    "term": "agnosticism about ultimate questions / the question as senseless (quietism)",
+    "detail": "Human reason cannot settle it, or the question misuses words; wonder at existence is fitting, but no answer is available.",
+    "for": "Questions about the universe as a whole go beyond any possible experience, where reason contradicts itself (Kant's antinomies).",
+    "against": "Many philosophers think the question is perfectly meaningful even if hard, as the long debate over cosmological arguments shows.",
+    "who": "Kant (antinomies of pure reason), the Buddha (set aside speculative questions), Wittgenstein (\"Not how the world is, is the mystical, but that it is\", *Tractatus* 6.44), the logical positivists."
+   }
+  },
+  "experiments": [
+   "Hume's twenty particles: David Hume, *Dialogues Concerning Natural Religion* (1779), Part IX. If the particular cause of each of twenty particles of matter were shown, it would be unreasonable to then ask for the cause of the whole twenty.",
+   "Heidegger calls \"Why are there beings at all instead of nothing?\" the fundamental question of metaphysics (*Introduction to Metaphysics*, lectures 1935, published 1953)."
+  ]
+ },
+ "purpose": {
+  "explain": "We naturally say the heart is FOR pumping blood and that an acorn \"tries\" to become an oak. But are those goals really in nature, or just our way of describing blind physical processes? This was a central quarrel between Aristotle and the scientists of the 1600s, and it still shapes how we think about life, evolution and design.",
+  "options": {
+   "natural": {
+    "term": "Aristotelian (immanent) teleology",
+    "detail": "Living things have built-in goals; an acorn's nature is to become an oak, whether or not any mind planned it.",
+    "for": "Biology cannot stop using function words: hearts are for pumping, and explanations that leave out what something is for seem incomplete.",
+    "against": "Since Darwin, functions can be explained by natural selection, so goals need not be part of nature's basic furniture.",
+    "who": "Aristotle (*Physics* II), Aquinas (in part), Philippa Foot (*Natural Goodness*, 2001), Thomas Nagel (*Mind and Cosmos*, 2012, sympathetic)."
+   },
+   "designed": {
+    "term": "design teleology (the teleological or design argument)",
+    "detail": "Things have purposes only because a mind made them for those purposes, as a watchmaker makes a watch.",
+    "analogy": "Like a watch: its parts serve a purpose because someone designed it.",
+    "for": "Complex structures like the eye look exactly like the products of intelligent planning.",
+    "against": "Hume and Darwin: natural processes, above all natural selection, can produce the appearance of design without a designer.",
+    "who": "Plato (*Timaeus*, the divine craftsman), Aquinas (Fifth Way: things without minds act for an end only if directed, \"as the arrow is directed by the archer\"), William Paley (*Natural Theology*, 1802), Newton. Kant held we must judge organisms \"as if\" designed, without knowing that they are."
+   },
+   "none": {
+    "term": "mechanism (anti-teleology)",
+    "detail": "Nature has causes, not goals; \"purpose\" is a story we project onto blind physical processes.",
+    "analogy": "Like seeing faces in clouds: the pattern is in our minds, not in the sky.",
+    "for": "Physics explains everything with prior causes alone, and Darwin showed how adaptation arises without aims.",
+    "against": "Even mechanists say what hearts are \"for\"; if that is mere projection, biology seems to lose real truths.",
+    "who": "Democritus, Epicurus and Lucretius, Spinoza (final causes are \"human fictions\", *Ethics* I, Appendix), Descartes and Hobbes for physics, strict Darwinian naturalists."
+   }
+  },
+  "experiments": [
+   "Aristotle's rain: *Physics* II.8, 198b (4th century BCE). An objector says rain falls by necessity, not in order to make the corn grow, so perhaps teeth also come up sharp in front by chance; Aristotle replies that what happens always or usually cannot be chance.",
+   "Paley's watch: William Paley, *Natural Theology* (1802), ch. 1. Crossing a heath you find a stone and then a watch; unlike the stone, the watch's fitted parts lead you to infer a maker."
+  ]
+ },
+ "numbers": {
+  "explain": "Two plus two is four, and this was true before any human existed. But what is \"two\"? You cannot see, touch or kick it. This question asks whether numbers are real things and, if so, how they exist. It matters because mathematics describes the physical world astonishingly well, and we would like to know why.",
+  "options": {
+   "platonism": {
+    "term": "mathematical platonism",
+    "detail": "Numbers are real, abstract objects outside space and time; mathematicians discover truths about them rather than invent them.",
+    "analogy": "Like explorers mapping a continent that was there before anyone found it.",
+    "for": "Our best science cannot be stated without numbers and is true, so numbers must exist (the Quine-Putnam indispensability argument).",
+    "against": "If numbers are outside space and time, how could our brains ever come to know anything about them? (Paul Benacerraf, \"Mathematical Truth\", 1973).",
+    "who": "Plato, Frege, Kurt Gödel, Quine and Putnam (reluctantly), many working mathematicians; 38.4% in 2020."
+   },
+   "in-things": {
+    "term": "Aristotelian (immanent) realism about mathematics",
+    "detail": "Numbers are real but exist only in things, as quantities and structures of the physical world, not in a separate realm.",
+    "analogy": "Like roundness: real in every ball, but nowhere floating on its own.",
+    "for": "It explains why mathematics applies to the world: it studies real patterns in things.",
+    "against": "Mathematics describes huge numbers and infinite sets that far outrun any physical things that could have those quantities.",
+    "who": "Aristotle, Aquinas; today James Franklin."
+   },
+   "concepts": {
+    "term": "conceptualism (in mathematics: intuitionism / constructivism)",
+    "detail": "Numbers exist as ideas or mental constructions; mathematics is something minds build, not a pre-existing realm.",
+    "for": "It explains how we know mathematical truths: we know them because we construct them.",
+    "against": "Mathematical truths seem objective and timeless, true before any mind existed, and full of surprises nobody built in.",
+    "who": "L. E. J. Brouwer (intuitionism), Kant in some readings (arithmetic rests on the form of time), medieval conceptualists about universals such as Ockham."
+   },
+   "fiction": {
+    "term": "nominalism (including fictionalism)",
+    "detail": "There are no abstract numbers; number words are useful tools or convenient fictions, not names of real things.",
+    "analogy": "Like Sherlock Holmes: \"Holmes lived at 221B Baker Street\" is true in the story, though Holmes never existed.",
+    "for": "It avoids a mysterious realm of abstract objects we could never see, touch or causally interact with.",
+    "against": "If numbers are fictions, it is hard to explain why mathematics is so reliable and indispensable in science.",
+    "who": "Hartry Field (*Science Without Numbers*, 1980), Nelson Goodman and W. V. Quine (\"Steps Toward a Constructive Nominalism\", 1947), Mary Leng; 41.9% chose nominalism (a broad category) in 2020."
+   }
+  },
+  "experiments": []
+ },
+ "source": {
+  "explain": "Some things you know by looking (it is raining), others seemingly just by thinking (7 + 5 = 12; a triangle has three sides). This question asks which is the real foundation of human knowledge. It drove the great early-modern quarrel between Locke and Hume on one side and Descartes and Leibniz on the other, and it still affects how we see science, mathematics and morality.",
+  "options": {
+   "experience": {
+    "term": "empiricism",
+    "detail": "All ideas and knowledge come from the senses; the newborn mind is like a blank sheet.",
+    "analogy": "Like a blank notebook that experience fills in, page by page.",
+    "for": "Someone born blind cannot form the idea of colour: without the right experiences, the ideas never arrive (Hume, *Enquiry*, §2).",
+    "against": "Necessary truths like 2 + 2 = 4 seem knowable without observation, and beyond what any number of observations could prove.",
+    "who": "Aristotle (in part), Locke, Berkeley, Hume, Mill, the logical positivists, Quine; 43.9% in 2020."
+   },
+   "reason": {
+    "term": "rationalism",
+    "detail": "Some knowledge comes from reason alone, independent of experience: mathematics, logic, perhaps truths about God or morality.",
+    "for": "Mathematical and logical truths are necessary and universal, which no finite number of observations could ever show.",
+    "against": "Empiricists answer that such truths only unpack the meanings of our words and tell us nothing new about the world.",
+    "who": "Plato, Descartes, Spinoza, Leibniz; 33.5% in 2020."
+   },
+   "both": {
+    "term": "Kant's synthesis (critical philosophy)",
+    "detail": "Knowledge needs both: the senses supply the material, the mind supplies the forms (space, time, cause) that organise it.",
+    "analogy": "Like a camera: no picture without light coming in, but the lens shapes every picture.",
+    "for": "It explains both why knowledge needs experience and why some truths about experience are necessary: \"Thoughts without content are empty, intuitions without concepts are blind\" (*Critique of Pure Reason*, 1781, A51/B75).",
+    "against": "Critics say Kant's fixed mental forms are too rigid: Euclidean geometry, which he took as necessary, turned out not to describe physical space exactly.",
+    "who": "Kant; in other ways Aristotle and many contemporary philosophers. (No PhilPapers option; such answers fall under \"other\", 35.95%, or a combination of both.)"
+   },
+   "practice": {
+    "term": "pragmatism",
+    "detail": "Ideas are tools; we know something when acting on it reliably works and survives further testing.",
+    "analogy": "Like a map, judged by whether it gets you where you need to go.",
+    "for": "It explains why knowledge grows and corrects itself: beliefs are tested by their consequences, as in science.",
+    "against": "A false belief can work well for a long time, so \"it works\" and \"it is known\" seem to come apart.",
+    "who": "C. S. Peirce, William James, John Dewey, Richard Rorty; Mozi's \"three standards\" also test doctrines partly by their usefulness."
+   },
+   "insight": {
+    "term": "mysticism / contemplative knowledge (intellectual intuition)",
+    "detail": "The deepest truths are known by direct insight, through meditation or contemplation, beyond both the senses and reasoning.",
+    "for": "Many traditions report converging experiences of insight that transform people and that ordinary thought cannot reach.",
+    "against": "Such insights cannot be checked by others, and mystics of different traditions report conflicting \"truths\".",
+    "who": "Plotinus, the Upanishads and Shankara, Buddhist meditative wisdom (prajñā), Zhuangzi, al-Ghazali (*Deliverance from Error*: certainty found through Sufi experience), Meister Eckhart, Henri Bergson (intuition)."
+   }
+  },
+  "experiments": [
+   "Meno's slave boy: Plato, *Meno* 82b-85b (c. 385 BCE). By questions alone, Socrates leads an untaught slave boy to see how to double the area of a square, which Socrates takes to show knowledge comes from within (recollection).",
+   "Molyneux's problem: William Molyneux's letter to Locke (1688), printed in Locke's *Essay*, 2nd ed. (1694), II.ix.8. A man born blind, who learned to tell a cube from a sphere by touch, is made to see: could he tell which is which by sight alone, before touching? Molyneux and Locke answered no.",
+   "Missing shade of blue: Hume, *Treatise* 1.1.1 (1739). Someone who has seen every shade of blue except one can, Hume admits, imagine the missing shade: an exception to his own rule that ideas copy experiences."
+  ]
+ },
+ "certainty": {
+  "explain": "Is there anything you can be absolutely sure of, beyond any possible doubt? Descartes thought \"I think, therefore I am\" was one such truth. This question asks whether knowledge needs that kind of certainty, or whether we can know things while admitting we might be wrong. It matters for how confident we should be in science, the news and our own beliefs.",
+  "options": {
+   "certain": {
+    "term": "classical (Cartesian) foundationalism; infallibilism",
+    "detail": "Some truths are beyond doubt, like \"I exist\" or basic logic, and all other knowledge must be built on them.",
+    "analogy": "Like a building: without an unshakeable foundation, the whole thing can fall.",
+    "for": "Without some fixed starting point, every belief rests on another and justification never ends (the regress problem).",
+    "against": "Very few beliefs are that certain, and almost nothing we know about the world can be derived from them.",
+    "who": "Descartes, Aristotle (first principles, *Posterior Analytics*), Locke for \"intuitive\" knowledge, al-Ghazali (in his search for certainty)."
+   },
+   "fallible": {
+    "term": "fallibilism",
+    "detail": "We know many things without being certain of them; knowledge needs good reasons, not the impossibility of error.",
+    "analogy": "Like a weather forecast: reliable without being guaranteed.",
+    "for": "Science shows we know a great deal, yet every scientific claim stays open to revision.",
+    "against": "\"I know it, but I might be wrong\" sounds odd; skeptics say knowledge that could be wrong is not really knowledge.",
+    "who": "C. S. Peirce (who named it), Karl Popper, Quine, most contemporary epistemologists (including modest foundationalists)."
+   },
+   "suspend": {
+    "term": "Pyrrhonian skepticism",
+    "detail": "For every argument there is an equally strong counter-argument, so the wise suspend judgement and find peace of mind.",
+    "analogy": "Like a perfectly balanced scale that tips neither way.",
+    "for": "Every attempt to justify a belief ends in an endless regress, circular reasoning or an arbitrary assumption (Agrippa's trilemma).",
+    "against": "Critics say it cannot be lived: to act at all you must believe something (the \"inaction\" objection), though Pyrrhonists answer that they follow appearances and custom.",
+    "who": "Pyrrho, Sextus Empiricus, Montaigne (\"Que sais-je?\", \"What do I know?\")."
+   }
+  },
+  "experiments": [
+   "The cogito: Descartes, *Discourse on the Method* (1637), \"I think, therefore I am\"; *Meditations* (1641), Second Meditation: even if a deceiver deceives me about everything, I must exist in order to be deceived.",
+   "Agrippa's modes: Sextus Empiricus, *Outlines of Pyrrhonism* I.164-177 (c. 200 CE). Any attempt to justify a claim runs into disagreement, infinite regress, relativity, arbitrary assumption or circular reasoning."
+  ]
+ },
+ "truth": {
+  "explain": "If one person says \"it's raining\" and another says \"it isn't\", can both be right? This question asks whether truth depends on how things are, on what works, or on who you are. It matters because if truth were just relative, disagreement, science and even lying would become hard to make sense of.",
+  "options": {
+   "objective": {
+    "term": "correspondence theory of truth (plus absolutism about truth)",
+    "detail": "A statement is true when it matches how the world is, whatever anyone believes about it.",
+    "analogy": "Like a map that is accurate when it matches the territory.",
+    "for": "It captures the everyday idea that \"snow is white\" is true because snow is white.",
+    "against": "What exactly is the \"matching\" between a sentence and a fact, and how could we check it without using more sentences?",
+    "who": "Aristotle (\"to say of what is that it is ... is true\", *Metaphysics* Γ.7), Aquinas, Russell, the early Wittgenstein; 51.4% in 2020."
+   },
+   "works": {
+    "term": "pragmatist theory of truth (one of the \"epistemic\" theories)",
+    "detail": "True beliefs are those that work: that hold up in experience and that inquiry would eventually agree on.",
+    "for": "It ties truth to something we can actually test, instead of a mysterious match with an unreachable reality.",
+    "against": "A false belief can be useful (a comforting lie) and a true one useless, so \"works\" and \"true\" come apart (Russell's objection to James).",
+    "who": "C. S. Peirce (\"the opinion which is fated to be ultimately agreed to by all who investigate\", 1878), William James, John Dewey; coherence theorists (F. H. Bradley, Brand Blanshard) hold another epistemic theory. 10.2% chose epistemic theories in 2020."
+   },
+   "relative": {
+    "term": "relativism about truth (also perspectivism)",
+    "detail": "What is true depends on a culture, person or perspective; there is no single truth for everyone.",
+    "analogy": "Like \"on the left\": it depends where you stand.",
+    "for": "Cultures and people hold deeply different, apparently reasonable views, and there is no neutral place to judge from.",
+    "against": "\"All truth is relative\" seems self-refuting: if it is true for everyone, it is false; if not, why accept it? (Plato, *Theaetetus* 171a-c).",
+    "who": "Protagoras (\"man is the measure of all things\"), Nietzsche (perspectivism, in some readings), some postmodern thinkers."
+   }
+  },
+  "experiments": []
+ },
+ "science": {
+  "explain": "Science tells us about electrons, black holes and the Big Bang, things no one can see directly. This question asks whether our best theories describe reality as it really is, or are just very successful tools for predicting what we will observe. It matters for how much to trust science and what it can and cannot tell us.",
+  "options": {
+   "real": {
+    "term": "scientific realism",
+    "detail": "Our best theories are approximately true, and the unseen things they describe, like electrons and genes, really exist.",
+    "for": "If theories were not roughly true, their predictive success would be a miracle (Putnam's \"no miracles\" argument, 1975).",
+    "against": "Many past theories that worked well, like the ether or caloric fluid, turned out false, so ours may too (Larry Laudan's \"pessimistic induction\", 1981).",
+    "who": "Hilary Putnam, Richard Boyd, Stathis Psillos, most working scientists; 72.4% in 2020."
+   },
+   "models": {
+    "term": "scientific anti-realism (instrumentalism; constructive empiricism)",
+    "detail": "Theories are tools for predicting observations; we need not believe their claims about unobservable things are literally true.",
+    "analogy": "Like a subway map: perfect for getting around, though not a true picture of the city.",
+    "for": "History shows theories are regularly replaced, while their observable predictions are what survive.",
+    "against": "The line between observable and unobservable seems arbitrary: is a microbe seen through a microscope \"observed\"?",
+    "who": "Andreas Osiander (preface to Copernicus, 1543), Ernst Mach, Pierre Duhem, Bas van Fraassen (*The Scientific Image*, 1980); 15.0% in 2020."
+   },
+   "partial": {
+    "term": "anti-scientism (limits of science)",
+    "detail": "Science is reliable in its domain, but some truths, about value, meaning, consciousness or God, lie beyond its reach.",
+    "for": "Science measures and predicts, but questions like \"what ought I to do?\" are not settled by any experiment.",
+    "against": "Scientism replies that whatever cannot be investigated empirically is not knowledge, only opinion.",
+    "who": "Kant (he limited knowledge \"to make room for faith\"), Wittgenstein (even when all possible scientific questions are answered, \"the problems of life remain completely untouched\", *Tractatus* 6.52), Mary Midgley, Thomas Nagel."
+   }
+  },
+  "experiments": []
+ },
+ "consciousness": {
+  "explain": "Your brain is a physical organ made of cells, yet you also have thoughts, feelings and the felt experience of seeing red or tasting chocolate. This question asks how the two fit together: is the mind just the brain at work, something extra, or something even more basic? The hardest part, why physical processes come with any experience at all, is called \"the hard problem of consciousness\".",
+  "options": {
+   "brain": {
+    "term": "physicalism (materialism), including identity theory and functionalism",
+    "detail": "Thoughts and feelings are physical processes in the brain and body; nothing non-physical needs to be added.",
+    "analogy": "As digestion is what the stomach does, the mind is what the brain does.",
+    "for": "Every mental change we know of tracks a brain change, and physics seems causally closed: there is no room for non-physical pushes.",
+    "against": "Even complete brain science seems to leave out what it is like to see red (Jackson's Mary, Nagel's bat).",
+    "who": "Democritus, Hobbes, La Mettrie, J. J. C. Smart, David Lewis, Daniel Dennett, Patricia and Paul Churchland; 51.9% in 2020."
+   },
+   "soul": {
+    "term": "dualism (substance dualism, or property dualism)",
+    "detail": "The mind, or at least conscious experience, is non-physical: a separate soul, or non-physical properties of the brain.",
+    "for": "We can conceive of a body physically just like ours with no experience at all (a \"zombie\"), so experience seems to be something extra.",
+    "against": "How could something non-physical move neurons? (Princess Elisabeth of Bohemia's objection to Descartes, 1643).",
+    "who": "Plato, Avicenna, Descartes, Karl Popper and John Eccles, Richard Swinburne (souls); David Chalmers (property dualism, no soul); 22.0% chose dualism in 2020."
+   },
+   "everywhere": {
+    "term": "panpsychism",
+    "detail": "Consciousness is a basic feature of matter; even particles have some tiny, simple form of experience.",
+    "analogy": "Like mass or charge: a basic property everywhere, which brains combine into rich minds.",
+    "for": "It avoids the mystery of experience suddenly switching on out of entirely non-experiential matter.",
+    "against": "The \"combination problem\": how could billions of tiny particle-experiences add up to one unified human mind? (first pressed by William James, 1890).",
+    "who": "Leibniz and Spinoza in some readings, Alfred North Whitehead, Galen Strawson, Philip Goff; 7.6% in 2020."
+   },
+   "all": {
+    "term": "idealism (mind as fundamental)",
+    "detail": "Mind is fundamental and matter is how mind appears; the physical world exists within or as experience.",
+    "for": "Experience is the one thing we know directly, while matter is only ever inferred from experience, so start with mind.",
+    "against": "Why would a mental world obey precise physical laws that run whether or not anyone notices them?",
+    "who": "Berkeley, Leibniz (monads), Hegel (absolute idealism), Shankara (Advaita Vedanta: pure consciousness), Yogācāra Buddhism, Bernardo Kastrup today."
+   }
+  },
+  "experiments": [
+   "Mary's room: Frank Jackson, \"Epiphenomenal Qualia\", *Philosophical Quarterly* 32 (1982). Mary, a brilliant scientist, is forced to investigate the world from a black-and-white room via a black-and-white television monitor and learns every physical fact about colour vision; the question is whether she learns something new when she leaves and sees red. (SEP \"Qualia: The Knowledge Argument\".)",
+   "What is it like to be a bat?: Thomas Nagel, *Philosophical Review* 83 (1974). However much we learn about bat sonar from outside, we seem unable to know what echolocation is like for the bat.",
+   "Zombies: Robert Kirk (1974) and David Chalmers, *The Conscious Mind* (1996). Imagine a being physically identical to you, atom for atom, that behaves exactly like you but has no conscious experience at all; if that is possible, consciousness is not purely physical. (SEP \"Zombies\".)",
+   "Leibniz's mill: G. W. Leibniz, *Monadology* §17 (1714). Imagine a thinking machine enlarged so you could walk inside it as into a mill: you would find only parts pushing one another, never a perception.",
+   "Floating man: Avicenna, *Kitāb al-Nafs* (On the Soul) in *The Cure* (early 11th century). A person created fully grown in mid-air, eyes covered, limbs apart, touching nothing, would still affirm that he exists, without affirming any body."
+  ]
+ },
+ "machines": {
+  "explain": "AI systems can now write, chat and play games. But is a machine that behaves intelligently really thinking, and could it ever feel anything, like pain or joy? The question separates three things that may not come together: intelligent behaviour, real understanding and conscious experience. The answer matters for how we should treat future AI and for what we think minds are.",
+  "options": {
+   "yes": {
+    "term": "functionalism (strong AI)",
+    "detail": "A mind is a pattern of information processing; run the right pattern on any hardware and you get real thought and feeling.",
+    "analogy": "Like software that can run on different hardware: what matters is the program, not the material.",
+    "for": "If your neurons were replaced one by one with chips doing exactly the same job, it seems your mind would never switch off (Chalmers's \"fading qualia\" argument).",
+    "against": "Searle's Chinese room: following rules for symbols, however perfectly, seems to produce no understanding at all.",
+    "who": "Alan Turing, Hilary Putnam (early functionalism), Daniel Dennett, David Chalmers (machine consciousness possible); Hobbes as an ancestor (\"reason is nothing but reckoning\")."
+   },
+   "think": {
+    "term": "intelligence without consciousness (no single standard name; biological theories of consciousness)",
+    "detail": "Machines may truly reason and understand, but experience, the felt \"what it's like\", may need living biology.",
+    "analogy": "Like a perfect weather simulation: it computes the storm, but nothing inside gets wet.",
+    "for": "Intelligence is information processing, but consciousness may depend on a living body's self-maintaining processes, which computers lack.",
+    "against": "If a machine did everything a feeling being does, including insisting that it feels, on what grounds could we deny it?",
+    "who": "Anil Seth (*Being You*, 2021), Christof Koch and Giulio Tononi (integrated information theory: ordinary digital computers would have almost no consciousness even if they simulated a brain)."
+   },
+   "no": {
+    "term": "biological naturalism / anti-computationalism (or dualism)",
+    "detail": "Computers manipulate symbols without understanding; real minds need a living brain, a body, or a soul that machines lack.",
+    "for": "Following rules for symbols (syntax) is not enough for meaning (semantics), and programs are pure syntax (Searle, 1980).",
+    "against": "Our neurons also just follow physical rules; if they can produce understanding, why not silicon doing the same job?",
+    "who": "Descartes (*Discourse on the Method*, 1637, Part V: machines could never use language as we do), John Searle, Hubert Dreyfus (*What Computers Can't Do*, 1972), Roger Penrose."
+   }
+  },
+  "experiments": [
+   "Turing test (\"imitation game\"): Alan Turing, \"Computing Machinery and Intelligence\", *Mind* 59 (1950). An interrogator exchanges typed messages with a hidden human and a hidden machine; Turing proposed replacing \"Can machines think?\" with whether the machine can do as well as the human at not being identified.",
+   "Chinese room: John Searle, \"Minds, Brains, and Programs\", *Behavioral and Brain Sciences* 3 (1980). A native English speaker who knows no Chinese is locked in a room with a rulebook in English for manipulating Chinese symbols; by following it he passes out answers to Chinese questions that native speakers cannot tell from a real speaker's, yet he understands no Chinese. (SEP \"The Chinese Room Argument\".)",
+   "Gradual neuron replacement (\"fading qualia\"): David Chalmers, \"Absent Qualia, Fading Qualia, Dancing Qualia\" (1995) and *The Conscious Mind* (1996). Your neurons are replaced one at a time by silicon chips that do exactly the same job; does your experience fade, and when?"
+  ]
+ },
+ "self": {
+  "explain": "You were once a baby with no memories of today, and your body has grown and changed almost completely since then. So what makes that baby and you the same person? This is the question of personal identity over time. It matters for responsibility (can you be blamed for what \"you\" did years ago?), for our hopes about the future, and for puzzles like the teleporter.",
+  "options": {
+   "psychology": {
+    "term": "psychological continuity view",
+    "detail": "You are the same person as long as there is a continuous chain of memories, personality, beliefs and intentions.",
+    "analogy": "Like a rope: no single fibre runs its whole length, yet overlapping fibres make one rope.",
+    "for": "If your memories and personality were moved into another body, most people feel you would go with them (Locke's prince and cobbler).",
+    "against": "If your mind were copied into two bodies, both would be equally continuous with you, but you cannot be two people (the duplication problem).",
+    "who": "John Locke, Sydney Shoemaker, Derek Parfit (as what matters), David Lewis; 43.7% in 2020."
+   },
+   "body": {
+    "term": "biological view (animalism)",
+    "detail": "You are a human animal, and you persist as long as that living organism does, even without memories.",
+    "for": "You were once a foetus with no psychology at all, and you might one day be in a coma: still you, still that animal.",
+    "against": "If your brain were transplanted into another body, most people think you would go with the brain.",
+    "who": "Eric Olson (*The Human Animal*, 1997), Paul Snowdon, Peter van Inwagen; Bernard Williams (\"The Self and the Future\", 1970) argued in a similar direction; 19.1% in 2020."
+   },
+   "soul": {
+    "term": "simple view / further-fact view (including soul theories)",
+    "detail": "Personal identity is a simple further fact, like having the same soul, not made up of bodily or mental continuity.",
+    "for": "It explains why \"will that be me?\" seems always to have a definite yes-or-no answer, even in strange cases.",
+    "against": "If identity could change with no bodily or mental difference, we could never know whether we are the same person as yesterday.",
+    "who": "Plato, Descartes, Joseph Butler, Thomas Reid, Roderick Chisholm, Richard Swinburne; 14.9% in 2020."
+   },
+   "none": {
+    "term": "no-self view / bundle theory (reductionism)",
+    "detail": "There is no lasting self, only a stream of connected experiences; \"the same person\" is a convenient way of speaking.",
+    "analogy": "Like a flame passed from candle to candle: continuous, though nothing solid is carried across.",
+    "for": "Look inward and you never catch a self, only particular thoughts, feelings and perceptions (Hume, *Treatise* 1.4.6).",
+    "against": "Who, then, is having the experiences, noticing the stream and taking responsibility for past actions?",
+    "who": "The Buddha (anattā, \"not-self\"), Nāgasena, David Hume (\"a bundle or collection of different perceptions\"), Derek Parfit (in part), Thomas Metzinger."
+   }
+  },
+  "experiments": [
+   "Ship of Theseus: Plutarch, *Life of Theseus* 23 (c. 100 CE). The Athenians kept Theseus's ship, replacing rotting planks with new timber, so that philosophers argued whether it was still the same ship. Thomas Hobbes, *De Corpore* II.11.7 (1655), added: what if someone kept the old planks and rebuilt them into a ship?",
+   "Prince and cobbler: John Locke, *An Essay Concerning Human Understanding*, II.xxvii.15 (2nd ed., 1694). The soul of a prince, carrying his memories of princely life, enters the body of a cobbler; Locke says everyone would see he is the same person as the prince.",
+   "Nāgasena's chariot: *Milindapañha* (Questions of King Milinda, c. 1st century BCE-1st century CE). As \"chariot\" names no single part (axle, wheels, pole), \"Nāgasena\" names no self beyond the parts of a person.",
+   "Fission: Derek Parfit, \"Personal Identity\" (1971) and *Reasons and Persons* (1984), building on David Wiggins (1967). Each half of your brain is transplanted into a different body, and both resulting people are psychologically continuous with you."
+  ]
+ },
+ "teleporter": {
+  "explain": "This famous puzzle tests your view of personal identity. The person who steps out on Mars has a body just like yours, your memories and your personality, and believes they are you. The question is whether they really are you or a new person, and whether that difference is as important as it seems.",
+  "options": {
+   "survive": {
+    "term": "survival (psychological continuity view)",
+    "detail": "What makes you you is your pattern of memories and personality, and that pattern arrives intact on Mars.",
+    "analogy": "Like moving a song to a new phone: the same song, on new hardware.",
+    "for": "Your body's matter is replaced over time anyway; only the pattern ever stays the same.",
+    "against": "If the machine failed to destroy the original, there would be two of \"you\", and both cannot be you (Parfit's Branch-Line Case).",
+    "who": "psychological continuity theorists such as Sydney Shoemaker; many functionalists; 35.2% in 2020."
+   },
+   "die": {
+    "term": "death (biological or further-fact view)",
+    "detail": "The machine kills you; the person on Mars is a brand-new copy who only believes they are you.",
+    "analogy": "Like a perfect photocopy of a painting after the original was burned.",
+    "for": "A perfect copy could exist alongside the original, so being a copy is never the same as being the original.",
+    "against": "From the inside nothing would feel different, and ordinary life already replaces your matter, so what exactly is lost?",
+    "who": "animalists (Eric Olson), soul and simple-view theorists (Richard Swinburne); 40.1% in 2020, the most common answer."
+   },
+   "no-matter": {
+    "term": "reductionism, \"identity is not what matters\" (Parfit)",
+    "detail": "There may be no deep fact about whether it's \"really you\"; what matters is that your mind and life carry on.",
+    "for": "Once you know all the facts about bodies, brains and memories, there is nothing further to discover about \"identity\".",
+    "against": "Whether I will feel tomorrow's pain seems to need a definite answer, and to matter enormously.",
+    "who": "Derek Parfit; similar to Buddhist no-self views. Parfit concluded that teletransportation is \"about as good as ordinary survival\"."
+   }
+  },
+  "experiments": [
+   "Teletransporter: Derek Parfit, *Reasons and Persons* (1984), Part Three, ch. 10. A Scanner on Earth destroys your brain and body while recording the exact states of all your cells; the information is sent by radio to Mars, where a Replicator builds, from new matter, a brain and body exactly like yours.",
+   "Branch-Line Case (same chapter): a new Scanner records you without destroying you; you learn that it damaged your heart and you will die within days, while your Replica lives on on Mars."
+  ]
+ },
+ "determinism": {
+  "explain": "If you knew the exact state of the universe at one moment and every law of nature, could you in principle predict everything that follows, including what you will have for lunch? Determinism says yes: each moment fixes the next. This is a question about how the universe works, separate from, but crucial to, the question of free will.",
+  "options": {
+   "yes": {
+    "term": "causal determinism",
+    "detail": "Every event is fixed by earlier events plus the laws of nature; given the past, only one future is possible.",
+    "analogy": "Like falling dominoes: once the first one tips, every later fall is settled.",
+    "for": "Classical physics is deterministic, and science keeps finding causes for things once thought random.",
+    "against": "Standard quantum mechanics says some events, like a radioactive atom decaying, are genuinely random.",
+    "who": "Democritus, the Stoics, Spinoza, Hobbes, Pierre-Simon Laplace, Einstein (\"He does not throw dice\", letter to Max Born, 1926)."
+   },
+   "no": {
+    "term": "indeterminism",
+    "detail": "Some events are not fixed in advance: chance events, and perhaps free choices, could have gone either way.",
+    "analogy": "Like a dice roll that even a perfect calculator could not predict.",
+    "for": "Our best physics, on its standard interpretation, contains events that no earlier state fully fixes.",
+    "against": "Some interpretations of quantum mechanics (Bohm's, many-worlds) are fully deterministic, and quantum chance may not matter at the scale of brains.",
+    "who": "Epicurus and Lucretius (the atoms' \"swerve\"), Aristotle (the sea battle), C. S. Peirce (tychism), William James (\"The Dilemma of Determinism\", 1884), Karl Popper."
+   },
+   "god": {
+    "term": "theological determinism (including occasionalism)",
+    "detail": "Everything happens because God wills and causes it; nothing in the world happens independently of God's decree.",
+    "for": "If God is all-powerful and governs everything, nothing can happen outside God's will.",
+    "against": "If God causes everything, God seems to cause evil and sin, and human responsibility becomes hard to explain.",
+    "who": "al-Ghazali and the Ash'arite theologians (occasionalism), John Calvin, Nicolas Malebranche (occasionalism), Jonathan Edwards."
+   }
+  },
+  "experiments": [
+   "Laplace's demon: Pierre-Simon Laplace, *A Philosophical Essay on Probabilities* (1814). An intellect that knew, at one instant, all the forces of nature and the positions of all things, and could analyse the data, would see the future and the past as clearly as the present.",
+   "The sea battle: Aristotle, *On Interpretation* ch. 9 (4th century BCE). Is \"there will be a sea battle tomorrow\" already true or false today? If so, the future seems already fixed.",
+   "Cotton and fire: al-Ghazali, *The Incoherence of the Philosophers* (c. 1095), 17th discussion. When fire touches cotton, the cotton burns, but we observe only the two events together, not that the fire causes the burning; God may create the burning."
+  ]
+ },
+ "freewill": {
+  "explain": "When you make a choice, could you really have chosen otherwise, or was the choice the result of causes you did not control? This question asks whether we are truly free and responsible. It matters for praise and blame, for punishment, and for how we see ourselves.",
+  "options": {
+   "compatible": {
+    "term": "compatibilism (soft determinism)",
+    "detail": "Free will means acting on your own reasons and desires without force or coercion, and that fits with determinism.",
+    "for": "The freedom we care about is the difference between acting willingly and being forced, and that difference exists even if everything has causes.",
+    "against": "If your choices trace back to causes before your birth, how are they \"up to you\"? (Peter van Inwagen's consequence argument, *An Essay on Free Will*, 1983).",
+    "who": "Chrysippus and the Stoics, Hobbes, Hume, Mill, Harry Frankfurt, Daniel Dennett; 59.2% in 2020."
+   },
+   "libertarian": {
+    "term": "libertarianism about free will (not the political view); agent causation",
+    "detail": "Real freedom requires that, at the moment of choice, more than one option was genuinely open, not fixed by the past.",
+    "for": "In deciding we experience genuinely open options, and responsibility seems to require that we could have done otherwise.",
+    "against": "If a choice is not determined, it seems partly random, and randomness does not give you control (the luck objection).",
+    "who": "Epicurus (the swerve), Thomas Reid, Kant (freedom outside the order of nature), Sartre, Roderick Chisholm, Robert Kane; 18.8% in 2020."
+   },
+   "no": {
+    "term": "hard determinism / hard incompatibilism (free-will skepticism)",
+    "detail": "Free will in the sense needed for deserving blame or praise does not exist, whether the world is determined or random.",
+    "for": "Nobody chooses their genes, upbringing or the brain state they start from, so nobody is ultimately responsible (Galen Strawson's \"Basic Argument\", 1994).",
+    "against": "We cannot help living as if we are free: we still deliberate, resent and feel proud (P. F. Strawson, \"Freedom and Resentment\", 1962).",
+    "who": "Spinoza, Baron d'Holbach, Schopenhauer (for single actions), Derek Pereboom (*Living Without Free Will*, 2001), Galen Strawson, Robert Sapolsky; 11.2% in 2020."
+   }
+  },
+  "experiments": [
+   "Frankfurt cases: Harry Frankfurt, \"Alternate Possibilities and Moral Responsibility\", *Journal of Philosophy* 66 (1969). Black wants Jones to do something and is ready to intervene in Jones's brain if Jones starts to decide otherwise; Jones decides to do it on his own, so Black never acts. Jones could not have done otherwise, yet seems responsible.",
+   "Chrysippus's cylinder: reported by Cicero, *On Fate* 42-43 (44 BCE). A pushed cylinder starts rolling because of the push, but it rolls because of its own shape: outside causes start our actions, our own nature shapes them.",
+   "Libet's experiment: Benjamin Libet and colleagues, *Brain* 106 (1983). Brain activity (the \"readiness potential\") rose a few hundred milliseconds before people reported deciding to flex their wrist; what this shows about free will is disputed."
+  ]
+ },
+ "moral-facts": {
+  "explain": "Is torturing someone for fun wrong in the same way that 2 + 2 = 4 is true, whatever anyone thinks? Or is morality more like a society's rules, or an expression of our feelings? This is the central question of meta-ethics: not what is right, but what rightness itself is. It matters for whether moral disagreements can be settled and whether we can criticise other cultures.",
+  "options": {
+   "objective": {
+    "term": "moral realism (moral objectivism)",
+    "detail": "Some moral claims are objectively true, holding for everyone regardless of what any person or culture believes.",
+    "analogy": "Like mathematics: discovered, not decided by vote.",
+    "for": "Some things, like torturing children for fun, seem wrong with a certainty no opinion poll could change.",
+    "against": "Objective moral facts would be strange things: what could they be, and how would we detect them? (J. L. Mackie's \"argument from queerness\", 1977).",
+    "who": "Plato, Aristotle, Mozi, Aquinas, Kant (in many readings), Derek Parfit, Thomas Nagel, Russ Shafer-Landau; 62.1% in 2020."
+   },
+   "culture": {
+    "term": "cultural (moral) relativism",
+    "detail": "Right and wrong are set by each society's standards; there is no neutral standard to judge between cultures.",
+    "for": "Moral codes differ hugely across cultures and eras, and each seems obviously right from the inside.",
+    "against": "If it were true, moral reformers such as abolitionists would be wrong by definition, since they opposed their own society's standards.",
+    "who": "Protagoras, Montaigne, anthropologists William Graham Sumner and Ruth Benedict; Gilbert Harman in a more careful form."
+   },
+   "feelings": {
+    "term": "sentimentalism / expressivism (non-cognitivism); also subjectivism",
+    "detail": "Moral judgements express our feelings and attitudes, approval and disapproval, rather than describe moral facts.",
+    "analogy": "Like saying \"Boo to cruelty!\" or \"Hooray for kindness!\" rather than stating a fact.",
+    "for": "Moral judgements move us to act in a way plain factual beliefs do not, which fits their being feelings or attitudes (Hume).",
+    "against": "We reason with moral claims in \"if ... then\" arguments, which seems to need claims that can be true or false (the Frege-Geach problem).",
+    "who": "Hume, A. J. Ayer, C. L. Stevenson, Simon Blackburn, Allan Gibbard; 20.7% chose non-cognitivism in 2020."
+   },
+   "invented": {
+    "term": "moral error theory / moral nihilism",
+    "detail": "Moral claims try to state objective facts, but there are none; morality is a human invention, useful but strictly false.",
+    "for": "Evolution explains why we have moral beliefs without needing them to be true, which undercuts any reason to believe in moral facts.",
+    "against": "It implies that \"torturing children for fun is wrong\" is not true, which most people find harder to accept than any philosophical premise.",
+    "who": "J. L. Mackie (*Ethics: Inventing Right and Wrong*, 1977), Richard Joyce, Nietzsche in some readings; 5.3% chose error theory in 2020."
+   }
+  },
+  "experiments": [
+   "Darius and the funeral customs: Herodotus, *Histories* 3.38 (c. 430 BCE). King Darius asked Greeks what price would make them eat their dead fathers, and asked Callatian Indians, who did eat their dead, what would make them burn them; both were horrified, and Herodotus concludes, quoting Pindar, that \"custom is king of all\".",
+   "Burning the cat: Gilbert Harman, *The Nature of Morality* (1977). You round a corner and see young hoodlums pouring petrol on a cat and setting it alight; you \"see\" that it is wrong, but is the wrongness needed to explain your reaction?"
+  ]
+ },
+ "right-action": {
+  "explain": "Suppose you could save five people by breaking a promise or telling a lie. What makes an action the right thing to do? The big theories point to different things: results, duties and rules, character, God's will, or what we could all agree to. Most real moral arguments mix them, but each theory says which one is deepest.",
+  "options": {
+   "outcomes": {
+    "term": "consequentialism (including utilitarianism)",
+    "detail": "The right act is the one with the best overall results, counting everyone affected equally.",
+    "for": "It is hard to deny that, other things equal, more well-being is better and more suffering worse, whoever has it.",
+    "against": "It seems to allow terrible acts, like framing an innocent person, whenever the totals come out better.",
+    "who": "Mozi (in part), Jeremy Bentham, John Stuart Mill, Henry Sidgwick, Peter Singer; 30.6% in 2020."
+   },
+   "duty": {
+    "term": "deontology (duty-based ethics)",
+    "detail": "Some acts are required or forbidden in themselves, like lying or killing the innocent, whatever good results they bring.",
+    "for": "People have rights and dignity that may not be overridden just to get better totals (Kant: never treat a person merely as a means).",
+    "against": "Rigid rules can demand disaster, as in Kant's view that you may not lie even to a murderer asking where your friend is hiding.",
+    "who": "Kant, W. D. Ross, Robert Nozick (rights as side constraints), Christine Korsgaard, Frances Kamm; 32.1% in 2020."
+   },
+   "character": {
+    "term": "virtue ethics",
+    "detail": "Right action is what a wise, virtuous person would do; the focus is on becoming honest, brave, kind and wise.",
+    "analogy": "Like learning to play music well: by practice and good examples, not a rulebook.",
+    "for": "A good moral life seems to depend on practical wisdom and character, which no rulebook can fully capture.",
+    "against": "In a hard dilemma, \"do what the virtuous person would do\" gives little guidance if you do not know what that is.",
+    "who": "Aristotle, Confucius and Mencius (often read this way), the Stoics, Aquinas, Elizabeth Anscombe, Philippa Foot, Rosalind Hursthouse; 37.0% in 2020, the largest single answer."
+   },
+   "god": {
+    "term": "divine command theory",
+    "detail": "An act is right because God commands it, and wrong because God forbids it.",
+    "for": "If God exists, God's commands seem the strongest possible source of moral authority and obligation.",
+    "against": "The Euthyphro dilemma: does God command things because they are right (then rightness does not depend on God) or are they right because God commands them (then morality seems arbitrary)?",
+    "who": "William of Ockham, al-Ash'ari and the Ash'arite theologians, Robert Adams (a modified version); Kierkegaard's *Fear and Trembling* is often read this way."
+   },
+   "agreement": {
+    "term": "contractualism / contractarianism (social contract ethics)",
+    "detail": "Right acts are those allowed by principles that everyone could reasonably agree to, or no one could reasonably reject.",
+    "analogy": "Like fair rules for a game that every player could accept before seeing their cards.",
+    "for": "It explains morality as mutual respect: being able to justify ourselves to each other on terms all can accept.",
+    "against": "It struggles to cover those who cannot agree to anything, such as animals, babies and future generations.",
+    "who": "Hobbes (contractarian), Rousseau, John Rawls, T. M. Scanlon (*What We Owe to Each Other*, 1998), David Gauthier."
+   }
+  },
+  "experiments": [
+   "Jim and the Indians: Bernard Williams, in J. J. C. Smart and B. Williams, *Utilitarianism: For and Against* (1973). A captain is about to shoot twenty villagers but offers to free the rest if Jim, a visitor, shoots one of them himself.",
+   "The murderer at the door: Immanuel Kant, \"On a Supposed Right to Lie from Philanthropy\" (1797), replying to Benjamin Constant. A would-be murderer asks whether your friend, whom he is pursuing, is hiding in your house; Kant holds you still may not lie.",
+   "Euthyphro: Plato, *Euthyphro* 10a (c. 399-395 BCE). Socrates asks: \"Is the pious loved by the gods because it is pious, or is it pious because it is loved by the gods?\""
+  ]
+ },
+ "trolley": {
+  "explain": "These two puzzles ask whether it matters HOW you bring about a better outcome. In both, one person dies instead of five, yet most people feel that pulling the lever is acceptable while pushing the man is not. Philosophers try to find the principle behind that difference, or to show that it is just a bias.",
+  "options": {
+   "both": {
+    "term": "consequentialist (utilitarian) answer",
+    "detail": "Saving five at the cost of one is right in both cases; the method makes no moral difference.",
+    "for": "The outcomes are identical, so treating the cases differently seems to rest on squeamishness, not principle.",
+    "against": "It treats the large man as a mere object to be used, ignoring his rights; most people find this deeply wrong.",
+    "who": "consistent act-utilitarians; Joshua Greene (*Moral Tribes*, 2013) argues the reluctance to push is an emotional bias. 22.0% would push in 2020."
+   },
+   "lever": {
+    "term": "doctrine of double effect / the means principle",
+    "detail": "Diverting a threat so that one dies as a side effect is permitted; using someone's body as the means is not.",
+    "for": "It explains the common intuition: in the switch case the one's death is a foreseen side effect, in the push case it is the plan.",
+    "against": "In Thomson's \"loop\" variant the track loops back, so the one person's body is what stops the trolley, yet switching still seems permissible to many.",
+    "who": "Thomas Aquinas (source of double effect, *Summa Theologiae* II-II q. 64 a. 7), Kant (the means principle), Philippa Foot, Frances Kamm; in 2020, 63.4% would switch and 56.0% would not push."
+   },
+   "neither": {
+    "term": "the doing/allowing distinction (non-intervention)",
+    "detail": "Killing is worse than letting die; I must not make someone die who would otherwise have lived.",
+    "for": "Turning the trolley makes you the killer of someone who was not in danger, while the five's deaths would not be your doing.",
+    "against": "Standing by while five die when you could save them at lower cost seems callous rather than innocent.",
+    "who": "Judith Jarvis Thomson in her later work (\"Turning the Trolley\", *Philosophy & Public Affairs* 36, 2008, concluded a bystander may not switch); some strict deontologists; 13.3% said don't switch in 2020."
+   }
+  },
+  "experiments": [
+   "Original trolley: Philippa Foot, \"The Problem of Abortion and the Doctrine of the Double Effect\", *Oxford Review* 5 (1967). The driver of a runaway tram can steer only from one narrow track onto another; five men are working on one track and one man on the other, and anyone on the track he enters will be killed. (Foot's case is a driver choosing whom to kill, not a bystander.)",
+   "Bystander at the switch and footbridge: Judith Jarvis Thomson coined the name \"trolley problem\" (\"Killing, Letting Die, and the Trolley Problem\", *The Monist* 59, 1976) and in \"The Trolley Problem\" (*Yale Law Journal* 94, 1985) set out the bystander who can throw a switch and the man on a footbridge whose body would stop the trolley if pushed; the same paper gives the loop case. (SEP \"Doctrine of Double Effect\": \"examples from Thomson, 1985, based on examples in Foot 1967\".)"
+  ]
+ },
+ "circle": {
+  "explain": "If you could save your own sister or two strangers, must you count them all equally? This question asks whether morality is impartial, treating everyone the same, or whether special relationships create special duties. Ancient China debated it (Mohists against Confucians), and it still matters for charity, patriotism and family life.",
+  "options": {
+   "equal": {
+    "term": "impartialism (Mozi's inclusive care; utilitarian impartiality)",
+    "detail": "Everyone's well-being counts equally; being my relative does not make someone's suffering matter more.",
+    "analogy": "Like a fair judge: whose case it is should not change the verdict.",
+    "for": "From \"the point of view of the universe\" (Henry Sidgwick), my family's pain is no more important than anyone else's.",
+    "against": "A man who stops to weigh saving his wife against saving a stranger has \"one thought too many\" (Bernard Williams, 1976).",
+    "who": "Mozi, William Godwin, Henry Sidgwick, Peter Singer, the effective altruism movement."
+   },
+   "graded": {
+    "term": "graded care / partialism (Confucian \"love with distinctions\")",
+    "detail": "We owe most to family and friends, then to community, then to everyone; care should spread outward in circles.",
+    "analogy": "Like ripples from a stone: strongest near the centre, reaching far but fainter.",
+    "for": "Love and loyalty to particular people are part of a good human life, not a bias to be corrected.",
+    "against": "Favouring \"our own\" can slide into nepotism, tribalism and neglect of desperate strangers.",
+    "who": "Confucius, Mencius (who attacked Mozi's care \"without distinction\"), Aristotle (on friendship), Hierocles the Stoic (image of concentric circles), Bernard Williams, care ethicists such as Nel Noddings."
+   },
+   "self": {
+    "term": "ethical egoism",
+    "detail": "Each person ought to pursue their own long-term interest; helping others is right when it serves you.",
+    "for": "Each of us has one life to live, and sacrificing it for others treats ourselves as mere means.",
+    "against": "It seems to permit horrific acts against others whenever you would benefit and could get away with it.",
+    "who": "Ayn Rand (*The Virtue of Selfishness*, 1964), Max Stirner; Yang Zhu in Mencius's hostile report."
+   }
+  },
+  "experiments": [
+   "The drowning child: Peter Singer, \"Famine, Affluence, and Morality\", *Philosophy & Public Affairs* 1 (1972). Walking past a shallow pond, you see a small child drowning; you ought to wade in even though your clothes get muddy, and Singer argues distance makes no moral difference.",
+   "Fénelon and the chambermaid: William Godwin, *An Enquiry Concerning Political Justice* (1793), Book II, ch. 2. In a fire you can save either Archbishop Fénelon, about to write a great work, or his chambermaid (in the first edition, possibly your own mother); Godwin says justice requires saving Fénelon.",
+   "\"One thought too many\": Bernard Williams, \"Persons, Character and Morality\" (1976; in *Moral Luck*, 1981). A man can save only one of two people in danger, one of them his wife; Williams says needing an impartial justification for saving her is \"one thought too many\"."
+  ]
+ },
+ "animals": {
+  "explain": "Most people eat meat, yet most also believe animals can suffer and that causing needless suffering is wrong. This question asks whether killing or using animals for food is morally acceptable. Because so many animals are raised and killed for food, the stakes are large whichever answer is right.",
+  "options": {
+   "fine": {
+    "term": "permissibility of eating animals (omnivorism; human exceptionalism)",
+    "detail": "Humans may raise and eat animals; animals matter less than people or lack the rights that would forbid it.",
+    "for": "Eating animals is natural, nourishing and part of nearly every culture, and animals lack reason and moral agency.",
+    "against": "If suffering matters, a being's inability to reason does not make its pain matter less (\"Can they suffer?\").",
+    "who": "Aristotle (*Politics* I.8: animals exist for human use), Aquinas, Descartes, Kant (only indirect duties to animals), Peter Carruthers; 48.0% chose omnivorism in 2020 (which also includes many `suffering` answers)."
+   },
+   "suffering": {
+    "term": "animal welfarism (humane use)",
+    "detail": "Using animals for food can be acceptable, but causing needless suffering, as in factory farming, is wrong.",
+    "for": "It respects both that animals feel pain and that humans have legitimate interests in food and tradition.",
+    "against": "Killing a healthy animal that wants to go on living seems to harm it even if painless, so \"humane\" may not settle it.",
+    "who": "Jeremy Bentham (killing for food acceptable, cruelty not), Roger Scruton, Michael Pollan; the basis of most animal-welfare law."
+   },
+   "wrong": {
+    "term": "ethical vegetarianism / veganism (animal rights or animal liberation)",
+    "detail": "Animals' lives and interests matter too much to kill or exploit them for food when we can live well without it.",
+    "for": "Animals are \"subjects of a life\" with their own welfare, and the pleasure of taste cannot justify taking that life (Tom Regan).",
+    "against": "Critics say rights belong to moral agents, and that some farming gives animals lives worth living that they would not otherwise have.",
+    "who": "Pythagoras, Plutarch (\"On the Eating of Flesh\"), Porphyry, Mahāvīra and the Jain tradition, many Hindu and Buddhist thinkers, Tom Regan (*The Case for Animal Rights*, 1983), Peter Singer (*Animal Liberation*, 1975, on suffering grounds), Christine Korsgaard; 26.5% vegetarian and 18.4% vegan in 2020."
+   }
+  },
+  "experiments": [
+   "\"Can they suffer?\": Jeremy Bentham, *An Introduction to the Principles of Morals and Legislation* (1789), ch. 17, footnote: \"The question is not, Can they reason? nor, Can they talk? but, Can they suffer?\"",
+   "Argument from marginal cases (Singer, Regan; name from Jan Narveson, 1977): some humans, such as newborns, lack reason yet clearly count morally, so lack of reason cannot be what excludes animals."
+  ]
+ },
+ "god": {
+  "explain": "Does a God exist, and if so, what kind? The options run from a personal creator who cares about each of us, through a remote first cause or a God identical with nature, to no God at all, with agnosticism suspending judgement. It is one of the oldest and most personal questions in philosophy.",
+  "options": {
+   "theism": {
+    "term": "theism",
+    "detail": "One personal God, all-powerful, all-knowing and good, created the world and cares about it.",
+    "for": "A universe that exists, is orderly and contains consciousness and morality seems best explained by God.",
+    "against": "The problem of evil: why would a good, all-powerful God allow so much suffering?",
+    "who": "Augustine, Avicenna, al-Ghazali, Aquinas, Descartes, Leibniz, Pascal, Kierkegaard; today Alvin Plantinga, Richard Swinburne; 18.9% in 2020."
+   },
+   "distant": {
+    "term": "deism (and non-intervening gods)",
+    "detail": "A God or gods exist but do not intervene: no miracles or answered prayers; the world runs by its own laws.",
+    "analogy": "Like a watchmaker who wound the watch and then left it to run.",
+    "for": "It accepts a first cause or designer while fitting a world that seems to run by natural law alone.",
+    "against": "A God who never acts makes no detectable difference, so why believe in one at all?",
+    "who": "Aristotle (the unmoved mover, \"thought thinking itself\", *Metaphysics* Λ), Epicurus (blissful gods unconcerned with us), Voltaire, Thomas Paine, Thomas Jefferson."
+   },
+   "nature": {
+    "term": "pantheism",
+    "detail": "God is not a person outside the world; God is nature, or the whole of reality itself.",
+    "for": "It honours the sense that the universe as a whole is sacred, without positing a separate supernatural being.",
+    "against": "If \"God\" just means \"everything\", critics say pantheism is atheism in reverent words (Schopenhauer: \"only a polite form of atheism\").",
+    "who": "Spinoza (\"God, or Nature\"), the Stoics, Einstein (\"I believe in Spinoza's God\"); Shankara (Brahman as the one reality) and the Daoist Dao are related but not identical ideas."
+   },
+   "agnostic": {
+    "term": "agnosticism",
+    "detail": "The evidence does not settle it either way, so we should neither affirm nor deny that God exists.",
+    "for": "There are serious arguments on both sides, and the question may lie beyond what human reason can decide.",
+    "against": "Atheists reply that a lack of good evidence is reason enough to disbelieve, as with any other unsupported claim (Russell's teapot).",
+    "who": "Protagoras (\"about the gods I am not able to know whether they exist or not\"), T. H. Huxley (who coined \"agnostic\", 1869), Kant for theoretical reason, Bertrand Russell (in the strict philosophical sense); 7.2% \"agnostic/undecided\" in 2020."
+   },
+   "atheism": {
+    "term": "atheism",
+    "detail": "There is no God; the world is best understood without any divine being.",
+    "for": "Natural explanations keep succeeding, and suffering, divine hiddenness and religious diversity count against God.",
+    "against": "Theists reply that explanation must end somewhere, and a necessary God ends the chain better than a brute universe.",
+    "who": "the Cārvāka school (ancient India), Baron d'Holbach, Marx, Nietzsche, Russell (in practice), Sartre, Beauvoir, Ayn Rand, Daniel Dennett; 67.0% in 2020."
+   }
+  },
+  "experiments": [
+   "Problem of evil: the dilemma attributed to Epicurus by Lactantius (*On the Anger of God* 13, c. 313 CE): either God wants to remove evils and cannot, or can and does not want to, or neither, or both; Hume restates it in *Dialogues Concerning Natural Religion* (1779), Part X.",
+   "Russell's teapot: Bertrand Russell, \"Is There a God?\" (written 1952 for *Illustrated* magazine, not published then). If he claimed a china teapot orbits the Sun between Earth and Mars, too small for any telescope to see, no one could disprove it, but it would be absurd to demand belief."
+  ]
+ },
+ "faith": {
+  "explain": "Even if you cannot be certain whether God exists, how should you go about deciding what to believe? Some say careful arguments can settle it; others that faith rightly goes beyond reason; others that belief must follow the evidence; others that the question distracts from how to live. This is about the ethics of belief, not only the answer.",
+  "options": {
+   "proof": {
+    "term": "natural theology",
+    "detail": "Reason can show that God exists through arguments from the world's existence, order and morality, without relying on revelation.",
+    "for": "If God made the world, its existence and order should carry traces that reason can read.",
+    "against": "Hume and Kant argued that these arguments go beyond anything experience can establish.",
+    "who": "Aristotle, Avicenna, Aquinas (Five Ways), Leibniz, William Paley, Richard Swinburne, William Lane Craig."
+   },
+   "faith": {
+    "term": "fideism; pragmatic arguments (Pascal's wager, the will to believe)",
+    "detail": "Belief in God is rightly a matter of faith, trust or commitment that goes beyond what arguments can establish.",
+    "analogy": "Like trusting a friend before you have proof: sometimes trust has to come first.",
+    "for": "When evidence cannot decide a momentous question we cannot avoid, we may let our passional nature decide (William James, \"The Will to Believe\", 1896).",
+    "against": "Faith beyond evidence could justify any belief at all, including those of rival religions and cults.",
+    "who": "Pascal, Kierkegaard (the \"leap of faith\"), William James, Wittgenstein in some readings."
+   },
+   "evidence": {
+    "term": "evidentialism (here with the verdict that the evidence falls short)",
+    "detail": "Believe only in proportion to the evidence; and the evidence for God, so far, does not justify belief.",
+    "for": "\"It is wrong always, everywhere, and for anyone, to believe anything upon insufficient evidence\" (W. K. Clifford, 1877).",
+    "against": "We rightly trust memory, perception and other minds without proving them; why demand proof only for God? (Alvin Plantinga).",
+    "who": "W. K. Clifford, Bertrand Russell, J. L. Mackie, Antony Flew (before his late turn to deism)."
+   },
+   "irrelevant": {
+    "term": "practical agnosticism / religious indifference (the Buddha's \"unanswered questions\")",
+    "detail": "Whether God exists hardly matters; what matters is how we live, act and treat each other.",
+    "analogy": "Like a man shot with a poisoned arrow refusing treatment until he learns who shot it.",
+    "for": "Endless debate about questions we cannot settle distracts from the urgent work of living well and reducing suffering.",
+    "against": "If God exists, that would change everything about how to live, so the question can hardly be irrelevant.",
+    "who": "the Buddha, Confucius (\"respect ghosts and spirits but keep them at a distance\", *Analects* 6.22), Protagoras, Marcus Aurelius (\"providence or atoms\": live well either way)."
+   }
+  },
+  "experiments": [
+   "Pascal's wager: Blaise Pascal, *Pensées* (published 1670), fragment \"Infini rien\". Reason cannot decide whether God exists, but you must wager; if you bet on God and win, you gain infinite happiness, and if you lose, you lose little.",
+   "The shipowner: W. K. Clifford, \"The Ethics of Belief\", *Contemporary Review* (1877). A shipowner stifles his doubts about an old ship and sincerely comes to believe it is safe; it sinks with its emigrant passengers, and Clifford says he is guilty because he had no right to that belief.",
+   "The poisoned arrow: *Cūḷamālukya Sutta*, Majjhima Nikāya 63 (Pali canon). A man wounded by a poisoned arrow refuses treatment until he knows who shot it, his clan, and what the bow was made of; he would die first. The Buddha compares this to demanding answers to speculative questions before practising."
+  ]
+ },
+ "afterlife": {
+  "explain": "Death is certain, but what it means is not. Does the self simply end, does something survive, or do we return to something larger? Answers depend on views about the self, the mind and God, and they shape how people face death and grief. Epicurus argued that even if death is the end, it should not frighten us.",
+  "options": {
+   "nothing": {
+    "term": "extinction (mortalism)",
+    "detail": "Death is the permanent end of you: experience simply stops, as it had not yet begun before you were born.",
+    "analogy": "Like the time before you were born: not dark, not frightening, simply nothing.",
+    "for": "The mind depends on the brain: damage the brain and the mind changes, so when the brain dies the mind ends.",
+    "against": "If consciousness is not purely physical, or if God exists, the brain's death need not be the self's end.",
+    "who": "Epicurus, Lucretius, the Cārvāka school, Hume, Russell, Sartre, Camus, most physicalists."
+   },
+   "soul": {
+    "term": "personal immortality (immortal soul; bodily resurrection)",
+    "detail": "You, the same person, continue after death, as an immortal soul or by being raised to new life.",
+    "for": "If the mind is non-physical, or God is just and loving, personal life after death is to be expected.",
+    "against": "Memory and personality depend on the brain; it is unclear what of \"you\" a disembodied soul would keep.",
+    "who": "Plato (*Phaedo*), Augustine, Avicenna, Aquinas (soul and resurrection), Descartes, Kant (as a postulate of practical reason), the Christian and Islamic traditions."
+   },
+   "rebirth": {
+    "term": "rebirth / reincarnation (saṃsāra)",
+    "detail": "After death you are reborn into another life shaped by your actions (karma), until you are perhaps liberated.",
+    "for": "It explains life's inequalities as fair consequences of past actions, and many traditions report memories of past lives.",
+    "against": "We almost never remember past lives, so in what sense would the reborn being be me?",
+    "who": "Pythagoras, Plato (the myth of Er), Hindu traditions including Shankara, the Buddha (rebirth without a permanent self), the Jain tradition."
+   },
+   "merge": {
+    "term": "return to the whole (cosmic continuity; in Advaita, liberation as oneness with Brahman)",
+    "detail": "Your separate self dissolves back into nature, the cosmos or the divine, like a drop returning to the sea.",
+    "analogy": "Like a wave falling back into the ocean: the wave ends, the water does not.",
+    "for": "We are parts of a larger whole; death ends a separate form, not what we are made of.",
+    "against": "If \"I\" am not there to experience it, merging with the whole seems indistinguishable from extinction.",
+    "who": "the Stoics (Marcus Aurelius: you will vanish into what gave you birth), Zhuangzi (on his wife's death), Spinoza (something of the mind is eternal, *Ethics* V, prop. 23), Advaita Vedanta."
+   },
+   "unknown": {
+    "term": "agnosticism about death",
+    "detail": "No one has come back to tell us, so we cannot know what happens after death.",
+    "for": "All the evidence comes from the living; confident claims either way go beyond what anyone can check.",
+    "against": "If the mind is the brain at work, the evidence does point one way, and \"unknowable\" understates it.",
+    "who": "Socrates (*Apology* 40c: death is either a dreamless sleep or a journey to another place), Confucius (\"not yet understanding life, how can you understand death?\", *Analects* 11.12), Montaigne."
+   }
+  },
+  "experiments": [
+   "Epicurus's argument: *Letter to Menoeceus* (c. 300 BCE). \"Death is nothing to us\": when we exist, death is not present, and when death is present, we do not exist.",
+   "Lucretius's symmetry argument: *On the Nature of Things*, Book III (1st century BCE). We do not grieve the endless time before we were born, and the time after death is a mirror of it."
+  ]
+ },
+ "human-nature": {
+  "explain": "Are humans naturally kind and cooperative, naturally selfish, or neither until society shapes them? This old debate, central to Chinese philosophy (Mencius against Xunzi) and to Western political thought (Hobbes against Rousseau), shapes how we think about education, laws and government.",
+  "options": {
+   "good": {
+    "term": "natural goodness of human nature (Mencius; Rousseau)",
+    "detail": "We are born with real seeds of kindness and conscience; bad people are made by corrupting circumstances.",
+    "analogy": "Like sprouts: they grow well if tended, but can be trampled.",
+    "for": "Almost anyone who suddenly saw a child about to fall into a well would feel alarm and compassion (Mencius 2A6).",
+    "against": "History's cruelty, and how much effort it takes to teach children to share, suggest goodness is not simply natural.",
+    "who": "Mencius, Rousseau, Wang Yangming."
+   },
+   "selfish": {
+    "term": "natural selfishness (Xunzi; Hobbes)",
+    "detail": "By nature we are self-interested and competitive; laws, rituals and education must restrain and reshape us.",
+    "for": "Without government, Hobbes argued, life would be \"solitary, poor, nasty, brutish, and short\" (*Leviathan*, 1651, ch. 13).",
+    "against": "Humans, even infants, and other primates show spontaneous empathy and cooperation.",
+    "who": "Xunzi (\"human nature is bad; goodness is the result of conscious effort\"), Hobbes (scholars debate whether he was a strict egoist), Machiavelli; Augustine in a theological sense (fallen nature)."
+   },
+   "blank": {
+    "term": "blank slate / social construction",
+    "detail": "We are born neither good nor bad; upbringing, culture and circumstances make us what we become.",
+    "analogy": "Like water: it flows east or west depending on where you open the channel.",
+    "for": "People raised in different cultures and conditions turn out strikingly different in their moral habits.",
+    "against": "Twin and adoption studies show sizeable inborn differences in temperament and personality (Steven Pinker, *The Blank Slate*, 2002).",
+    "who": "Gaozi (Mencius 6A, the water image), Locke (the mind as \"white paper\", though about ideas rather than character), Marx (human essence is \"the ensemble of social relations\", *Theses on Feuerbach*, 1845), Sartre (\"existence precedes essence\"), Beauvoir (\"one is not born, but rather becomes, a woman\")."
+   },
+   "mixed": {
+    "term": "mixed human nature",
+    "detail": "We have both good and bad tendencies; character depends on which ones we cultivate through habit and choice.",
+    "for": "It fits both everyday experience and science: we are capable of great kindness and of great cruelty.",
+    "against": "\"Both\" explains little unless it says which tendencies are stronger, and when.",
+    "who": "Aristotle (virtue by habituation), Yang Xiong (\"human nature is a mixture of good and bad\"), Kant (a predisposition to good and a propensity to evil; \"out of the crooked timber of humanity no straight thing was ever made\"), Hume, Darwin."
+   }
+  },
+  "experiments": [
+   "Child at the well: *Mencius* 2A6 (4th century BCE). Anyone who suddenly saw a child about to fall into a well would feel alarm and distress, not to win the parents' favour or neighbours' praise, but spontaneously.",
+   "Ring of Gyges: Plato, *Republic* II, 359c-360d. Glaucon tells of a shepherd who finds a ring that makes him invisible, then seduces the queen, kills the king and takes the throne: would anyone stay just if sure never to be caught?",
+   "State of nature: Thomas Hobbes, *Leviathan* (1651), ch. 13. Imagine people with no government over them: equal, competitive and fearful, they fall into a \"war of every man against every man\"."
+  ]
+ },
+ "justice": {
+  "explain": "Some people are rich and others poor. When is that fair, and when is it unjust? This question asks which principle should decide who gets what: free exchange, help for the worst-off, need, merit, or the greatest total happiness. It lies behind debates about taxes, welfare, pay and inheritance.",
+  "options": {
+   "market": {
+    "term": "libertarianism (Nozick's entitlement theory)",
+    "detail": "A distribution is just if it came from fair original ownership through voluntary exchanges and gifts, whatever pattern results.",
+    "for": "Any fixed pattern of fair shares can be kept only by constantly interfering with people's free choices (Nozick's Wilt Chamberlain argument).",
+    "against": "People do not choose their starting points: talent, family wealth and luck shape results as much as free choices do.",
+    "who": "John Locke (property from labour), Robert Nozick, Friedrich Hayek (in part), Ayn Rand, Murray Rothbard; 13.4% chose libertarianism in 2020."
+   },
+   "fairness": {
+    "term": "justice as fairness (Rawls's difference principle; liberal egalitarianism)",
+    "detail": "Inequalities are fair only if they benefit the worst-off and come with equal liberties and fair equality of opportunity.",
+    "analogy": "Like cutting a cake when you don't know which slice you'll get.",
+    "for": "Choosing rules behind a \"veil of ignorance\", not knowing your place in society, you would protect the worst position.",
+    "against": "Libertarians reply that it treats people's talents and earnings as a common pool, ignoring that people own their efforts.",
+    "who": "John Rawls, Thomas Nagel, T. M. Scanlon; luck egalitarians such as Ronald Dworkin and G. A. Cohen in other forms; 44.1% chose egalitarianism in 2020."
+   },
+   "need": {
+    "term": "distribution according to need (the socialist / communist principle)",
+    "detail": "Goods should go to those who need them: \"From each according to his ability, to each according to his needs.\"",
+    "for": "Needs such as food, health and shelter matter more to a decent life than what anyone \"earned\".",
+    "against": "Critics argue that cutting the link between effort and reward weakens the incentive to work and innovate.",
+    "who": "Karl Marx (*Critique of the Gotha Programme*, 1875; Louis Blanc used the slogan earlier), Peter Kropotkin, the early Christian community in Acts 4:35, G. A. Cohen; 53.0% chose socialism in 2020."
+   },
+   "merit": {
+    "term": "desert-based justice (meritocracy)",
+    "detail": "Each should get what they deserve, in proportion to their contribution, effort or merit.",
+    "for": "It matches a strong everyday intuition: those who work harder or contribute more should get more.",
+    "against": "Talent, and even the capacity for effort, depend partly on luck that nobody deserves (Rawls).",
+    "who": "Aristotle (distributive justice \"according to merit\", *Nicomachean Ethics* V.3), Confucian meritocracy in government, David Miller."
+   },
+   "welfare": {
+    "term": "utilitarian justice",
+    "detail": "The fairest distribution is whichever makes people happiest overall, counting everyone's well-being equally.",
+    "for": "An extra pound or dollar helps a poor person more than a rich one, so this often supports sharing more equally.",
+    "against": "It could justify sacrificing a minority whenever total happiness rises: it \"does not take seriously the distinction between persons\" (Rawls).",
+    "who": "Jeremy Bentham, John Stuart Mill, Henry Sidgwick, John Harsanyi, Peter Singer."
+   }
+  },
+  "experiments": [
+   "Original position / veil of ignorance: John Rawls, *A Theory of Justice* (1971). Choose the basic principles of your society without knowing your place in it, your class or status, your natural talents or your idea of the good life.",
+   "Wilt Chamberlain: Robert Nozick, *Anarchy, State, and Utopia* (1974). Start from whatever distribution you think just; a million fans each freely pay 25 cents to watch Wilt Chamberlain play, so he ends up with $250,000. If the start was just and every step voluntary, how can the result be unjust?"
+  ]
+ },
+ "liberty": {
+  "explain": "Should the law stop you riding without a helmet, taking dangerous drugs or making risky choices that harm only you? This is the question of paternalism: when, if ever, may the state limit your freedom for your own good. It comes up in debates about seat belts, drugs, gambling, sugar taxes and assisted dying.",
+  "options": {
+   "never": {
+    "term": "anti-paternalism (Mill's harm principle)",
+    "detail": "The state may limit your freedom only to prevent harm to others; over yourself, you are sovereign.",
+    "for": "You know your own life and values best, and power to protect people \"for their own good\" is easily abused.",
+    "against": "Some choices are made in ignorance, addiction or a moment of despair; respecting them may not respect the person.",
+    "who": "John Stuart Mill (*On Liberty*, 1859: \"Over himself, over his own body and mind, the individual is sovereign\"), Joel Feinberg, Robert Nozick, Ayn Rand."
+   },
+   "sometimes": {
+    "term": "soft paternalism (and limited hard paternalism)",
+    "detail": "Only to make sure a risky choice is informed and truly voluntary, or perhaps to prevent grave, irreversible harm.",
+    "for": "Even Mill allowed stopping someone about to cross an unsafe bridge if there is no time to warn them: he does not want to fall.",
+    "against": "Who decides what counts as \"informed\" or \"grave\"? The exceptions can grow until little freedom is left.",
+    "who": "Joel Feinberg (soft paternalism, *Harm to Self*, 1986), Mill (the bridge case), Gerald Dworkin, Cass Sunstein and Richard Thaler (\"nudges\", libertarian paternalism)."
+   },
+   "virtue": {
+    "term": "perfectionism / (hard) paternalism",
+    "detail": "Good laws should help people live well and become good, even by limiting choices that harm only themselves.",
+    "for": "The state shapes character anyway, through schools and laws; it should aim at real human flourishing.",
+    "against": "People disagree deeply about the good life, and a state enforcing one vision threatens freedom and pluralism.",
+    "who": "Plato, Aristotle (the law should make citizens good), Confucius, Aquinas, Patrick Devlin (legal moralism), Joseph Raz (liberal perfectionism)."
+   }
+  },
+  "experiments": [
+   "The unsafe bridge: John Stuart Mill, *On Liberty* (1859), ch. 5. If an official sees someone about to step onto a bridge known to be unsafe and there is no time to warn him, he may seize him and turn him back without any real infringement of liberty, \"for liberty consists in doing what one desires, and he does not desire to fall into the river\"."
+  ]
+ },
+ "authority": {
+  "explain": "Governments make laws, collect taxes and can use force. What gives them the right to do so, rather than just the power? This is the problem of political legitimacy. The answer decides when we must obey the law and when resistance or revolution can be justified.",
+  "options": {
+   "consent": {
+    "term": "social contract / consent theory",
+    "detail": "Government is legitimate because the people consent to it, openly or tacitly, as in a social contract.",
+    "for": "People are naturally free and equal, so no one may rule them except by their own agreement.",
+    "against": "Few people ever actually consented; \"tacit consent\" by staying is like consenting to a ship's captain after being carried aboard asleep (Hume).",
+    "who": "Hobbes (in his own way), Locke, Rousseau (\"Man is born free, and everywhere he is in chains\", *The Social Contract*, 1762), Kant (a hypothetical contract), Rawls (a revised form)."
+   },
+   "wisdom": {
+    "term": "rule by the wise and virtuous (epistocracy; Confucian rule by virtue)",
+    "detail": "The right to rule belongs to the wise and good, who know what is truly best for the community.",
+    "analogy": "Like a ship: you want the trained navigator steering, not whoever wins a vote.",
+    "for": "Ruling well needs knowledge and good character; we do not choose surgeons or pilots by popularity.",
+    "against": "Who decides who is wisest, and who guards the guardians? Rule by \"the best\" easily becomes rule by the powerful.",
+    "who": "Plato (philosopher-kings), Confucius and Mencius (rule by virtue; Heaven's mandate can be lost by a bad ruler), al-Farabi (*The Virtuous City*), Jason Brennan (epistocracy, today)."
+   },
+   "results": {
+    "term": "benefit (instrumental) theories of legitimacy",
+    "detail": "A state is legitimate if it keeps peace and makes people's lives better; its authority comes from what it achieves.",
+    "for": "We obey the laws because ordered society serves our interests, not because we signed anything (Hume, \"Of the Original Contract\", 1748).",
+    "against": "A benevolent dictator who delivers results would count as legitimate, which ignores people's right to govern themselves.",
+    "who": "Hume, Bentham, Machiavelli (in a realist spirit), Joseph Raz (the \"service conception\" of authority is related)."
+   },
+   "none": {
+    "term": "philosophical anarchism",
+    "detail": "No state has a genuine right to command us; we should follow laws only when they are right for independent reasons.",
+    "for": "Your autonomy means judging for yourself; obeying just because you are told gives it up (Robert Paul Wolff, *In Defense of Anarchism*, 1970).",
+    "against": "Without shared authority, cooperation, defence and justice collapse into conflict (Hobbes).",
+    "who": "William Godwin, Pierre-Joseph Proudhon, Leo Tolstoy, Robert Paul Wolff, A. John Simmons; Zhuangzi in some readings."
+   }
+  },
+  "experiments": [
+   "Ship of state: Plato, *Republic* VI, 488a-489a. Sailors quarrel over who should steer, though none has learned navigation, and they dismiss the true navigator as a useless \"stargazer\".",
+   "Hume's ship: David Hume, \"Of the Original Contract\" (1748). Saying a poor peasant consents to his government because he could leave the country is like saying a man consents to the captain's rule because he stays on the ship, \"though he was carried on board while asleep, and must leap into the ocean and perish, the moment he leaves her\"."
+  ]
+ },
+ "punishment": {
+  "explain": "When someone commits a crime, why should the state make them suffer? Because they deserve it, to protect everyone else, to reform them, or should we rely on punishment far less? The answer shapes sentencing, prisons and the debate about the death penalty.",
+  "options": {
+   "deserve": {
+    "term": "retributivism",
+    "detail": "Wrongdoers deserve to suffer in proportion to their wrong; punishment is justice, not a means to something else.",
+    "for": "It treats offenders as responsible agents and limits punishment to what fits the crime, not whatever deters best.",
+    "against": "Making someone suffer only because they \"deserve\" it can look like dressed-up revenge that helps no one.",
+    "who": "Kant, Hegel (punishment \"annuls\" the crime), F. H. Bradley, Michael Moore; the ancient lex talionis (\"an eye for an eye\")."
+   },
+   "prevent": {
+    "term": "deterrence (consequentialist theory of punishment)",
+    "detail": "Punishment is justified because it prevents future crime, by deterring others and the offender and protecting the public.",
+    "for": "Punishment causes suffering, so it is justified only if it prevents more harm than it causes (Bentham).",
+    "against": "In principle it could justify punishing an innocent scapegoat if that deterred crime well enough.",
+    "who": "Protagoras (in Plato's *Protagoras* 324a-b: no one punishes for the sake of the past), Hobbes, Cesare Beccaria (*On Crimes and Punishments*, 1764), Bentham, Mill."
+   },
+   "reform": {
+    "term": "rehabilitation (reform theory)",
+    "detail": "Punishment should aim to change the offender, through education, therapy and support, so they can return to society.",
+    "for": "Most prisoners will one day be released; turning them into law-abiding citizens protects everyone best.",
+    "against": "It could justify open-ended detention until someone is \"cured\", even for minor crimes, and it overlooks what victims are owed.",
+    "who": "Plato (*Gorgias*: punishment as a cure for the soul), Karl Menninger (*The Crime of Punishment*, 1968); restorative justice (John Braithwaite, Howard Zehr) is a related but different idea."
+   },
+   "example": {
+    "term": "moral education over punishment (Confucian rule by virtue and ritual; Daoist non-coercion)",
+    "detail": "Harsh punishment breeds evasion; rulers should guide by example, education and custom, using penalties only as a last resort.",
+    "for": "\"Guide them with punishments and they will avoid them but have no shame; guide them with virtue and ritual and they will correct themselves\" (*Analects* 2.3).",
+    "against": "Some people do not respond to example or education, and victims and society still need protection now.",
+    "who": "Confucius, Mencius, Laozi (\"the more laws and orders are made prominent, the more thieves and robbers there will be\", *Daodejing* 57), Tolstoy, today's prison abolitionists."
+   }
+  },
+  "experiments": [
+   "Kant's island: Immanuel Kant, *The Metaphysics of Morals* (1797), Doctrine of Right, General Remark E. Even if a civil society agreed to dissolve itself (a people on an island deciding to scatter), the last murderer in prison would first have to be executed, so that each receives what his deeds deserve.",
+   "Framing the innocent: the classic objection to pure deterrence, e.g. H. J. McCloskey's sheriff, who can stop deadly riots only by framing an innocent man (\"An Examination of Restricted Utilitarianism\", *Philosophical Review*, 1957)."
+  ]
+ },
+ "meaning": {
+  "explain": "Is there a point to life, and if so, where does it come from? Some think meaning is given by God, some that we create it, some that it is found in loving, knowing and doing worthwhile things, and some that there is no meaning at all. How you answer shapes what you aim at and how you face hardship and death.",
+  "options": {
+   "given": {
+    "term": "supernaturalism (God- or purpose-based theory)",
+    "detail": "Life has a meaning set by God or a higher order: a purpose we are meant to discover and fulfil.",
+    "for": "If we were made for a purpose, our lives belong to a larger story that gives them lasting significance.",
+    "against": "Being assigned a purpose by someone else, even God, might make us more like tools than give our lives meaning (a point pressed by Kurt Baier, 1957).",
+    "who": "Augustine (\"our heart is restless until it rests in you\", *Confessions* I.1), Aquinas, Pascal, Kierkegaard, Tolstoy (*A Confession*), William Lane Craig."
+   },
+   "made": {
+    "term": "subjectivism / existentialism",
+    "detail": "Life has no built-in meaning; we create meaning through our own free choices, commitments and projects.",
+    "for": "Nothing outside us dictates what matters, which leaves us free, and responsible, to make our lives our own.",
+    "against": "If any chosen project gives meaning, a life spent counting blades of grass would be as meaningful as one spent curing diseases.",
+    "who": "Sartre (\"existence precedes essence\"), Beauvoir, Nietzsche (creating values), Richard Taylor (in his Sisyphus discussion), Harry Frankfurt (meaning in what we care about); 33.0% in 2020."
+   },
+   "living": {
+    "term": "objective naturalism (meaning in worthwhile activity)",
+    "detail": "Meaning comes from engaging with things truly worth doing, like love, knowledge, creativity and helping others; no God required.",
+    "for": "Some lives, like a devoted parent's or a great scientist's, seem meaningful in a way a life of endless TV does not.",
+    "against": "Who decides which activities are objectively \"worthwhile\", and why must my life follow that list?",
+    "who": "Aristotle, Confucius, Susan Wolf (\"meaning arises when subjective attraction meets objective attractiveness\", *Meaning in Life and Why It Matters*, 2010), Thaddeus Metz, Peter Singer."
+   },
+   "absurd": {
+    "term": "absurdism",
+    "detail": "We crave meaning but the universe is silent; the honest response is to live fully, without false hope, in revolt.",
+    "analogy": "Like Sisyphus pushing his rock forever: \"One must imagine Sisyphus happy.\"",
+    "for": "It faces the lack of cosmic meaning honestly, yet refuses both despair and escape into comforting beliefs.",
+    "against": "If nothing matters cosmically, why should revolt, honesty or passion matter either?",
+    "who": "Albert Camus (*The Myth of Sisyphus*, 1942); Thomas Nagel (\"The Absurd\", 1971) in a milder, ironic form."
+   },
+   "none": {
+    "term": "(existential) nihilism",
+    "detail": "Life has no meaning or ultimate value at all; the search for meaning rests on an illusion.",
+    "for": "In a universe without purpose, every human aim is temporary and will eventually be erased.",
+    "against": "Even if nothing matters cosmically, things clearly matter to us and to the people our actions affect.",
+    "who": "few defend it outright; Emil Cioran comes close; Schopenhauer's pessimism is near it; Nietzsche described nihilism as a crisis to be overcome. `absurd` + `none` ≈ PhilPapers \"nonexistent\", 16.1%."
+   }
+  },
+  "experiments": [
+   "The Myth of Sisyphus: Albert Camus, *Le Mythe de Sisyphe* (1942). The gods condemned Sisyphus to roll a rock to the top of a mountain, from which it always rolls back down, forever.",
+   "Taylor's Sisyphus: Richard Taylor, *Good and Evil* (1970), ch. 18. Suppose the gods, out of mercy, implanted in Sisyphus a strange, burning desire to roll stones: would his life now have meaning?",
+   "The traveller in the well: Leo Tolstoy, *A Confession* (written 1879-80), retelling an Eastern fable. A traveller fleeing a beast hides in a dry well with a dragon at the bottom, clings to a branch that two mice are gnawing through, and licks drops of honey from its leaves."
+  ]
+ },
+ "wellbeing": {
+  "explain": "What makes a life good for the person living it, not morally good but good FOR them? Is it feeling good, getting what you want, or having things that are good for you whether or not you want them, like friendship and knowledge? This is the theory of well-being, and it matters for personal choices and public policy.",
+  "options": {
+   "pleasure": {
+    "term": "hedonism about well-being",
+    "detail": "Your life goes well to the extent it contains pleasure and lacks pain; nothing else is good for you in itself.",
+    "for": "Everything else we value, money, fame, even friendship, seems valuable because of how it makes us feel.",
+    "against": "Nozick's experience machine: most of us would not plug in, so we want more than pleasant experiences.",
+    "who": "Aristippus, Epicurus (pleasure as tranquillity), Bentham, Mill (higher and lower pleasures), Henry Sidgwick, Fred Feldman; 12.7% in 2020."
+   },
+   "desire": {
+    "term": "desire-satisfaction (preference) theory",
+    "detail": "Your life goes well to the extent you get what you want, or would want if fully informed.",
+    "for": "It respects that people differ: what is good for you depends on what you care about, not on someone else's list.",
+    "against": "Some desires are trivial or self-destructive; a person whose only wish is to count blades of grass does not obviously live well (Rawls).",
+    "who": "Hobbes (good is whatever we desire), R. M. Hare, Richard Brandt, Peter Singer (earlier preference utilitarianism), most economists; 18.6% in 2020."
+   },
+   "flourishing": {
+    "term": "objective list theory / eudaimonism (perfectionism)",
+    "detail": "Some things are good for you whether or not you want them: knowledge, friendship, achievement, health, using your abilities.",
+    "for": "It explains why a life of real friends and real achievements beats one of pleasant illusions.",
+    "against": "Who writes the list, and can something be good for you if you hate it? It risks paternalism.",
+    "who": "Aristotle (eudaimonia), Aquinas, John Finnis, Martha Nussbaum (capabilities), Derek Parfit (who named \"objective list theories\", 1984); 53.2% in 2020, a majority."
+   },
+   "peace": {
+    "term": "Stoic and Buddhist tranquillity (inner freedom)",
+    "detail": "A good life is inner peace and virtue, free from craving and fear, whatever happens in the world outside.",
+    "for": "External goods can always be lost, so only a well-ordered mind gives a happiness no one can take away.",
+    "against": "It seems to imply that someone being tortured can be living well if calm and virtuous, which Aristotle called absurd (*Nicomachean Ethics* I.5).",
+    "who": "Epictetus, Seneca, Marcus Aurelius, the Buddha, Zhuangzi; Epicurus's ataraxia is close but rests on hedonism."
+   }
+  },
+  "experiments": [
+   "The experience machine (Nozick, 1974): see `experience-machine`.",
+   "The grass-counter: John Rawls, *A Theory of Justice* (1971), §65. Imagine a brilliant person whose only pleasure is counting blades of grass in park squares and well-trimmed lawns.",
+   "Socrates and the fool: John Stuart Mill, *Utilitarianism* (1863), ch. 2: \"It is better to be a human being dissatisfied than a pig satisfied; better to be Socrates dissatisfied than a fool satisfied.\""
+  ]
+ },
+ "experience-machine": {
+  "explain": "This thought experiment tests whether only experiences matter to us. The machine would make you feel exactly as if you were living a wonderful life, and you would not know you were plugged in. If you would still refuse, it seems you care about something beyond how life feels: actually doing things and really being with others.",
+  "options": {
+   "yes": {
+    "term": "experientialism (hedonism about well-being)",
+    "detail": "If life inside feels as good or better, nothing is lost: what matters to you is how your life feels.",
+    "for": "Since you could never tell the difference, the \"reality\" you give up could never make any difference to you.",
+    "against": "We want to actually do things and be a certain kind of person, not just have the experience of it (Nozick).",
+    "who": "some hedonists, e.g. Roger Crisp (\"Hedonism Reconsidered\", 2006), argue that refusing reflects bias rather than real value; 13.3% of philosophers in 2020."
+   },
+   "no": {
+    "term": "rejection of experientialism (\"reality matters\")",
+    "detail": "A good life must be real: real achievements, real relationships, really being a certain kind of person.",
+    "for": "Nozick: we want to do things, not just feel we do them, and we want contact with reality, not a man-made world.",
+    "against": "Status-quo bias: told they are already in such a machine, many people choose to stay plugged in (Felipe De Brigard, 2010).",
+    "who": "Robert Nozick, Aristotle in spirit, objective-list theorists; 76.9% in 2020."
+   }
+  },
+  "experiments": [
+   "The experience machine: Robert Nozick, *Anarchy, State, and Utopia* (1974), pp. 42-45: \"Suppose there were an experience machine that would give you any experience you desired. Superduper neuropsychologists could stimulate your brain so that you would think and feel you were writing a great novel, or making a friend, or reading an interesting book. All the time you would be floating in a tank, with electrodes attached to your brain.\" You would not know you were in the tank.",
+   "Reversed machine: Felipe De Brigard, \"If You Like It, Does It Matter If It's Real?\", *Philosophical Psychology* 23 (2010). Participants told that their whole life so far had been in an experience machine, and offered a return to \"reality\", often preferred to stay."
+  ]
+ },
+ "existence": {
+  "explain": "Taking everything into account, joy and suffering alike, is it good that there is life and a world at all? Optimists say yes, pessimists say suffering outweighs the good, and others say the verdict depends on what we make of it. The question touches how we face pain, whether to have children, and how we feel about our own lives.",
+  "options": {
+   "good": {
+    "term": "metaphysical optimism (the goodness of being)",
+    "detail": "Existence itself is good; even a world with suffering is better than nothing, and being is a gift.",
+    "for": "Being is the precondition of every good there is: nothing can be good if nothing exists.",
+    "against": "Voltaire's *Candide* (1759), written after the Lisbon earthquake, mocks the claim that this is \"the best of all possible worlds\".",
+    "who": "Plato (the Good), Augustine (\"whatever things exist are good\", *Confessions* VII.12), Aquinas (being and goodness are convertible), Leibniz (the best of all possible worlds)."
+   },
+   "affirm": {
+    "term": "amor fati (Nietzsche's affirmation of life); Stoic acceptance of fate",
+    "detail": "Say yes to life as a whole, suffering included; wanting nothing to be different, you love your fate.",
+    "for": "Suffering is woven into everything great and beloved; rejecting it would mean rejecting life itself.",
+    "against": "It seems to require affirming even horrors, such as the suffering of innocent children.",
+    "who": "Nietzsche (*The Gay Science* §276, 1882; \"my formula for greatness in a human being is amor fati\", *Ecce Homo*), Epictetus and Marcus Aurelius, Zhuangzi in some readings."
+   },
+   "suffering": {
+    "term": "pessimism (Schopenhauer); the Buddhist teaching of dukkha and liberation; antinatalism",
+    "detail": "Life is shot through with suffering and unsatisfied craving; the wise seek release from it rather than more of it.",
+    "for": "Pain is more intense than pleasure, desire is endless, and every satisfaction gives way to new craving or boredom.",
+    "against": "Most people, even in hardship, judge their own lives worth living; on what grounds can a pessimist overrule them?",
+    "who": "the Buddha (first noble truth; Buddhism aims at liberation, not despair), Schopenhauer, Philipp Mainländer, David Benatar (*Better Never to Have Been*, 2006)."
+   },
+   "made": {
+    "term": "evaluative neutrality / meliorism",
+    "detail": "Existence is neither good nor bad in itself; its value depends on what we, and life, make of it.",
+    "for": "Whether a life goes well varies hugely with circumstances and choices, so no single verdict fits all of existence.",
+    "against": "Some goods and evils, like the agony of torture, seem bad in themselves, not only because of what we make of them.",
+    "who": "Sartre and Beauvoir, William James (meliorism: the world can be made better, *Pragmatism*, 1907, lecture 8), Camus in part."
+   }
+  },
+  "experiments": [
+   "Eternal recurrence: Friedrich Nietzsche, *The Gay Science* §341 (1882). A demon tells you that you must live this life again, innumerable times, every pain and joy in the same order: would you curse him, or call it divine?",
+   "Benatar's asymmetry: David Benatar, *Better Never to Have Been* (2006). The absence of pain is good even if no one exists to enjoy that absence, but the absence of pleasure is bad only if someone is deprived of it; so coming into existence is always a harm.",
+   "Schopenhauer's comparison: *Parerga and Paralipomena* (1851), \"On the Suffering of the World\": compare the feelings of an animal eating another with those of the animal being eaten."
+  ]
+ },
+ "beauty": {
+  "explain": "If you find a song beautiful and your friend finds it boring, is one of you wrong? This question asks whether beauty is a real feature of things, purely personal taste, or something in between. It matters for art criticism and education, and for whether \"good taste\" means anything.",
+  "options": {
+   "objective": {
+    "term": "aesthetic realism (objectivism)",
+    "detail": "Some things really are beautiful, whatever anyone thinks, because of features like harmony, proportion and order.",
+    "for": "Some works, from Bach to the Parthenon, are admired across centuries and cultures, as if tracking something real.",
+    "against": "People and cultures disagree deeply about beauty, and no instrument can measure it.",
+    "who": "Plato (the Form of Beauty, *Symposium*), Plotinus, Aquinas (integrity, proportion, clarity), Thomas Reid, G. E. Moore; 43.5% chose \"objective\" in 2020."
+   },
+   "shared": {
+    "term": "the standard of taste (Hume); \"subjective universality\" (Kant); intersubjectivism",
+    "detail": "Beauty is felt, not measured, yet good judges with practice and open minds tend to agree, for reasons we can discuss.",
+    "analogy": "Like wine tasting: personal, yet experienced tasters notice real things beginners miss.",
+    "for": "It explains both why taste feels personal and why we still argue about art and think some critics judge better.",
+    "against": "Who counts as a \"good judge\"? The standard can quietly become the taste of a privileged group.",
+    "who": "David Hume (\"Of the Standard of Taste\", 1757), Kant (*Critique of the Power of Judgment*, 1790), Frank Sibley."
+   },
+   "subjective": {
+    "term": "aesthetic subjectivism",
+    "detail": "Beauty is entirely in the eye of the beholder; calling something beautiful only reports or expresses that you like it.",
+    "for": "No fact settles disputes about taste, which is why \"there's no accounting for taste\" is a proverb.",
+    "against": "Then \"Shakespeare writes better than a random scribbler\" would be no more correct than its opposite; Hume compared that to calling a molehill as high as a mountain.",
+    "who": "A. J. Ayer (aesthetic words \"express certain feelings\", *Language, Truth and Logic*, 1936), many people in everyday talk; Hume states the view (\"Beauty is no quality in things themselves\") before qualifying it; 40.6% chose \"subjective\" in 2020."
+   }
+  },
+  "experiments": [
+   "Sancho's kinsmen: David Hume, \"Of the Standard of Taste\" (1757), from Cervantes's *Don Quixote*. Two kinsmen taste wine from a barrel; one detects a slight taste of leather, the other of iron, and both are mocked, until the barrel is emptied and an old key on a leather strap is found at the bottom."
+  ]
+ }
+}

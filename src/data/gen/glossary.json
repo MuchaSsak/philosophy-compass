@@ -1,0 +1,3117 @@
+[
+ {
+  "id": "metaphysics",
+  "term": "Metaphysics",
+  "group": "core",
+  "def": "The branch of philosophy that asks what reality is ultimately like: what exists, what things are made of, and how time, cause and change work.",
+  "trap": "In bookshops \"metaphysical\" means mystical or New Age (crystals, spirits). In philosophy it is the careful, often very dry study of the basic features of reality.",
+  "also": [
+   "ontology",
+   "epistemology",
+   "substance"
+  ],
+  "people": [],
+  "source": "https://plato.stanford.edu/entries/metaphysics/"
+ },
+ {
+  "id": "epistemology",
+  "term": "Epistemology",
+  "group": "core",
+  "def": "The branch of philosophy about knowledge: what it is, how we get it, and how to tell justified belief from mere opinion or lucky guessing.",
+  "also": [
+   "empiricism",
+   "rationalism",
+   "skepticism",
+   "fallibilism"
+  ],
+  "people": [],
+  "source": "https://plato.stanford.edu/entries/epistemology/"
+ },
+ {
+  "id": "ethics",
+  "term": "Ethics",
+  "group": "core",
+  "def": "The branch of philosophy about right and wrong, good and bad: how we should act, what we owe each other, and what makes a life good.",
+  "also": [
+   "consequentialism",
+   "deontology",
+   "virtue-ethics",
+   "moral-realism"
+  ],
+  "people": [],
+  "source": "https://plato.stanford.edu/entries/morality-definition/"
+ },
+ {
+  "id": "aesthetics",
+  "term": "Aesthetics",
+  "group": "core",
+  "def": "The branch of philosophy about beauty, art and taste: what makes something beautiful or good art, and whether such judgements can be right or wrong.",
+  "trap": "Online, \"an aesthetic\" means a visual style or vibe (\"cottagecore aesthetic\"). In philosophy, aesthetics is the study of beauty, art and taste.",
+  "also": [
+   "ethics"
+  ],
+  "people": [],
+  "source": "https://iep.utm.edu/aesthetics/"
+ },
+ {
+  "id": "logic",
+  "term": "Logic",
+  "group": "core",
+  "def": "The study of good reasoning: which conclusions really follow from which premises, and how to spot arguments that only look convincing.",
+  "also": [
+   "dialectic",
+   "socratic-method"
+  ],
+  "people": [],
+  "source": "https://plato.stanford.edu/entries/logical-consequence/"
+ },
+ {
+  "id": "ontology",
+  "term": "Ontology",
+  "group": "core",
+  "def": "The part of metaphysics that asks what kinds of things exist at all: physical objects, minds, numbers, properties, events, God?",
+  "analogy": "Making the universe's master inventory before asking how the items behave.",
+  "trap": "In computer science \"an ontology\" is a scheme for classifying data. Related idea, but the philosophical question is what really exists.",
+  "also": [
+   "metaphysics",
+   "platonism",
+   "nominalism"
+  ],
+  "people": [],
+  "source": "https://plato.stanford.edu/entries/logic-ontology/"
+ },
+ {
+  "id": "a-priori",
+  "term": "A priori",
+  "group": "core",
+  "def": "Knowable independently of experience: you can see it is true just by thinking, like \"all bachelors are unmarried\" or \"7 + 5 = 12\".",
+  "trap": "In everyday speech \"a priori\" can mean \"assumed in advance, without checking\". In philosophy it names a way of knowing: by reason, not by the senses.",
+  "also": [
+   "a-posteriori",
+   "rationalism",
+   "innate-ideas"
+  ],
+  "people": [],
+  "source": "https://plato.stanford.edu/entries/apriori/"
+ },
+ {
+  "id": "a-posteriori",
+  "term": "A posteriori",
+  "group": "core",
+  "def": "Knowable only through experience or observation, like \"water boils at 100 °C at sea level\" or \"it is raining outside\".",
+  "also": [
+   "a-priori",
+   "empiricism"
+  ],
+  "people": [],
+  "source": "https://plato.stanford.edu/entries/apriori/"
+ },
+ {
+  "id": "teleology",
+  "term": "Teleology",
+  "group": "core",
+  "def": "Explaining things by their purpose or goal (Greek telos, \"end\"): the eye exists for seeing, the acorn grows toward becoming an oak.",
+  "also": [
+   "four-causes",
+   "mechanism",
+   "argument-from-design"
+  ],
+  "people": [
+   "aristotle",
+   "aquinas"
+  ],
+  "source": "https://plato.stanford.edu/entries/aristotle-causality/ ; https://plato.stanford.edu/entries/teleology-biology/"
+ },
+ {
+  "id": "mechanism",
+  "term": "Mechanism",
+  "group": "core",
+  "def": "The view that nature works like a machine: everything is explained by blind physical causes pushing and pulling, with no built-in purposes.",
+  "analogy": "Clockwork: the gears don't aim at telling time; they just push each other.",
+  "also": [
+   "teleology",
+   "physicalism",
+   "determinism"
+  ],
+  "people": [
+   "descartes",
+   "hobbes"
+  ],
+  "source": "https://plato.stanford.edu/entries/teleology-biology/"
+ },
+ {
+  "id": "substance",
+  "term": "Substance",
+  "group": "core",
+  "def": "A basic, independent thing that has properties and stays itself through change, like a particular horse, as opposed to its colour or size.",
+  "trap": "Everyday \"substance\" means a material or a drug. In philosophy it means a fundamental thing that bears properties.",
+  "also": [
+   "essence",
+   "monad",
+   "dualism",
+   "bundle-theory"
+  ],
+  "people": [
+   "aristotle",
+   "descartes",
+   "spinoza",
+   "leibniz"
+  ],
+  "source": "https://plato.stanford.edu/entries/substance/"
+ },
+ {
+  "id": "essence",
+  "term": "Essence",
+  "group": "core",
+  "def": "What makes a thing the kind of thing it is: the features it could not lose without ceasing to be that thing.",
+  "analogy": "A triangle can be red or blue, but without three sides it isn't a triangle.",
+  "also": [
+   "substance",
+   "existence-precedes-essence",
+   "forms"
+  ],
+  "people": [
+   "aristotle",
+   "sartre"
+  ],
+  "source": "https://plato.stanford.edu/entries/essential-accidental/"
+ },
+ {
+  "id": "naturalism",
+  "term": "Naturalism",
+  "group": "core",
+  "def": "The view that nature is all there is: everything, including mind and morality, can be explained without gods, souls or anything supernatural.",
+  "trap": "In art and literature \"naturalism\" means realistic depiction of life. In philosophy it is a claim about what exists and how to explain it.",
+  "also": [
+   "physicalism",
+   "atheism",
+   "scientific-realism"
+  ],
+  "people": [
+   "hume",
+   "dennett"
+  ],
+  "source": "https://plato.stanford.edu/entries/naturalism/",
+  "note": "The compass x-axis (\"Nature is all there is ↔ There is more than nature\") is this distinction. SEP: the term \"has no very precise meaning\" in contemporary philosophy."
+ },
+ {
+  "id": "materialism",
+  "term": "Materialism",
+  "group": "core",
+  "def": "The view that everything that exists is matter, or physical, minds included. \"Physicalism\" is its modern name.",
+  "trap": "Everyday \"materialistic\" means obsessed with money and possessions. The philosophical view is about what reality is made of, not about shopping.",
+  "also": [
+   "physicalism",
+   "historical-materialism",
+   "dualism"
+  ],
+  "people": [
+   "hobbes",
+   "epicurus",
+   "marx"
+  ],
+  "source": "https://plato.stanford.edu/entries/physicalism/"
+ },
+ {
+  "id": "realism",
+  "term": "Realism (about the external world)",
+  "group": "reality",
+  "def": "The view that a world of objects exists independently of our minds, and that our senses and science can tell us a good deal about it.",
+  "trap": "Everyday \"being realistic\" means practical and unromantic. Philosophical realism is the claim that something (the world, numbers, moral facts) exists independently of us.",
+  "also": [
+   "idealism",
+   "skepticism",
+   "scientific-realism",
+   "moral-realism"
+  ],
+  "people": [
+   "aristotle",
+   "locke",
+   "russell"
+  ],
+  "source": "https://plato.stanford.edu/entries/realism/"
+ },
+ {
+  "id": "idealism",
+  "term": "Idealism",
+  "group": "reality",
+  "def": "The view that reality is fundamentally mental: what exists are minds and their ideas, and material things depend on being perceived or thought.",
+  "trap": "Everyday \"idealist\" means someone with high ideals, a dreamer. Philosophical idealism is a view about what reality is made of: mind, not matter.",
+  "also": [
+   "esse-est-percipi",
+   "realism",
+   "geist",
+   "brahman"
+  ],
+  "people": [
+   "berkeley",
+   "hegel",
+   "shankara"
+  ],
+  "source": "https://plato.stanford.edu/entries/idealism/",
+  "note": "Kant's \"transcendental idealism\" is a different, milder thesis (we know only appearances); see `thing-in-itself`."
+ },
+ {
+  "id": "skepticism",
+  "term": "Skepticism",
+  "group": "reality",
+  "def": "The view that we lack knowledge, or justified belief, in some area (such as the external world), so we should doubt or suspend judgement.",
+  "trap": "Everyday \"skeptic\" means someone who distrusts a particular claim (a \"climate skeptic\"). Philosophical skeptics question whether knowledge is possible at all, starting with their own beliefs.",
+  "also": [
+   "pyrrhonism",
+   "epoche",
+   "cogito",
+   "problem-of-induction"
+  ],
+  "people": [
+   "pyrrho",
+   "hume",
+   "descartes"
+  ],
+  "source": "https://plato.stanford.edu/entries/skepticism/"
+ },
+ {
+  "id": "platonism",
+  "term": "Platonism (about abstract objects)",
+  "group": "reality",
+  "def": "The view that numbers and other abstract objects really exist, outside space and time and independent of minds: we discover mathematics, we don't invent it.",
+  "analogy": "Explorers mapping an island that was there before anyone sailed.",
+  "trap": "\"Platonic love\" (affection without romance) is unrelated. Also, lowercase \"platonism\" about numbers is a modern position, broader than Plato's own philosophy.",
+  "also": [
+   "forms",
+   "nominalism",
+   "conceptualism",
+   "fictionalism"
+  ],
+  "people": [
+   "plato"
+  ],
+  "source": "https://plato.stanford.edu/entries/platonism-mathematics/ ; https://plato.stanford.edu/entries/platonism/"
+ },
+ {
+  "id": "aristotelian-realism",
+  "term": "Aristotelian realism (about numbers and properties)",
+  "group": "reality",
+  "def": "The view that numbers and properties are real but exist only in things: there is threeness in three apples, not in a separate realm.",
+  "also": [
+   "platonism",
+   "nominalism",
+   "forms"
+  ],
+  "people": [
+   "aristotle",
+   "aquinas"
+  ],
+  "source": "https://plato.stanford.edu/entries/philosophy-mathematics/ ; https://plato.stanford.edu/entries/aristotle-metaphysics/"
+ },
+ {
+  "id": "nominalism",
+  "term": "Nominalism",
+  "group": "reality",
+  "def": "The view that only particular, concrete things exist; abstract objects like numbers or \"redness\" are just names or convenient ways of talking.",
+  "also": [
+   "platonism",
+   "conceptualism",
+   "fictionalism",
+   "ockhams-razor"
+  ],
+  "people": [],
+  "source": "https://plato.stanford.edu/entries/nominalism-metaphysics/"
+ },
+ {
+  "id": "conceptualism",
+  "term": "Conceptualism",
+  "group": "reality",
+  "def": "The view that universals and numbers exist only as concepts in minds: \"three\" is an idea we form, not a thing out there.",
+  "also": [
+   "nominalism",
+   "platonism"
+  ],
+  "people": [],
+  "source": "https://plato.stanford.edu/entries/universals-medieval/"
+ },
+ {
+  "id": "fictionalism",
+  "term": "Fictionalism",
+  "group": "reality",
+  "def": "The view that numbers are useful fictions: \"2 + 2 = 4\" is true in the story of mathematics, like \"Sherlock lives on Baker Street\".",
+  "also": [
+   "nominalism",
+   "platonism"
+  ],
+  "people": [],
+  "source": "https://plato.stanford.edu/entries/fictionalism-mathematics/"
+ },
+ {
+  "id": "cosmological-argument",
+  "term": "Cosmological argument",
+  "group": "reality",
+  "def": "An argument that the universe's existence needs a cause or explanation beyond itself, ending in a necessary first cause: God.",
+  "also": [
+   "necessary-being",
+   "five-ways",
+   "principle-of-sufficient-reason",
+   "natural-theology"
+  ],
+  "people": [
+   "aquinas",
+   "avicenna",
+   "leibniz"
+  ],
+  "source": "https://plato.stanford.edu/entries/cosmological-argument/"
+ },
+ {
+  "id": "necessary-being",
+  "term": "Necessary being",
+  "group": "reality",
+  "def": "Something that could not have failed to exist, whose existence comes from its own nature, not from anything else. Avicenna's \"Necessary Existent\" is the classic version.",
+  "also": [
+   "cosmological-argument",
+   "unmoved-mover"
+  ],
+  "people": [
+   "avicenna",
+   "aquinas",
+   "spinoza"
+  ],
+  "source": "https://plato.stanford.edu/entries/ibn-sina-metaphysics/"
+ },
+ {
+  "id": "brute-fact",
+  "term": "Brute fact",
+  "group": "reality",
+  "def": "A fact with no explanation at all: it just is so. Some philosophers, like Russell, say the universe's existence is a brute fact.",
+  "also": [
+   "principle-of-sufficient-reason",
+   "cosmological-argument"
+  ],
+  "people": [
+   "russell"
+  ],
+  "source": "https://plato.stanford.edu/entries/sufficient-reason/"
+ },
+ {
+  "id": "principle-of-sufficient-reason",
+  "term": "Principle of sufficient reason",
+  "group": "reality",
+  "def": "The principle that nothing exists or happens without a reason why it is so and not otherwise. Central to Leibniz and Spinoza.",
+  "analogy": "A detective's rule: no event is \"just because\".",
+  "also": [
+   "brute-fact",
+   "cosmological-argument",
+   "best-of-all-possible-worlds"
+  ],
+  "people": [
+   "leibniz",
+   "spinoza",
+   "schopenhauer"
+  ],
+  "source": "https://plato.stanford.edu/entries/sufficient-reason/"
+ },
+ {
+  "id": "four-causes",
+  "term": "Four causes",
+  "group": "reality",
+  "def": "Aristotle's four kinds of \"because\": what a thing is made of, its form, what produced it, and what it is for.",
+  "analogy": "A statue: bronze (material), shape (form), sculptor (efficient cause), honouring a god (final cause, its purpose).",
+  "also": [
+   "teleology",
+   "unmoved-mover",
+   "substance"
+  ],
+  "people": [
+   "aristotle"
+  ],
+  "source": "https://plato.stanford.edu/entries/aristotle-causality/"
+ },
+ {
+  "id": "empiricism",
+  "term": "Empiricism",
+  "group": "knowledge",
+  "def": "The view that all our knowledge, or all our ideas, ultimately come from experience through the senses.",
+  "analogy": "The mind starts as an empty notebook; experience does all the writing.",
+  "also": [
+   "rationalism",
+   "tabula-rasa",
+   "a-posteriori",
+   "problem-of-induction"
+  ],
+  "people": [
+   "locke",
+   "berkeley",
+   "hume",
+   "mill"
+  ],
+  "source": "https://plato.stanford.edu/entries/rationalism-empiricism/"
+ },
+ {
+  "id": "rationalism",
+  "term": "Rationalism",
+  "group": "knowledge",
+  "def": "The view that reason alone can give us important knowledge, independent of the senses, and that some ideas or truths are innate.",
+  "trap": "Everyday \"rational\" means sensible, and \"rationalist\" can mean anti-religious. Philosophical rationalism is about where knowledge comes from; Descartes and Leibniz, the classic rationalists, argued for God.",
+  "also": [
+   "empiricism",
+   "innate-ideas",
+   "a-priori",
+   "cogito"
+  ],
+  "people": [
+   "descartes",
+   "spinoza",
+   "leibniz",
+   "plato"
+  ],
+  "source": "https://plato.stanford.edu/entries/rationalism-empiricism/"
+ },
+ {
+  "id": "pragmatism",
+  "term": "Pragmatism",
+  "group": "knowledge",
+  "def": "An American philosophy (from the 1870s) that judges ideas by their practical consequences: a belief's meaning and truth show in how it works out in experience.",
+  "trap": "Everyday \"pragmatic\" means practical, willing to compromise. Pragmatism is a theory of meaning and truth (Peirce, James, Dewey), not an attitude of \"whatever gets it done\".",
+  "also": [
+   "pragmatist-theory-of-truth",
+   "will-to-believe",
+   "fallibilism"
+  ],
+  "people": [
+   "james"
+  ],
+  "source": "https://plato.stanford.edu/entries/pragmatism/"
+ },
+ {
+  "id": "fallibilism",
+  "term": "Fallibilism",
+  "group": "knowledge",
+  "def": "The view that we can know things even though our beliefs could, in principle, turn out wrong; knowledge doesn't require certainty.",
+  "analogy": "A doctor can know you have flu without being incapable of error.",
+  "also": [
+   "infallibilism",
+   "foundationalism",
+   "skepticism",
+   "pragmatism"
+  ],
+  "people": [
+   "james"
+  ],
+  "source": "https://iep.utm.edu/fallibil/"
+ },
+ {
+  "id": "infallibilism",
+  "term": "Infallibilism",
+  "group": "knowledge",
+  "def": "The view that knowing something requires certainty: if you could possibly be wrong about it, you don't truly know it.",
+  "also": [
+   "fallibilism",
+   "foundationalism",
+   "cogito"
+  ],
+  "people": [
+   "descartes"
+  ],
+  "source": "https://iep.utm.edu/fallibil/"
+ },
+ {
+  "id": "foundationalism",
+  "term": "Foundationalism",
+  "group": "knowledge",
+  "def": "The view that knowledge is built on foundations: some basic beliefs need no support from others, and every other belief rests on them.",
+  "analogy": "A house: the walls rest on the floor, the floor on bedrock.",
+  "also": [
+   "cogito",
+   "infallibilism",
+   "fallibilism"
+  ],
+  "people": [
+   "descartes"
+  ],
+  "source": "https://plato.stanford.edu/entries/justep-foundational/"
+ },
+ {
+  "id": "correspondence-theory",
+  "term": "Correspondence theory of truth",
+  "group": "knowledge",
+  "def": "A claim is true when it matches the facts: \"snow is white\" is true just in case snow is white.",
+  "analogy": "A map is accurate when it fits the territory.",
+  "also": [
+   "pragmatist-theory-of-truth",
+   "relativism",
+   "realism"
+  ],
+  "people": [
+   "aristotle",
+   "russell"
+  ],
+  "source": "https://plato.stanford.edu/entries/truth-correspondence/"
+ },
+ {
+  "id": "pragmatist-theory-of-truth",
+  "term": "Pragmatist theory of truth",
+  "group": "knowledge",
+  "def": "The view that truth is what works: true beliefs are those that prove useful and hold up in experience, or that inquiry would finally agree on.",
+  "also": [
+   "pragmatism",
+   "correspondence-theory"
+  ],
+  "people": [
+   "james"
+  ],
+  "source": "https://plato.stanford.edu/entries/truth-pragmatic/"
+ },
+ {
+  "id": "relativism",
+  "term": "Relativism",
+  "group": "knowledge",
+  "def": "The view that truth, knowledge or morality are not absolute but relative to a culture, a person or a framework.",
+  "trap": "Unrelated to Einstein's relativity, which is a physical theory and says the laws of physics are the same for every observer.",
+  "also": [
+   "cultural-relativism",
+   "perspectivism",
+   "correspondence-theory"
+  ],
+  "people": [],
+  "source": "https://plato.stanford.edu/entries/relativism/"
+ },
+ {
+  "id": "perspectivism",
+  "term": "Perspectivism",
+  "group": "knowledge",
+  "def": "Nietzsche's view that there is no \"view from nowhere\": all knowing happens from some perspective, shaped by needs and interests.",
+  "analogy": "Every photo of a mountain is taken from somewhere; there's no photo from everywhere.",
+  "also": [
+   "relativism",
+   "will-to-power"
+  ],
+  "people": [
+   "nietzsche"
+  ],
+  "source": "https://plato.stanford.edu/entries/nietzsche/"
+ },
+ {
+  "id": "scientific-realism",
+  "term": "Scientific realism",
+  "group": "knowledge",
+  "def": "The view that our best scientific theories are approximately true, even about things we can't observe, like electrons or genes.",
+  "also": [
+   "instrumentalism",
+   "realism",
+   "naturalism"
+  ],
+  "people": [],
+  "source": "https://plato.stanford.edu/entries/scientific-realism/"
+ },
+ {
+  "id": "instrumentalism",
+  "term": "Instrumentalism",
+  "group": "knowledge",
+  "def": "The view that scientific theories are tools for predicting what we will observe, not literal descriptions of hidden reality.",
+  "analogy": "A weather app is judged by its forecasts, not by whether it \"pictures\" the sky.",
+  "also": [
+   "scientific-realism",
+   "pragmatism"
+  ],
+  "people": [],
+  "source": "https://plato.stanford.edu/entries/scientific-realism/"
+ },
+ {
+  "id": "problem-of-induction",
+  "term": "Problem of induction",
+  "group": "knowledge",
+  "def": "Hume's puzzle: we expect the future to resemble the past, but no argument can show it will without already assuming it.",
+  "analogy": "Russell's chicken, fed every morning, expects breakfast, until the day the farmer wrings its neck.",
+  "also": [
+   "empiricism",
+   "skepticism"
+  ],
+  "people": [
+   "hume",
+   "russell"
+  ],
+  "source": "https://plato.stanford.edu/entries/induction-problem/ ; chicken: Russell, The Problems of Philosophy (1912), ch. 6, https://www.gutenberg.org/cache/epub/5827/pg5827.txt"
+ },
+ {
+  "id": "tabula-rasa",
+  "term": "Tabula rasa",
+  "group": "knowledge",
+  "def": "Latin \"blank slate\": the idea that the mind at birth contains no ideas, and experience writes everything on it. Associated above all with Locke.",
+  "also": [
+   "empiricism",
+   "innate-ideas"
+  ],
+  "people": [
+   "locke",
+   "aristotle",
+   "avicenna"
+  ],
+  "source": "https://plato.stanford.edu/entries/locke/ ; Locke, Essay II.1.2, https://www.gutenberg.org/cache/epub/10615/pg10615.txt",
+  "note": "Locke's own image is \"white paper, void of all characters\"; the Latin tag is older (Aristotle's writing-tablet image in On the Soul). Today \"blank slate\" also names the view that human nature is shaped wholly by upbringing (question `human-nature`, option `blank`)."
+ },
+ {
+  "id": "innate-ideas",
+  "term": "Innate ideas",
+  "group": "knowledge",
+  "def": "Ideas or knowledge we are born with rather than learn, such as (for Descartes) the idea of God or basic truths of logic and mathematics.",
+  "also": [
+   "rationalism",
+   "tabula-rasa",
+   "a-priori"
+  ],
+  "people": [
+   "plato",
+   "descartes",
+   "leibniz",
+   "locke"
+  ],
+  "source": "https://plato.stanford.edu/entries/innateness-history/"
+ },
+ {
+  "id": "cogito",
+  "term": "Cogito",
+  "group": "knowledge",
+  "def": "Descartes's \"I think, therefore I am\" (cogito, ergo sum): even if I doubt everything, my doubting proves that I exist.",
+  "also": [
+   "foundationalism",
+   "skepticism",
+   "dualism",
+   "flying-man"
+  ],
+  "people": [
+   "descartes",
+   "augustine"
+  ],
+  "source": "https://plato.stanford.edu/entries/descartes-epistemology/",
+  "note": "The exact Latin \"cogito, ergo sum\" is from Principles of Philosophy (1644); the Discourse on Method (1637) has the French \"je pense, donc je suis\"; the Meditations (1641) say \"I am, I exist\". Augustine parallel checked in https://plato.stanford.edu/entries/augustine/"
+ },
+ {
+  "id": "ockhams-razor",
+  "term": "Ockham's razor",
+  "group": "knowledge",
+  "def": "\"Don't multiply entities beyond necessity\": prefer the explanation that assumes fewer things. A rule of thumb, not proof that the simplest explanation is true.",
+  "trap": "Popularly misquoted as \"the simplest explanation is usually right\". The razor is about not assuming more than you need.",
+  "also": [
+   "nominalism"
+  ],
+  "people": [],
+  "source": "https://plato.stanford.edu/entries/ockham/",
+  "note": "SEP: the sentiment is Ockham's (William of Ockham, c. 1287-1347), but this famous wording \"is nowhere to be found in his texts\"."
+ },
+ {
+  "id": "socratic-method",
+  "term": "Socratic method",
+  "group": "knowledge",
+  "def": "Testing beliefs by questioning: Socrates asked for a definition, then drew out contradictions in the answers, showing people didn't know what they thought they knew.",
+  "trap": "In schools \"Socratic method\" often just means teaching by asking questions. Socrates' version (the elenchus) aimed to refute and unsettle.",
+  "also": [
+   "socratic-irony",
+   "dialectic"
+  ],
+  "people": [
+   "socrates",
+   "plato"
+  ],
+  "source": "https://plato.stanford.edu/entries/socrates/"
+ },
+ {
+  "id": "socratic-irony",
+  "term": "Socratic irony",
+  "group": "knowledge",
+  "def": "Socrates' habit of professing ignorance and praising others' wisdom while his questions show they don't know what they claim to know.",
+  "trap": "Everyday \"irony\" means sarcasm or an odd coincidence. Socratic irony is a teasing pose of ignorance, and scholars still debate how sincere it was.",
+  "also": [
+   "socratic-method"
+  ],
+  "people": [
+   "socrates"
+  ],
+  "source": "https://plato.stanford.edu/entries/socrates/"
+ },
+ {
+  "id": "epoche",
+  "term": "Epoché",
+  "group": "knowledge",
+  "def": "Greek \"suspension\": the Pyrrhonist practice of withholding judgement when the arguments on both sides seem equally strong.",
+  "also": [
+   "pyrrhonism",
+   "ataraxia",
+   "skepticism"
+  ],
+  "people": [
+   "pyrrho"
+  ],
+  "source": "https://plato.stanford.edu/entries/skepticism-ancient/",
+  "note": "Husserl reused the word for \"bracketing\" the question of the world's existence in phenomenology."
+ },
+ {
+  "id": "mysticism",
+  "term": "Mysticism",
+  "group": "knowledge",
+  "def": "The belief that direct inner experience of ultimate reality or God is possible, beyond ordinary thought and the senses, often through meditation or prayer.",
+  "trap": "Everyday \"mystical\" can mean vague or occult. Philosophers study mystical experience as a claimed source of knowledge.",
+  "also": [
+   "brahman",
+   "nirvana",
+   "dao"
+  ],
+  "people": [
+   "shankara",
+   "al-ghazali",
+   "laozi"
+  ],
+  "source": "https://plato.stanford.edu/entries/mysticism/"
+ },
+ {
+  "id": "physicalism",
+  "term": "Physicalism",
+  "group": "mind",
+  "def": "The view that everything is physical, or depends on the physical; the mind is what the brain does.",
+  "also": [
+   "materialism",
+   "dualism",
+   "functionalism",
+   "hard-problem"
+  ],
+  "people": [
+   "hobbes",
+   "dennett"
+  ],
+  "source": "https://plato.stanford.edu/entries/physicalism/"
+ },
+ {
+  "id": "dualism",
+  "term": "Dualism",
+  "group": "mind",
+  "def": "The view that mind and body are two different kinds of thing: a non-physical mind or soul, and a physical body. The classic version is Descartes's.",
+  "also": [
+   "mind-body-problem",
+   "physicalism",
+   "flying-man",
+   "substance"
+  ],
+  "people": [
+   "descartes",
+   "plato",
+   "avicenna",
+   "chalmers"
+  ],
+  "source": "https://plato.stanford.edu/entries/dualism/"
+ },
+ {
+  "id": "mind-body-problem",
+  "term": "Mind-body problem",
+  "group": "mind",
+  "def": "The question of how the mind (thoughts, feelings, experiences) relates to the body and brain: is it the same thing, or something more?",
+  "also": [
+   "dualism",
+   "physicalism",
+   "hard-problem"
+  ],
+  "people": [
+   "descartes"
+  ],
+  "source": "https://plato.stanford.edu/entries/dualism/"
+ },
+ {
+  "id": "panpsychism",
+  "term": "Panpsychism",
+  "group": "mind",
+  "def": "The view that mind or experience is a basic feature of the world, present in some simple form even in the smallest bits of matter.",
+  "also": [
+   "hard-problem",
+   "physicalism",
+   "idealism"
+  ],
+  "people": [
+   "chalmers",
+   "leibniz"
+  ],
+  "source": "https://plato.stanford.edu/entries/panpsychism/"
+ },
+ {
+  "id": "functionalism",
+  "term": "Functionalism",
+  "group": "mind",
+  "def": "The view that a mental state is defined by what it does (its causes, effects and links to other states), not by what it is made of.",
+  "analogy": "A mousetrap is anything that catches mice, whether wood, plastic or metal.",
+  "also": [
+   "strong-ai",
+   "physicalism"
+  ],
+  "people": [
+   "dennett"
+  ],
+  "source": "https://plato.stanford.edu/entries/functionalism/"
+ },
+ {
+  "id": "strong-ai",
+  "term": "Strong AI",
+  "group": "mind",
+  "def": "Searle's name for the claim that a computer running the right program would literally have a mind and understand, not just simulate understanding.",
+  "also": [
+   "functionalism"
+  ],
+  "people": [],
+  "source": "https://plato.stanford.edu/entries/chinese-room/",
+  "note": "See thought experiment `chinese-room`."
+ },
+ {
+  "id": "hard-problem",
+  "term": "Hard problem of consciousness",
+  "group": "mind",
+  "def": "Chalmers's name (1995) for the puzzle of why brain processes are accompanied by experience at all: why it feels like something to see red.",
+  "also": [
+   "qualia",
+   "philosophical-zombie",
+   "physicalism",
+   "panpsychism"
+  ],
+  "people": [
+   "chalmers",
+   "dennett"
+  ],
+  "source": "https://iep.utm.edu/hard-problem-of-conciousness/"
+ },
+ {
+  "id": "qualia",
+  "term": "Qualia",
+  "group": "mind",
+  "def": "The felt qualities of experience: what it is like to taste coffee, see red or feel pain. Singular: quale.",
+  "also": [
+   "hard-problem",
+   "philosophical-zombie"
+  ],
+  "people": [
+   "chalmers",
+   "dennett"
+  ],
+  "source": "https://plato.stanford.edu/entries/qualia/"
+ },
+ {
+  "id": "philosophical-zombie",
+  "term": "Philosophical zombie",
+  "group": "mind",
+  "def": "An imagined being physically identical to you and behaving exactly like you, but with no inner experience at all. Used to test physicalism.",
+  "trap": "Nothing to do with horror-film zombies: a philosophical zombie looks and acts completely normal.",
+  "also": [
+   "hard-problem",
+   "qualia",
+   "physicalism"
+  ],
+  "people": [
+   "chalmers",
+   "dennett"
+  ],
+  "source": "https://plato.stanford.edu/entries/zombies/",
+  "note": "The term in this sense goes back to Robert Kirk (1974); Chalmers (1996) made it famous."
+ },
+ {
+  "id": "intentional-stance",
+  "term": "Intentional stance",
+  "group": "mind",
+  "def": "Dennett's idea that we predict people, animals and even chess computers by treating them as having beliefs and desires and acting sensibly on them.",
+  "also": [
+   "functionalism"
+  ],
+  "people": [
+   "dennett"
+  ],
+  "source": "https://plato.stanford.edu/entries/intentionality/"
+ },
+ {
+  "id": "animalism",
+  "term": "Animalism",
+  "group": "mind",
+  "def": "The view that you are a human animal, so you last as long as that living organism does, whatever happens to your memories or personality.",
+  "also": [
+   "psychological-continuity",
+   "bundle-theory"
+  ],
+  "people": [],
+  "source": "https://plato.stanford.edu/entries/animalism/"
+ },
+ {
+  "id": "psychological-continuity",
+  "term": "Psychological continuity view",
+  "group": "mind",
+  "def": "The view that you persist over time through overlapping chains of memory, personality and other mental connections, whatever happens to your body.",
+  "also": [
+   "animalism",
+   "bundle-theory"
+  ],
+  "people": [
+   "locke",
+   "parfit"
+  ],
+  "source": "https://plato.stanford.edu/entries/identity-personal/"
+ },
+ {
+  "id": "bundle-theory",
+  "term": "Bundle theory (of the self)",
+  "group": "mind",
+  "def": "Hume's view that the self is not a thing at all, just \"a bundle or collection of different perceptions\" in constant flux.",
+  "also": [
+   "anatta",
+   "psychological-continuity",
+   "substance"
+  ],
+  "people": [
+   "hume",
+   "buddha",
+   "parfit"
+  ],
+  "source": "https://plato.stanford.edu/entries/hume/ ; https://plato.stanford.edu/entries/substance/"
+ },
+ {
+  "id": "determinism",
+  "term": "Determinism",
+  "group": "freedom",
+  "def": "The view that every event is fixed by earlier events plus the laws of nature: given the past, only one future is possible.",
+  "also": [
+   "indeterminism",
+   "fatalism",
+   "compatibilism",
+   "hard-determinism"
+  ],
+  "people": [
+   "spinoza",
+   "hobbes"
+  ],
+  "source": "https://plato.stanford.edu/entries/determinism-causal/"
+ },
+ {
+  "id": "indeterminism",
+  "term": "Indeterminism",
+  "group": "freedom",
+  "def": "The view that not every event is fixed in advance: some happen by chance, or through free choices that could have gone otherwise.",
+  "also": [
+   "determinism",
+   "libertarianism-free-will"
+  ],
+  "people": [
+   "epicurus"
+  ],
+  "source": "https://plato.stanford.edu/entries/determinism-causal/"
+ },
+ {
+  "id": "fatalism",
+  "term": "Fatalism",
+  "group": "freedom",
+  "def": "The view that whatever will happen is bound to happen, whatever we do. Often confused with determinism, which says outcomes depend on causes, including our choices.",
+  "trap": "Everyday \"fatalistic\" means resigned and passive. Philosophers separate fatalism (\"it'll happen anyway\") from determinism (\"it happens because of causes, your decisions among them\").",
+  "also": [
+   "determinism",
+   "amor-fati"
+  ],
+  "people": [],
+  "source": "https://plato.stanford.edu/entries/fatalism/"
+ },
+ {
+  "id": "compatibilism",
+  "term": "Compatibilism",
+  "group": "freedom",
+  "def": "The view that free will and determinism fit together: you act freely when you act on your own reasons, without force, even if causes shaped those reasons.",
+  "also": [
+   "determinism",
+   "libertarianism-free-will",
+   "hard-determinism"
+  ],
+  "people": [
+   "hobbes",
+   "hume",
+   "mill",
+   "dennett"
+  ],
+  "source": "https://plato.stanford.edu/entries/compatibilism/"
+ },
+ {
+  "id": "libertarianism-free-will",
+  "term": "Libertarianism (free will)",
+  "group": "freedom",
+  "def": "The view that we have free will, and that freedom requires our choices not to be fixed by the past: you really could have done otherwise.",
+  "trap": "Shares a name with the political view (`libertarianism-politics`) but is unrelated: this one is about whether choices are caused.",
+  "also": [
+   "compatibilism",
+   "indeterminism",
+   "hard-determinism"
+  ],
+  "people": [
+   "sartre",
+   "descartes"
+  ],
+  "source": "https://plato.stanford.edu/entries/incompatibilism-theories/"
+ },
+ {
+  "id": "hard-determinism",
+  "term": "Hard determinism",
+  "group": "freedom",
+  "def": "The view that determinism is true and leaves no room for free will, so no one is ultimately responsible in the deepest sense.",
+  "also": [
+   "determinism",
+   "hard-incompatibilism",
+   "compatibilism"
+  ],
+  "people": [
+   "spinoza"
+  ],
+  "source": "https://iep.utm.edu/freewill/"
+ },
+ {
+  "id": "hard-incompatibilism",
+  "term": "Hard incompatibilism",
+  "group": "freedom",
+  "def": "The view that free will (of the kind needed for deserved blame) is impossible whether or not determinism is true, because chance gives us no control either.",
+  "also": [
+   "hard-determinism",
+   "retributivism"
+  ],
+  "people": [],
+  "source": "https://plato.stanford.edu/entries/skepticism-moral-responsibility/",
+  "note": "Associated with Derk Pereboom (not one of our 47)."
+ },
+ {
+  "id": "theological-determinism",
+  "term": "Theological determinism",
+  "group": "freedom",
+  "def": "The view that everything happens as God foreknows and wills it, so nothing could happen otherwise than God ordains.",
+  "also": [
+   "occasionalism",
+   "determinism"
+  ],
+  "people": [
+   "al-ghazali",
+   "augustine"
+  ],
+  "source": "https://plato.stanford.edu/entries/free-will-foreknowledge/"
+ },
+ {
+  "id": "occasionalism",
+  "term": "Occasionalism",
+  "group": "freedom",
+  "def": "The view that God is the only true cause: when fire touches cotton, God creates the burning on that occasion; the fire itself does nothing.",
+  "also": [
+   "theological-determinism",
+   "problem-of-induction"
+  ],
+  "people": [
+   "al-ghazali"
+  ],
+  "source": "https://plato.stanford.edu/entries/occasionalism/ ; https://plato.stanford.edu/entries/arabic-islamic-causation/",
+  "note": "Held by Ash'arite theologians and later by Malebranche. SEP's al-Ghazali entry discusses how fully al-Ghazali himself committed to it; treat him as its best-known defender, with that caveat."
+ },
+ {
+  "id": "moral-realism",
+  "term": "Moral realism",
+  "group": "ethics",
+  "def": "The view that there are objective moral facts: some things really are right or wrong, whatever anyone thinks or feels about them.",
+  "also": [
+   "error-theory",
+   "expressivism",
+   "cultural-relativism",
+   "natural-law"
+  ],
+  "people": [
+   "plato",
+   "kant",
+   "aquinas",
+   "parfit"
+  ],
+  "source": "https://plato.stanford.edu/entries/moral-realism/"
+ },
+ {
+  "id": "cultural-relativism",
+  "term": "Cultural relativism (moral relativism)",
+  "group": "ethics",
+  "def": "The view that right and wrong are set by each culture's standards, so no culture's morality is objectively better than another's.",
+  "trap": "Not the same as the research rule of anthropologists to understand a culture on its own terms before judging it; that method doesn't claim all moralities are equally valid.",
+  "also": [
+   "relativism",
+   "moral-realism"
+  ],
+  "people": [],
+  "source": "https://plato.stanford.edu/entries/moral-relativism/"
+ },
+ {
+  "id": "expressivism",
+  "term": "Expressivism",
+  "group": "ethics",
+  "def": "The view that moral statements express attitudes rather than describe facts: \"cruelty is wrong\" works roughly like \"Boo to cruelty!\".",
+  "also": [
+   "sentimentalism",
+   "error-theory",
+   "moral-realism"
+  ],
+  "people": [],
+  "source": "https://plato.stanford.edu/entries/moral-cognitivism/"
+ },
+ {
+  "id": "sentimentalism",
+  "term": "Sentimentalism",
+  "group": "ethics",
+  "def": "The view that morality is grounded in human feelings such as sympathy and approval, rather than in reason alone. Hume is the classic sentimentalist.",
+  "trap": "Everyday \"sentimental\" means soppy or nostalgic. Moral sentimentalism is a theory that moral judgement rests on emotion.",
+  "also": [
+   "expressivism",
+   "is-ought-gap"
+  ],
+  "people": [
+   "hume"
+  ],
+  "source": "https://plato.stanford.edu/entries/moral-sentimentalism/"
+ },
+ {
+  "id": "error-theory",
+  "term": "Error theory",
+  "group": "ethics",
+  "def": "The view that moral claims try to state objective facts, but there are none, so all such claims are false. J. L. Mackie's position.",
+  "also": [
+   "nihilism",
+   "moral-realism",
+   "expressivism"
+  ],
+  "people": [],
+  "source": "https://plato.stanford.edu/entries/moral-anti-realism/"
+ },
+ {
+  "id": "nihilism",
+  "term": "Nihilism",
+  "group": "meaning",
+  "def": "Rejecting something most people take for granted: that life has meaning (existential nihilism), that there are moral truths (moral nihilism), or that knowledge is possible.",
+  "trap": "Everyday \"nihilist\" means an edgy pessimist who cares about nothing. Nietzsche, often called a nihilist, saw nihilism as a crisis of values to be overcome.",
+  "also": [
+   "error-theory",
+   "death-of-god",
+   "absurdism"
+  ],
+  "people": [
+   "nietzsche",
+   "schopenhauer"
+  ],
+  "source": "https://iep.utm.edu/nihilism/"
+ },
+ {
+  "id": "consequentialism",
+  "term": "Consequentialism",
+  "group": "ethics",
+  "def": "The view that whether an act is right depends only on its consequences: the right act produces the best overall outcome.",
+  "also": [
+   "utilitarianism",
+   "deontology",
+   "effective-altruism"
+  ],
+  "people": [
+   "mill",
+   "singer"
+  ],
+  "source": "https://plato.stanford.edu/entries/consequentialism/"
+ },
+ {
+  "id": "utilitarianism",
+  "term": "Utilitarianism",
+  "group": "ethics",
+  "def": "The kind of consequentialism that says the right act produces the greatest total well-being, counting everyone's happiness equally. Founded by Bentham, developed by Mill.",
+  "trap": "Everyday \"utilitarian\" means plain and functional (\"a utilitarian building\"). The ethical theory is about maximizing happiness, not about looks.",
+  "also": [
+   "utility",
+   "greatest-happiness-principle",
+   "consequentialism",
+   "hedonism"
+  ],
+  "people": [
+   "mill",
+   "singer"
+  ],
+  "source": "https://plato.stanford.edu/entries/utilitarianism-history/"
+ },
+ {
+  "id": "utility",
+  "term": "Utility",
+  "group": "ethics",
+  "def": "In utilitarianism, well-being or happiness: whatever is good for people (and animals). Bentham's \"principle of utility\" tells us to maximize it.",
+  "trap": "Everyday \"utility\" means usefulness, or the gas and water company. Here it means happiness or welfare.",
+  "also": [
+   "utilitarianism",
+   "greatest-happiness-principle"
+  ],
+  "people": [
+   "mill"
+  ],
+  "source": "https://plato.stanford.edu/entries/bentham/"
+ },
+ {
+  "id": "greatest-happiness-principle",
+  "term": "Greatest happiness principle",
+  "group": "ethics",
+  "def": "Mill's statement of utilitarianism: actions are right as they tend to promote happiness, wrong as they tend to produce the reverse of happiness.",
+  "also": [
+   "utilitarianism",
+   "utility",
+   "higher-and-lower-pleasures"
+  ],
+  "people": [
+   "mill"
+  ],
+  "source": "https://plato.stanford.edu/entries/mill-moral-political/"
+ },
+ {
+  "id": "higher-and-lower-pleasures",
+  "term": "Higher and lower pleasures",
+  "group": "ethics",
+  "def": "Mill's claim that pleasures of the intellect, feeling and imagination are better in kind than bodily ones: \"better Socrates dissatisfied than a fool satisfied\".",
+  "also": [
+   "hedonism",
+   "utilitarianism"
+  ],
+  "people": [
+   "mill"
+  ],
+  "source": "https://plato.stanford.edu/entries/mill-moral-political/"
+ },
+ {
+  "id": "deontology",
+  "term": "Deontology",
+  "group": "ethics",
+  "def": "Ethics of duty: some acts are required or forbidden in themselves, whatever the results, such as lying or killing the innocent. Kant is the classic deontologist.",
+  "also": [
+   "categorical-imperative",
+   "consequentialism",
+   "double-effect"
+  ],
+  "people": [
+   "kant"
+  ],
+  "source": "https://plato.stanford.edu/entries/ethics-deontological/"
+ },
+ {
+  "id": "categorical-imperative",
+  "term": "Categorical imperative",
+  "group": "ethics",
+  "def": "Kant's supreme moral principle: act only on rules you could will everyone to follow, and never treat a person merely as a tool.",
+  "also": [
+   "deontology",
+   "consequentialism"
+  ],
+  "people": [
+   "kant"
+  ],
+  "source": "https://plato.stanford.edu/entries/kant-moral/",
+  "note": "\"Categorical\" = unconditional: it binds you whatever your goals, unlike \"if you want X, do Y\" (a hypothetical imperative). Main source: Groundwork of the Metaphysics of Morals (1785)."
+ },
+ {
+  "id": "virtue-ethics",
+  "term": "Virtue ethics",
+  "group": "ethics",
+  "def": "Ethics centred on character: the right act is what a wise, good person would do, and the aim is to become such a person and flourish.",
+  "trap": "Everyday \"virtue\" can sound prim, or suggest \"virtue signalling\". Here virtues are excellences of character like courage, honesty and practical wisdom.",
+  "also": [
+   "arete",
+   "eudaimonia",
+   "golden-mean",
+   "ren"
+  ],
+  "people": [
+   "aristotle",
+   "confucius",
+   "aquinas"
+  ],
+  "source": "https://plato.stanford.edu/entries/ethics-virtue/"
+ },
+ {
+  "id": "arete",
+  "term": "Arete",
+  "group": "ancient",
+  "def": "Greek \"excellence\" or \"virtue\": being good at being what you are, from a sharp knife to a brave, wise human being.",
+  "also": [
+   "virtue-ethics",
+   "eudaimonia"
+  ],
+  "people": [
+   "socrates",
+   "plato",
+   "aristotle"
+  ],
+  "source": "https://plato.stanford.edu/entries/ethics-virtue/"
+ },
+ {
+  "id": "golden-mean",
+  "term": "Golden mean",
+  "group": "ancient",
+  "def": "Aristotle's idea that each virtue lies between two vices, one of excess and one of deficiency: courage sits between cowardice and recklessness.",
+  "analogy": "Like seasoning food: too little or too much spoils it, and the right amount depends on the dish.",
+  "trap": "Not the \"golden ratio\" of mathematics, and not \"always pick the average\". The right point depends on the situation: sometimes great anger is the mean.",
+  "also": [
+   "virtue-ethics",
+   "eudaimonia"
+  ],
+  "people": [
+   "aristotle",
+   "confucius"
+  ],
+  "source": "https://plato.stanford.edu/entries/aristotle-ethics/",
+  "note": "Aristotle speaks of \"the mean\"; \"golden\" is a later popular label."
+ },
+ {
+  "id": "eudaimonia",
+  "term": "Eudaimonia",
+  "group": "ancient",
+  "def": "Greek \"flourishing\" or \"living well\": for Aristotle, the highest human good, a whole life of active virtue and reason, not a passing feeling.",
+  "trap": "Usually translated \"happiness\", but it is not a mood: it is closer to \"a life that went really well\".",
+  "also": [
+   "virtue-ethics",
+   "arete",
+   "objective-list-theory"
+  ],
+  "people": [
+   "aristotle",
+   "socrates",
+   "plato",
+   "marcus-aurelius",
+   "epicurus"
+  ],
+  "source": "https://plato.stanford.edu/entries/aristotle-ethics/"
+ },
+ {
+  "id": "divine-command-theory",
+  "term": "Divine command theory",
+  "group": "ethics",
+  "def": "The view that what makes an act right or wrong is that God commands or forbids it.",
+  "also": [
+   "euthyphro-dilemma",
+   "natural-law",
+   "theism"
+  ],
+  "people": [],
+  "source": "https://iep.utm.edu/divine-command-theory/ ; https://plato.stanford.edu/entries/voluntarism-theological/"
+ },
+ {
+  "id": "euthyphro-dilemma",
+  "term": "Euthyphro dilemma",
+  "group": "ethics",
+  "def": "Plato's question: is something good because God (or the gods) commands it, or does God command it because it is good?",
+  "also": [
+   "divine-command-theory",
+   "moral-realism"
+  ],
+  "people": [
+   "socrates",
+   "plato"
+  ],
+  "source": "https://iep.utm.edu/divine-command-theory/"
+ },
+ {
+  "id": "contractualism",
+  "term": "Contractualism",
+  "group": "ethics",
+  "def": "The view that an act is wrong if it would be forbidden by principles that no one could reasonably reject. T. M. Scanlon's theory.",
+  "also": [
+   "social-contract",
+   "veil-of-ignorance"
+  ],
+  "people": [
+   "rawls"
+  ],
+  "source": "https://plato.stanford.edu/entries/contractualism/"
+ },
+ {
+  "id": "double-effect",
+  "term": "Doctrine of double effect",
+  "group": "ethics",
+  "def": "The principle that causing harm as a foreseen side effect of a good action can be allowed, when intending the same harm as your means would not.",
+  "analogy": "A doctor easing pain may accept that the morphine shortens life, but may not aim at death.",
+  "also": [
+   "deontology",
+   "natural-law"
+  ],
+  "people": [
+   "aquinas"
+  ],
+  "source": "https://plato.stanford.edu/entries/double-effect/",
+  "note": "See thought experiment `trolley-problem`. Usually traced to Aquinas's discussion of killing in self-defence."
+ },
+ {
+  "id": "impartialism",
+  "term": "Impartialism",
+  "group": "ethics",
+  "def": "The view that morality requires giving everyone's interests equal weight, without favouring yourself or the people close to you.",
+  "also": [
+   "jian-ai",
+   "utilitarianism",
+   "graded-care",
+   "effective-altruism"
+  ],
+  "people": [
+   "mozi",
+   "mill",
+   "singer"
+  ],
+  "source": "https://plato.stanford.edu/entries/impartiality/"
+ },
+ {
+  "id": "ethical-egoism",
+  "term": "Ethical egoism",
+  "group": "ethics",
+  "def": "The view that each person ought to do what is in their own self-interest. Ayn Rand defended a \"rational\" version.",
+  "trap": "Not egotism (vanity), and not psychological egoism (the claim that people always do act selfishly). Ethical egoism is a claim about what we ought to do.",
+  "also": [
+   "impartialism"
+  ],
+  "people": [
+   "rand"
+  ],
+  "source": "https://plato.stanford.edu/entries/egoism/"
+ },
+ {
+  "id": "speciesism",
+  "term": "Speciesism",
+  "group": "ethics",
+  "def": "Giving less moral weight to a being's interests, such as its suffering, simply because it isn't human. Term coined by Richard Ryder, made famous by Peter Singer.",
+  "also": [
+   "utilitarianism",
+   "impartialism"
+  ],
+  "people": [
+   "singer"
+  ],
+  "source": "https://plato.stanford.edu/entries/moral-animal/"
+ },
+ {
+  "id": "effective-altruism",
+  "term": "Effective altruism",
+  "group": "ethics",
+  "def": "A movement inspired largely by Peter Singer that asks how to do the most good with our time and money, using evidence to choose causes and charities.",
+  "also": [
+   "utilitarianism",
+   "impartialism"
+  ],
+  "people": [
+   "singer"
+  ],
+  "source": "https://plato.stanford.edu/entries/philanthropy/ ; https://plato.stanford.edu/entries/impartiality/",
+  "note": "See thought experiment `drowning-child`."
+ },
+ {
+  "id": "is-ought-gap",
+  "term": "Is-ought gap",
+  "group": "ethics",
+  "def": "Hume's point that you can't logically get what ought to be from facts about what is, unless you add a value premise.",
+  "analogy": "\"Smoking causes cancer\" alone doesn't give \"you shouldn't smoke\"; you also need \"you ought to avoid harm\".",
+  "also": [
+   "sentimentalism",
+   "natural-law"
+  ],
+  "people": [
+   "hume"
+  ],
+  "source": "https://plato.stanford.edu/entries/hume-moral/"
+ },
+ {
+  "id": "natural-law",
+  "term": "Natural law",
+  "group": "ethics",
+  "def": "The view that a moral law is built into human nature and knowable by reason, e.g. that life, knowledge and friendship are goods to pursue. Classic version: Aquinas.",
+  "trap": "Not the \"laws of nature\" of physics. Natural law here is a moral standard grounded in human nature.",
+  "also": [
+   "divine-command-theory",
+   "double-effect",
+   "teleology"
+  ],
+  "people": [
+   "aquinas",
+   "locke"
+  ],
+  "source": "https://plato.stanford.edu/entries/natural-law-ethics/"
+ },
+ {
+  "id": "hedonism",
+  "term": "Hedonism",
+  "group": "meaning",
+  "def": "The view that pleasure is the only thing good in itself and pain the only thing bad in itself, so a good life is a pleasant one.",
+  "trap": "Everyday \"hedonist\" means a party animal. Epicurus, the most famous ancient hedonist, recommended limiting desires and simple pleasures.",
+  "also": [
+   "epicureanism",
+   "ataraxia",
+   "utilitarianism",
+   "higher-and-lower-pleasures"
+  ],
+  "people": [
+   "epicurus",
+   "mill"
+  ],
+  "source": "https://plato.stanford.edu/entries/hedonism/",
+  "note": "Philosophers separate ethical hedonism (above) from psychological hedonism (we in fact always seek pleasure)."
+ },
+ {
+  "id": "desire-satisfaction",
+  "term": "Desire satisfaction theory",
+  "group": "meaning",
+  "def": "The view that your life goes well to the extent that you get what you want, or what you would want if fully informed.",
+  "also": [
+   "hedonism",
+   "objective-list-theory"
+  ],
+  "people": [],
+  "source": "https://plato.stanford.edu/entries/well-being/"
+ },
+ {
+  "id": "objective-list-theory",
+  "term": "Objective list theory",
+  "group": "meaning",
+  "def": "The view that some things are good for you whether or not you want or enjoy them, such as knowledge, friendship, achievement and health.",
+  "also": [
+   "eudaimonia",
+   "hedonism",
+   "desire-satisfaction"
+  ],
+  "people": [
+   "aristotle",
+   "parfit"
+  ],
+  "source": "https://plato.stanford.edu/entries/well-being/"
+ },
+ {
+  "id": "theism",
+  "term": "Theism",
+  "group": "god",
+  "def": "Belief in a personal God who created the world, knows and cares about it, and can act in it, as in Judaism, Christianity and Islam.",
+  "also": [
+   "deism",
+   "pantheism",
+   "atheism",
+   "agnosticism"
+  ],
+  "people": [
+   "augustine",
+   "aquinas",
+   "avicenna",
+   "al-ghazali",
+   "descartes",
+   "pascal",
+   "kierkegaard"
+  ],
+  "source": "https://iep.utm.edu/god-west/ ; https://plato.stanford.edu/entries/philosophy-religion/"
+ },
+ {
+  "id": "deism",
+  "term": "Deism",
+  "group": "god",
+  "def": "Belief in a God who created the world and its laws but does not intervene: no miracles, no revelation. Popular in the 18th-century Enlightenment.",
+  "analogy": "A watchmaker who builds and winds the watch, then lets it run.",
+  "also": [
+   "theism",
+   "natural-theology",
+   "argument-from-design"
+  ],
+  "people": [
+   "rousseau"
+  ],
+  "source": "https://iep.utm.edu/god-west/",
+  "note": "The question bank's `distant` option also covers Epicurus's untroubled gods and Aristotle's unmoved mover, which are not deism in the strict 18th-century sense (Aristotle's god did not create the world)."
+ },
+ {
+  "id": "pantheism",
+  "term": "Pantheism",
+  "group": "god",
+  "def": "The view that God and the universe (or nature) are one and the same, so God is not a person outside the world.",
+  "also": [
+   "theism",
+   "brahman",
+   "logos"
+  ],
+  "people": [
+   "spinoza",
+   "marcus-aurelius",
+   "shankara"
+  ],
+  "source": "https://plato.stanford.edu/entries/pantheism/ ; https://plato.stanford.edu/entries/spinoza/"
+ },
+ {
+  "id": "agnosticism",
+  "term": "Agnosticism",
+  "group": "god",
+  "def": "The view that we do not, or cannot, know whether God exists, so we should neither affirm nor deny it.",
+  "also": [
+   "atheism",
+   "theism",
+   "evidentialism"
+  ],
+  "people": [
+   "russell",
+   "hume"
+  ],
+  "source": "https://plato.stanford.edu/entries/atheism-agnosticism/",
+  "note": "Term coined by T. H. Huxley (1869); SEP's atheism-agnosticism entry discusses Huxley's usage (year recalled, not checked)."
+ },
+ {
+  "id": "atheism",
+  "term": "Atheism",
+  "group": "god",
+  "def": "The view that God does not exist (or that there are no gods). Sometimes used more loosely for simply lacking belief in God.",
+  "also": [
+   "agnosticism",
+   "naturalism",
+   "problem-of-evil"
+  ],
+  "people": [
+   "marx",
+   "nietzsche",
+   "sartre",
+   "beauvoir",
+   "rand",
+   "dennett",
+   "singer"
+  ],
+  "source": "https://plato.stanford.edu/entries/atheism-agnosticism/"
+ },
+ {
+  "id": "natural-theology",
+  "term": "Natural theology",
+  "group": "god",
+  "def": "Trying to show that God exists, and what God is like, by reason and evidence open to everyone, without relying on scripture or revelation.",
+  "also": [
+   "cosmological-argument",
+   "argument-from-design",
+   "five-ways",
+   "fideism"
+  ],
+  "people": [
+   "aquinas",
+   "avicenna",
+   "leibniz"
+  ],
+  "source": "https://plato.stanford.edu/entries/natural-theology/"
+ },
+ {
+  "id": "argument-from-design",
+  "term": "Argument from design",
+  "group": "god",
+  "def": "The argument that the order and apparent purpose in nature, from eyes to the laws of physics, are best explained by an intelligent designer.",
+  "also": [
+   "teleology",
+   "natural-theology",
+   "deism"
+  ],
+  "people": [
+   "aquinas",
+   "hume"
+  ],
+  "source": "https://plato.stanford.edu/entries/teleological-arguments/"
+ },
+ {
+  "id": "ontological-argument",
+  "term": "Ontological argument",
+  "group": "god",
+  "def": "An argument that God exists from the very idea of God: a being than which no greater can be conceived must exist in reality, not just in thought.",
+  "also": [
+   "natural-theology",
+   "cosmological-argument"
+  ],
+  "people": [
+   "descartes",
+   "leibniz",
+   "kant",
+   "aquinas"
+  ],
+  "source": "https://plato.stanford.edu/entries/ontological-arguments/",
+  "note": "First formulated by Anselm of Canterbury (not one of our 47)."
+ },
+ {
+  "id": "five-ways",
+  "term": "Five ways",
+  "group": "god",
+  "def": "Aquinas's five short arguments for God: from motion, from causes, from contingency, from degrees of perfection, and from the goal-directed order of nature.",
+  "also": [
+   "cosmological-argument",
+   "argument-from-design",
+   "unmoved-mover"
+  ],
+  "people": [
+   "aquinas"
+  ],
+  "source": "https://plato.stanford.edu/entries/aquinas/",
+  "note": "Summa Theologiae I, q. 2, a. 3."
+ },
+ {
+  "id": "unmoved-mover",
+  "term": "Unmoved mover",
+  "group": "ancient",
+  "def": "Aristotle's ultimate cause of all motion: an eternal, unchanging being that moves the heavens not by pushing but as an object of love and thought.",
+  "also": [
+   "four-causes",
+   "five-ways",
+   "necessary-being"
+  ],
+  "people": [
+   "aristotle",
+   "aquinas"
+  ],
+  "source": "https://plato.stanford.edu/entries/aristotle-metaphysics/"
+ },
+ {
+  "id": "problem-of-evil",
+  "term": "Problem of evil",
+  "group": "god",
+  "def": "If God is all-powerful, all-knowing and wholly good, why do evil and suffering exist? The most discussed argument against God's existence.",
+  "also": [
+   "theodicy",
+   "best-of-all-possible-worlds",
+   "atheism"
+  ],
+  "people": [
+   "augustine",
+   "leibniz",
+   "hume"
+  ],
+  "source": "https://plato.stanford.edu/entries/evil/ ; https://iep.utm.edu/evil-log/",
+  "note": "The famous trilemma is traditionally credited to Epicurus, but the only source is the Christian writer Lactantius (De Ira Dei 13); no surviving text of Epicurus contains it. Hume (Dialogues, Part 10) quotes it as \"Epicurus's old questions\". Treat the Epicurus attribution as doubtful."
+ },
+ {
+  "id": "theodicy",
+  "term": "Theodicy",
+  "group": "god",
+  "def": "An attempt to justify God in the face of evil: to explain why a good God allows suffering. The word was coined by Leibniz (1710).",
+  "also": [
+   "problem-of-evil",
+   "best-of-all-possible-worlds"
+  ],
+  "people": [
+   "leibniz",
+   "augustine"
+  ],
+  "source": "https://plato.stanford.edu/entries/leibniz-evil/"
+ },
+ {
+  "id": "best-of-all-possible-worlds",
+  "term": "Best of all possible worlds",
+  "group": "early-modern",
+  "def": "Leibniz's claim that a perfect God must have created the best world possible, so even its evils belong to the best overall whole.",
+  "trap": "Since Voltaire's satire Candide, the phrase is used to mock naive optimism (\"all is for the best\"). Leibniz's claim is a careful argument, not cheerfulness.",
+  "also": [
+   "theodicy",
+   "principle-of-sufficient-reason",
+   "problem-of-evil"
+  ],
+  "people": [
+   "leibniz"
+  ],
+  "source": "https://plato.stanford.edu/entries/leibniz-evil/"
+ },
+ {
+  "id": "fideism",
+  "term": "Fideism",
+  "group": "god",
+  "def": "The view that religious belief rests on faith rather than reason, and may rightly go beyond, or even against, what reason can prove.",
+  "also": [
+   "leap-of-faith",
+   "pascals-wager",
+   "will-to-believe",
+   "natural-theology"
+  ],
+  "people": [
+   "kierkegaard",
+   "pascal"
+  ],
+  "source": "https://plato.stanford.edu/entries/fideism/"
+ },
+ {
+  "id": "evidentialism",
+  "term": "Evidentialism",
+  "group": "god",
+  "def": "The view that a belief is justified only if it is supported by enough evidence; applied to religion: believe in God only if the evidence shows it.",
+  "also": [
+   "fideism",
+   "will-to-believe",
+   "agnosticism"
+  ],
+  "people": [
+   "russell"
+  ],
+  "source": "https://iep.utm.edu/evidentialism/",
+  "note": "Classic statement: W. K. Clifford (1877), \"it is wrong always, everywhere, and for anyone, to believe anything upon insufficient evidence\", answered by James's `will-to-believe`."
+ },
+ {
+  "id": "pascals-wager",
+  "term": "Pascal's wager",
+  "group": "god",
+  "def": "Pascal's argument that it is rational to bet on God: if God exists you gain infinitely, and if not you lose little.",
+  "also": [
+   "fideism",
+   "will-to-believe"
+  ],
+  "people": [
+   "pascal"
+  ],
+  "source": "https://plato.stanford.edu/entries/pascal-wager/",
+  "note": "See thought experiment `pascals-wager`."
+ },
+ {
+  "id": "leap-of-faith",
+  "term": "Leap of faith",
+  "group": "god",
+  "def": "Kierkegaard's idea that faith is a passionate personal commitment beyond what reason can prove, not the conclusion of an argument.",
+  "also": [
+   "fideism",
+   "existentialism"
+  ],
+  "people": [
+   "kierkegaard"
+  ],
+  "source": "https://iep.utm.edu/kierkega/ ; https://plato.stanford.edu/entries/kierkegaard/",
+  "note": "Kierkegaard writes of \"the leap\"; \"leap of faith\" is the standard label for his idea (IEP uses it). Whether the exact phrase occurs in his texts was not checked, so don't present it as a quotation."
+ },
+ {
+  "id": "will-to-believe",
+  "term": "Will to believe",
+  "group": "god",
+  "def": "William James's argument (1896) that when evidence can't settle a live, momentous and unavoidable choice, such as religious belief, we may let our passions decide.",
+  "also": [
+   "evidentialism",
+   "pascals-wager",
+   "pragmatism",
+   "fideism"
+  ],
+  "people": [
+   "james"
+  ],
+  "source": "https://plato.stanford.edu/entries/james/",
+  "note": "Lecture and article 1896; collected in The Will to Believe and Other Essays (1897), per SEP."
+ },
+ {
+  "id": "retributivism",
+  "term": "Retributivism",
+  "group": "society",
+  "def": "The view that punishment is justified because wrongdoers deserve it, in proportion to the wrong they did, not because of its good effects.",
+  "trap": "Not revenge: retributivists insist punishment must be proportionate, imposed by a fair authority, and never more than deserved.",
+  "also": [
+   "deterrence",
+   "rehabilitation",
+   "desert"
+  ],
+  "people": [
+   "kant"
+  ],
+  "source": "https://plato.stanford.edu/entries/justice-retributive/"
+ },
+ {
+  "id": "deterrence",
+  "term": "Deterrence",
+  "group": "society",
+  "def": "Justifying punishment by its future effects: it discourages the offender and others from committing crimes.",
+  "also": [
+   "retributivism",
+   "rehabilitation",
+   "utilitarianism"
+  ],
+  "people": [
+   "hobbes",
+   "mill"
+  ],
+  "source": "https://plato.stanford.edu/entries/legal-punishment/"
+ },
+ {
+  "id": "rehabilitation",
+  "term": "Rehabilitation",
+  "group": "society",
+  "def": "Punishing, or treating, offenders in order to reform them, so that they can return to society and won't offend again.",
+  "also": [
+   "deterrence",
+   "retributivism"
+  ],
+  "people": [],
+  "source": "https://plato.stanford.edu/entries/legal-punishment/"
+ },
+ {
+  "id": "paternalism",
+  "term": "Paternalism",
+  "group": "society",
+  "def": "Limiting someone's freedom for their own good, against their will. Soft paternalism only steps in when a choice isn't fully informed or voluntary.",
+  "analogy": "Soft: stopping someone stepping onto a bridge they don't know is broken.",
+  "also": [
+   "harm-principle",
+   "perfectionism"
+  ],
+  "people": [],
+  "source": "https://plato.stanford.edu/entries/paternalism/",
+  "note": "The unsafe-bridge example is Mill's own (On Liberty, ch. 5), widely used for soft paternalism."
+ },
+ {
+  "id": "perfectionism",
+  "term": "Perfectionism (political)",
+  "group": "society",
+  "def": "The view that the state may actively promote good ways of life and virtue, not just protect rights and stay neutral.",
+  "trap": "Everyday \"perfectionism\" is a personality trait: demanding flawlessness of yourself. The philosophical view is about what governments may promote.",
+  "also": [
+   "paternalism",
+   "harm-principle",
+   "eudaimonia"
+  ],
+  "people": [
+   "aristotle",
+   "plato",
+   "confucius"
+  ],
+  "source": "https://plato.stanford.edu/entries/perfectionism-moral/"
+ },
+ {
+  "id": "harm-principle",
+  "term": "Harm principle",
+  "group": "society",
+  "def": "Mill's rule that the only good reason to use power over someone against their will is to prevent harm to others, never just to protect them from themselves.",
+  "also": [
+   "paternalism",
+   "libertarianism-politics",
+   "utilitarianism"
+  ],
+  "people": [
+   "mill"
+  ],
+  "source": "https://plato.stanford.edu/entries/mill-moral-political/",
+  "note": "On Liberty (1859)."
+ },
+ {
+  "id": "libertarianism-politics",
+  "term": "Libertarianism (politics)",
+  "group": "society",
+  "def": "The political view that people own themselves and may freely use their property and make agreements, so the state should be minimal or very limited.",
+  "trap": "Shares a name with the free-will view (`libertarianism-free-will`) but is unrelated. In US politics it also names a party and a movement.",
+  "also": [
+   "entitlement-theory",
+   "harm-principle",
+   "anarchism"
+  ],
+  "people": [
+   "nozick",
+   "rand"
+  ],
+  "source": "https://plato.stanford.edu/entries/libertarianism/"
+ },
+ {
+  "id": "entitlement-theory",
+  "term": "Entitlement theory",
+  "group": "society",
+  "def": "Nozick's theory of justice: whatever people end up with is just if it came from fair acquisition and free transfers, whatever the overall pattern.",
+  "analogy": "Fans each pay a little to watch a star play; his resulting fortune is just, says Nozick.",
+  "also": [
+   "libertarianism-politics",
+   "difference-principle"
+  ],
+  "people": [
+   "nozick"
+  ],
+  "source": "https://plato.stanford.edu/entries/nozick-political/",
+  "note": "Anarchy, State, and Utopia (1974). The analogy is Nozick's Wilt Chamberlain example."
+ },
+ {
+  "id": "difference-principle",
+  "term": "Difference principle",
+  "group": "society",
+  "def": "Rawls's rule that social and economic inequalities are fair only if they work to the benefit of the least advantaged members of society.",
+  "also": [
+   "original-position",
+   "veil-of-ignorance",
+   "egalitarianism"
+  ],
+  "people": [
+   "rawls"
+  ],
+  "source": "https://plato.stanford.edu/entries/rawls/"
+ },
+ {
+  "id": "original-position",
+  "term": "Original position",
+  "group": "society",
+  "def": "Rawls's imagined meeting where people choose society's basic principles of justice from behind a veil of ignorance.",
+  "also": [
+   "veil-of-ignorance",
+   "difference-principle",
+   "social-contract"
+  ],
+  "people": [
+   "rawls"
+  ],
+  "source": "https://plato.stanford.edu/entries/original-position/"
+ },
+ {
+  "id": "veil-of-ignorance",
+  "term": "Veil of ignorance",
+  "group": "society",
+  "def": "Rawls's device for fairness: choose society's rules without knowing who you'll be: rich or poor, gifted or not, which gender, race or religion.",
+  "analogy": "One child cuts the cake, the other picks first: fair slices follow.",
+  "also": [
+   "original-position",
+   "difference-principle",
+   "contractualism"
+  ],
+  "people": [
+   "rawls"
+  ],
+  "source": "https://plato.stanford.edu/entries/original-position/",
+  "note": "See thought experiment `veil-of-ignorance`."
+ },
+ {
+  "id": "egalitarianism",
+  "term": "Egalitarianism",
+  "group": "society",
+  "def": "The view that people should be treated as equals, often meaning that income, wealth or opportunities should be shared more equally.",
+  "also": [
+   "difference-principle",
+   "socialism"
+  ],
+  "people": [
+   "rawls"
+  ],
+  "source": "https://plato.stanford.edu/entries/egalitarianism/"
+ },
+ {
+  "id": "socialism",
+  "term": "Socialism",
+  "group": "society",
+  "def": "Political and economic views favouring shared, social ownership or control of the means of production, aiming at equality and meeting everyone's needs.",
+  "also": [
+   "historical-materialism",
+   "class-struggle",
+   "egalitarianism"
+  ],
+  "people": [
+   "marx"
+  ],
+  "source": "https://plato.stanford.edu/entries/socialism/",
+  "note": "\"From each according to his ability, to each according to his needs\" is Marx, Critique of the Gotha Programme (1875); SEP's Marx entry confirms the source."
+ },
+ {
+  "id": "desert",
+  "term": "Desert (and meritocracy)",
+  "group": "society",
+  "def": "Desert: getting what you deserve because of what you did or what you're like. A meritocracy hands out rewards and positions according to merit.",
+  "trap": "\"Just deserts\" (what you deserve) is spelled like the sandy desert, not like dessert.",
+  "also": [
+   "retributivism",
+   "entitlement-theory"
+  ],
+  "people": [
+   "aristotle"
+  ],
+  "source": "https://plato.stanford.edu/entries/desert/"
+ },
+ {
+  "id": "social-contract",
+  "term": "Social contract",
+  "group": "society",
+  "def": "The idea that political authority, or morality itself, rests on an agreement, real or imagined, among free and equal people.",
+  "also": [
+   "state-of-nature",
+   "general-will",
+   "original-position",
+   "contractualism"
+  ],
+  "people": [
+   "hobbes",
+   "locke",
+   "rousseau",
+   "rawls"
+  ],
+  "source": "https://iep.utm.edu/soc-cont/ ; https://plato.stanford.edu/entries/contractarianism/"
+ },
+ {
+  "id": "state-of-nature",
+  "term": "State of nature",
+  "group": "society",
+  "def": "Life without any government. Hobbes thought it would be a war of all against all, life \"nasty, brutish, and short\"; Locke and Rousseau were more hopeful.",
+  "also": [
+   "social-contract",
+   "general-will"
+  ],
+  "people": [
+   "hobbes",
+   "locke",
+   "rousseau"
+  ],
+  "source": "https://plato.stanford.edu/entries/hobbes-moral/"
+ },
+ {
+  "id": "general-will",
+  "term": "General will",
+  "group": "society",
+  "def": "Rousseau's idea of what the people, as one body, will for the common good, as opposed to the sum of everyone's private interests.",
+  "also": [
+   "social-contract",
+   "state-of-nature"
+  ],
+  "people": [
+   "rousseau"
+  ],
+  "source": "https://plato.stanford.edu/entries/rousseau/"
+ },
+ {
+  "id": "anarchism",
+  "term": "Anarchism",
+  "group": "society",
+  "def": "The view that the state is illegitimate or unnecessary. Philosophical anarchism: no one has a general duty to obey the state, though it needn't be abolished.",
+  "trap": "Everyday \"anarchy\" means chaos and violence. Most anarchist thinkers favour peaceful, voluntary cooperation instead of government.",
+  "also": [
+   "libertarianism-politics",
+   "social-contract",
+   "wu-wei"
+  ],
+  "people": [
+   "zhuangzi"
+  ],
+  "source": "https://plato.stanford.edu/entries/anarchism/"
+ },
+ {
+  "id": "virtu",
+  "term": "Virtù",
+  "group": "society",
+  "def": "Machiavelli's word for a leader's skill, energy and boldness in mastering fortune and holding power, which may require acting against ordinary morality.",
+  "trap": "Not \"virtue\" in the moral sense. And \"Machiavellian\" in everyday speech means scheming, which flattens a more complex thinker.",
+  "also": [
+   "virtue-ethics"
+  ],
+  "people": [
+   "machiavelli"
+  ],
+  "source": "https://plato.stanford.edu/entries/machiavelli/"
+ },
+ {
+  "id": "philosopher-king",
+  "term": "Philosopher-king",
+  "group": "ancient",
+  "def": "Plato's ideal ruler in the Republic: someone who loves wisdom and knows the Good, and is therefore fit to rule.",
+  "also": [
+   "forms",
+   "the-cave",
+   "perfectionism"
+  ],
+  "people": [
+   "plato"
+  ],
+  "source": "https://plato.stanford.edu/entries/plato-ethics-politics/"
+ },
+ {
+  "id": "invisible-hand",
+  "term": "Invisible hand",
+  "group": "society",
+  "def": "Adam Smith's metaphor: people pursuing their own gain can, without meaning to, promote the good of society as a whole.",
+  "also": [
+   "libertarianism-politics"
+  ],
+  "people": [],
+  "source": "https://iep.utm.edu/smith/",
+  "note": "Adam Smith is not one of our 47. IEP quotes the phrase from The Theory of Moral Sentiments (1759, TMS IV.1.10); it also appears in The Wealth of Nations (1776). Economics more than philosophy; keep only if a profile uses it."
+ },
+ {
+  "id": "historical-materialism",
+  "term": "Historical materialism",
+  "group": "modern",
+  "def": "Marx's theory of history: how a society produces its material goods shapes its laws, politics and ideas, and societies change as production develops.",
+  "also": [
+   "class-struggle",
+   "alienation",
+   "dialectic",
+   "materialism"
+  ],
+  "people": [
+   "marx"
+  ],
+  "source": "https://plato.stanford.edu/entries/marx/"
+ },
+ {
+  "id": "class-struggle",
+  "term": "Class struggle",
+  "group": "modern",
+  "def": "Marx's claim that history is driven by conflict between classes with opposed economic interests, like lords and serfs, or capitalists and workers.",
+  "also": [
+   "historical-materialism",
+   "alienation"
+  ],
+  "people": [
+   "marx"
+  ],
+  "source": "https://plato.stanford.edu/entries/marx/"
+ },
+ {
+  "id": "alienation",
+  "term": "Alienation",
+  "group": "modern",
+  "def": "For the young Marx, workers' estrangement under capitalism: from what they make, from their own work, from other people and from their human nature.",
+  "trap": "Everyday \"alienated\" means lonely or left out. Marx's alienation is a structural condition, which workers may suffer without feeling it.",
+  "also": [
+   "historical-materialism",
+   "class-struggle"
+  ],
+  "people": [
+   "marx",
+   "hegel"
+  ],
+  "source": "https://plato.stanford.edu/entries/alienation/"
+ },
+ {
+  "id": "existentialism",
+  "term": "Existentialism",
+  "group": "meaning",
+  "def": "A 20th-century movement, with 19th-century roots, holding that we exist first and must make ourselves through free choices, facing anxiety and full responsibility.",
+  "trap": "An \"existential crisis\" or \"existential threat\" in everyday speech means a crisis about life's meaning or survival. Existentialism is a specific philosophy of freedom and choice.",
+  "also": [
+   "existence-precedes-essence",
+   "bad-faith",
+   "absurdism",
+   "leap-of-faith"
+  ],
+  "people": [
+   "kierkegaard",
+   "nietzsche",
+   "sartre",
+   "beauvoir",
+   "camus"
+  ],
+  "source": "https://plato.stanford.edu/entries/existentialism/"
+ },
+ {
+  "id": "existence-precedes-essence",
+  "term": "Existence precedes essence",
+  "group": "meaning",
+  "def": "Sartre's slogan: humans have no pre-given nature or purpose; we first exist, then define ourselves by what we choose and do.",
+  "analogy": "A paper knife is designed before it's made. Sartre says no one designed us.",
+  "also": [
+   "existentialism",
+   "bad-faith",
+   "essence"
+  ],
+  "people": [
+   "sartre",
+   "beauvoir"
+  ],
+  "source": "https://plato.stanford.edu/entries/sartre/",
+  "note": "The paper-knife comparison is Sartre's own, from Existentialism Is a Humanism (lecture 1945); recalled, not checked in a source this session."
+ },
+ {
+  "id": "bad-faith",
+  "term": "Bad faith",
+  "group": "meaning",
+  "def": "Sartre's term for lying to yourself to escape your freedom: telling yourself \"I had no choice\", or that you are fixed by your role.",
+  "analogy": "Sartre's café waiter acts out \"being a waiter\" as if he were nothing else.",
+  "trap": "In law and business \"bad faith\" means dishonest intent toward others. Sartre's bad faith is self-deception about your own freedom.",
+  "also": [
+   "existentialism",
+   "existence-precedes-essence"
+  ],
+  "people": [
+   "sartre",
+   "beauvoir"
+  ],
+  "source": "https://plato.stanford.edu/entries/sartre/ ; https://iep.utm.edu/sartre-ex/"
+ },
+ {
+  "id": "the-other",
+  "term": "The Other",
+  "group": "modern",
+  "def": "Another consciousness who sees and judges me. Beauvoir argued that society has made woman \"the Other\": defined only in relation to man.",
+  "also": [
+   "existentialism",
+   "alienation"
+  ],
+  "people": [
+   "beauvoir",
+   "sartre",
+   "hegel"
+  ],
+  "source": "https://plato.stanford.edu/entries/beauvoir/",
+  "note": "The Second Sex (1949)."
+ },
+ {
+  "id": "absurdism",
+  "term": "Absurdism (the absurd)",
+  "group": "meaning",
+  "def": "Camus's view that life is absurd because we crave meaning and the universe offers none; the honest response is to live fully, in revolt, without false hope.",
+  "trap": "Everyday \"absurd\" means silly. For Camus it names a relationship: us demanding meaning, the world staying silent.",
+  "also": [
+   "existentialism",
+   "nihilism",
+   "amor-fati"
+  ],
+  "people": [
+   "camus"
+  ],
+  "source": "https://plato.stanford.edu/entries/camus/",
+  "note": "The Myth of Sisyphus (1942)."
+ },
+ {
+  "id": "amor-fati",
+  "term": "Amor fati",
+  "group": "meaning",
+  "def": "Latin \"love of fate\": Nietzsche's ideal of wanting nothing to be different, and embracing everything that happens, suffering included.",
+  "also": [
+   "eternal-recurrence",
+   "will-to-power",
+   "fatalism"
+  ],
+  "people": [
+   "nietzsche",
+   "marcus-aurelius"
+  ],
+  "source": "https://plato.stanford.edu/entries/nietzsche/"
+ },
+ {
+  "id": "eternal-recurrence",
+  "term": "Eternal recurrence",
+  "group": "meaning",
+  "def": "Nietzsche's thought: imagine living your exact life again, endlessly. Would you curse that, or welcome it? Mainly a test of how fully you affirm life.",
+  "also": [
+   "amor-fati",
+   "ubermensch"
+  ],
+  "people": [
+   "nietzsche"
+  ],
+  "source": "https://plato.stanford.edu/entries/nietzsche/",
+  "note": "The Gay Science §341 (1882). See thought experiment `eternal-recurrence-demon`."
+ },
+ {
+  "id": "will-to-power",
+  "term": "Will to power",
+  "group": "modern",
+  "def": "Nietzsche's idea that living things strive above all to grow, overcome obstacles and express their strength, not merely to survive or seek pleasure.",
+  "trap": "Often misread as a lust to dominate others, and misused by the Nazis. For Nietzsche it includes self-mastery and creativity.",
+  "also": [
+   "ubermensch",
+   "master-slave-morality",
+   "perspectivism"
+  ],
+  "people": [
+   "nietzsche"
+  ],
+  "source": "https://plato.stanford.edu/entries/nietzsche/"
+ },
+ {
+  "id": "ubermensch",
+  "term": "Übermensch",
+  "group": "modern",
+  "def": "Nietzsche's \"overhuman\" (often \"Superman\") in Thus Spoke Zarathustra: an ideal human who creates new values after the \"death of God\".",
+  "trap": "Not the comic-book hero and not a racial \"master race\". The Nazi use distorted Nietzsche, who scorned antisemitism and German nationalism.",
+  "also": [
+   "will-to-power",
+   "death-of-god",
+   "eternal-recurrence"
+  ],
+  "people": [
+   "nietzsche"
+  ],
+  "source": "https://plato.stanford.edu/entries/nietzsche/"
+ },
+ {
+  "id": "death-of-god",
+  "term": "Death of God",
+  "group": "modern",
+  "def": "Nietzsche's claim (1882) that belief in the Christian God has collapsed in modern culture, leaving our values without their old foundation.",
+  "trap": "Not a claim that a god literally died; it describes a cultural event.",
+  "also": [
+   "nihilism",
+   "ubermensch"
+  ],
+  "people": [
+   "nietzsche"
+  ],
+  "source": "https://plato.stanford.edu/entries/nietzsche/"
+ },
+ {
+  "id": "master-slave-morality",
+  "term": "Master and slave morality",
+  "group": "modern",
+  "def": "Nietzsche's contrast: nobles called their own strength \"good\"; the oppressed, out of resentment, branded the strong \"evil\" and praised meekness as good.",
+  "also": [
+   "ressentiment",
+   "will-to-power"
+  ],
+  "people": [
+   "nietzsche"
+  ],
+  "source": "https://plato.stanford.edu/entries/nietzsche-moral-political/",
+  "note": "On the Genealogy of Morality (1887). Not the same as Hegel's master-servant (lord-bondsman) dialectic."
+ },
+ {
+  "id": "ressentiment",
+  "term": "Ressentiment",
+  "group": "modern",
+  "def": "French \"resentment\": for Nietzsche, the buried hostility of the powerless, which leads them to invent values that condemn the strong.",
+  "also": [
+   "master-slave-morality"
+  ],
+  "people": [
+   "nietzsche"
+  ],
+  "source": "https://plato.stanford.edu/entries/nietzsche-moral-political/"
+ },
+ {
+  "id": "pessimism",
+  "term": "Pessimism (philosophical)",
+  "group": "meaning",
+  "def": "Schopenhauer's view that life is driven by blind, endless striving, so suffering outweighs happiness and it would be better not to exist.",
+  "trap": "Not just a gloomy mood: it is an argued thesis about the value of existence.",
+  "also": [
+   "will-schopenhauer",
+   "dukkha",
+   "best-of-all-possible-worlds"
+  ],
+  "people": [
+   "schopenhauer"
+  ],
+  "source": "https://plato.stanford.edu/entries/schopenhauer/"
+ },
+ {
+  "id": "will-schopenhauer",
+  "term": "Will (Schopenhauer)",
+  "group": "modern",
+  "def": "Schopenhauer's name for the blind, restless striving that he believed is the inner nature of everything, behind the world as it appears.",
+  "also": [
+   "pessimism",
+   "thing-in-itself"
+  ],
+  "people": [
+   "schopenhauer"
+  ],
+  "source": "https://plato.stanford.edu/entries/schopenhauer/"
+ },
+ {
+  "id": "forms",
+  "term": "Forms (Plato)",
+  "group": "ancient",
+  "def": "Plato's perfect, unchanging patterns, such as Beauty itself or Justice itself, which ordinary things imperfectly copy. Known by reason, not by the senses.",
+  "analogy": "Every drawn circle is slightly wonky; the perfect circle geometry describes is the Form.",
+  "also": [
+   "the-cave",
+   "platonism",
+   "essence"
+  ],
+  "people": [
+   "plato"
+  ],
+  "source": "https://plato.stanford.edu/entries/plato/"
+ },
+ {
+  "id": "the-cave",
+  "term": "The Cave",
+  "group": "ancient",
+  "def": "Plato's allegory: prisoners who have only ever seen shadows on a wall take them for reality; philosophy is the painful climb into daylight.",
+  "also": [
+   "forms",
+   "philosopher-king"
+  ],
+  "people": [
+   "plato"
+  ],
+  "source": "https://plato.stanford.edu/entries/plato-ethics-politics/",
+  "note": "See thought experiment `allegory-of-the-cave`."
+ },
+ {
+  "id": "nous",
+  "term": "Nous",
+  "group": "ancient",
+  "def": "Greek \"mind\" or \"intellect\": the power that grasps first principles directly. For Anaxagoras, the cosmic Mind that sets the world in order.",
+  "also": [
+   "logos",
+   "unmoved-mover"
+  ],
+  "people": [
+   "aristotle",
+   "plato"
+  ],
+  "source": "https://plato.stanford.edu/entries/aristotle-psychology/ ; https://plato.stanford.edu/entries/anaxagoras/"
+ },
+ {
+  "id": "logos",
+  "term": "Logos",
+  "group": "ancient",
+  "def": "Greek \"word, reason, account\": for Heraclitus, the rational order of the cosmos; for the Stoics, the divine reason running through all of nature.",
+  "trap": "Unrelated to company logos. In Christianity (Gospel of John) the Logos is \"the Word\".",
+  "also": [
+   "nous",
+   "stoicism",
+   "pantheism"
+  ],
+  "people": [
+   "marcus-aurelius"
+  ],
+  "source": "https://plato.stanford.edu/entries/heraclitus/ ; https://plato.stanford.edu/entries/stoicism/"
+ },
+ {
+  "id": "ataraxia",
+  "term": "Ataraxia",
+  "group": "ancient",
+  "def": "Greek \"untroubledness\": calm freedom from anxiety. For Epicureans and Pyrrhonian skeptics, it is the goal of life.",
+  "also": [
+   "epicureanism",
+   "pyrrhonism",
+   "apatheia"
+  ],
+  "people": [
+   "epicurus",
+   "pyrrho"
+  ],
+  "source": "https://plato.stanford.edu/entries/epicurus/ ; https://plato.stanford.edu/entries/skepticism-ancient/"
+ },
+ {
+  "id": "apatheia",
+  "term": "Apatheia",
+  "group": "ancient",
+  "def": "Stoic freedom from destructive passions like fear, rage and craving, reached through correct judgement; not the absence of all feeling.",
+  "trap": "Not \"apathy\" (not caring). Stoics kept \"good feelings\" such as joy and goodwill; they aimed to remove only feelings based on false judgements.",
+  "also": [
+   "stoicism",
+   "ataraxia",
+   "dichotomy-of-control"
+  ],
+  "people": [
+   "marcus-aurelius"
+  ],
+  "source": "https://plato.stanford.edu/entries/stoicism/"
+ },
+ {
+  "id": "dichotomy-of-control",
+  "term": "Dichotomy of control",
+  "group": "ancient",
+  "def": "Epictetus's starting point: some things are up to us (our judgements and choices), others are not (body, wealth, reputation); care only about the first.",
+  "also": [
+   "stoicism",
+   "apatheia"
+  ],
+  "people": [
+   "marcus-aurelius"
+  ],
+  "source": "https://plato.stanford.edu/entries/epictetus/",
+  "note": "Epictetus is not one of our 47; `marcus-aurelius` stands for Roman Stoicism. \"Dichotomy of control\" is a modern label for the opening of Epictetus's Handbook."
+ },
+ {
+  "id": "cynicism",
+  "term": "Cynicism (ancient)",
+  "group": "ancient",
+  "def": "Greek school, made famous by Diogenes, teaching that virtue alone brings happiness, by living simply \"according to nature\" and mocking social conventions.",
+  "trap": "A modern \"cynic\" distrusts other people's motives. Ancient Cynics (Greek kynikos, \"dog-like\") were idealists of a sort, shamelessly living out their values in public.",
+  "also": [
+   "stoicism",
+   "arete"
+  ],
+  "people": [
+   "diogenes",
+   "socrates"
+  ],
+  "source": "https://iep.utm.edu/cynics/ ; https://iep.utm.edu/diogenes-of-sinope/"
+ },
+ {
+  "id": "stoicism",
+  "term": "Stoicism",
+  "group": "ancient",
+  "def": "Greek and Roman school: virtue is the only true good, so live by reason in agreement with nature, and calmly accept what you can't control.",
+  "trap": "Everyday \"stoic\" means keeping a stiff upper lip and hiding emotions. Real Stoics aimed to correct false judgements, not to bottle up feelings.",
+  "also": [
+   "apatheia",
+   "logos",
+   "dichotomy-of-control",
+   "amor-fati"
+  ],
+  "people": [
+   "marcus-aurelius"
+  ],
+  "source": "https://plato.stanford.edu/entries/stoicism/"
+ },
+ {
+  "id": "epicureanism",
+  "term": "Epicureanism",
+  "group": "ancient",
+  "def": "Epicurus's school: pleasure, understood as freedom from pain and anxiety, is the goal, reached through simple living, friendship and not fearing death or the gods.",
+  "trap": "An \"epicure\" is a gourmet who loves luxury food. Epicurus taught limiting desires; his ideal was a calm, modest life among friends.",
+  "also": [
+   "hedonism",
+   "ataraxia"
+  ],
+  "people": [
+   "epicurus"
+  ],
+  "source": "https://plato.stanford.edu/entries/epicurus/ ; https://iep.utm.edu/epicur/"
+ },
+ {
+  "id": "pyrrhonism",
+  "term": "Pyrrhonism",
+  "group": "ancient",
+  "def": "Ancient skepticism: set opposing arguments against each other, suspend judgement on everything, and peace of mind follows. Named after Pyrrho; recorded by Sextus Empiricus.",
+  "also": [
+   "epoche",
+   "ataraxia",
+   "skepticism"
+  ],
+  "people": [
+   "pyrrho"
+  ],
+  "source": "https://plato.stanford.edu/entries/skepticism-ancient/ ; https://plato.stanford.edu/entries/pyrrho/"
+ },
+ {
+  "id": "flying-man",
+  "term": "Flying man",
+  "group": "medieval",
+  "def": "Avicenna's thought experiment: a person created floating in the air, unable to sense anything, would still know that he exists; so the self isn't the body.",
+  "also": [
+   "cogito",
+   "dualism"
+  ],
+  "people": [
+   "avicenna"
+  ],
+  "source": "https://iep.utm.edu/avicenna-ibn-sina/",
+  "note": "See thought experiment `flying-man`."
+ },
+ {
+  "id": "monad",
+  "term": "Monad",
+  "group": "early-modern",
+  "def": "Leibniz's simple, indivisible, non-physical units of reality: each a mind-like centre of perception that mirrors the whole universe from its own point of view.",
+  "also": [
+   "pre-established-harmony",
+   "substance"
+  ],
+  "people": [
+   "leibniz"
+  ],
+  "source": "https://plato.stanford.edu/entries/leibniz/",
+  "note": "Monadology (1714)."
+ },
+ {
+  "id": "pre-established-harmony",
+  "term": "Pre-established harmony",
+  "group": "early-modern",
+  "def": "Leibniz's view that minds and bodies don't act on each other; God set them up from the start to run in perfect step.",
+  "analogy": "Two clocks built so well they always agree, with no wire between them.",
+  "also": [
+   "monad",
+   "mind-body-problem",
+   "occasionalism"
+  ],
+  "people": [
+   "leibniz"
+  ],
+  "source": "https://plato.stanford.edu/entries/leibniz/"
+ },
+ {
+  "id": "primary-secondary-qualities",
+  "term": "Primary and secondary qualities",
+  "group": "early-modern",
+  "def": "Locke's distinction: shape, size and motion are really in objects; colours, tastes and sounds are powers in objects to cause sensations in us.",
+  "also": [
+   "empiricism",
+   "esse-est-percipi"
+  ],
+  "people": [
+   "locke",
+   "berkeley"
+  ],
+  "source": "https://plato.stanford.edu/entries/qualities-prim-sec/"
+ },
+ {
+  "id": "esse-est-percipi",
+  "term": "Esse est percipi",
+  "group": "early-modern",
+  "def": "Berkeley's Latin slogan \"to be is to be perceived\": physical things exist only as ideas in minds, and are kept in being by God's perceiving.",
+  "also": [
+   "idealism",
+   "primary-secondary-qualities"
+  ],
+  "people": [
+   "berkeley"
+  ],
+  "source": "https://plato.stanford.edu/entries/berkeley/"
+ },
+ {
+  "id": "thing-in-itself",
+  "term": "Thing-in-itself (noumenon)",
+  "group": "early-modern",
+  "def": "Kant's term for things as they are in themselves, apart from how they appear to us. We can think about them, but never know them.",
+  "analogy": "If everyone wore unremovable tinted glasses, no one could know the world's untinted colours.",
+  "also": [
+   "phenomenon",
+   "idealism",
+   "will-schopenhauer"
+  ],
+  "people": [
+   "kant",
+   "schopenhauer"
+  ],
+  "source": "https://plato.stanford.edu/entries/kant-transcendental-idealism/",
+  "note": "The glasses image is a common teaching analogy, not Kant's; it is imperfect, since for Kant space and time themselves are part of the \"glasses\"."
+ },
+ {
+  "id": "phenomenon",
+  "term": "Phenomenon (Kant)",
+  "group": "early-modern",
+  "def": "For Kant, a thing as it appears to us, shaped by our forms of perception (space and time) and our concepts. Only phenomena can be known.",
+  "trap": "Everyday \"phenomenon\" means a remarkable event or person (\"a viral phenomenon\"). In Kant it simply means an appearance.",
+  "also": [
+   "thing-in-itself"
+  ],
+  "people": [
+   "kant"
+  ],
+  "source": "https://plato.stanford.edu/entries/kant-transcendental-idealism/"
+ },
+ {
+  "id": "dialectic",
+  "term": "Dialectic",
+  "group": "modern",
+  "def": "For Hegel, the way thought and history develop: each stage's inner contradictions push it into a richer stage that keeps what was true in the earlier ones.",
+  "trap": "Often summed up as \"thesis, antithesis, synthesis\", a textbook formula; SEP notes Hegel himself rejected squeezing development into a mechanical triad. For Socrates and Plato, \"dialectic\" means reasoning by question and answer.",
+  "also": [
+   "geist",
+   "historical-materialism",
+   "socratic-method"
+  ],
+  "people": [
+   "hegel",
+   "marx",
+   "plato"
+  ],
+  "source": "https://plato.stanford.edu/entries/hegel-dialectics/"
+ },
+ {
+  "id": "geist",
+  "term": "Geist",
+  "group": "modern",
+  "def": "German \"spirit\" or \"mind\": for Hegel, the shared, developing life of reason in human culture and history, gradually coming to know itself.",
+  "trap": "Not a ghost, despite the English \"poltergeist\". Hegel's Geist is closer to \"the collective mind of humanity\".",
+  "also": [
+   "dialectic",
+   "idealism"
+  ],
+  "people": [
+   "hegel"
+  ],
+  "source": "https://plato.stanford.edu/entries/hegel/"
+ },
+ {
+  "id": "dao",
+  "term": "Dao",
+  "group": "chinese",
+  "def": "Chinese \"way\": for Confucians, the right way of living and governing; for Daoists, the nameless source and natural flow of all things.",
+  "also": [
+   "wu-wei",
+   "de",
+   "ren"
+  ],
+  "people": [
+   "laozi",
+   "zhuangzi",
+   "confucius"
+  ],
+  "source": "https://plato.stanford.edu/entries/daoism/ ; https://iep.utm.edu/daoismdaoist-philosophy/"
+ },
+ {
+  "id": "wu-wei",
+  "term": "Wu wei",
+  "group": "chinese",
+  "def": "Daoist \"non-action\" or effortless action: acting spontaneously and in harmony with the Dao, without forcing things. Not laziness.",
+  "analogy": "Zhuangzi's Cook Ding, whose knife glides through the ox's joints without ever hitting bone.",
+  "also": [
+   "dao",
+   "de"
+  ],
+  "people": [
+   "laozi",
+   "zhuangzi"
+  ],
+  "source": "https://iep.utm.edu/daoismdaoist-philosophy/ ; https://plato.stanford.edu/entries/zhuangzi/"
+ },
+ {
+  "id": "de",
+  "term": "De",
+  "group": "chinese",
+  "def": "Chinese \"virtue\" or \"power\": the inner potency of a person or thing. In the Daodejing, the power that comes from following the Dao.",
+  "also": [
+   "dao",
+   "wu-wei",
+   "junzi"
+  ],
+  "people": [
+   "laozi",
+   "confucius"
+  ],
+  "source": "https://plato.stanford.edu/entries/laozi/"
+ },
+ {
+  "id": "ren",
+  "term": "Ren",
+  "group": "chinese",
+  "def": "Confucian \"humaneness\" or \"benevolence\": the complete virtue of caring for others, rooted in family love and expressed through ritual.",
+  "also": [
+   "li",
+   "junzi",
+   "filial-piety",
+   "graded-care"
+  ],
+  "people": [
+   "confucius"
+  ],
+  "source": "https://plato.stanford.edu/entries/confucius/"
+ },
+ {
+  "id": "li",
+  "term": "Li (ritual)",
+  "group": "chinese",
+  "def": "Confucian \"ritual propriety\": the customs, manners and ceremonies, from funerals to greetings, that shape and express respect between people.",
+  "trap": "The romanization \"li\" also stands for other Chinese words, such as li \"principle\" in later Neo-Confucianism, written with a different character.",
+  "also": [
+   "ren",
+   "junzi"
+  ],
+  "people": [
+   "confucius"
+  ],
+  "source": "https://plato.stanford.edu/entries/confucius/"
+ },
+ {
+  "id": "junzi",
+  "term": "Junzi",
+  "group": "chinese",
+  "def": "Confucius's \"exemplary person\" (originally \"son of a lord\"): someone noble in character rather than birth, who cultivates virtue and leads by example.",
+  "also": [
+   "ren",
+   "li",
+   "de"
+  ],
+  "people": [
+   "confucius"
+  ],
+  "source": "https://plato.stanford.edu/entries/confucius/"
+ },
+ {
+  "id": "filial-piety",
+  "term": "Filial piety (xiao)",
+  "group": "chinese",
+  "def": "The Confucian virtue of respect, care and loyalty toward one's parents and ancestors, seen as the root of humaneness.",
+  "also": [
+   "ren",
+   "graded-care"
+  ],
+  "people": [
+   "confucius"
+  ],
+  "source": "https://plato.stanford.edu/entries/confucius/"
+ },
+ {
+  "id": "graded-care",
+  "term": "Graded care",
+  "group": "chinese",
+  "def": "The Confucian view that care rightly starts with family and extends outward to others in decreasing degrees, rather than being equal for all.",
+  "analogy": "Ripples from a stone: strongest near the centre, weaker further out.",
+  "also": [
+   "filial-piety",
+   "jian-ai",
+   "impartialism"
+  ],
+  "people": [
+   "confucius"
+  ],
+  "source": "https://plato.stanford.edu/entries/mohism/ ; https://plato.stanford.edu/entries/confucius/",
+  "note": "The label \"graded care\" follows the question bank; the classic statement of the debate is Mencius against Mozi."
+ },
+ {
+  "id": "jian-ai",
+  "term": "Jian ai (impartial care)",
+  "group": "chinese",
+  "def": "Mozi's ideal of impartial or inclusive care: regard other people's families and states as you regard your own. Often translated \"universal love\".",
+  "also": [
+   "impartialism",
+   "graded-care",
+   "utilitarianism"
+  ],
+  "people": [
+   "mozi"
+  ],
+  "source": "https://plato.stanford.edu/entries/mohism/"
+ },
+ {
+  "id": "karma",
+  "term": "Karma",
+  "group": "indian",
+  "def": "In Indian traditions, the principle that intentional actions bring matching results to the one who acts, in this life or in future lives.",
+  "trap": "Everyday \"karma\" means instant cosmic payback (\"that's karma!\"). In Buddhism and Hinduism it is a law of moral cause and effect that shapes rebirth.",
+  "also": [
+   "samsara",
+   "moksha",
+   "nirvana"
+  ],
+  "people": [
+   "buddha",
+   "shankara"
+  ],
+  "source": "https://iep.utm.edu/buddha/ ; https://plato.stanford.edu/entries/buddha/"
+ },
+ {
+  "id": "samsara",
+  "term": "Samsara",
+  "group": "indian",
+  "def": "The cycle of birth, death and rebirth in Indian thought, kept going by karma, craving and ignorance; liberation means escaping it.",
+  "also": [
+   "karma",
+   "nirvana",
+   "moksha"
+  ],
+  "people": [
+   "buddha",
+   "shankara"
+  ],
+  "source": "https://iep.utm.edu/buddha/"
+ },
+ {
+  "id": "nirvana",
+  "term": "Nirvana",
+  "group": "indian",
+  "def": "In Buddhism, the \"blowing out\" of craving, hatred and delusion, which ends suffering and frees one from rebirth.",
+  "trap": "Everyday \"nirvana\" means bliss or paradise (or a band). The word means extinguishing, like a flame going out.",
+  "also": [
+   "dukkha",
+   "four-noble-truths",
+   "samsara"
+  ],
+  "people": [
+   "buddha"
+  ],
+  "source": "https://plato.stanford.edu/entries/buddha/ ; https://iep.utm.edu/buddha/"
+ },
+ {
+  "id": "dukkha",
+  "term": "Dukkha",
+  "group": "indian",
+  "def": "Pali for suffering or unsatisfactoriness: the First Noble Truth, that life as usually lived is marked by stress, loss and dissatisfaction.",
+  "also": [
+   "four-noble-truths",
+   "nirvana",
+   "pessimism"
+  ],
+  "people": [
+   "buddha"
+  ],
+  "source": "https://iep.utm.edu/buddha/"
+ },
+ {
+  "id": "four-noble-truths",
+  "term": "Four Noble Truths",
+  "group": "indian",
+  "def": "The Buddha's core teaching: life involves suffering; suffering comes from craving; it can end; the Noble Eightfold Path is the way to end it.",
+  "analogy": "A doctor's method: symptom, cause, a cure exists, the treatment.",
+  "also": [
+   "dukkha",
+   "nirvana",
+   "middle-way"
+  ],
+  "people": [
+   "buddha"
+  ],
+  "source": "https://iep.utm.edu/buddha/"
+ },
+ {
+  "id": "anatta",
+  "term": "Anatta (no-self)",
+  "group": "indian",
+  "def": "The Buddhist teaching that there is no permanent, unchanging self; a person is a changing stream of bodily and mental processes.",
+  "analogy": "A river keeps its name though no drop of water stays.",
+  "also": [
+   "bundle-theory",
+   "dependent-origination",
+   "atman"
+  ],
+  "people": [
+   "buddha",
+   "hume",
+   "parfit"
+  ],
+  "source": "https://plato.stanford.edu/entries/buddha/",
+  "note": "Sanskrit anatman. Contrast `atman`."
+ },
+ {
+  "id": "dependent-origination",
+  "term": "Dependent origination",
+  "group": "indian",
+  "def": "The Buddhist teaching that everything arises in dependence on conditions and nothing exists on its own: when this is, that is; when this ceases, that ceases.",
+  "also": [
+   "anatta",
+   "samsara",
+   "middle-way"
+  ],
+  "people": [
+   "buddha"
+  ],
+  "source": "https://iep.utm.edu/buddha/",
+  "note": "Pali paticca-samuppada, Sanskrit pratitya-samutpada."
+ },
+ {
+  "id": "middle-way",
+  "term": "Middle Way",
+  "group": "indian",
+  "def": "The Buddha's path between extremes: between indulgence and harsh self-denial, and between belief in an eternal self and belief in annihilation at death.",
+  "also": [
+   "four-noble-truths",
+   "golden-mean"
+  ],
+  "people": [
+   "buddha"
+  ],
+  "source": "https://plato.stanford.edu/entries/buddha/ ; https://plato.stanford.edu/entries/nagarjuna/"
+ },
+ {
+  "id": "brahman",
+  "term": "Brahman",
+  "group": "indian",
+  "def": "In the Upanishads and Vedanta, the ultimate reality: the one, unchanging ground of everything. For Shankara, pure consciousness without parts or qualities.",
+  "trap": "Not \"Brahmin\" (the priestly class) and not the god Brahma.",
+  "also": [
+   "atman",
+   "maya",
+   "moksha",
+   "pantheism"
+  ],
+  "people": [
+   "shankara"
+  ],
+  "source": "https://plato.stanford.edu/entries/shankara/ ; https://iep.utm.edu/advaita-vedanta/"
+ },
+ {
+  "id": "atman",
+  "term": "Atman",
+  "group": "indian",
+  "def": "The true self in Hindu thought. For Advaita Vedanta, atman is identical with Brahman: \"you are that\" (tat tvam asi).",
+  "also": [
+   "brahman",
+   "anatta",
+   "moksha"
+  ],
+  "people": [
+   "shankara"
+  ],
+  "source": "https://plato.stanford.edu/entries/shankara/"
+ },
+ {
+  "id": "maya",
+  "term": "Maya",
+  "group": "indian",
+  "def": "In Advaita Vedanta, the power of appearance by which the one Brahman seems to be a world of many separate things and selves.",
+  "analogy": "In dim light a rope is mistaken for a snake (a classic Advaita example).",
+  "trap": "Usually translated \"illusion\", but for Shankara the world isn't simply fake: it is real for everyday purposes, just not ultimately real.",
+  "also": [
+   "brahman",
+   "atman"
+  ],
+  "people": [
+   "shankara"
+  ],
+  "source": "https://iep.utm.edu/advaita-vedanta/"
+ },
+ {
+  "id": "moksha",
+  "term": "Moksha",
+  "group": "indian",
+  "def": "Liberation from the cycle of rebirth. For Advaita Vedanta, it comes from realizing that one's self (atman) is Brahman.",
+  "also": [
+   "samsara",
+   "nirvana",
+   "brahman"
+  ],
+  "people": [
+   "shankara"
+  ],
+  "source": "https://iep.utm.edu/advaita-vedanta/"
+ }
+]
