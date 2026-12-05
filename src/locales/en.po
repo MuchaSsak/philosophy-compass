@@ -580,8 +580,8 @@ msgstr "How the match is worked out"
 
 #. js-lingui-explicit-id
 #: src/views/AboutView.astro
-msgid "How the philosophy quiz works: where the thinkers' views come from, how the match is calculated, what your camps and the two scales show, and the limits of it all."
-msgstr "How the philosophy quiz works: where the thinkers' views come from, how the match is calculated, what your camps and the two scales show, and the limits of it all."
+msgid "How the philosophy quiz works: where the thinkers' views come from, how the match is calculated, what your camps show, and the limits of it all."
+msgstr "How the philosophy quiz works: where the thinkers' views come from, how the match is calculated, what your camps show, and the limits of it all."
 
 #. js-lingui-explicit-id
 #: src/views/AboutView.astro
@@ -1621,6 +1621,11 @@ msgid "Your camps"
 msgstr "Your camps"
 
 #. js-lingui-explicit-id
+#: src/views/AboutView.astro
+msgid "Your camps open with a sentence on two old divides. First: is nature all there is, or is there more (God, a soul, a realm of ideas)? Second: are truth and value found, there to be discovered, or made by us? Each answer counts a little towards it; skipped questions do not count."
+msgstr "Your camps open with a sentence on two old divides. First: is nature all there is, or is there more (God, a soul, a realm of ideas)? Second: are truth and value found, there to be discovered, or made by us? Each answer counts a little towards it; skipped questions do not count."
+
+#. js-lingui-explicit-id
 #: src/views/ResultsView.astro
 msgid "Your earlier results"
 msgstr "Your earlier results"
@@ -1630,11 +1635,6 @@ msgstr "Your earlier results"
 #: src/views/ResultsView.astro
 msgid "Your results"
 msgstr "Your results"
-
-#. js-lingui-explicit-id
-#: src/views/AboutView.astro
-msgid "Your results also place you on two old divides, as two simple scales. First: is nature all there is, or is there more (God, a soul, a realm of ideas)? Second: are truth and value found, there to be discovered, or made by us? Each answer moves your marker a little; skipped questions do not count."
-msgstr "Your results also place you on two old divides, as two simple scales. First: is nature all there is, or is there more (God, a soul, a realm of ideas)? Second: are truth and value found, there to be discovered, or made by us? Each answer moves your marker a little; skipped questions do not count."
 
 #. js-lingui-explicit-id
 #: src/views/ResultsView.astro
