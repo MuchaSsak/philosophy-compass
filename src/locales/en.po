@@ -512,11 +512,6 @@ msgid "Great thinkers rarely fit a multiple-choice question, and a percentage ca
 msgstr "Great thinkers rarely fit a multiple-choice question, and a percentage cannot capture a philosophy. Treat your result as a starting point for reading, not a label. The 47 are a selection: famous, influential, and from several traditions, but far from everyone."
 
 #. js-lingui-explicit-id
-#: src/views/QuizView.astro
-msgid "Held by"
-msgstr "Held by"
-
-#. js-lingui-explicit-id
 #: src/views/VoiceView.astro
 msgid "Here is your link:"
 msgstr "Here is your link:"
@@ -1421,6 +1416,11 @@ msgstr "Which school is closest to you?"
 #: src/views/QuestionView.astro
 msgid "Who"
 msgstr "Who"
+
+#. js-lingui-explicit-id
+#: src/views/QuizView.astro
+msgid "Who holds this view?"
+msgstr "Who holds this view?"
 
 #. js-lingui-explicit-id
 #: src/views/AboutView.astro

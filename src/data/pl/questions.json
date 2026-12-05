@@ -197,7 +197,7 @@
     "text": "Jak powinniśmy rozstrzygać, czy wierzyć w Boga?",
     "hint": "Argumentami, wiarą, dowodami? A może to w ogóle nie ma znaczenia?",
     "options": {
-      "proof": { "label": "Rozumem: dobre argumenty pokazują, że Bóg istnieje", "term": "Teologia naturalna" },
+      "proof": { "label": "Rozumem i dowodami: dobre argumenty pokazują, że Bóg istnieje, więc wiara nie jest ślepa", "term": "Teologia naturalna" },
       "faith": { "label": "Wiarą: słusznie jest wierzyć ponad to, czego rozum może dowieść", "term": "Fideizm" },
       "evidence": { "label": "Wyłącznie na podstawie dowodów, a tych jest za mało", "term": "Ewidencjalizm" },
       "irrelevant": { "label": "To nie ma większego znaczenia; ważniejsze jest, jak żyjemy", "term": "Nacisk na praktykę" }

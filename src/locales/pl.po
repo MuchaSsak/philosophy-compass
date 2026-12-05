@@ -512,11 +512,6 @@ msgid "Great thinkers rarely fit a multiple-choice question, and a percentage ca
 msgstr "Wielcy myśliciele rzadko mieszczą się w pytaniu wielokrotnego wyboru, a procent nie odda całej filozofii. Traktuj wynik jako początek lektury, nie etykietę. 47 osób to wybór: słynnych, wpływowych, z kilku tradycji, ale daleko nie wszystkich."
 
 #. js-lingui-explicit-id
-#: src/views/QuizView.astro
-msgid "Held by"
-msgstr "Kto tak uważa"
-
-#. js-lingui-explicit-id
 #: src/views/VoiceView.astro
 msgid "Here is your link:"
 msgstr "Oto Twój link:"
@@ -1421,6 +1416,11 @@ msgstr "Która szkoła jest Ci najbliższa?"
 #: src/views/QuestionView.astro
 msgid "Who"
 msgstr "Kto"
+
+#. js-lingui-explicit-id
+#: src/views/QuizView.astro
+msgid "Who holds this view?"
+msgstr "Kto tak uważa?"
 
 #. js-lingui-explicit-id
 #: src/views/AboutView.astro

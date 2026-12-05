@@ -258,7 +258,7 @@ export const questions: Question[] = [
     text: 'How should we decide whether to believe in God?',
     hint: 'By arguments, by faith, by evidence, or does it matter at all?',
     options: [
-      { id: 'proof', label: 'By reason: good arguments show that God exists', term: 'Natural theology', axes: { x: 0.8, y: 0.8 } },
+      { id: 'proof', label: 'By reason and evidence: good arguments show that God exists, so faith is not blind', term: 'Natural theology', axes: { x: 0.8, y: 0.8 } },
       { id: 'faith', label: 'By faith: it is right to believe beyond what reason can prove', term: 'Fideism', axes: { x: 1, y: -0.2 } },
       { id: 'evidence', label: 'By evidence alone, and the evidence is not enough', term: 'Evidentialism', axes: { x: -1, y: 0.3 } },
       { id: 'irrelevant', label: 'It hardly matters; how we live matters more', term: 'Practical focus' },

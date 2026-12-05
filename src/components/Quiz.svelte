@@ -21,6 +21,8 @@
   let pending = $state(false);
   let showAsks = $state(false);
   let openInfo = $state<string | null>(null);
+  /** The option whose "Who holds this?" names are shown (inside its open info box). */
+  let openWho = $state<string | null>(null);
   let resumed = $state(false);
   let confirmReset = $state(false);
   let heading: HTMLHeadingElement | undefined = $state();
@@ -46,6 +48,7 @@
     index = to;
     showAsks = false;
     openInfo = null;
+    openWho = null;
     confirmReset = false;
     persist();
     await tick();
@@ -155,7 +158,7 @@
               aria-expanded={openInfo === o.id}
               aria-controls={`def-${o.id}`}
               aria-label={fill(ui.whatIs, { term: o.term ?? o.label })}
-              onclick={() => (openInfo = openInfo === o.id ? null : o.id)}
+              onclick={() => { openInfo = openInfo === o.id ? null : o.id; openWho = null; }}
             >
               <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><circle cx="12" cy="12" r="9.5" /><path d="M12 11v6M12 7.5v.01" /></svg>
             </button>
@@ -163,7 +166,16 @@
               <div class="def" id={`def-${o.id}`}>
                 <p>{o.detail}</p>
                 {#if o.analogy}<p class="an">{o.analogy}</p>{/if}
-                {#if o.who?.length}<p class="who"><span class="caps">{ui.heldBy}</span> {o.who.join(', ')}</p>{/if}
+                {#if o.who?.length}
+                  <button
+                    type="button"
+                    class="who-t"
+                    aria-expanded={openWho === o.id}
+                    aria-controls={`who-${o.id}`}
+                    onclick={() => (openWho = openWho === o.id ? null : o.id)}
+                  >{ui.heldBy}<svg width="12" height="12" viewBox="0 0 12 12" aria-hidden="true"><path d="M2.5 4.5 6 8l3.5-3.5" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" /></svg></button>
+                  {#if openWho === o.id}<p class="who" id={`who-${o.id}`}>{o.who.join(', ')}</p>{/if}
+                {/if}
               </div>
             {/if}
           {/if}
@@ -232,8 +244,12 @@
   .def { margin: 4px 0 2px; padding: 12px 16px; background: var(--kraft-2); border-radius: 2px; font-size: 15px; line-height: 1.55; }
   .def p { margin: 0; }
   .def .an { margin-top: 6px; color: var(--muted); font-style: italic; }
-  .def .who { margin-top: 8px; }
-  .def .who .caps { font-size: 11.5px; color: var(--muted); margin-right: 6px; }
+  .who-t { display: inline-flex; align-items: center; gap: 5px; min-height: 36px; margin: 4px 0 -6px; padding: 0; border: 0; background: none; color: var(--muted); font-family: var(--font-grot); font-size: 12px; font-weight: 700; letter-spacing: .06em; text-transform: uppercase; text-underline-offset: 3px; cursor: pointer; }
+  .who-t:hover, .who-t[aria-expanded='true'] { color: var(--ink); }
+  .who-t:hover { text-decoration: underline; }
+  .who-t svg { flex: none; transition: transform .15s; }
+  .who-t[aria-expanded='true'] svg { transform: rotate(180deg); }
+  .def .who { margin-top: 6px; }
   .skip { width: 100%; background: none; border: 1px dashed var(--muted); border-radius: 2px; padding: 13px; font-family: var(--font-grot); font-weight: 600; font-size: 15px; cursor: pointer; color: var(--ink); }
   .skip:hover:not(:disabled) { border-style: solid; }
   .skip[aria-pressed='true'] { background: var(--ink); color: var(--paper); border: 1px solid var(--ink); }
