@@ -48,7 +48,7 @@ Conventions:
 
 ## Ship of Theseus
 - id: `ship-of-theseus`
-- author: Plutarch (ancient report); Thomas Hobbes (the reassembly twist). Neither is in our 47.
+- author: Plutarch (ancient report; not in our 47); `hobbes` (the reassembly twist)
 - work: Plutarch, Life of Theseus 23.1; Hobbes, De Corpore (On Body), Part II, ch. 11, §7
 - year: Plutarch c. 100 CE (approximate); Hobbes 1655
 - setup: The Athenians preserved the ship of the hero Theseus, replacing each rotten plank with a new one, until no original plank remained; philosophers argued over whether it was still the same ship. Hobbes added a twist: suppose someone kept all the old planks and reassembled them in the same order. Now there are two ships, and which one is the ship of Theseus?

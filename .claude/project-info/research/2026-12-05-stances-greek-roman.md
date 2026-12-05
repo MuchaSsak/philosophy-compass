@@ -235,7 +235,7 @@ Method: cells follow the question bank v1 scale (1 / 0.75 / 0.5 / 0.25 / omitted
 ### Profile
 - name: Epicurus
 - dates: 341-270 BCE
-- place: born on Samos (Greece); taught at Mytilene and Lampsacus (Turkey), then in his Garden at Athens (Greece)
+- place: born on Samos (Greece); taught at Mytilene (Lesbos, Greece) and Lampsacus (Turkey), then in his Garden at Athens (Greece)
 - era: ancient
 - tradition: greek
 - schools: Epicureanism (founder of "the Garden"); Lucretius used here as evidence for the doctrine

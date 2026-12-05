@@ -28,7 +28,7 @@
   },
   "ship-of-theseus": {
     "name": "Statek Tezeusza",
-    "author": "Plutarch (przekaz starożytny); Thomas Hobbes (wariant z ponownym złożeniem). Żadnego z nich nie ma wśród naszych 47 filozofów.",
+    "author": "Plutarch (przekaz starożytny; spoza naszych 47); `hobbes` (wariant z ponownym złożeniem)",
     "work": "Plutarch, Żywot Tezeusza 23.1; Hobbes, De Corpore (O ciele), cz. II, rozdz. 11, §7",
     "year": "Plutarch ok. 100 n.e. (w przybliżeniu); Hobbes 1655",
     "setup": "Ateńczycy przechowywali statek bohatera Tezeusza, wymieniając każdą spróchniałą deskę na nową, aż nie została ani jedna oryginalna; filozofowie spierali się, czy to wciąż ten sam statek. Hobbes dodał zwrot akcji: przypuśćmy, że ktoś zachował wszystkie stare deski i złożył je z powrotem w tym samym porządku. Teraz są dwa statki. Który z nich jest statkiem Tezeusza?",

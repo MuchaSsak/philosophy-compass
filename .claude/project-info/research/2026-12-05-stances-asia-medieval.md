@@ -355,7 +355,7 @@ Method: every stance below was mapped from the thinker's own texts first where a
 ### Profile
 - name: Saint Augustine
 - dates: 354-430 CE
-- place: born in Thagaste, Roman North Africa (Souk Ahras, Algeria); taught in Carthage, Rome and Milan (Italy); bishop of Hippo Regius (Annaba, Algeria)
+- place: born in Thagaste, Roman North Africa (Souk Ahras, Algeria); taught in Carthage (Tunisia), Rome and Milan (Italy); bishop of Hippo Regius (Annaba, Algeria)
 - era: medieval
 - tradition: christian-latin
 - schools: Christian Platonism (Neoplatonism), Latin Church Fathers

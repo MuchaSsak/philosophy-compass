@@ -99,10 +99,8 @@ export interface Experiment {
   responses: string[]; quizIds: string[]; glossary: string[]; people: string[]; sources: string;
 }
 export const experimentsFor = (lang: Lang): Experiment[] =>
-  (experimentsRaw as Experiment[]).map((e) => {
-    const base = { ...e, author: e.author.replace(/`([^`]+)`/g, (_, id) => philosopherById[id]?.name.en ?? id) };
-    return lang === 'pl' && PL.experiments[e.id] ? { ...base, ...PL.experiments[e.id] } : base;
-  });
+  // `id` marks in author stay: rich() turns them into profile links, plain() into names.
+  (experimentsRaw as Experiment[]).map((e) => (lang === 'pl' && PL.experiments[e.id] ? { ...e, ...PL.experiments[e.id] } : e));
 
 /** Page slug per language: English id, Polish from the Polish name (parenthetical dropped). */
 export function experimentSlug(id: string): Record<Lang, string> {
