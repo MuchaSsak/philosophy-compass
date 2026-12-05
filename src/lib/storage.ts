@@ -4,7 +4,8 @@ const KEY_PROGRESS = 'pc:progress:v1';
 const KEY_HISTORY = 'pc:history:v1';
 
 export interface Progress { answers: Answers; index: number; updatedAt: number }
-export interface HistoryEntry { answers: Answers; topId: string; topPercent: number; finishedAt: number }
+/** A finished quiz, stored as its share code (see encodeAnswers): small, and the top match is recomputed on display. */
+export interface HistoryEntry { code: string; finishedAt: number }
 
 function read<T>(key: string): T | null {
   try {
@@ -31,9 +32,9 @@ export const loadProgress = () => read<Progress>(KEY_PROGRESS);
 export const saveProgress = (p: Progress) => write(KEY_PROGRESS, p);
 export const clearProgress = () => remove(KEY_PROGRESS);
 
-export const loadHistory = () => read<HistoryEntry[]>(KEY_HISTORY) ?? [];
+export const loadHistory = () => (read<HistoryEntry[]>(KEY_HISTORY) ?? []).filter((h) => typeof h?.code === 'string');
 export function pushHistory(entry: HistoryEntry) {
-  write(KEY_HISTORY, [entry, ...loadHistory()].slice(0, 10));
+  write(KEY_HISTORY, [entry, ...loadHistory().filter((h) => h.code !== entry.code)].slice(0, 10));
 }
 export const latestResult = () => loadHistory()[0] ?? null;
 export const clearHistory = () => remove(KEY_HISTORY);

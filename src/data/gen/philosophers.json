@@ -8,9 +8,7 @@
   "era": "ancient",
   "tradition": "greek",
   "schools": [
-   "Socratic (founded no school; source of the Platonic",
-   "Cynic",
-   "Cyrenaic and Stoic traditions)"
+   "Socratic (founded no school; source of the Platonic, Cynic, Cyrenaic and Stoic traditions)"
   ],
   "tagline": "Asked hard questions; the unexamined life isn't worth living",
   "summary": "Socrates was an Athenian who wrote nothing and spent his life questioning people in the street about what courage, justice or goodness really are. He usually showed that confident \"experts\" could not define the very things they claimed to know, and said his only wisdom was knowing that he did not know. Athens put him to death in 399 BCE for \"impiety\" and \"corrupting the young\".",
@@ -1357,8 +1355,7 @@
   "era": "ancient",
   "tradition": "roman",
   "schools": [
-   "Stoicism (Roman Stoicism",
-   "with Seneca and Epictetus)"
+   "Stoicism (Roman Stoicism, with Seneca and Epictetus)"
   ],
   "tagline": "Stoic emperor: master your judgements, accept everything else",
   "summary": "Marcus Aurelius was a Roman emperor who spent years fighting wars and facing a plague, yet in his private notebook, the Meditations, he coached himself to stay calm, fair and kind. He followed Stoicism, which teaches that the only truly good thing is a good character, and that we suffer mostly from our judgements about events, not from the events themselves. Here he also stands for the other great Roman Stoics: the statesman Seneca and the former slave Epictetus.",
@@ -2131,8 +2128,7 @@
   "era": "ancient",
   "tradition": "chinese",
   "schools": [
-   "Confucianism (Ru",
-   "\"the scholars\")"
+   "Confucianism (Ru, \"the scholars\")"
   ],
   "tagline": "Becoming a good person through learning, ritual and relationships",
   "summary": "A teacher and would-be government adviser in a time of war and chaos in China. He taught that society is healed when people become truly humane (ren) by studying, practising good manners and rituals (li), and doing their part well as children, parents, friends, officials and rulers. Rulers, he said, should lead by good example, not by threats and punishments.",
@@ -8835,10 +8831,11 @@
    },
    "purpose": {
     "scores": {
-     "none": 1
+     "none": 0.75,
+     "evolved": 0.25
     },
-    "confidence": "high",
-    "basis": "Nature has no built-in purpose; \"the great world ... is neither good nor bad\" and \"it is we who create value\" (What I Believe 1925, ch. I); A Free Man's Worship (1903)"
+    "confidence": "medium",
+    "basis": "No purpose in nature: Religion and Science (1935) ch. VIII \"Cosmic Purpose\" rejects every form of cosmic purpose and notes \"The conception of purpose is a natural one to apply to a human artificer\"; nature \"is neutral, neither good nor bad\" (What I Believe 1925, ch. I). Some weight for `evolved`: ch. III accepts that \"the exquisite adaptation of animals to their environment\" is \"explained as the operation of natural selection\", though he never treats evolved functions as real purposes (https://archive.org/details/in.ernet.dli.2015.52360)"
    },
    "numbers": {
     "scores": {
@@ -8854,7 +8851,7 @@
      "reason": 0.25
     },
     "confidence": "medium",
-    "basis": "A self-described empiricist, but kept a priori knowledge of logic and admitted in Human Knowledge (1948) that empiricism needs non-empirical \"postulates\" of scientific inference"
+    "basis": "Unchanged: a self-described empiricist, but kept a priori knowledge of logic and admitted in Human Knowledge (1948) that empiricism needs non-empirical \"postulates\" of scientific inference"
    },
    "certainty": {
     "scores": {
@@ -8872,18 +8869,19 @@
    },
    "science": {
     "scores": {
-     "real": 0.75
+     "partial": 1,
+     "real": 0.5
     },
-    "confidence": "medium",
-    "basis": "Science is our only route to knowledge (\"what science cannot discover, mankind cannot know\", Religion and Science 1935), but it reveals the world's structure, not its intrinsic nature (structural realism, Analysis of Matter 1927)"
+    "confidence": "high",
+    "basis": "The narrowed `partial` names his view: in The Analysis of Matter (1927) physics reveals only the abstract structure of the physical world, not its intrinsic nature; SEP \"Structural Realism\": \"Russell (1927) and Carnap (1928) took this extreme view and argued that science only tells us about purely logical features of the world\" (https://plato.stanford.edu/entries/structural-realism/). real=0.5 because he stayed a realist about the unseen causes of perception, known \"by description\", and held \"what science cannot discover, mankind cannot know\" (Religion and Science 1935, p. 243)"
    },
    "consciousness": {
     "scores": {
-     "brain": 0.5,
-     "everywhere": 0.25
+     "everywhere": 0.75,
+     "brain": 0.25
     },
-    "confidence": "low",
-    "basis": "Neutral monism: mind and matter are two arrangements of one neutral stuff; rejected dualism and idealism. Later placed percepts literally in the brain; panpsychists now claim him as the source of \"Russellian monism\". His view fits none of the options well; SEP \"Bertrand Russell\" s.5, SEP \"Neutral Monism\""
+    "confidence": "medium",
+    "basis": "Neutral monism from about 1919 (The Analysis of Mind 1921; The Analysis of Matter 1927): mind and matter are two arrangements of one stuff that is neither mental nor physical, which the widened `everywhere` now covers; he is the source of today's \"Russellian monism\" (SEP \"Neutral Monism\" s.5.4). Not 1: he resisted panpsychism proper, put percepts in the brain, and wrote \"I find myself in ontology increasingly materialistic\" (1946, quoted in SEP \"Neutral Monism\" s.4.3, https://plato.stanford.edu/entries/neutral-monism/)"
    },
    "machines": null,
    "self": {
@@ -8913,10 +8911,11 @@
    "moral-facts": {
     "scores": {
      "feelings": 0.75,
-     "objective": 0.25
+     "objective": 0.25,
+     "invented": 0.25
     },
     "confidence": "high",
-    "basis": "Emotivism/subjectivism was \"his dominant view in the latter part of his life\" (moral claims express desires; Religion and Science 1935, ch. 9), after early Moorean realism and a brief error theory in 1922; yet \"I find myself incapable of believing that all that is wrong with wanton cruelty is that I don't like it\" (1960); SEP \"Russell's Moral Philosophy\""
+    "basis": "Emotivism was \"his dominant view in the latter part of his life\" (SEP \"Russell's Moral Philosophy\", https://plato.stanford.edu/entries/russell-moral/). The widened `invented` gets the error theory \"he briefly espoused in 1922\" (same entry) and \"It is we who create value, and our desires which confer value\" (What I Believe 1925, ch. I, https://www.gutenberg.org/ebooks/73782.txt.utf-8); objective=0.25 kept for his early Moorean realism and late doubts about wanton cruelty (first pass)"
    },
    "right-action": {
     "scores": {
@@ -8982,18 +8981,20 @@
    "authority": {
     "scores": {
      "consent": 0.5,
-     "results": 0.5
+     "results": 0.5,
+     "none": 0.25
     },
     "confidence": "low",
-    "basis": "Democrat who judged states by whether they secure safety, justice and freedom; found anarchism attractive but government necessary (Roads to Freedom 1918, ch. 5; Authority and the Individual 1949)"
+    "basis": "Government is needed because \"If all men's actions were wholly unchecked by external authority, we should not obtain a world in which all men would be free\" (Proposed Roads to Freedom 1918, ch. V \"Government and Law\"); a democrat who judged states by the safety, justice and freedom they secure (Authority and the Individual 1949, first pass). The widened `none` gets sympathy only: \"pure Anarchism, though it should be the ultimate ideal, to which society should continually approximate, is for the present impossible\" (same book, Introduction, https://www.gutenberg.org/ebooks/690.txt.utf-8)"
    },
    "punishment": {
     "scores": {
      "prevent": 0.75,
-     "reform": 0.75
+     "reform": 0.75,
+     "example": 0.5
     },
     "confidence": "high",
-    "basis": "\"The view that criminals are 'wicked' and 'deserve' punishment is not one which a rational morality can support\"; punish only to prevent harm, and prefer \"education combined with kindness\" if it works as well (What I Believe 1925, ch. III); opposed the death penalty"
+    "basis": "\"The view that criminals are 'wicked' and 'deserve' punishment is not one which a rational morality can support\"; ask \"What is the best method of preventing murder?\"; \"If education combined with kindness is equally effective, it is to be preferred\"; treat the criminal \"as we treat a man suffering from plague\" (What I Believe 1925, ch. III). The new `example` fits his view in the same chapter that criminal law gives \"merely external harmony\", while the method \"more fundamental, and far more satisfactory when it succeeds\" is \"to alter men's characters and desires\" so as to minimize conflict"
    },
    "meaning": {
     "scores": {
@@ -9009,7 +9010,7 @@
      "pleasure": 0.25
     },
     "confidence": "medium",
-    "basis": "The Conquest of Happiness (1930): zest, affection, work and wide impersonal interests; made practical judgments \"on a roughly hedonistic basis\" but was \"far from being an out-and-out hedonist\" (SEP \"Russell's Moral Philosophy\")"
+    "basis": "Unchanged: The Conquest of Happiness (1930): zest, affection, work and wide impersonal interests; made practical judgments \"on a roughly hedonistic basis\" but was \"far from being an out-and-out hedonist\" (SEP \"Russell's Moral Philosophy\"); neither `peace` nor `god` fits"
    },
    "experience-machine": null,
    "existence": {
@@ -9099,7 +9100,7 @@
      "none": 0.75
     },
     "confidence": "medium",
-    "basis": "Things in themselves have no ends; purposes enter the world only through human projects (Being and Nothingness, Part 4); \"there is no sense in life a priori\" (Existentialism Is a Humanism)"
+    "basis": "Still the best fit under the stricter `none`: being-in-itself has no ends, and purposes enter the world only through human projects (Being and Nothingness 1943, Part 4); \"to say that we invent values means neither more nor less than this; that there is no sense in life a priori\" (Existentialism Is a Humanism, trans. Mairet, https://www.marxists.org/reference/archive/sartre/works/exist/sartre.htm). Not `evolved`: he never discusses biological function"
    },
    "numbers": null,
    "source": null,
@@ -9115,10 +9116,10 @@
    "science": null,
    "consciousness": {
     "scores": {
-     "soul": 0.25
+     "soul": 0.5
     },
     "confidence": "low",
-    "basis": "Consciousness is a \"nothingness\", not a thing, and cannot be explained as matter; he rejected materialism (\"Materialism and Revolution\" 1946) but also any soul-substance, and stressed the lived body (Being and Nothingness, Part 3). Fits no option well; the in-itself / for-itself split is often read as a non-substance dualism"
+    "basis": "The widened `soul` (\"a mind that is not just the brain\") fits better than before: consciousness (the for-itself) is a \"nothingness\" that cannot be reduced to being-in-itself, and he rejected materialism (\"Materialism and Revolution\", 1946); Merleau-Ponty mounted \"a sustained critique of what he saw as Sartre's dualist and Cartesian ontology\" (IEP \"Maurice Merleau-Ponty\", https://iep.utm.edu/merleau/; SEP \"Maurice Merleau-Ponty\" also speaks of \"Sartre's ontological commitment to a dualism\"). Only 0.5: he denied any soul-substance and held that consciousness exists as its lived body rather than inhabiting it (Being and Nothingness, Part 3 ch. 2)"
    },
    "machines": null,
    "self": {
@@ -9145,10 +9146,10 @@
    },
    "moral-facts": {
     "scores": {
-     "invented": 0.75
+     "invented": 1
     },
-    "confidence": "medium",
-    "basis": "No values exist a priori; \"there must be somebody to invent values\", \"in both [art and morality] we have to do with creation and invention\" (Existentialism Is a Humanism). But he adds one universal form: whoever wills freedom must will the freedom of others, so not a full nihilist"
+    "confidence": "high",
+    "basis": "The widened `invented` names this view: \"if I have excluded God the Father, there must be somebody to invent values\"; \"There is this in common between art and morality, that in both we have to do with creation and invention\" (Existentialism Is a Humanism, trans. Mairet, URL above). The universal form he adds (willing one's own freedom means willing others') does not turn values into facts"
    },
    "right-action": {
     "scores": {
@@ -9198,10 +9199,10 @@
    "liberty": null,
    "authority": {
     "scores": {
-     "none": 0.5
+     "none": 0.75
     },
-    "confidence": "low",
-    "basis": "Hostile to bourgeois and Stalinist states alike; reportedly said in 1975 \"I have always been an anarchist\" (cited in W. Remley, Jean-Paul Sartre's Anarchist Philosophy, 2018), a reading R. Berthier disputes; he also backed revolutionary parties"
+    "confidence": "medium",
+    "basis": "The widened `none` covers anarchism and the Marxist critique of the state, both his. In 1975 he agreed with his earlier remark that he had \"always remained an anarchist\" and said \"I have never accepted any power over me, and I have always thought that anarchy, which is to say a society without powers, must be brought about\" (\"Sartre at Seventy\", interview with Michel Contat, NYRB 7 Aug 1975, trans. Auster and Davis, https://www.nybooks.com/articles/1975/08/07/sartre-at-seventy-an-interview/). Not 1: he never joined the anarchist movement (\"Never\", same interview) and for years backed the Communist Party and the USSR (until 1956)"
    },
    "punishment": null,
    "meaning": {
@@ -9311,11 +9312,11 @@
    },
    "moral-facts": {
     "scores": {
-     "invented": 0.5,
+     "invented": 0.75,
      "objective": 0.25
     },
-    "confidence": "low",
-    "basis": "\"There are no absolutes to which our actions can or should conform\" and values come from free choice (IEP on The Ethics of Ambiguity); yet she insists this is not licence: \"far from God's absence authorizing all license, the contrary is the case\" (Ethics of Ambiguity ch. 1, trans. Frechtman 1948), and willing freedom binds us to others' freedom"
+    "confidence": "medium",
+    "basis": "The widened `invented` now covers existentialist creation of values: \"there are no absolutes to which our actions can or should conform\", and \"The meaning of actions is thus granted not from some external source of values (say in God, the church, the state, our family, etc.), but in the existent's spontaneous act of choosing them\" (IEP \"Simone de Beauvoir\", on The Ethics of Ambiguity 1947, https://iep.utm.edu/beauvoir/). objective=0.25 kept: freedom binds us to will others' freedom (\"to will oneself moral and to will oneself free are one and the same decision\", as quoted in IEP), so values are not arbitrary"
    },
    "right-action": null,
    "trolley": null,
@@ -9357,7 +9358,7 @@
      "deserve": 0.5
     },
     "confidence": "low",
-    "basis": "\"An Eye for an Eye\" (1946), on the executed collaborator Brasillach: punishment answers a real need to recognise evil and the criminal's freedom, but always partly fails; scholars disagree whether the essay is retributivist or points toward abolition"
+    "basis": "Unchanged: \"An Eye for an Eye\" (1946), on the executed collaborator Brasillach: punishment answers a real need to recognise evil and the criminal's freedom, but always partly fails; scholars disagree whether the essay is retributivist or points toward abolition"
    },
    "meaning": {
     "scores": {
@@ -9371,7 +9372,7 @@
      "flourishing": 0.5
     },
     "confidence": "low",
-    "basis": "Judges lives \"in terms of liberty\", not happiness: a life goes well through projects that reach toward an open future (The Second Sex, Introduction); closest to the \"using your abilities, achievement\" option"
+    "basis": "Unchanged: judges lives \"in terms of liberty\", not happiness: a life goes well through projects that reach toward an open future (The Second Sex, Introduction); closest to the \"using your abilities, achievement\" option"
    },
    "experience-machine": null,
    "existence": {
@@ -9393,8 +9394,7 @@
   "era": "contemporary",
   "tradition": "western",
   "schools": [
-   "absurdism (often grouped with existentialism",
-   "a label he rejected)"
+   "absurdism (often grouped with existentialism, a label he rejected)"
   ],
   "tagline": "Life has no given meaning: live fully, in revolt",
   "summary": "Camus was a French-Algerian novelist and essayist who asked how to live in a world that gives no answers to our deepest questions, a clash he called \"the absurd\". His answer was neither suicide nor a leap into religious hope, but to keep living with eyes open, rebelling against the absurd and enjoying life anyway, like Sisyphus pushing his rock. In later work he argued that rebellion against injustice creates solidarity, but must respect limits: no cause justifies murdering innocents.",
@@ -9456,7 +9456,7 @@
      "none": 0.5
     },
     "confidence": "low",
-    "basis": "The world is \"not reasonable\" and indifferent to us (the \"gentle indifference of the world\" at the end of The Stranger, trans. M. Ward 1988); no developed view on natural teleology"
+    "basis": "Unchanged: the world is \"not reasonable\" and indifferent to us (the \"gentle indifference of the world\" at the end of The Stranger, trans. M. Ward 1988); no view on biological function, so `evolved` is not inferred"
    },
    "numbers": null,
    "source": {
@@ -9464,7 +9464,7 @@
      "experience": 0.5
     },
     "confidence": "low",
-    "basis": "Knowledge stops at what he can feel and touch; theories beyond that are \"construction\" (Myth of Sisyphus); hostile to rationalist systems (\"the limits of reason\", SEP \"Albert Camus\" s.3.2)"
+    "basis": "Unchanged: knowledge stops at what he can feel and touch; theories beyond that are \"construction\" (Myth of Sisyphus); hostile to rationalist systems (SEP \"Albert Camus\" s.3.2)"
    },
    "certainty": {
     "scores": {
@@ -9480,7 +9480,7 @@
      "models": 0.5
     },
     "confidence": "medium",
-    "basis": "Science ends \"in a hypothesis\", \"lucidity founders in metaphor\": it can enumerate phenomena but cannot \"apprehend the world\" (Myth of Sisyphus, \"An Absurd Reasoning\")"
+    "basis": "Unchanged scores; the narrowed `partial` fits even better: science ends \"in a hypothesis\", \"lucidity founders in metaphor\", it can enumerate phenomena but cannot \"apprehend the world\" (Myth of Sisyphus, \"An Absurd Reasoning\", first pass), i.e. it shows how the world behaves, not what it is; `models` for his claim that its pictures are images"
    },
    "consciousness": null,
    "machines": null,
@@ -9494,7 +9494,7 @@
      "invented": 0.25
     },
     "confidence": "low",
-    "basis": "The Myth of Sisyphus leans toward \"everything is permitted\"; The Rebel (1951) finds in revolt a value shared by all, suggests \"a human nature does exist, as the Greeks believed\", and sets objective limits (no murder); SEP says both books \"assert objectively valid answers\" about how to live"
+    "basis": "Unchanged: SEP \"Albert Camus\": The Myth of Sisyphus and The Rebel \"assert objectively valid answers to key questions about how to live\"; in The Rebel \"revolt creates values, dignity, and solidarity\" (SEP's words, https://plato.stanford.edu/entries/camus/), but the value revolt reveals is common to all (\"a human nature does exist\"), not chosen, so the widened `invented` gains no weight"
    },
    "right-action": {
     "scores": {
@@ -9556,10 +9556,11 @@
    "punishment": {
     "scores": {
      "reform": 0.5,
-     "prevent": 0.25
+     "prevent": 0.5,
+     "example": 0.25
     },
     "confidence": "medium",
-    "basis": "\"Reflections on the Guillotine\" (1957): the death penalty does not deter, is disguised revenge, and removes any chance of reform; he rejects retribution as \"eye for an eye\""
+    "basis": "\"Reflections on the Guillotine\" (1957): \"the law's final justification is in the good it does or fails to do to the society of a given place and time\" (`prevent`); the death penalty is \"the law of laziness which simply eliminates what it cannot reform\" (`reform`); on causes, \"every society has the criminals it deserves\" and \"The State that sows alcohol cannot be surprised to reap crime\" (widened `example`). He rejects retaliation, yet holds that society must postulate responsibility and punish (English text: https://theanarchistlibrary.org/library/albert-camus-reflections-on-the-guillotine)"
    },
    "meaning": {
     "scores": {
@@ -9646,11 +9647,10 @@
    },
    "purpose": {
     "scores": {
-     "natural": 0.5,
-     "none": 0.25
+     "natural": 0.5
     },
     "confidence": "low",
-    "basis": "Only living things act toward goals: an organism's life is its standard of value, while inanimate matter has no purposes (\"The Objectivist Ethics\" 1961, with the \"indestructible robot\" that \"cannot have values\"); no design"
+    "basis": "Only living things act toward goals: an organism's life is its standard of value, while an \"indestructible robot\" \"cannot have values\" (\"The Objectivist Ethics\" 1961, first pass). The first-pass none=0.25 (for lifeless matter) is dropped because `none` now means no purposes at all; no recorded view on evolution's role, so `evolved` is not inferred"
    },
    "numbers": {
     "scores": {
@@ -9666,7 +9666,7 @@
      "reason": 0.25
     },
     "confidence": "medium",
-    "basis": "All knowledge rests on sense perception, organised by reason, \"man's only means of knowledge\"; she rejects both rationalism detached from perception and the analytic/synthetic distinction (Introduction to Objectivist Epistemology)"
+    "basis": "Unchanged: all knowledge rests on sense perception, organised by reason, \"man's only means of knowledge\" (Introduction to Objectivist Epistemology)"
    },
    "certainty": {
     "scores": {
@@ -9688,14 +9688,15 @@
      "real": 0.75
     },
     "confidence": "medium",
-    "basis": "Champions science and reason as revealing the real world; Objectivists, however, distrusted some interpretations of modern physics"
+    "basis": "Unchanged: champions science and reason as revealing the real world; Objectivists distrusted some interpretations of modern physics"
    },
    "consciousness": {
     "scores": {
+     "form": 0.5,
      "brain": 0.25
     },
     "confidence": "low",
-    "basis": "Consciousness is an attribute of living organisms, not a separate soul; but she attacked both \"mystics of spirit\" and materialists who deny the efficacy of mind and free will, so she fits neither option well"
+    "basis": "The new `form` (\"neither a separate ghost nor mere matter\") fits her better than `brain`: \"You are an indivisible entity of matter and consciousness\" (Galt's speech, Atlas Shrugged 1957; ARI Lexicon \"Soul-Body Dichotomy\", https://courses.aynrand.org/lexicon/soul-body-dichotomy/); by \"soul\" she meant the mind, and \"she is not a dualist in any aspect of her philosophy\" (SEP \"Ayn Rand\", https://plato.stanford.edu/entries/ayn-rand/); yet she attacked materialists who deny the efficacy of mind. Aristotle was the one philosopher she acknowledged, but she never adopted his form-matter theory, hence 0.5"
    },
    "machines": {
     "scores": {
@@ -9725,7 +9726,7 @@
      "objective": 1
     },
     "confidence": "high",
-    "basis": "Values are \"objective\": grounded in the facts of what human life requires, neither intrinsic Platonic properties nor subjective (\"The Objectivist Ethics\"; SEP \"Ayn Rand\" s.2)"
+    "basis": "Unchanged: values are \"objective\", grounded in the facts of what human life requires (\"The Objectivist Ethics\"; SEP \"Ayn Rand\" s.2)"
    },
    "right-action": {
     "scores": {
@@ -9796,14 +9797,14 @@
      "consent": 0.75
     },
     "confidence": "medium",
-    "basis": "Legitimate government is the agent that places \"the retaliatory use of physical force under objective control\" to protect rights, and she endorses the US Declaration's \"consent of the governed\"; rejects anarchism as unworkable (\"The Nature of Government\" 1963; SEP \"Ayn Rand\" s.3)"
+    "basis": "Unchanged: government places \"the retaliatory use of physical force under objective control\" and she endorses the \"consent of the governed\"; she rejected anarchism (\"The Nature of Government\" 1963), so the widened `none` stays 0"
    },
    "punishment": {
     "scores": {
      "deserve": 0.75
     },
     "confidence": "low",
-    "basis": "Force is legitimate \"only in retaliation\", and justice means treating people as they objectively deserve (\"The Objectivist Ethics\"; \"The Nature of Government\"); no dedicated theory of punishment"
+    "basis": "Unchanged: force is legitimate \"only in retaliation\", and justice means treating people as they objectively deserve (\"The Objectivist Ethics\"; \"The Nature of Government\"); no dedicated theory of punishment"
    },
    "meaning": {
     "scores": {
@@ -9818,7 +9819,7 @@
      "flourishing": 0.75
     },
     "confidence": "high",
-    "basis": "Happiness is \"a state of non-contradictory joy\" that comes from achieving objectively worthwhile values, not mere pleasure (\"The Objectivist Ethics\"; SEP \"Ayn Rand\" s.2.4)"
+    "basis": "Unchanged: happiness is \"a state of non-contradictory joy\" that comes from achieving objectively worthwhile values, not mere pleasure (\"The Objectivist Ethics\"; SEP \"Ayn Rand\" s.2.4)"
    },
    "experience-machine": {
     "scores": {
@@ -9866,8 +9867,7 @@
    "In a society of many religions and worldviews, laws must be justified by reasons all reasonable citizens could accept (\"public reason\")."
   ],
   "works": [
-   "A Theory of Justice (1971",
-   "revised 1999)",
+   "A Theory of Justice (1971; revised 1999)",
    "Political Liberalism (1993)",
    "The Law of Peoples (1999)",
    "Justice as Fairness: A Restatement (2001)"
@@ -9925,7 +9925,7 @@
      "objective": 0.5
     },
     "confidence": "low",
-    "basis": "Kantian constructivism: principles are objective in being what free and equal rational persons would choose, but are constructed rather than discovered facts (\"Kantian Constructivism in Moral Theory\", 1980); later he declined to take a side (\"political, not metaphysical\")"
+    "basis": "Unchanged: Kantian constructivism: principles are objective in being what free and equal rational persons would choose, but constructed rather than discovered (\"Kantian Constructivism in Moral Theory\", 1980); later he declined to take a side (\"political, not metaphysical\"). Constructivism is not the error theory or existentialism of the widened `invented`"
    },
    "right-action": {
     "scores": {
@@ -9981,7 +9981,7 @@
      "consent": 0.75
     },
     "confidence": "high",
-    "basis": "Liberal principle of legitimacy: power is \"fully proper only when it is exercised in accordance with a constitution the essentials of which all citizens as free and equal may reasonably be expected to endorse\" (Political Liberalism p.137): hypothetical, not actual, consent"
+    "basis": "Unchanged: liberal principle of legitimacy: power is \"fully proper only when it is exercised in accordance with a constitution the essentials of which all citizens as free and equal may reasonably be expected to endorse\" (Political Liberalism p.137): hypothetical, not actual, consent"
    },
    "punishment": {
     "scores": {
@@ -9989,7 +9989,7 @@
      "deserve": 0.5
     },
     "confidence": "medium",
-    "basis": "\"Two Concepts of Rules\" (1955): the practice of punishment is justified by its social benefits, while retributive principles govern who may be punished within the practice"
+    "basis": "Unchanged: \"Two Concepts of Rules\" (1955): the practice of punishment is justified by its social benefits, while retributive principles govern who may be punished within the practice"
    },
    "meaning": null,
    "wellbeing": {
@@ -9998,7 +9998,7 @@
      "flourishing": 0.5
     },
     "confidence": "medium",
-    "basis": "\"Goodness as rationality\": a person's good is the plan of life they would choose with full deliberative rationality (A Theory of Justice §§63-64), plus the \"Aristotelian Principle\" that people enjoy exercising and developing their abilities (§65)"
+    "basis": "Unchanged: \"goodness as rationality\": a person's good is the plan of life they would choose with full deliberative rationality (A Theory of Justice §§63-64), plus the \"Aristotelian Principle\" that people enjoy exercising and developing their abilities (§65)"
    },
    "experience-machine": null,
    "existence": null,
@@ -10069,7 +10069,7 @@
      "experience": 0.5
     },
     "confidence": "low",
-    "basis": "Invariances (2001) offers an evolutionary account of why some truths seem self-evident and questions how many truths are truly necessary; a naturalist leaning, not a full empiricist manifesto"
+    "basis": "Unchanged: Invariances (2001) gives an evolutionary account of why some truths seem self-evident; a naturalist leaning, not a full empiricism"
    },
    "certainty": {
     "scores": {
@@ -10091,7 +10091,7 @@
      "real": 0.5
     },
     "confidence": "low",
-    "basis": "Invariances treats science as the main guide to the objective world, understood through invariance; no direct stance in the realism debate"
+    "basis": "Unchanged: Invariances treats science as the main guide to the objective world, understood through invariance; no stance that matches the narrowed `partial`"
    },
    "consciousness": null,
    "machines": null,
@@ -10122,7 +10122,7 @@
      "objective": 0.75
     },
     "confidence": "medium",
-    "basis": "Objective value, analysed as \"organic unity\" (Philosophical Explanations ch. 5); later grounded ethics partly in cooperation to mutual benefit (Invariances ch. 5)"
+    "basis": "Unchanged: objective value as \"organic unity\" (Philosophical Explanations 1981, ch. 5); later grounded ethics partly in cooperation to mutual benefit (Invariances ch. 5)"
    },
    "right-action": {
     "scores": {
@@ -10171,14 +10171,15 @@
      "none": 0.25
     },
     "confidence": "low",
-    "basis": "Took the individualist anarchist challenge seriously and argued a minimal state could arise from a state of nature without violating anyone's rights, through an \"invisible hand\" process rather than explicit consent (ASU Part I; SEP s.3)"
+    "basis": "Kept after re-checking: his test of legitimacy is respect for rights, and \"the only legitimate state is a minimal state\" (SEP \"Robert Nozick's Political Philosophy\", https://plato.stanford.edu/entries/nozick-political/), which can arise from voluntary protective associations by an \"invisible hand\" process without violating anyone's rights (Anarchy, State, and Utopia, Part I): Lockean, closest to `consent`, though not actual universal consent. He set out to answer the individualist anarchist's charge that \"the state itself is intrinsically immoral\" (ASU 51) and held every more-than-minimal state illegitimate, hence none=0.25"
    },
    "punishment": {
     "scores": {
-     "deserve": 0.75
+     "deserve": 0.75,
+     "reform": 0.25
     },
     "confidence": "high",
-    "basis": "Defended retributive punishment as \"connecting\" the wrongdoer with the correct values he flouted, a communicative form of retributivism (Philosophical Explanations ch. 4, \"Retributive Punishment\")"
+    "basis": "Retributive: the deserved punishment (responsibility times wrongness, r x H) communicates how wrong the act was and, in T. Honderich's summary, \"reconnects him with the correct values from which he disconnected himself\"; moral improvement of the offender \"will be a bonus\", and offenders should also be made to compensate victims (Philosophical Explanations 1981, ch. 4 \"Retributive Punishment\"; Honderich, https://www.homepages.ucl.ac.uk/~uctytho/PunishmentMixedTheories.html). The widened `reform` gets only that bonus weight"
    },
    "meaning": {
     "scores": {
@@ -10192,7 +10193,7 @@
      "flourishing": 0.75
     },
     "confidence": "high",
-    "basis": "The experience machine shows we care about actually doing things, being a certain kind of person and contact with reality, not just feelings (Anarchy, State, and Utopia pp. 42-45; The Examined Life ch. 10)"
+    "basis": "Unchanged: the experience machine shows we care about actually doing things, being a certain kind of person and contact with reality, not just feelings (Anarchy, State, and Utopia pp. 42-45; The Examined Life ch. 10)"
    },
    "experience-machine": {
     "scores": {
@@ -10234,10 +10235,8 @@
   ],
   "works": [
    "\"Famine, Affluence, and Morality\" (1972)",
-   "Animal Liberation (1975",
-   "Animal Liberation Now, 2023)",
-   "Practical Ethics (1979",
-   "3rd ed. 2011)",
+   "Animal Liberation (1975; Animal Liberation Now, 2023)",
+   "Practical Ethics (1979; 3rd ed. 2011)",
    "The Point of View of the Universe (with K. de Lazari-Radek, 2014)"
   ],
   "quote": {
@@ -10267,10 +10266,10 @@
    "something": null,
    "purpose": {
     "scores": {
-     "none": 0.5
+     "evolved": 0.5
     },
     "confidence": "low",
-    "basis": "A Darwinian naturalist (A Darwinian Left, 1999); no explicit treatment of natural teleology"
+    "basis": "Replaces first-pass none=0.5 now that `none` is strict and `evolved` exists: a Darwinian naturalist (A Darwinian Left 1999) who explains traits by what they did for survival: \"The ability to reason has, of course, evolved, and clearly confers evolutionary advantages on those who possess it\", and many moral intuitions \"are the outcome of evolutionary selection\" (de Lazari-Radek and Singer, OUP blog 2014, https://blog.oup.com/2014/06/the-point-of-view-of-the-universe/). He never discusses natural teleology as such, hence low"
    },
    "numbers": null,
    "source": {
@@ -10278,7 +10277,7 @@
      "reason": 0.5
     },
     "confidence": "low",
-    "basis": "With de Lazari-Radek, holds that basic ethical axioms (such as universal benevolence) are known by rational intuition as self-evident, following Sidgwick (The Point of View of the Universe 2014, chs. 4-5); this concerns ethics, not knowledge in general"
+    "basis": "Unchanged: basic ethical axioms (universal benevolence) are known by rational intuition as self-evident, following Sidgwick (The Point of View of the Universe 2014, chs. 4-5); this concerns ethics, not knowledge in general"
    },
    "certainty": null,
    "truth": {
@@ -10294,7 +10293,7 @@
      "brain": 0.5
     },
     "confidence": "low",
-    "basis": "A naturalist who treats sentience as a capacity of nervous systems (Animal Liberation); no developed philosophy of mind"
+    "basis": "Unchanged: a naturalist who treats sentience as a capacity of nervous systems (Animal Liberation); no developed philosophy of mind"
    },
    "machines": {
     "scores": {
@@ -10319,7 +10318,7 @@
      "feelings": 0.25
     },
     "confidence": "high",
-    "basis": "Now an \"ethical objectivist\": \"moral judgments can be true or false\" (IAI interview 2022; The Point of View of the Universe 2014); for decades he held Hare's prescriptivism, which denies moral facts, and changed after reading Parfit's On What Matters"
+    "basis": "Unchanged: now an \"ethical objectivist\": \"moral judgments can be true or false\" (IAI interview 2022; The Point of View of the Universe 2014); reason can discover \"some non-natural moral truths\" (OUP blog 2014); earlier held Hare's prescriptivism"
    },
    "right-action": {
     "scores": {
@@ -10400,7 +10399,7 @@
      "results": 0.5
     },
     "confidence": "low",
-    "basis": "Democracy and Disobedience (1973): democratic decisions, as a fair compromise among equals, give reasons to obey, though the ultimate test is consequences"
+    "basis": "Unchanged: Democracy and Disobedience (1973): democratic decisions, as a fair compromise among equals, give reasons to obey, though the ultimate test is consequences"
    },
    "punishment": {
     "scores": {
@@ -10408,7 +10407,7 @@
      "reform": 0.5
     },
     "confidence": "low",
-    "basis": "Inferred from his utilitarianism: punishment is justified by its effects, not by desert; little written on the topic"
+    "basis": "Unchanged: inferred from his utilitarianism: punishment is justified by its effects, not by desert; little written on the topic"
    },
    "meaning": {
     "scores": {
@@ -10423,7 +10422,7 @@
      "desire": 0.25
     },
     "confidence": "high",
-    "basis": "Now a hedonist: well-being is pleasant states of consciousness (The Point of View of the Universe 2014, ch. 9); for most of his career he defended preference (desire-satisfaction) utilitarianism"
+    "basis": "Re-checked: with de Lazari-Radek he now holds \"that the good consists in having certain mental states, rather than in the satisfaction of desires or preferences\"; \"One of us, for many years, became well-known as a defender of one such desire-based theory, namely preference utilitarianism\" (OUP blog 2014, URL above; The Point of View of the Universe 2014, ch. 9), hence desire=0.25 for the long earlier view"
    },
    "experience-machine": {
     "scores": {
@@ -10497,7 +10496,14 @@
   "stances": {
    "external": null,
    "something": null,
-   "purpose": null,
+   "purpose": {
+    "scores": {
+     "evolved": 0.5,
+     "none": 0.25
+    },
+    "confidence": "low",
+    "basis": "His one remark on the topic: features of animals \"such as eyes or wings, that look as if they have been designed\" are explained by evolution (\"evolution can explain this appearance of design\"), and he names \"evolutionary\" explanation, where a feature explains why something exists through a \"process of natural selection\", alongside intentional explanation (\"Why Anything? Why This?\", London Review of Books 20:2, 1998, https://www.lrb.co.uk/the-paper/v20/n02/derek-parfit/why-anything-why-this). \"Appearance of design\" also fits the strict `none`, hence 0.25 there; no fuller view, hence low"
+   },
    "numbers": {
     "scores": {
      "platonism": 0.5
@@ -10510,7 +10516,7 @@
      "reason": 0.75
     },
     "confidence": "medium",
-    "basis": "Normative and mathematical truths are known a priori, by intuitive reasoning, not by the senses (On What Matters vol. 2, Part Six)"
+    "basis": "Unchanged: normative and mathematical truths are known a priori, by intuitive reasoning, not by the senses (On What Matters vol. 2, Part Six)"
    },
    "certainty": {
     "scores": {
@@ -10528,11 +10534,10 @@
    },
    "science": {
     "scores": {
-     "partial": 0.75,
      "real": 0.5
     },
-    "confidence": "medium",
-    "basis": "Accepts science about the natural world but holds that normative truths (\"what we have reason to do\") are not natural facts and lie beyond empirical science (On What Matters vol. 2, against naturalism)"
+    "confidence": "low",
+    "basis": "The first-pass partial=0.75 rested on the old meaning (normative truths lie beyond science), which the narrowed `partial` no longer covers; he never said physics misses what the world ultimately is, and he treats cosmology's findings (the Big Bang's fine-tuning) as facts to be explained (LRB 1998). No explicit stance in the realism debate, hence low"
    },
    "consciousness": null,
    "machines": null,
@@ -10564,7 +10569,7 @@
      "objective": 1
     },
     "confidence": "high",
-    "basis": "On What Matters (2011) argues there are objective, irreducibly normative truths; he feared that otherwise \"nothing matters\" (British Academy memoir by J. Dancy, 2020)"
+    "basis": "Unchanged: On What Matters (2011) argues there are objective, irreducibly normative truths; he feared that otherwise \"nothing matters\" (British Academy memoir by J. Dancy, 2020)"
    },
    "right-action": {
     "scores": {
@@ -10622,7 +10627,7 @@
      "prevent": 0.75
     },
     "confidence": "medium",
-    "basis": "Since no one deserves to suffer, retributive punishment cannot be justified; only forward-looking reasons remain (On What Matters vol. 1, ch. 11 and Appendix E)"
+    "basis": "Unchanged: since no one deserves to suffer, retributive punishment cannot be justified; only forward-looking reasons remain (On What Matters vol. 1, ch. 11 and Appendix E)"
    },
    "meaning": {
     "scores": {
@@ -10638,7 +10643,7 @@
      "desire": 0.25
     },
     "confidence": "medium",
-    "basis": "Reasons and Persons Appendix I compares hedonism, desire-fulfilment and objective-list theories and leans to a combination: the best life has both objective goods and the enjoyment of them"
+    "basis": "Unchanged: Reasons and Persons Appendix I compares hedonism, desire-fulfilment and objective-list theories and leans to a combination: the best life has both objective goods and the enjoyment of them"
    },
    "experience-machine": {
     "scores": {
@@ -10720,11 +10725,10 @@
    "something": null,
    "purpose": {
     "scores": {
-     "natural": 0.5,
-     "none": 0.5
+     "evolved": 1
     },
-    "confidence": "medium",
-    "basis": "Design without a designer: natural selection produces real functions (eyes really are for seeing) through \"free-floating rationales\", with no mind or built-in goal behind them (Darwin's Dangerous Idea 1995; \"Evolution, Teleology, Intentionality\", Behavioral and Brain Sciences 1993)"
+    "confidence": "high",
+    "basis": "The new option is his view: natural selection produces real design and real reasons with no designer, the \"free-floating rationales\" of evolution; \"In a single stroke Darwin's theory of evolution by natural selection united the realm of physics and mechanism on the one hand with the realm of meaning and purpose on the other\", and \"It took Darwin to discover that a mindless process created all those reasons\" (\"Darwin's 'strange inversion of reasoning'\", PNAS 106 suppl. 1, 2009, https://pmc.ncbi.nlm.nih.gov/articles/PMC2702804/; Darwin's Dangerous Idea 1995)"
    },
    "numbers": null,
    "source": {
@@ -10732,7 +10736,7 @@
      "experience": 0.5
     },
     "confidence": "low",
-    "basis": "Knowledge comes from empirical science and the methods that refine it; he gives no rationalist role to pure reason"
+    "basis": "Unchanged: knowledge comes from empirical science and the methods that refine it; no rationalist role for pure reason"
    },
    "certainty": {
     "scores": {
@@ -10753,14 +10757,14 @@
      "real": 1
     },
     "confidence": "high",
-    "basis": "Science is our best and only systematic route to how things are; he built his philosophy of mind on it (Consciousness Explained 1991)"
+    "basis": "Unchanged: science is our best route to how things are; he built his philosophy of mind on it (Consciousness Explained 1991)"
    },
    "consciousness": {
     "scores": {
      "brain": 1
     },
     "confidence": "high",
-    "basis": "Consciousness is what brains do: many parallel processes (\"multiple drafts\"), no non-physical extra; the sense of an inner theatre is a \"user illusion\" (Consciousness Explained 1991)"
+    "basis": "Unchanged: consciousness is what brains do, many parallel processes (\"multiple drafts\"); the inner theatre is a \"user illusion\" (Consciousness Explained 1991)"
    },
    "machines": {
     "scores": {
@@ -10841,7 +10845,7 @@
      "deserve": 0.5
     },
     "confidence": "medium",
-    "basis": "Defends punishment and a real but compatibilist desert, justified by the value of a system of responsible agents (Just Deserts, with Gregg Caruso, 2021)"
+    "basis": "Unchanged: defends punishment and a real but compatibilist desert, justified by the value of a system of responsible agents (Just Deserts, with Gregg Caruso, 2021)"
    },
    "meaning": {
     "scores": {
@@ -10941,7 +10945,7 @@
      "reason": 1
     },
     "confidence": "high",
-    "basis": "PP2020 Knowledge: \"accept: rationalism\"; A priori knowledge: \"accept: yes\"; his work on a priori \"scrutability\" (Constructing the World 2012)"
+    "basis": "Unchanged, re-checked: PP2020 Knowledge \"Accept: rationalism\"; A priori knowledge \"Accept: yes\""
    },
    "certainty": {
     "scores": {
@@ -10961,18 +10965,18 @@
    "science": {
     "scores": {
      "real": 1,
-     "partial": 0.5
+     "partial": 0.75
     },
     "confidence": "high",
-    "basis": "PP2020 Science: \"accept: scientific realism\"; but physical science alone cannot explain consciousness, which needs new fundamental laws (\"Facing Up\", 1995)"
+    "basis": "PP2020 Science \"Accept: scientific realism\". The narrowed `partial` now fits his structuralism about physics: \"physics characterizes its basic entities only extrinsically\" and \"The intrinsic nature of physical entities is left aside\" (\"Facing Up to the Problem of Consciousness\", 1995, https://consc.net/papers/facing.html); \"physics just describes the structure of matter. It doesn't really describe what it's made of or its intrinsic nature\" (80,000 Hours podcast #67, 2019, https://80000hours.org/podcast/episodes/david-chalmers-nature-ethics-consciousness/)"
    },
    "consciousness": {
     "scores": {
-     "everywhere": 0.75,
-     "soul": 0.5
+     "soul": 0.75,
+     "everywhere": 0.75
     },
     "confidence": "high",
-    "basis": "PP2020 Mind: \"accept: non-physicalism\"; Consciousness: \"lean towards dualism\", \"lean towards panpsychism\", \"reject identity theory\"; his \"naturalistic dualism\" adds experience as a fundamental property, not a soul (The Conscious Mind 1996)"
+    "basis": "The widened `soul` now covers his property dualism: experience is a fundamental property, and \"This position qualifies as a variety of dualism, as it postulates basic properties over and above the properties invoked by physics\", \"naturalistic dualism\" (\"Facing Up\", 1995; The Conscious Mind 1996). PP2020: Mind \"Accept: non-physicalism\"; Consciousness \"Lean towards\" dualism and panpsychism, \"Reject\" identity theory; in 2019 he gave \"10% to illusionism, 30% to panpsychism, 30% to dualism\" (80,000 Hours #67). A genuine tie; `soul` listed first as his long-standing self-description"
    },
    "machines": {
     "scores": {
@@ -11006,10 +11010,10 @@
    "moral-facts": {
     "scores": {
      "feelings": 0.5,
-     "invented": 0.25
+     "invented": 0.5
     },
-    "confidence": "medium",
-    "basis": "PP2020 Meta-ethics: \"lean towards moral anti-realism\", but Moral judgment: \"lean towards cognitivism\" and Morality: \"agnostic/undecided\"; cognitivist anti-realism fits subjectivism or error theory, so the fit is loose"
+    "confidence": "low",
+    "basis": "PP2020 Meta-ethics \"Lean towards: moral anti-realism\"; Moral judgment \"Lean towards: cognitivism\"; Morality \"Agnostic/undecided\"; Practical reason \"Lean towards: Humean\"; Meaning of life \"Lean towards: subjective\". Cognitivist anti-realism is either subjectivism (under `feelings`) or error theory, which the widened `invented` covers; the survey does not decide between them"
    },
    "right-action": {
     "scores": {
@@ -11071,7 +11075,7 @@
      "flourishing": 0.75
     },
     "confidence": "high",
-    "basis": "PP2020 Well-being: \"lean towards objective list\""
+    "basis": "Unchanged, re-checked: PP2020 Well-being \"Lean towards: objective list\""
    },
    "experience-machine": {
     "scores": {

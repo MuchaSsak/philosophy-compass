@@ -63,6 +63,19 @@ function fields(body: string) {
 }
 const str = (v: string | string[] | undefined) => (Array.isArray(v) ? v.join(' ') : v ?? '').trim();
 const arr = (v: string | string[] | undefined) => (Array.isArray(v) ? v : v ? [v] : []);
+/** Splits a list at a separator, but never inside parentheses ("Stoic (later, Roman), Cynic"). */
+function list(s: string, sep: ',' | ';') {
+  const out: string[] = [];
+  let depth = 0, cur = '';
+  for (const ch of s) {
+    if (ch === '(') depth++;
+    if (ch === ')') depth = Math.max(0, depth - 1);
+    if (ch === sep && depth === 0) { out.push(cur); cur = ''; continue; }
+    cur += ch;
+  }
+  out.push(cur);
+  return out.map((x) => x.trim()).filter(Boolean);
+}
 
 /* ---------- philosophers ---------- */
 type Stance = { scores: Record<string, number>; confidence: string; basis: string } | null;
@@ -106,11 +119,11 @@ for (const f of stanceFiles) {
       place: str(p.place),
       era: str(p.era),
       tradition: str(p.tradition),
-      schools: str(p.schools).split(/,\s*/).filter(Boolean),
+      schools: list(str(p.schools), ','),
       tagline: str(p.tagline),
       summary: str(p.summary),
       ideas: arr(p.ideas),
-      works: str(p.works).split(/;\s*/).filter(Boolean),
+      works: list(str(p.works), ';'),
       quote: quote[0] ? { text: quote[0].replace(/^"|"$/g, ''), source: quote[1] ?? '', translation: quote[2] ?? '', url: quote[3] ?? '' } : null,
       quoteStatus: str(p.quote_status),
       influencedBy: str(p.influenced_by).split(/,\s*/).filter(Boolean),
@@ -127,7 +140,8 @@ for (const f of stanceFiles) {
   let n = 0;
   const files = readdirSync(R).filter((f) => /^\d{4}-\d{2}-\d{2}-stances-rescore.*\.md$/.test(f)).sort();
   for (const b of files.flatMap((f) => blocks(read(f)))) {
-    const id = b.title.split(':')[0].trim();
+    if (!/^[\w-]+:/.test(b.title)) continue; // "## Changes" and other notes
+    const id = b.title.split(":")[0].trim();
     const p = philosophers.find((x) => x.id === id) as { stances: Record<string, Stance> } | undefined;
     if (!p) { console.warn(`rescore: unknown ${id}`); continue; }
     const st = parseStances(b.body);
