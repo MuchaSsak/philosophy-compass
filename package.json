@@ -12,7 +12,8 @@
     "astro": "astro",
     "i18n:extract": "lingui extract --clean",
     "validate": "tsx scripts/validate.ts",
-    "import": "tsx scripts/import-research.ts"
+    "import": "tsx scripts/import-research.ts",
+    "og": "tsx scripts/og.ts"
   },
   "dependencies": {
     "@astrojs/sitemap": "^3.7.7",
