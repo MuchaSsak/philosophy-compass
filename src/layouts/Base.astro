@@ -1,0 +1,314 @@
+---
+import '@fontsource-variable/literata/opsz.css';
+import '@fontsource-variable/literata/opsz-italic.css';
+import '@fontsource-variable/archivo/wdth.css';
+import '../styles/global.css';
+import { LANGS, LANG_NAMES, OG_LOCALE, isLang, useT, type Lang } from '../i18n';
+import { url, type Section } from '../lib/routes';
+
+export interface Crumb { name: string; path: string }
+interface Props {
+  title?: string;
+  /** Full <title> when it should not get the " · Philosophy Compass" suffix (home, long detail titles). */
+  fullTitle?: string;
+  description?: string;
+  /** This page in every language (hreflang + language menu). Defaults to the language home pages. */
+  alt?: Record<Lang, string>;
+  /** Breadcrumb trail below the home page. */
+  crumbs?: Crumb[];
+  /** Highlights the matching header link. */
+  section?: Section;
+  noindex?: boolean;
+  /** Extra JSON-LD nodes for this page (Person, Article, DefinedTermSet…). */
+  ld?: Record<string, unknown>[];
+}
+
+const lang: Lang = isLang(Astro.params.lang) ? Astro.params.lang : 'en';
+const t = useT(lang);
+const siteName = t('Philosophy Compass');
+const {
+  title,
+  fullTitle: fullTitleProp,
+  description: rawDescription = t('32 questions on reality, mind, free will, God and ethics. See which of 47 great philosophers think like you, and how professional philosophers answered.'),
+  alt = { en: url('en'), pl: url('pl') },
+  crumbs = [],
+  section,
+  noindex = false,
+  ld = [],
+} = Astro.props;
+
+/** Search snippets show about 155 characters: cut at a sentence end, else at a word. */
+function metaDesc(s: string, max = 158) {
+  s = s.replace(/\s+/g, ' ').trim();
+  if (s.length <= max) return s;
+  const cut = s.slice(0, max - 1);
+  const dot = cut.lastIndexOf('. ');
+  if (dot > 80) return cut.slice(0, dot + 1);
+  return cut.slice(0, cut.lastIndexOf(' ')).replace(/[\s,;:(-]+$/, '') + '…';
+}
+const description = metaDesc(rawDescription);
+const pageTitle = fullTitleProp ?? (title ? `${title} · ${siteName}` : siteName);
+
+const site = Astro.site ?? new URL(Astro.url.origin);
+const abs = (p: string) => new URL(p, site).href;
+const here = abs(alt[lang]);
+const ogImage = abs(`/og-${lang}.png`);
+
+/** Author profiles (rel=me + schema.org sameAs), shared with the sister site. */
+const SAME_AS = [
+  'https://github.com/MuchaSsak',
+  'https://www.linkedin.com/in/mateusz-muszarski-b1168a28a/',
+  'https://www.npmjs.com/~muchassakkk',
+  'https://www.instagram.com/mat.muszarski/',
+  'https://www.facebook.com/muszarski',
+  'https://t.me/MateuszMuszarski',
+  'https://play.google.com/store/apps/dev?id=7961731162261862815',
+  'https://apps.apple.com/developer/mateusz-muszarski/id1896558654',
+];
+const AUTHOR = { name: 'Mateusz Muszarski', alternateName: 'MuchaSsak', url: 'https://muszarski.com', jobTitle: 'Full-stack product engineer', sameAs: SAME_AS };
+const isHome = crumbs.length === 0 && alt[lang] === url(lang);
+const jsonLd = {
+  '@context': 'https://schema.org',
+  '@graph': [
+    {
+      '@type': 'WebSite',
+      '@id': abs('/#website'),
+      name: siteName,
+      alternateName: lang === 'pl' ? ['Philosophy Compass', 'Philosophical Compass'] : ['Philosophical Compass', 'Kompas filozoficzny'],
+      url: abs(url(lang)),
+      inLanguage: lang,
+      author: { '@id': 'https://muszarski.com/#person' },
+      publisher: { '@id': 'https://muszarski.com/#person' },
+    },
+    { '@type': 'Person', '@id': 'https://muszarski.com/#person', ...AUTHOR },
+    {
+      '@type': 'WebPage',
+      '@id': here,
+      url: here,
+      name: title ?? pageTitle,
+      description,
+      inLanguage: lang,
+      isPartOf: { '@id': abs('/#website') },
+      primaryImageOfPage: ogImage,
+      ...(!isHome && {
+        breadcrumb: {
+          '@type': 'BreadcrumbList',
+          itemListElement: [
+            { '@type': 'ListItem', position: 1, name: siteName, item: abs(url(lang)) },
+            ...crumbs.map((c, i) => ({ '@type': 'ListItem', position: i + 2, name: c.name, item: abs(c.path) })),
+          ],
+        },
+      }),
+    },
+    ...ld,
+  ],
+};
+
+const nav: { section: Section; label: string }[] = [
+  { section: 'quiz', label: t('Quiz') },
+  { section: 'philosophers', label: t('Philosophers') },
+  { section: 'questions', label: t('Big questions') },
+  { section: 'schools', label: t('Schools') },
+  { section: 'experiments', label: t('Thought experiments') },
+  { section: 'glossary', label: t('Glossary') },
+];
+
+/** Small flag images: emoji flags do not render on Windows. */
+function flag(l: Lang) {
+  const inner = l === 'pl'
+    ? '<rect width="20" height="7" fill="#fff"/><rect y="7" width="20" height="7" fill="#dc143c"/>'
+    : '<rect width="20" height="14" fill="#012169"/><path d="M0 0l20 14M20 0L0 14" stroke="#fff" stroke-width="2.8"/><path d="M0 0l20 14M20 0L0 14" stroke="#c8102e" stroke-width="1.2"/><path d="M10 0v14M0 7h20" stroke="#fff" stroke-width="4.6"/><path d="M10 0v14M0 7h20" stroke="#c8102e" stroke-width="2.6"/>';
+  return `<svg class="flag" viewBox="0 0 20 14" width="22" height="15" aria-hidden="true">${inner}</svg>`;
+}
+---
+<!doctype html>
+<html lang={lang}>
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+    <title>{pageTitle}</title>
+    <meta name="description" content={description} />
+    <meta name="author" content={AUTHOR.name} />
+    {noindex && <meta name="robots" content="noindex, follow" />}
+    <link rel="author" href={AUTHOR.url} />
+    {SAME_AS.slice(0, 2).map((u) => <link rel="me" href={u} />)}
+    <link rel="canonical" href={here} />
+    {LANGS.map((l) => <link rel="alternate" hreflang={l} href={abs(alt[l])} />)}
+    <link rel="alternate" hreflang="x-default" href={abs(alt.en)} />
+    <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
+    <meta name="theme-color" content="#e7ddcd" media="(prefers-color-scheme: light)" />
+    <meta name="theme-color" content="#161b21" media="(prefers-color-scheme: dark)" />
+    <meta name="color-scheme" content="light dark" />
+
+    <meta property="og:type" content="website" />
+    <meta property="og:site_name" content={siteName} />
+    <meta property="og:title" content={title ?? pageTitle} />
+    <meta property="og:description" content={description} />
+    <meta property="og:url" content={here} />
+    <meta property="og:locale" content={OG_LOCALE[lang]} />
+    {LANGS.filter((l) => l !== lang).map((l) => <meta property="og:locale:alternate" content={OG_LOCALE[l]} />)}
+    <meta property="og:image" content={ogImage} />
+    <meta property="og:image:width" content="1200" />
+    <meta property="og:image:height" content="630" />
+    <meta property="og:image:alt" content={t('Philosophy Compass: which philosophers think like you?')} />
+    <meta name="twitter:card" content="summary_large_image" />
+    <meta name="twitter:title" content={title ?? pageTitle} />
+    <meta name="twitter:description" content={description} />
+    <meta name="twitter:image" content={ogImage} />
+
+    <script type="application/ld+json" set:html={JSON.stringify(jsonLd)} />
+    <slot name="head" />
+    <script is:inline define:vars={{ lang }}>
+      try {
+        const t = localStorage.getItem('pc:theme');
+        const dark = t ? t === 'dark' : matchMedia('(prefers-color-scheme: dark)').matches;
+        document.documentElement.classList.toggle('dark', dark);
+        localStorage.setItem('pc:lang', lang);
+      } catch {}
+    </script>
+  </head>
+  <body class="flex min-h-dvh flex-col">
+    <a href="#main" class="skip">{t('Skip to content')}</a>
+    <header class="border-b border-line">
+      <div class="bar">
+        <a href={url(lang)} class="mark" aria-label={siteName}>
+          <svg width="24" height="26" viewBox="0 0 24 26" aria-hidden="true"><rect y="3" width="6" height="23" fill="#3f6d9a" /><rect x="7.5" width="6" height="26" fill="var(--ink)" /><rect x="15" y="6" width="6" height="20" fill="#8a4a3c" transform="rotate(14 21 26)" /></svg>
+          <span class="mark-name">{siteName}</span>
+        </a>
+        <nav class="nav" aria-label={t('Main')}>
+          {nav.map((n) => (
+            <a href={url(lang, n.section)} aria-current={section === n.section ? 'page' : undefined}>{n.label}</a>
+          ))}
+        </nav>
+        <div class="tools">
+          <details class="pop" id="lang-menu">
+            <summary class="ib" aria-label={`${t('Language')}: ${LANG_NAMES[lang]}`} title={LANG_NAMES[lang]}><Fragment set:html={flag(lang)} /></summary>
+            <div class="menu">
+              {LANGS.map((l) => (
+                <a href={alt[l]} hreflang={l} lang={l} data-lang={l} aria-current={l === lang ? 'true' : undefined}><Fragment set:html={flag(l)} />{LANG_NAMES[l]}</a>
+              ))}
+            </div>
+          </details>
+          <button id="theme-toggle" class="ib" aria-label={t('Toggle dark mode')}>
+            <svg class="moon" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 12.8A9 9 0 1 1 11.2 3a7 7 0 0 0 9.8 9.8z" /></svg>
+            <svg class="sun" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><circle cx="12" cy="12" r="4" /><path d="M12 2v2M12 20v2M4.9 4.9l1.4 1.4M17.7 17.7l1.4 1.4M2 12h2M20 12h2M4.9 19.1l1.4-1.4M17.7 6.3l1.4-1.4" /></svg>
+          </button>
+          <details class="pop burger">
+            <summary class="ib" aria-label={t('Menu')}>
+              <svg class="open" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M4 7h16M4 12h16M4 17h16" /></svg>
+              <svg class="close" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M6 6l12 12M18 6L6 18" /></svg>
+            </summary>
+            <div class="menu wide">
+              {nav.map((n) => (
+                <a href={url(lang, n.section)} aria-current={section === n.section ? 'page' : undefined}>{n.label}</a>
+              ))}
+              <hr />
+              <a href={url(lang, 'about')} class="small">{t('How it works')}</a>
+              <a href={url(lang, 'privacy')} class="small">{t('Privacy policy')}</a>
+            </div>
+          </details>
+        </div>
+      </div>
+    </header>
+
+    {crumbs.length > 0 && (
+      <nav class="crumbs wrap" aria-label={t('Breadcrumb')}>
+        <a href={url(lang)}>{siteName}</a>
+        {crumbs.map((c, i) => (
+          <><span aria-hidden="true">/</span>{i === crumbs.length - 1 ? <span aria-current="page">{c.name}</span> : <a href={c.path}>{c.name}</a>}</>
+        ))}
+      </nav>
+    )}
+
+    <main id="main" class="flex-1">
+      <slot />
+    </main>
+
+    <footer class="border-t border-line">
+      <div class="wrap foot">
+        <p>{t('Made by')} <a href="https://muszarski.com" rel="author" class="link text-ink">Mateusz Muszarski</a></p>
+        <p class="foot-links">
+          <a href={url(lang, 'about')}>{t('How it works')}</a>
+          <a href={url(lang, 'survey')}>{t('PhilPapers Survey')}</a>
+          <a href={url(lang, 'privacy')}>{t('Privacy policy')}</a>
+          <a href={url(lang, 'terms')}>{t('Terms of use')}</a>
+        </p>
+      </div>
+    </footer>
+
+    <script is:inline>
+      document.getElementById('theme-toggle')?.addEventListener('click', () => {
+        const dark = document.documentElement.classList.toggle('dark');
+        try { localStorage.setItem('pc:theme', dark ? 'dark' : 'light'); } catch {}
+      });
+      // Language links keep the share hash (#a=…) and remember the choice; menus close on outside click and Escape.
+      document.querySelectorAll('#lang-menu a[data-lang]').forEach((a) => {
+        a.addEventListener('click', () => {
+          try { localStorage.setItem('pc:lang', a.dataset.lang); } catch {}
+          if (location.hash) a.href = a.href.split('#')[0] + location.hash;
+        });
+      });
+      document.addEventListener('click', (e) => {
+        document.querySelectorAll('header details[open]').forEach((d) => { if (!d.contains(e.target)) d.removeAttribute('open'); });
+      });
+      document.addEventListener('keydown', (e) => {
+        if (e.key !== 'Escape') return;
+        document.querySelectorAll('header details[open]').forEach((d) => { d.removeAttribute('open'); d.querySelector('summary')?.focus(); });
+      });
+    </script>
+  </body>
+</html>
+
+<style is:global>
+  .wrap { max-width: 1200px; margin-inline: auto; padding-inline: 24px; }
+  @media (max-width: 640px) { .wrap { padding-inline: 16px; } }
+  .skip { position: absolute; left: -9999px; top: 8px; z-index: 60; background: var(--ink); color: var(--paper); padding: 10px 14px; font-family: var(--font-grot); font-weight: 600; }
+  .skip:focus { left: 8px; }
+
+  .bar { max-width: 1200px; margin: 0 auto; height: 62px; display: flex; align-items: center; gap: 28px; padding: 0 24px; font-family: var(--font-grot); }
+  .mark { display: flex; align-items: center; gap: 10px; color: inherit; text-decoration: none; flex: none; }
+  .mark svg { flex: none; }
+  .mark-name { font-weight: 750; font-stretch: 85%; font-size: 17px; letter-spacing: .01em; text-transform: uppercase; white-space: nowrap; }
+  .nav { display: flex; gap: 22px; font-size: 14.5px; color: var(--muted); }
+  .nav a { color: inherit; text-decoration: none; padding: 6px 0; white-space: nowrap; border-bottom: 2px solid transparent; }
+  .nav a:hover { color: var(--ink); }
+  .nav a[aria-current] { color: var(--ink); font-weight: 650; border-bottom-color: var(--ink); }
+  .tools { margin-left: auto; display: flex; gap: 2px; align-items: center; }
+  .ib { width: 40px; height: 40px; border: 0; background: none; border-radius: 2px; color: var(--muted); cursor: pointer; display: grid; place-items: center; list-style: none; }
+  .ib::-webkit-details-marker { display: none; }
+  .ib:hover { background: var(--kraft-2); color: var(--ink); }
+  .ib .sun, .dark .ib .moon { display: none; }
+  .dark .ib .sun { display: block; }
+  .flag { width: 22px; height: 15px; border-radius: 2px; overflow: hidden; box-shadow: 0 0 0 1px rgb(0 0 0 / .14); flex: none; display: block; }
+  .pop { position: relative; }
+  .pop summary { list-style: none; }
+  .pop summary::-webkit-details-marker { display: none; }
+  .menu { position: absolute; right: 0; top: calc(100% + 6px); z-index: 40; width: 172px; background: var(--paper); border: 1px solid var(--line); border-radius: 2px; padding: 5px; box-shadow: var(--shadow-pop); display: grid; }
+  .menu.wide { width: 230px; }
+  .menu a { display: flex; align-items: center; gap: 10px; padding: 10px 11px; border-radius: 2px; color: var(--muted); text-decoration: none; font-size: 15px; font-weight: 600; }
+  .menu a.small { font-size: 14px; font-weight: 500; padding-block: 8px; }
+  .menu a:hover, .menu a[aria-current] { background: var(--kraft); color: var(--ink); }
+  .menu hr { border: 0; border-top: 1px solid var(--line); margin: 5px 0; }
+  .burger { display: none; }
+  .burger .close, .burger[open] .open { display: none; }
+  .burger[open] .close { display: block; }
+  @media (max-width: 1080px) {
+    .nav { display: none; }
+    .burger { display: block; }
+  }
+  @media (max-width: 640px) {
+    .bar { padding: 0 10px 0 16px; gap: 12px; }
+    .mark-name { font-size: 15.5px; }
+  }
+
+  .crumbs { display: flex; flex-wrap: wrap; gap: 4px 8px; padding-top: 18px; font-family: var(--font-grot); font-size: 13.5px; color: var(--muted); }
+  .crumbs a { color: inherit; text-decoration: none; }
+  .crumbs a:hover { color: var(--ink); text-decoration: underline; text-underline-offset: 3px; }
+  .crumbs [aria-current] { color: var(--ink); }
+
+  .foot { display: flex; flex-wrap: wrap; justify-content: space-between; gap: 8px 24px; padding-block: 22px 36px; font-family: var(--font-grot); font-size: 14px; color: var(--muted); }
+  .foot p { margin: 0; }
+  .foot-links { display: flex; flex-wrap: wrap; gap: 4px 20px; }
+  .foot-links a { color: inherit; text-decoration: none; padding: 6px 0; }
+  .foot-links a:hover { color: var(--ink); }
+</style>

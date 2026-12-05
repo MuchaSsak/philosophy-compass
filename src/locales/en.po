@@ -1,0 +1,226 @@
+msgid ""
+msgstr ""
+"Content-Type: text/plain; charset=utf-\n"
+"Language: e\n"
+
+#. js-lingui-explicit-id
+#: src/pages/[lang]/index.astro
+msgid "32 questions"
+msgstr "32 questions"
+
+#. js-lingui-explicit-id
+#: src/pages/[lang]/index.astro
+msgid "32 questions in nine series"
+msgstr "32 questions in nine series"
+
+#. js-lingui-explicit-id
+#: src/layouts/Base.astro
+#: src/pages/[lang]/index.astro
+msgid "32 questions on reality, mind, free will, God and ethics. See which of 47 great philosophers think like you, and how professional philosophers answered."
+msgstr "32 questions on reality, mind, free will, God and ethics. See which of 47 great philosophers think like you, and how professional philosophers answered."
+
+#. js-lingui-explicit-id
+#: src/pages/[lang]/index.astro
+msgid "47 great thinkers, from the Buddha and Plato to Rawls and Chalmers, in plain words."
+msgstr "47 great thinkers, from the Buddha and Plato to Rawls and Chalmers, in plain words."
+
+#. js-lingui-explicit-id
+#: src/pages/[lang]/index.astro
+msgid "About 8 minutes · no sign-up · answers stay on your device"
+msgstr "About 8 minutes · no sign-up · answers stay on your device"
+
+#. js-lingui-explicit-id
+#: src/pages/[lang]/index.astro
+msgid "Answer"
+msgstr "Answer"
+
+#. js-lingui-explicit-id
+#: src/pages/[lang]/index.astro
+msgid "Answer 32 short questions on the biggest topics in philosophy. Then see which of 47 great thinkers agree with you most, and how professional philosophers answered the same questions."
+msgstr "Answer 32 short questions on the biggest topics in philosophy. Then see which of 47 great thinkers agree with you most, and how professional philosophers answered the same questions."
+
+#. js-lingui-explicit-id
+#: src/layouts/Base.astro
+#: src/pages/[lang]/index.astro
+msgid "Big questions"
+msgstr "Big questions"
+
+#. js-lingui-explicit-id
+#: src/layouts/Base.astro
+msgid "Breadcrumb"
+msgstr "Breadcrumb"
+
+#. js-lingui-explicit-id
+#: src/pages/[lang]/index.astro
+msgid "Compare"
+msgstr "Compare"
+
+#. js-lingui-explicit-id
+#: src/pages/[lang]/index.astro
+msgid "Each question explained: the main answers, the best case for and against, and who holds them."
+msgstr "Each question explained: the main answers, the best case for and against, and who holds them."
+
+#. js-lingui-explicit-id
+#: src/pages/[lang]/index.astro
+msgid "Every technical term defined simply, often with an everyday comparison."
+msgstr "Every technical term defined simply, often with an everyday comparison."
+
+#. js-lingui-explicit-id
+#: src/pages/[lang]/index.astro
+msgid "Every term has a plain definition, and every thinker has a short profile. No AI, no ads."
+msgstr "Every term has a plain definition, and every thinker has a short profile. No AI, no ads."
+
+#. js-lingui-explicit-id
+#: src/pages/[lang]/index.astro
+msgid "Explore"
+msgstr "Explore"
+
+#. js-lingui-explicit-id
+#: src/layouts/Base.astro
+#: src/pages/[lang]/index.astro
+msgid "Glossary"
+msgstr "Glossary"
+
+#. js-lingui-explicit-id
+#: src/pages/[lang]/index.astro
+msgid "How 1,785 professional philosophers answered the 2020 PhilPapers Survey."
+msgstr "How 1,785 professional philosophers answered the 2020 PhilPapers Survey."
+
+#. js-lingui-explicit-id
+#: src/layouts/Base.astro
+#: src/pages/[lang]/index.astro
+msgid "How it works"
+msgstr "How it works"
+
+#. js-lingui-explicit-id
+#: src/layouts/Base.astro
+msgid "Language"
+msgstr "Language"
+
+#. js-lingui-explicit-id
+#: src/layouts/Base.astro
+msgid "Made by"
+msgstr "Made by"
+
+#. js-lingui-explicit-id
+#: src/layouts/Base.astro
+msgid "Main"
+msgstr "Main"
+
+#. js-lingui-explicit-id
+#: src/layouts/Base.astro
+msgid "Menu"
+msgstr "Menu"
+
+#. js-lingui-explicit-id
+#: src/pages/[lang]/index.astro
+msgid "Nine series, one shelf"
+msgstr "Nine series, one shelf"
+
+#. js-lingui-explicit-id
+#: src/layouts/Base.astro
+#: src/pages/[lang]/index.astro
+msgid "Philosophers"
+msgstr "Philosophers"
+
+#. js-lingui-explicit-id
+#: src/layouts/Base.astro
+#: src/pages/[lang]/index.astro
+msgid "Philosophy Compass"
+msgstr "Philosophy Compass"
+
+#. js-lingui-explicit-id
+#: src/layouts/Base.astro
+msgid "Philosophy Compass: which philosophers think like you?"
+msgstr "Philosophy Compass: which philosophers think like you?"
+
+#. js-lingui-explicit-id
+#: src/pages/[lang]/index.astro
+msgid "Philosophy Quiz: Which Philosophers Think Like You?"
+msgstr "Philosophy Quiz: Which Philosophers Think Like You?"
+
+#. js-lingui-explicit-id
+#: src/layouts/Base.astro
+msgid "PhilPapers Survey"
+msgstr "PhilPapers Survey"
+
+#. js-lingui-explicit-id
+#: src/layouts/Base.astro
+msgid "Privacy policy"
+msgstr "Privacy policy"
+
+#. js-lingui-explicit-id
+#: src/layouts/Base.astro
+msgid "Quiz"
+msgstr "Quiz"
+
+#. js-lingui-explicit-id
+#: src/pages/[lang]/index.astro
+msgid "Read on"
+msgstr "Read on"
+
+#. js-lingui-explicit-id
+#: src/layouts/Base.astro
+msgid "Schools"
+msgstr "Schools"
+
+#. js-lingui-explicit-id
+#: src/pages/[lang]/index.astro
+msgid "Schools of thought"
+msgstr "Schools of thought"
+
+#. js-lingui-explicit-id
+#: src/layouts/Base.astro
+msgid "Skip to content"
+msgstr "Skip to content"
+
+#. js-lingui-explicit-id
+#: src/pages/[lang]/index.astro
+msgid "Start the quiz"
+msgstr "Start the quiz"
+
+#. js-lingui-explicit-id
+#: src/pages/[lang]/index.astro
+msgid "Stoics, empiricists, existentialists and more: what each school believed."
+msgstr "Stoics, empiricists, existentialists and more: what each school believed."
+
+#. js-lingui-explicit-id
+#: src/pages/[lang]/index.astro
+msgid "Tap the answer closest to your view. \"Not sure\" is a fine answer: it is simply left out."
+msgstr "Tap the answer closest to your view. \"Not sure\" is a fine answer: it is simply left out."
+
+#. js-lingui-explicit-id
+#: src/layouts/Base.astro
+msgid "Terms of use"
+msgstr "Terms of use"
+
+#. js-lingui-explicit-id
+#: src/pages/[lang]/index.astro
+msgid "The trolley, the experience machine, the Ship of Theseus and other famous puzzles."
+msgstr "The trolley, the experience machine, the Ship of Theseus and other famous puzzles."
+
+#. js-lingui-explicit-id
+#: src/layouts/Base.astro
+#: src/pages/[lang]/index.astro
+msgid "Thought experiments"
+msgstr "Thought experiments"
+
+#. js-lingui-explicit-id
+#: src/layouts/Base.astro
+msgid "Toggle dark mode"
+msgstr "Toggle dark mode"
+
+#. js-lingui-explicit-id
+#: src/pages/[lang]/index.astro
+msgid "What philosophers believe"
+msgstr "What philosophers believe"
+
+#. js-lingui-explicit-id
+#: src/pages/[lang]/index.astro
+msgid "Which philosophers think like you?"
+msgstr "Which philosophers think like you?"
+
+#. js-lingui-explicit-id
+#: src/pages/[lang]/index.astro
+msgid "Your answers are compared with the recorded views of 47 philosophers, each taken from their own writings."
+msgstr "Your answers are compared with the recorded views of 47 philosophers, each taken from their own writings."

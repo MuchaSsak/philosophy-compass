@@ -1,0 +1,18 @@
+---
+import { branches, BRANCH_SIZES } from '../data/branches';
+/** A static shelf of 32 spines, one per question, coloured by series (the quiz's progress bar at rest). */
+interface Props { label: string }
+const { label } = Astro.props;
+// Deterministic, slightly uneven book heights so the row reads as a real shelf.
+const heights = [92, 84, 100, 88, 96, 80, 90, 98, 86, 94, 82, 100, 90, 85, 97, 88, 93, 81, 99, 87, 95, 83, 91, 100, 86, 92, 84, 98, 89, 94, 82, 96];
+const spines = branches.flatMap((b) => Array.from({ length: BRANCH_SIZES[b.id] }, () => b.color));
+---
+<div class="shelf-row" role="img" aria-label={label}>
+  {spines.map((c, i) => <i style={`--c:${c};height:${heights[i]}%`} />)}
+</div>
+
+<style>
+  .shelf-row { display: flex; align-items: flex-end; gap: 3px; height: 64px; border-bottom: 3px solid var(--ink); }
+  .shelf-row i { flex: 1; min-width: 0; background: var(--c); border-radius: 1px 1px 0 0; }
+  @media (max-width: 640px) { .shelf-row { gap: 2px; height: 48px; } }
+</style>

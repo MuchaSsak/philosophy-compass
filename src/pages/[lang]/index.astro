@@ -1,0 +1,110 @@
+---
+import Base from '../../layouts/Base.astro';
+import Shelf from '../../components/Shelf.astro';
+import { branches, BRANCH_SIZES } from '../../data/branches';
+import { langPaths, useT, type Lang } from '../../i18n';
+import { url } from '../../lib/routes';
+
+export const getStaticPaths = langPaths;
+const lang = Astro.params.lang as Lang;
+const t = useT(lang);
+
+const explore = [
+  { href: url(lang, 'philosophers'), name: t('Philosophers'), text: t('47 great thinkers, from the Buddha and Plato to Rawls and Chalmers, in plain words.') },
+  { href: url(lang, 'questions'), name: t('Big questions'), text: t('Each question explained: the main answers, the best case for and against, and who holds them.') },
+  { href: url(lang, 'schools'), name: t('Schools of thought'), text: t('Stoics, empiricists, existentialists and more: what each school believed.') },
+  { href: url(lang, 'experiments'), name: t('Thought experiments'), text: t('The trolley, the experience machine, the Ship of Theseus and other famous puzzles.') },
+  { href: url(lang, 'glossary'), name: t('Glossary'), text: t('Every technical term defined simply, often with an everyday comparison.') },
+  { href: url(lang, 'survey'), name: t('What philosophers believe'), text: t('How 1,785 professional philosophers answered the 2020 PhilPapers Survey.') },
+];
+---
+<Base
+  fullTitle={t('Philosophy Quiz: Which Philosophers Think Like You?')}
+  description={t('32 questions on reality, mind, free will, God and ethics. See which of 47 great philosophers think like you, and how professional philosophers answered.')}
+>
+  <section class="wrap hero" aria-labelledby="h1">
+    <div class="cover hero-cover">
+      <div class="band caps hero-band"><span>{t('Philosophy Compass')}</span><span>{t('32 questions')}</span></div>
+      <div class="hero-mid">
+        <h1 id="h1">{t('Which philosophers think like you?')}</h1>
+        <p class="lede">{t('Answer 32 short questions on the biggest topics in philosophy. Then see which of 47 great thinkers agree with you most, and how professional philosophers answered the same questions.')}</p>
+        <div class="cta">
+          <a href={url(lang, 'quiz')} class="btn btn-primary">{t('Start the quiz')}</a>
+          <span class="meta">{t('About 8 minutes · no sign-up · answers stay on your device')}</span>
+        </div>
+      </div>
+      <div class="band hero-foot" aria-hidden="true"></div>
+    </div>
+
+    <div class="series">
+      <h2 class="caps series-h">{t('Nine series, one shelf')}</h2>
+      <Shelf label={t('32 questions in nine series')} />
+      <ol class="series-list">
+        {branches.map((b) => (
+          <li style={`--c:${b.color}`}>
+            <span class="sw" aria-hidden="true"></span>
+            <span class="nm">{b.name[lang]}</span>
+            <span class="fd">{b.field[lang]}</span>
+            <span class="ct">{BRANCH_SIZES[b.id]}</span>
+          </li>
+        ))}
+      </ol>
+    </div>
+  </section>
+
+  <section class="wrap steps" aria-labelledby="how">
+    <h2 id="how" class="display">{t('How it works')}</h2>
+    <ol>
+      <li><b>{t('Answer')}</b><p>{t('Tap the answer closest to your view. "Not sure" is a fine answer: it is simply left out.')}</p></li>
+      <li><b>{t('Compare')}</b><p>{t('Your answers are compared with the recorded views of 47 philosophers, each taken from their own writings.')}</p></li>
+      <li><b>{t('Read on')}</b><p>{t('Every term has a plain definition, and every thinker has a short profile. No AI, no ads.')}</p></li>
+    </ol>
+  </section>
+
+  <section class="wrap explore" aria-labelledby="explore">
+    <h2 id="explore" class="display">{t('Explore')}</h2>
+    <ul>
+      {explore.map((e) => (
+        <li><a href={e.href}><b>{e.name}</b><span>{e.text}</span></a></li>
+      ))}
+    </ul>
+  </section>
+</Base>
+
+<style>
+  .hero { display: grid; grid-template-columns: minmax(0, 1.15fr) minmax(0, 1fr); gap: 56px; align-items: center; padding-top: 44px; padding-bottom: 64px; }
+  .hero-band { display: flex; justify-content: space-between; padding: 14px 24px; font-size: 14px; }
+  .hero-mid { padding: 48px 34px 46px; }
+  .hero h1 { margin: 0; font-weight: 500; font-size: clamp(2.3rem, 1.4rem + 3.2vw, 4rem); line-height: 1.04; letter-spacing: -.02em; font-variation-settings: "opsz" 72; }
+  .lede { margin: 22px 0 0; color: var(--muted); font-size: 1.12rem; line-height: 1.6; max-width: 46ch; }
+  .cta { margin-top: 30px; display: flex; flex-wrap: wrap; align-items: center; gap: 14px 20px; }
+  .meta { font-family: var(--font-grot); font-size: 14px; color: var(--muted); }
+  .hero-foot { height: 16px; }
+  .series-h { font-size: 13px; color: var(--muted); margin: 0 0 14px; font-weight: 700; }
+  .series-list { list-style: none; margin: 18px 0 0; padding: 0; display: grid; gap: 2px; font-family: var(--font-grot); }
+  .series-list li { display: grid; grid-template-columns: 14px auto 1fr auto; align-items: baseline; gap: 12px; padding: 8px 2px; border-bottom: 1px solid var(--line); }
+  .sw { width: 14px; height: 14px; background: var(--c); border-radius: 1px; align-self: center; }
+  .nm { font-weight: 650; font-size: 16px; }
+  .fd { color: var(--muted); font-size: 14px; }
+  .ct { font-variant-numeric: tabular-nums; color: var(--muted); font-size: 14px; }
+
+  .steps, .explore { padding-top: 56px; padding-bottom: 8px; }
+  .display { font-size: clamp(2rem, 1.3rem + 2.6vw, 3.2rem); margin: 0 0 26px; }
+  .steps ol { list-style: none; margin: 0; padding: 0; display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 16px; counter-reset: s; }
+  .steps li { background: var(--paper); border-radius: 2px; padding: 22px 22px 24px; counter-increment: s; box-shadow: 0 1px 1px rgb(40 30 15 / .1); }
+  .steps li::before { content: counter(s); display: block; font-family: var(--font-grot); font-weight: 800; font-stretch: 75%; font-size: 40px; line-height: 1; color: var(--blue); margin-bottom: 14px; }
+  .steps b { font-family: var(--font-grot); font-size: 19px; font-weight: 700; }
+  .steps p { margin: 6px 0 0; color: var(--muted); line-height: 1.55; }
+  .explore { padding-bottom: 80px; }
+  .explore ul { list-style: none; margin: 0; padding: 0; display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 0 32px; }
+  .explore a { display: block; padding: 18px 0 20px; border-top: 1px solid var(--line); color: inherit; text-decoration: none; height: 100%; }
+  .explore a:hover b { text-decoration: underline; text-underline-offset: 4px; }
+  .explore b { display: block; font-size: 21px; font-weight: 600; }
+  .explore span { display: block; margin-top: 6px; color: var(--muted); line-height: 1.5; font-size: 15.5px; }
+
+  @media (max-width: 900px) {
+    .hero { grid-template-columns: 1fr; gap: 36px; padding-top: 20px; }
+    .hero-mid { padding: 32px 22px 34px; }
+    .steps ol, .explore ul { grid-template-columns: 1fr; }
+  }
+</style>

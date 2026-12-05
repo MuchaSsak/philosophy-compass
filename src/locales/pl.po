@@ -1,0 +1,226 @@
+msgid ""
+msgstr ""
+"Content-Type: text/plain; charset=utf-\n"
+"Language: p\n"
+
+#. js-lingui-explicit-id
+#: src/pages/[lang]/index.astro
+msgid "32 questions"
+msgstr "32 pytania"
+
+#. js-lingui-explicit-id
+#: src/pages/[lang]/index.astro
+msgid "32 questions in nine series"
+msgstr "32 pytania w dziewięciu seriach"
+
+#. js-lingui-explicit-id
+#: src/layouts/Base.astro
+#: src/pages/[lang]/index.astro
+msgid "32 questions on reality, mind, free will, God and ethics. See which of 47 great philosophers think like you, and how professional philosophers answered."
+msgstr "32 pytania o rzeczywistość, umysł, wolną wolę, Boga i etykę. Zobacz, którzy z 47 wielkich filozofów myślą jak Ty i co odpowiedzieli zawodowi filozofowie."
+
+#. js-lingui-explicit-id
+#: src/pages/[lang]/index.astro
+msgid "47 great thinkers, from the Buddha and Plato to Rawls and Chalmers, in plain words."
+msgstr "47 wielkich myślicieli, od Buddy i Platona po Rawlsa i Chalmersa, prostym językiem."
+
+#. js-lingui-explicit-id
+#: src/pages/[lang]/index.astro
+msgid "About 8 minutes · no sign-up · answers stay on your device"
+msgstr "Około 8 minut · bez rejestracji · odpowiedzi zostają na Twoim urządzeniu"
+
+#. js-lingui-explicit-id
+#: src/pages/[lang]/index.astro
+msgid "Answer"
+msgstr "Odpowiadasz"
+
+#. js-lingui-explicit-id
+#: src/pages/[lang]/index.astro
+msgid "Answer 32 short questions on the biggest topics in philosophy. Then see which of 47 great thinkers agree with you most, and how professional philosophers answered the same questions."
+msgstr "Odpowiedz na 32 krótkie pytania o najważniejsze tematy filozofii. Potem zobacz, którzy z 47 wielkich myślicieli zgadzają się z Tobą najbardziej i jak na te same pytania odpowiedzieli zawodowi filozofowie."
+
+#. js-lingui-explicit-id
+#: src/layouts/Base.astro
+#: src/pages/[lang]/index.astro
+msgid "Big questions"
+msgstr "Wielkie pytania"
+
+#. js-lingui-explicit-id
+#: src/layouts/Base.astro
+msgid "Breadcrumb"
+msgstr "Ścieżka nawigacji"
+
+#. js-lingui-explicit-id
+#: src/pages/[lang]/index.astro
+msgid "Compare"
+msgstr "Porównujesz"
+
+#. js-lingui-explicit-id
+#: src/pages/[lang]/index.astro
+msgid "Each question explained: the main answers, the best case for and against, and who holds them."
+msgstr "Każde pytanie wyjaśnione: główne odpowiedzi, najmocniejsze argumenty za i przeciw oraz kto je przyjmuje."
+
+#. js-lingui-explicit-id
+#: src/pages/[lang]/index.astro
+msgid "Every technical term defined simply, often with an everyday comparison."
+msgstr "Każde fachowe pojęcie prosto zdefiniowane, często z porównaniem z życia."
+
+#. js-lingui-explicit-id
+#: src/pages/[lang]/index.astro
+msgid "Every term has a plain definition, and every thinker has a short profile. No AI, no ads."
+msgstr "Każde pojęcie ma prostą definicję, a każdy myśliciel krótki profil. Bez AI i bez reklam."
+
+#. js-lingui-explicit-id
+#: src/pages/[lang]/index.astro
+msgid "Explore"
+msgstr "Poznaj więcej"
+
+#. js-lingui-explicit-id
+#: src/layouts/Base.astro
+#: src/pages/[lang]/index.astro
+msgid "Glossary"
+msgstr "Słownik"
+
+#. js-lingui-explicit-id
+#: src/pages/[lang]/index.astro
+msgid "How 1,785 professional philosophers answered the 2020 PhilPapers Survey."
+msgstr "Jak 1785 zawodowych filozofów odpowiedziało w ankiecie PhilPapers 2020."
+
+#. js-lingui-explicit-id
+#: src/layouts/Base.astro
+#: src/pages/[lang]/index.astro
+msgid "How it works"
+msgstr "Jak to działa"
+
+#. js-lingui-explicit-id
+#: src/layouts/Base.astro
+msgid "Language"
+msgstr "Język"
+
+#. js-lingui-explicit-id
+#: src/layouts/Base.astro
+msgid "Made by"
+msgstr "Autor:"
+
+#. js-lingui-explicit-id
+#: src/layouts/Base.astro
+msgid "Main"
+msgstr "Główne"
+
+#. js-lingui-explicit-id
+#: src/layouts/Base.astro
+msgid "Menu"
+msgstr "Menu"
+
+#. js-lingui-explicit-id
+#: src/pages/[lang]/index.astro
+msgid "Nine series, one shelf"
+msgstr "Dziewięć serii, jedna półka"
+
+#. js-lingui-explicit-id
+#: src/layouts/Base.astro
+#: src/pages/[lang]/index.astro
+msgid "Philosophers"
+msgstr "Filozofowie"
+
+#. js-lingui-explicit-id
+#: src/layouts/Base.astro
+#: src/pages/[lang]/index.astro
+msgid "Philosophy Compass"
+msgstr "Kompas filozoficzny"
+
+#. js-lingui-explicit-id
+#: src/layouts/Base.astro
+msgid "Philosophy Compass: which philosophers think like you?"
+msgstr "Kompas filozoficzny: którzy filozofowie myślą jak Ty?"
+
+#. js-lingui-explicit-id
+#: src/pages/[lang]/index.astro
+msgid "Philosophy Quiz: Which Philosophers Think Like You?"
+msgstr "Test filozoficzny: którzy filozofowie myślą jak Ty?"
+
+#. js-lingui-explicit-id
+#: src/layouts/Base.astro
+msgid "PhilPapers Survey"
+msgstr "Ankieta PhilPapers"
+
+#. js-lingui-explicit-id
+#: src/layouts/Base.astro
+msgid "Privacy policy"
+msgstr "Polityka prywatności"
+
+#. js-lingui-explicit-id
+#: src/layouts/Base.astro
+msgid "Quiz"
+msgstr "Test"
+
+#. js-lingui-explicit-id
+#: src/pages/[lang]/index.astro
+msgid "Read on"
+msgstr "Czytasz dalej"
+
+#. js-lingui-explicit-id
+#: src/layouts/Base.astro
+msgid "Schools"
+msgstr "Szkoły"
+
+#. js-lingui-explicit-id
+#: src/pages/[lang]/index.astro
+msgid "Schools of thought"
+msgstr "Szkoły filozoficzne"
+
+#. js-lingui-explicit-id
+#: src/layouts/Base.astro
+msgid "Skip to content"
+msgstr "Przejdź do treści"
+
+#. js-lingui-explicit-id
+#: src/pages/[lang]/index.astro
+msgid "Start the quiz"
+msgstr "Rozpocznij test"
+
+#. js-lingui-explicit-id
+#: src/pages/[lang]/index.astro
+msgid "Stoics, empiricists, existentialists and more: what each school believed."
+msgstr "Stoicy, empiryści, egzystencjaliści i inni: w co wierzyła każda szkoła."
+
+#. js-lingui-explicit-id
+#: src/pages/[lang]/index.astro
+msgid "Tap the answer closest to your view. \"Not sure\" is a fine answer: it is simply left out."
+msgstr "Wybierz odpowiedź najbliższą Twojemu zdaniu. „Nie wiem” to też dobra odpowiedź: takie pytanie po prostu się pomija."
+
+#. js-lingui-explicit-id
+#: src/layouts/Base.astro
+msgid "Terms of use"
+msgstr "Regulamin"
+
+#. js-lingui-explicit-id
+#: src/pages/[lang]/index.astro
+msgid "The trolley, the experience machine, the Ship of Theseus and other famous puzzles."
+msgstr "Wagonik, maszyna doświadczeń, statek Tezeusza i inne słynne zagadki."
+
+#. js-lingui-explicit-id
+#: src/layouts/Base.astro
+#: src/pages/[lang]/index.astro
+msgid "Thought experiments"
+msgstr "Eksperymenty myślowe"
+
+#. js-lingui-explicit-id
+#: src/layouts/Base.astro
+msgid "Toggle dark mode"
+msgstr "Przełącz tryb ciemny"
+
+#. js-lingui-explicit-id
+#: src/pages/[lang]/index.astro
+msgid "What philosophers believe"
+msgstr "W co wierzą filozofowie"
+
+#. js-lingui-explicit-id
+#: src/pages/[lang]/index.astro
+msgid "Which philosophers think like you?"
+msgstr "Którzy filozofowie myślą jak Ty?"
+
+#. js-lingui-explicit-id
+#: src/pages/[lang]/index.astro
+msgid "Your answers are compared with the recorded views of 47 philosophers, each taken from their own writings."
+msgstr "Twoje odpowiedzi porównujemy z poglądami 47 filozofów, opisanymi na podstawie ich własnych pism."

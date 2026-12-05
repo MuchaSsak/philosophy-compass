@@ -1,0 +1,42 @@
+---
+/** Unknown path. Un-prefixed links (/quiz) go to the same page in the preferred language; anything else is a small 404. */
+import '@fontsource-variable/literata/opsz.css';
+import '@fontsource-variable/archivo/wdth.css';
+import '../styles/global.css';
+---
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>404 · Philosophy Compass</title>
+    <meta name="robots" content="noindex" />
+    <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
+    <script is:inline>
+      (function () {
+        var p = location.pathname;
+        if (/^\/(en|pl)(\/|$)/.test(p)) return; // a real 404 inside a language
+        var lang;
+        try { lang = localStorage.getItem('pc:lang'); } catch (e) {}
+        if (lang !== 'en' && lang !== 'pl') {
+          var prefs = navigator.languages || [navigator.language || ''];
+          lang = prefs.some(function (l) { return /^pl\b/i.test(l); }) ? 'pl' : 'en';
+        }
+        location.replace('/' + lang + (p === '/' ? '' : p.replace(/\/$/, '')) + location.search + location.hash);
+      })();
+      try {
+        var t = localStorage.getItem('pc:theme');
+        if (t ? t === 'dark' : matchMedia('(prefers-color-scheme: dark)').matches) document.documentElement.classList.add('dark');
+      } catch (e) {}
+    </script>
+  </head>
+  <body class="grid min-h-dvh place-items-center p-6 text-center">
+    <main class="cover" style="max-width:520px;width:100%">
+      <div class="band caps" style="padding:12px 20px;font-size:14px">404</div>
+      <div style="padding:34px 26px 30px">
+        <h1 style="margin:0;font-weight:500;font-size:2rem;line-height:1.15">Page not found<br /><span lang="pl">Nie znaleziono strony</span></h1>
+        <p style="margin-top:26px;display:flex;justify-content:center;gap:12px;flex-wrap:wrap"><a class="btn btn-primary" href="/en">English</a><a class="btn btn-ghost" href="/pl" lang="pl">Polski</a></p>
+      </div>
+    </main>
+  </body>
+</html>

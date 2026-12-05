@@ -1,0 +1,30 @@
+---
+/** "/" → "/en" or "/pl": last language used, else the browser's preference (vercel.json redirects first). */
+---
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Philosophy Compass</title>
+    <meta name="robots" content="noindex" />
+    <link rel="alternate" hreflang="en" href="https://philosophy.muszarski.com/en" />
+    <link rel="alternate" hreflang="pl" href="https://philosophy.muszarski.com/pl" />
+    <link rel="alternate" hreflang="x-default" href="https://philosophy.muszarski.com/" />
+    <script is:inline>
+      (function () {
+        var lang;
+        try { lang = localStorage.getItem('pc:lang'); } catch (e) {}
+        if (lang !== 'en' && lang !== 'pl') {
+          var prefs = navigator.languages || [navigator.language || ''];
+          lang = prefs.some(function (l) { return /^pl\b/i.test(l); }) ? 'pl' : 'en';
+        }
+        location.replace('/' + lang + location.search + location.hash);
+      })();
+    </script>
+    <noscript><meta http-equiv="refresh" content="0; url=/en" /></noscript>
+  </head>
+  <body style="font-family:system-ui,sans-serif;display:grid;place-items:center;min-height:100vh;margin:0">
+    <p><a href="/en">Philosophy Compass (English)</a> · <a href="/pl" hreflang="pl" lang="pl">Kompas filozoficzny (polski)</a></p>
+  </body>
+</html>
